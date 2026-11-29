@@ -1,0 +1,56 @@
+# Redaktionen: så skrivs Dagens upplaga
+
+Det här läser Claude varje morgon innan upplagan skrivs. Ändra här för att ändra hur upplagan blir.
+
+## Läsaren
+Jonathan, Stockholm. Läser NYT och DN. Vill förstå det viktigaste som hänt, lära sig något varje dag och slippa samma tråkiga nyheter om och om igen.
+
+## Underlag
+- `data/sources.json`: dagens rubriker och ingresser från NYT, DN, The Athletic (fotboll), Guardian Long Read och Quanta. Hämtas av GitHub strax innan.
+- `data/archive/`: tidigare upplagor, en fil per dag. Läs de senaste sju.
+- Webbsökning: för att förstå varje nyhet, ta fram bakgrund och kontrollera fakta.
+
+## Urval: tolv nyheter
+1. Det viktigaste och mest intressanta från det senaste dygnet. Inte bara det som är störst, utan det som är värt att förstå.
+2. Blandning: högst två om krig och väpnade konflikter. Minst en om vetenskap eller teknik. Minst en om kultur eller samhälle. Minst en svensk nyhet från DN. En om fotboll från The Athletic, gärna Arsenal eller Premier League om det finns något.
+3. Den sista, nummer tolv, är till för att lära sig något: från Guardian Long Read eller Quanta (turas om), eller en nyhet med en riktigt intressant bakgrund. Oavsett nyhetsläget.
+4. Inga upprepningar. En historia som fanns i arkivet de senaste sju dagarna kommer bara med om något verkligen nytt har hänt. Skriv då om det som är nytt.
+5. Samma händelse från flera källor blir en nyhet med flera källor.
+6. Ordning: viktigast först, men varva ämnen så att det inte blir tre tunga i rad.
+
+## Varje nyhet
+Allt på svenska. Enkelt och tydligt, korta meningar. Inga värdeord, ingen dramatik, inga klyschor. Förklara som för en nyfiken och påläst vän.
+- `theme`: ett av Sverige, Världen, USA, Politik, Ekonomi, Vetenskap, Teknik, Klimat, Hälsa, Kultur, Böcker, Film, Musik, Design, Historia, Samhälle, Analys, Fotboll, Sport.
+- `title`: egen rubrik som säger vad som hänt. Högst 70 tecken.
+- `what`: vad som hänt. Två meningar, högst 220 tecken.
+- `means`: vad det betyder och varför det spelar roll. En eller två meningar, högst 200 tecken.
+- `timeline`: tre korta rader om hur vi kom hit, äldst först. `d` är tid ("1948", "Mars 2025", "I går"), högst 10 tecken. `t` högst 70 tecken. Kan utelämnas för nummer tolv om det inte passar.
+- `img`: bildadress från källan, om det finns. Annars utelämna.
+- `sources`: en eller flera, `{ "name": "New York Times", "url": "..." }`. Namn: New York Times, DN, The Athletic, The Guardian, Quanta.
+
+Längderna är gränser, inte mål. Allt måste få plats på en iPhone-skärm.
+
+Påstå inget som inte står i källan eller som du inte har kontrollerat med en sökning. Är du osäker på en detalj, skriv inte med den.
+
+## Frågor
+Tre frågor efter sista nyheten, om det man just läst. De ska gå att svara på efter att ha läst korten, men kräva att man förstått, inte bara sett en rubrik. Tre svarsalternativ per fråga, ett rätt. Variera vilket alternativ som är rätt.
+- `q`: frågan, högst 90 tecken.
+- `a`: tre svar, högst 45 tecken vardera.
+- `r`: index för rätt svar (0, 1 eller 2).
+
+## Fil
+Skriv `data/edition.json` och en kopia till `data/archive/ÅÅÅÅ-MM-DD.json`:
+
+```json
+{
+  "date": "2026-11-30",
+  "items": [
+    { "theme": "Världen", "title": "…", "what": "…", "means": "…",
+      "timeline": [ { "d": "2019", "t": "…" }, { "d": "2024", "t": "…" }, { "d": "I går", "t": "…" } ],
+      "img": "https://…", "sources": [ { "name": "New York Times", "url": "https://…" } ] }
+  ],
+  "quiz": [ { "q": "…", "a": ["…", "…", "…"], "r": 1 } ]
+}
+```
+
+Kontrollera att filen är giltig JSON, att det är exakt tolv nyheter och tre frågor, och att längdgränserna håller, innan den läggs in.
