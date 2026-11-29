@@ -53,4 +53,4 @@ Skriv `data/edition.json` och en kopia till `data/archive/ÅÅÅÅ-MM-DD.json`:
 }
 ```
 
-Kontrollera att filen är giltig JSON, att det är exakt tolv nyheter och tre frågor, och att längdgränserna håller, innan den läggs in.
+Kör `python3 scripts/check_edition.py` innan filen läggs in. Rätta allt den säger tills den skriver OK.
