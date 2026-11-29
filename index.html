@@ -4,7 +4,7 @@
 // GitHub sparar sidan i upp till tio minuter. Den här raden frågar alltid efter senaste versionen
 // och laddar om direkt om det finns en nyare.
 (function(){
-  var V = "1"
+  var V = "2"
   fetch("version.txt?t=" + Date.now(), { cache: "no-store" }).then(function(r){ return r.text() }).then(function(v){
     v = v.trim()
     if (v && v !== V && location.search.indexOf("v=" + v) < 0) location.replace(location.pathname + "?v=" + v)
@@ -34,28 +34,33 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 #deck.fade{opacity:0}
 .card{position:absolute;left:0;top:0;width:100%;height:100%;background:var(--bg);will-change:transform;transition:transform .38s cubic-bezier(.2,.8,.2,1)}
 #deck.drag .card{transition:none}
-.in{display:flex;flex-direction:column;height:100%;padding:calc(env(safe-area-inset-top) + 20px) 32px calc(env(safe-area-inset-bottom) + 24px) 20px;overflow:hidden}
+.in{display:flex;flex-direction:column;height:100%;padding:calc(env(safe-area-inset-top) + 16px) 16px calc(env(safe-area-inset-bottom) + 20px);overflow:hidden}
 .card.scroll .in{overflow-y:auto;-webkit-overflow-scrolling:touch}
 
-.nsrc{font-size:15px;line-height:20px;color:var(--sub);flex:none}
-.td{display:inline-block;width:7px;height:7px;border-radius:50%;margin:0 10px 1px 0;vertical-align:middle}
-.nh{font-size:26px;line-height:1.2;font-weight:400;margin:10px 0 0;flex:none;text-wrap:pretty}
+/* Ämne: liten etikett i versaler, som en tidning */
+.nsrc{font-size:12px;line-height:16px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--sub);flex:none}
+.td{display:inline-block;width:6px;height:6px;border-radius:50%;margin:0 8px 1px 0;vertical-align:middle}
+.nh{font-size:23px;line-height:1.17;font-weight:600;letter-spacing:-.01em;margin:8px 0 0;flex:none;text-wrap:pretty}
 /* Bilden tar den plats som blir över, aldrig mer än 3:2. Blir det för lite plats visas den inte. */
-.nimg{flex:1 1 0;min-height:0;max-height:62vw;margin-top:16px;border-radius:10px;background:var(--img) center/cover no-repeat}
+.nimg{flex:1 1 0;min-height:0;max-height:66vw;margin-top:16px;background:var(--img) center/cover no-repeat}
 .noimg .nimg{display:none}
 .gap{flex:1 1 0;min-height:0}
-.tx{font-size:17px;line-height:1.35;margin:14px 0 0;flex:none;text-wrap:pretty}
-.tx.m{color:var(--sub)}
-.tl{margin-top:18px;flex:none}
-.tl .r{display:flex;gap:14px;padding:9px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.35}
-.tl .d{width:84px;flex:none;white-space:nowrap;color:var(--sub);font-variant-numeric:tabular-nums lining-nums}
-.tl .t{flex:1;min-width:0}
-.srcs{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:auto;padding-top:18px;flex:none;font-size:15px;line-height:20px}
-.srcs button{color:var(--sub);text-decoration:underline;text-decoration-color:var(--dim);text-underline-offset:3px;text-decoration-thickness:1px}
+/* Ingress, sedan brödtext tätare under */
+.tx{font-size:17px;line-height:1.38;margin:14px 0 0;flex:none;text-wrap:pretty}
+.tx.m{font-size:16px;line-height:1.4;margin-top:8px;color:var(--sub)}
+/* Tidslinjen: datum först på raden, ingen egen kolumn */
+.tl{margin-top:20px;padding-top:14px;border-top:1px solid var(--line);flex:none}
+.tl .r{font-size:15px;line-height:1.35;margin-top:8px}
+.tl .r:first-child{margin-top:0}
+.tl .d{font-family:-apple-system,system-ui,sans-serif;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--sub);margin-right:8px;font-variant-numeric:tabular-nums lining-nums}
+/* Källorna: tryck för att läsa hela artikeln */
+.srcs{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:auto;padding-top:18px;flex:none}
+.srcs button{position:relative;padding:6px 14px 6px 0;font-size:13px;line-height:18px;font-weight:600;color:var(--fg)}
+.srcs button::after{content:"";position:absolute;right:3px;top:50%;width:5px;height:5px;margin-top:-4px;border-right:1.5px solid var(--sub);border-top:1.5px solid var(--sub);transform:rotate(45deg)}
 
 /* Frågorna efter sista nyheten */
 .opts{margin-top:28px;flex:none}
-.opt{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:16px 0;border-top:1px solid var(--line);font-size:19px;line-height:1.3;transition:color .25s}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:16px 0;border-top:1px solid var(--line);font-size:18px;line-height:1.3;transition:color .25s}
 .opt:last-child{border-bottom:1px solid var(--line)}
 .opt .td{flex:none;margin:0;opacity:0;transform:scale(.4);transition:opacity .25s,transform .3s cubic-bezier(.2,.8,.2,1);background:var(--ok)}
 .opt.ok .td{opacity:1;transform:none}
@@ -64,11 +69,6 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 .score{margin-top:24px;font-size:15px;color:var(--sub);opacity:0;transition:opacity .4s;flex:none}
 .score.on{opacity:1}
 
-/* Var man är: en prick per kort längs högerkanten */
-#dots{position:fixed;right:11px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:8px;z-index:2;pointer-events:none}
-#dots i{width:5px;height:5px;border-radius:50%;background:var(--dim);transition:background .25s}
-#dots i.r{background:var(--read)}
-#dots i.c{background:var(--fg)}
 
 .ld{position:fixed;left:50%;top:50%;width:24px;height:24px;margin:-12px 0 0 -12px}
 .ld::before,.ld::after{content:"";position:absolute;left:50%;top:50%;width:5px;height:5px;margin:-2.5px 0 0 -2.5px;border-radius:50%;background:var(--fg);animation:orb 1.1s linear infinite}
@@ -80,7 +80,6 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 <body>
 <label id="hap" aria-hidden="true"><input type="checkbox" switch></label>
 <div id="deck"></div>
-<div id="dots"></div>
 <div class="ld" id="ld"></div>
 <script>
 function $(id){ return document.getElementById(id) }
@@ -117,7 +116,8 @@ function fromSources(s){
 function newsCard(a){
   var tl = (a.timeline || []).map(function(r){ return '<div class="r"><span class="d">' + escH(r.d) + '</span><span class="t">' + escH(r.t) + '</span></div>' }).join("")
   var src = (a.sources || []).map(function(s){ return '<button data-open="' + escH(s.url) + '">' + escH(s.name) + '</button>' }).join("")
-  return '<section class="card' + (a.img ? "" : " noimg") + '"><div class="in">' +
+  var s0 = (a.sources || [])[0]
+  return '<section class="card' + (a.img ? "" : " noimg") + '"' + (s0 ? ' data-open="' + escH(s0.url) + '"' : "") + '><div class="in">' +
     '<div class="nsrc"><i class="td" style="background:' + (TDOT[a.theme] || "var(--sub)") + '"></i>' + escH(a.theme || "Nyheter") + '</div>' +
     '<h1 class="nh">' + escH(a.title) + '</h1>' +
     (a.img ? '<div class="nimg" style="background-image:url(&quot;' + escH(a.img) + '&quot;)"></div>' : "") +
@@ -140,7 +140,6 @@ function draw(e){
   var quiz = e.quiz || [], h = e.items.map(newsCard).join("") + quiz.map(function(q, k){ return quizCard(q, k, quiz.length) }).join("")
   $("deck").innerHTML = h
   CARDS = Array.prototype.slice.call($("deck").children)
-  $("dots").innerHTML = CARDS.map(function(){ return "<i></i>" }).join("")
   // Var man var: samma upplaga börjar där man slutade
   var p = lget("pos")
   if (p && p.date === e.date){ CUR = Math.min(p.cur || 0, CARDS.length - 1); READ = p.read || {}; ANS = p.ans || {} } else { CUR = 0; READ = {}; ANS = {} }
@@ -164,8 +163,6 @@ function place(){
     c.style.visibility = Math.abs(d) > 1 ? "hidden" : ""
   })
   READ[CUR] = 1
-  var ds = $("dots").children
-  for (var i = 0; i < ds.length; i++) ds[i].className = i === CUR ? "c" : READ[i] ? "r" : ""
   if (ED) lset("pos", { date: ED.date, cur: CUR, read: READ, ans: ANS })
 }
 

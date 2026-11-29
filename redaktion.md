@@ -8,7 +8,7 @@ Jonathan, Stockholm. Läser NYT och DN. Vill förstå det viktigaste som hänt, 
 ## Underlag
 - `data/sources.json`: dagens rubriker och ingresser från NYT, DN, The Athletic (fotboll), Guardian Long Read och Quanta. Hämtas av GitHub strax innan.
 - `data/archive/`: tidigare upplagor, en fil per dag. Läs de senaste sju.
-- Webbsökning: för att förstå varje nyhet, ta fram bakgrund och kontrollera fakta.
+- Webbsökning: för att förstå varje nyhet, ta fram bakgrund och kontrollera fakta. Använd bara sökverktyget (WebSearch). Öppna inga webbsidor (WebFetch), det kräver godkännande och ingen är där för att godkänna.
 
 ## Urval: tolv nyheter
 1. Det viktigaste och mest intressanta från det senaste dygnet. Inte bara det som är störst, utan det som är värt att förstå.
@@ -26,7 +26,7 @@ Allt på svenska. Enkelt och tydligt, korta meningar. Inga värdeord, ingen dram
 - `means`: vad det betyder och varför det spelar roll. En eller två meningar, högst 200 tecken.
 - `timeline`: tre korta rader om hur vi kom hit, äldst först. `d` är tid ("1948", "Mars 2025", "I går"), högst 10 tecken. `t` högst 70 tecken. Kan utelämnas för nummer tolv om det inte passar.
 - `img`: bildadress från källan, om det finns. Annars utelämna.
-- `sources`: en eller flera, `{ "name": "New York Times", "url": "..." }`. Namn: New York Times, DN, The Athletic, The Guardian, Quanta.
+- `sources`: en till tre, `{ "name": "New York Times", "url": "..." }`. Första källan öppnas när man trycker på kortet, så den ska vara den bästa att läsa vidare i. Jonathan prenumererar på New York Times och DN: har någon av dem skrivit om händelsen ska den vara med, gärna först. Hittar du en bra artikel hos en seriös källa i webbsökningen (till exempel The Guardian, BBC, Reuters, SVT) får den läggas till. Länka alltid till själva artikeln, aldrig till en startsida. Namn skrivs som tidningen själv skriver det.
 
 Längderna är gränser, inte mål. Allt måste få plats på en iPhone-skärm.
 
