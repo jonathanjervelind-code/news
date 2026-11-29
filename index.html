@@ -4,7 +4,7 @@
 // GitHub sparar sidan i upp till tio minuter. Den här raden frågar alltid efter senaste versionen
 // och laddar om direkt om det finns en nyare.
 (function(){
-  var V = "4"
+  var V = "5"
   fetch("version.txt?t=" + Date.now(), { cache: "no-store" }).then(function(r){ return r.text() }).then(function(v){
     v = v.trim()
     if (v && v !== V && location.search.indexOf("v=" + v) < 0) location.replace(location.pathname + "?v=" + v)
@@ -29,21 +29,19 @@ html,body{margin:0;height:100%;min-height:100vh;min-height:100lvh;background:var
 button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:left;cursor:pointer}
 .serif,.nh,.tx,.tl .t,.opt{font-family:ui-serif,"New York",Charter,Georgia,serif}
 
-/* Ett kort per skärm. Korten ligger på varandra och glider upp och ner. */
-#deck{position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;overflow:hidden;touch-action:none;transition:opacity .3s}
+/* Ett kort per skärm. Svep åt sidan för att byta kort, scrolla nedåt inom kortet. */
+#deck{position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;overflow:hidden;transition:opacity .3s}
 #deck.fade{opacity:0}
 .card{position:absolute;left:0;top:0;width:100%;height:100%;background:var(--bg);will-change:transform;transition:transform .38s cubic-bezier(.2,.8,.2,1)}
 #deck.drag .card{transition:none}
-.in{display:flex;flex-direction:column;height:100%;padding:calc(env(safe-area-inset-top) + 16px) 16px calc(env(safe-area-inset-bottom) + 20px);overflow:hidden}
-.card.scroll .in{overflow-y:auto;-webkit-overflow-scrolling:touch}
+.in{display:flex;flex-direction:column;height:100%;padding:calc(env(safe-area-inset-top) + 16px) 16px calc(env(safe-area-inset-bottom) + 24px);overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y}
 
 /* Ämne: liten etikett i versaler, som en tidning */
 .nsrc{font-size:12px;line-height:16px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--sub);flex:none}
 .td{display:inline-block;width:6px;height:6px;border-radius:50%;margin:0 8px 1px 0;vertical-align:middle}
 .nh{font-size:23px;line-height:1.17;font-weight:600;letter-spacing:-.01em;margin:8px 0 0;flex:none;text-wrap:pretty}
-/* Bilden är alltid minst en bred remsa och växer med platsen som blir över, högst 2:1 */
-.nimg{flex:1 0 0;min-height:34vw;max-height:50vw;margin-top:14px;background:var(--img) center/cover no-repeat}
-.noimg .nimg{display:none}
+/* Bilden i 3:2, alltid med */
+.nimg{flex:none;aspect-ratio:3/2;margin-top:14px;background:var(--img) center/cover no-repeat}
 .gap{flex:1 1 0;min-height:0}
 /* Ingress och brödtext i samma storlek, brödtexten lite gråare */
 .tx{font-size:16px;line-height:1.4;margin:14px 0 0;flex:none;text-wrap:pretty}
@@ -118,7 +116,7 @@ function newsCard(a){
   var tl = (a.timeline || []).slice().reverse().map(function(r){ return '<div class="r"><span class="d">' + escH(r.d) + '</span><span class="t">' + escH(r.t) + '</span></div>' }).join("")
   var src = (a.sources || []).map(function(s){ return '<button data-open="' + escH(s.url) + '">' + escH(s.name) + '</button>' }).join("")
   var s0 = (a.sources || [])[0]
-  return '<section class="card' + (a.img ? "" : " noimg") + '"' + (s0 ? ' data-open="' + escH(s0.url) + '"' : "") + '><div class="in">' +
+  return '<section class="card"' + (s0 ? ' data-open="' + escH(s0.url) + '"' : "") + '><div class="in">' +
     '<div class="nsrc"><i class="td" style="background:' + (TDOT[a.theme] || "var(--sub)") + '"></i>' + escH(a.theme || "Nyheter") + '</div>' +
     '<h1 class="nh">' + escH(a.title) + '</h1>' +
     (a.img ? '<div class="nimg" style="background-image:url(&quot;' + escH(a.img) + '&quot;)"></div>' : "") +
@@ -145,22 +143,13 @@ function draw(e){
   var p = lget("pos")
   if (p && p.date === e.date){ CUR = Math.min(p.cur || 0, CARDS.length - 1); READ = p.read || {}; ANS = p.ans || {} } else { CUR = 0; READ = {}; ANS = {} }
   Object.keys(ANS).forEach(function(k){ answer(+k, ANS[k], true) })
-  fit(); place(); $("ld").style.display = "none"
-}
-// Allt ska få plats på en skärm. Bilden krymper först, blir den för liten visas den inte. Räcker inte det kan kortet scrollas.
-function fit(){
-  CARDS.forEach(function(c){
-    c.classList.remove("scroll")
-    var im = c.querySelector(".nimg"), inn = c.firstChild
-    if (im){ c.classList.remove("noimg"); if (inn.scrollHeight > inn.clientHeight + 1) c.classList.add("noimg") }
-    if (inn.scrollHeight > inn.clientHeight + 1) c.classList.add("scroll")
-  })
+  place(); $("ld").style.display = "none"
 }
 function place(){
-  var H = $("deck").offsetHeight
+  var W = $("deck").offsetWidth
   CARDS.forEach(function(c, i){
     var d = i - CUR
-    c.style.transform = "translate3d(0," + (d * H + (d === 0 || d === 1 || d === -1 ? DY : 0)) + "px,0)"
+    c.style.transform = "translate3d(" + (d * W + (d === 0 || d === 1 || d === -1 ? DX : 0)) + "px,0,0)"
     c.style.visibility = Math.abs(d) > 1 ? "hidden" : ""
   })
   READ[CUR] = 1
@@ -168,47 +157,41 @@ function place(){
 }
 
 // ----- Svep -----
-var Y0 = 0, T0 = 0, DY = 0, DRAG = false, MOVED = false, SC = null
-function atTop(el){ return el.scrollTop <= 0 }
-function atEnd(el){ return el.scrollTop + el.clientHeight >= el.scrollHeight - 1 }
+// Åt sidan byter kort. Uppåt och nedåt scrollar kortet som vanligt.
+var X0 = 0, Y0 = 0, T0 = 0, DX = 0, AX = "", MOVED = false
 $("deck").addEventListener("touchstart", function(e){
   audioOn()
-  Y0 = e.touches[0].clientY; T0 = Date.now(); DY = 0; DRAG = false; MOVED = false
-  var c = CARDS[CUR]; SC = c && c.classList.contains("scroll") ? c.firstChild : null
+  X0 = e.touches[0].clientX; Y0 = e.touches[0].clientY; T0 = Date.now(); DX = 0; AX = ""; MOVED = false
 }, { passive: true })
 $("deck").addEventListener("touchmove", function(e){
-  var dy = e.touches[0].clientY - Y0
-  if (Math.abs(dy) > 6) MOVED = true
-  // Ett kort som går att scrolla scrollar först, sedan byts kort
-  if (!DRAG && SC && ((dy < 0 && !atEnd(SC)) || (dy > 0 && !atTop(SC)))) return
-  if (!DRAG){ if (Math.abs(dy) < 6) return; DRAG = true; Y0 = e.touches[0].clientY; dy = 0; $("deck").classList.add("drag") }
+  var dx = e.touches[0].clientX - X0, dy = e.touches[0].clientY - Y0
+  if (!AX){
+    if (Math.abs(dx) < 8 && Math.abs(dy) < 8) return
+    MOVED = true
+    AX = Math.abs(dx) > Math.abs(dy) ? "x" : "y"
+    if (AX === "x"){ X0 = e.touches[0].clientX; dx = 0; $("deck").classList.add("drag") }
+  }
+  if (AX !== "x") return
   e.preventDefault()
   // Trögt i början och slutet
-  if ((CUR === 0 && dy > 0) || (CUR === CARDS.length - 1 && dy < 0)) dy = dy / 3
-  DY = dy; place()
+  if ((CUR === 0 && dx > 0) || (CUR === CARDS.length - 1 && dx < 0)) dx = dx / 3
+  DX = dx; place()
 }, { passive: false })
 $("deck").addEventListener("touchend", function(){
-  if (!DRAG){ DY = 0; return }
-  var H = $("deck").offsetHeight, v = DY / Math.max(1, Date.now() - T0), n = CUR
-  if ((DY < -H * .18 || v < -.45) && CUR < CARDS.length - 1) n = CUR + 1
-  else if ((DY > H * .18 || v > .45) && CUR > 0) n = CUR - 1
-  $("deck").classList.remove("drag"); DY = 0; DRAG = false
+  if (AX !== "x"){ DX = 0; return }
+  var W = $("deck").offsetWidth, v = DX / Math.max(1, Date.now() - T0), n = CUR
+  if ((DX < -W * .2 || v < -.4) && CUR < CARDS.length - 1) n = CUR + 1
+  else if ((DX > W * .2 || v > .4) && CUR > 0) n = CUR - 1
+  $("deck").classList.remove("drag"); DX = 0; AX = ""
   if (n !== CUR){ CUR = n; tick() }
   place()
 })
-$("deck").addEventListener("touchcancel", function(){ $("deck").classList.remove("drag"); DY = 0; DRAG = false; place() })
-// Pilar och rullhjul på datorn
+$("deck").addEventListener("touchcancel", function(){ $("deck").classList.remove("drag"); DX = 0; AX = ""; place() })
+// Pilar på datorn
 document.addEventListener("keydown", function(e){
-  if ((e.key === "ArrowDown" || e.key === " ") && CUR < CARDS.length - 1){ CUR++; place() }
-  if (e.key === "ArrowUp" && CUR > 0){ CUR--; place() }
+  if (e.key === "ArrowRight" && CUR < CARDS.length - 1){ CUR++; place() }
+  if (e.key === "ArrowLeft" && CUR > 0){ CUR--; place() }
 })
-var WL = 0
-document.addEventListener("wheel", function(e){
-  if (Date.now() - WL < 500 || Math.abs(e.deltaY) < 20) return
-  var c = CARDS[CUR]; if (c && c.classList.contains("scroll") && ((e.deltaY > 0 && !atEnd(c.firstChild)) || (e.deltaY < 0 && !atTop(c.firstChild)))) return
-  WL = Date.now()
-  if (e.deltaY > 0 && CUR < CARDS.length - 1){ CUR++; place() } else if (e.deltaY < 0 && CUR > 0){ CUR--; place() }
-}, { passive: true })
 
 // ----- Tryck -----
 var EXTW = null
@@ -276,6 +259,6 @@ document.addEventListener("visibilitychange", function(){ if (!document.hidden){
 window.addEventListener("pageshow", function(){ setTimeout(closeExt, 300) })
 window.addEventListener("focus", function(){ setTimeout(closeExt, 300) })
 var RT = null
-window.addEventListener("resize", function(){ clearTimeout(RT); RT = setTimeout(function(){ if (CARDS.length){ fit(); place() } }, 150) })
+window.addEventListener("resize", function(){ clearTimeout(RT); RT = setTimeout(function(){ if (CARDS.length) place() }, 150) })
 </script>
 </body></html>
