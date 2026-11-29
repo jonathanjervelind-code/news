@@ -4,7 +4,7 @@
 // GitHub sparar sidan i upp till tio minuter. Den här raden frågar alltid efter senaste versionen
 // och laddar om direkt om det finns en nyare.
 (function(){
-  var V = "2"
+  var V = "3"
   fetch("version.txt?t=" + Date.now(), { cache: "no-store" }).then(function(r){ return r.text() }).then(function(v){
     v = v.trim()
     if (v && v !== V && location.search.indexOf("v=" + v) < 0) location.replace(location.pathname + "?v=" + v)
@@ -27,7 +27,7 @@
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
 html,body{margin:0;height:100%;min-height:100vh;min-height:100lvh;background:var(--bg);color:var(--fg);font-family:-apple-system,system-ui,sans-serif;overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-text-size-adjust:100%}
 button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:left;cursor:pointer}
-.serif,.nh,.tx,.tl,.opt{font-family:ui-serif,"New York",Charter,Georgia,serif}
+.serif,.nh,.tx,.tl .t,.opt{font-family:ui-serif,"New York",Charter,Georgia,serif}
 
 /* Ett kort per skärm. Korten ligger på varandra och glider upp och ner. */
 #deck{position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;overflow:hidden;touch-action:none;transition:opacity .3s}
@@ -42,17 +42,18 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 .td{display:inline-block;width:6px;height:6px;border-radius:50%;margin:0 8px 1px 0;vertical-align:middle}
 .nh{font-size:23px;line-height:1.17;font-weight:600;letter-spacing:-.01em;margin:8px 0 0;flex:none;text-wrap:pretty}
 /* Bilden tar den plats som blir över, aldrig mer än 3:2. Blir det för lite plats visas den inte. */
-.nimg{flex:1 1 0;min-height:0;max-height:66vw;margin-top:16px;background:var(--img) center/cover no-repeat}
+.nimg{flex:1 1 0;min-height:0;max-height:50vw;margin-top:14px;background:var(--img) center/cover no-repeat}
 .noimg .nimg{display:none}
 .gap{flex:1 1 0;min-height:0}
-/* Ingress, sedan brödtext tätare under */
-.tx{font-size:17px;line-height:1.38;margin:14px 0 0;flex:none;text-wrap:pretty}
-.tx.m{font-size:16px;line-height:1.4;margin-top:8px;color:var(--sub)}
-/* Tidslinjen: datum först på raden, ingen egen kolumn */
-.tl{margin-top:20px;padding-top:14px;border-top:1px solid var(--line);flex:none}
-.tl .r{font-size:15px;line-height:1.35;margin-top:8px}
+/* Ingress större, brödtext mindre och tätare under */
+.tx{font-size:18px;line-height:1.33;margin:14px 0 0;flex:none;text-wrap:pretty}
+.tx.m{font-size:15px;line-height:1.45;margin-top:10px}
+/* Tidslinjen: senaste överst, datum ovanför texten */
+.tl{margin-top:18px;padding-top:12px;border-top:1px solid var(--line);flex:none}
+.tl .r{margin-top:10px}
 .tl .r:first-child{margin-top:0}
-.tl .d{font-family:-apple-system,system-ui,sans-serif;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--sub);margin-right:8px;font-variant-numeric:tabular-nums lining-nums}
+.tl .d{display:block;font-size:11px;line-height:14px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--sub);font-variant-numeric:tabular-nums lining-nums}
+.tl .t{display:block;font-size:15px;line-height:1.35;margin-top:2px}
 /* Källorna: tryck för att läsa hela artikeln */
 .srcs{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:auto;padding-top:18px;flex:none}
 .srcs button{position:relative;padding:6px 14px 6px 0;font-size:13px;line-height:18px;font-weight:600;color:var(--fg)}
@@ -114,7 +115,7 @@ function fromSources(s){
 
 // ----- Kort -----
 function newsCard(a){
-  var tl = (a.timeline || []).map(function(r){ return '<div class="r"><span class="d">' + escH(r.d) + '</span><span class="t">' + escH(r.t) + '</span></div>' }).join("")
+  var tl = (a.timeline || []).slice().reverse().map(function(r){ return '<div class="r"><span class="d">' + escH(r.d) + '</span><span class="t">' + escH(r.t) + '</span></div>' }).join("")
   var src = (a.sources || []).map(function(s){ return '<button data-open="' + escH(s.url) + '">' + escH(s.name) + '</button>' }).join("")
   var s0 = (a.sources || [])[0]
   return '<section class="card' + (a.img ? "" : " noimg") + '"' + (s0 ? ' data-open="' + escH(s0.url) + '"' : "") + '><div class="in">' +
@@ -151,7 +152,7 @@ function fit(){
   CARDS.forEach(function(c){
     c.classList.remove("scroll")
     var im = c.querySelector(".nimg"), inn = c.firstChild
-    if (im){ c.classList.remove("noimg"); if (im.offsetHeight < 110) c.classList.add("noimg") }
+    if (im){ c.classList.remove("noimg"); if (im.offsetHeight < 96) c.classList.add("noimg") }
     if (inn.scrollHeight > inn.clientHeight + 1) c.classList.add("scroll")
   })
 }
@@ -262,7 +263,7 @@ function tick(level){
 function refresh(){
   load().then(function(e){
     if (!e){ if (!ED){ $("ld").style.display = "none"; $("deck").innerHTML = '<div class="empty">Inga nyheter just nu</div>' } return }
-    if (ED && ED.date === e.date) return
+    if (ED && JSON.stringify(ED) === JSON.stringify(e)) return
     lset("ed", e)
     if (!ED){ draw(e); return }
     $("deck").classList.add("fade")

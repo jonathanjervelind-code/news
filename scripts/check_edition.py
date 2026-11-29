@@ -15,9 +15,9 @@ for i, a in enumerate(e.get("items", []), 1):
     if a.get("theme") not in THEMES: err.append(f"{w}: okänt ämne {a.get('theme')}")
     for k in ("title", "what", "means"):
         if not a.get(k): err.append(f"{w}: {k} saknas")
-    n(a, "title", 70, w); n(a, "what", 220, w); n(a, "means", 200, w)
+    n(a, "title", 70, w); n(a, "what", 200, w); n(a, "means", 380, w)
     for r in a.get("timeline", []):
-        n(r, "d", 10, w + " tidslinje"); n(r, "t", 70, w + " tidslinje")
+        n(r, "d", 10, w + " tidslinje"); n(r, "t", 75, w + " tidslinje")
     if not a.get("sources"): err.append(f"{w}: källa saknas")
     for s in a.get("sources", []):
         if not s.get("url", "").startswith("http"): err.append(f"{w}: källa utan länk")

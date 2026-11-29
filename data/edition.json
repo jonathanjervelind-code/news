@@ -1,119 +1,360 @@
 {
-  "date": "2026-11-29",
-  "items": [
-    { "theme": "Sverige", "title": "Centern säger ja till Kristersson som statsminister",
-      "what": "Centerpartiets förtroenderåd röstade 36 mot 23 för att gå in i en regering med M, KD och L. Riksdagen röstar om Ulf Kristersson på måndag.",
-      "means": "Sverige kan få en ny Alliansregering med knapp marginal. SD säger att partiet då går i full opposition, och beslutet splittrar Centern.",
-      "timeline": [ { "d": "13 sep", "t": "Riksdagsval. Kristersson begär avsked fyra dagar senare." },
-                    { "d": "3 nov", "t": "C-ledaren Thand Ringqvist röstas ned som statsminister, 25 mot 324." },
-                    { "d": "I dag", "t": "C byter sida och säger ja till Kristersson." } ],
-      "img": "https://static.bonniernews.se/ba/5102ac35-f66f-42d1-9d00-df7f77ffdf51.jpeg?io=1&width=1000",
-      "sources": [ { "name": "DN", "url": "https://www.dn.se/sverige/centern-sager-ja-till-ulf-kristersson-som-statsminister/" } ] },
-
-    { "theme": "Världen", "title": "Högern leder i Spaniens val och Vox kan ta plats i regeringen",
-      "what": "Med över 70 procent av rösterna räknade leder högerblocket i Spaniens nyval. Det högerradikala Vox ser ut att få ministrar för första gången.",
-      "means": "Det vore första gången sedan diktaturen tog slut på 1970-talet som extremhögern sitter i en spansk regering. Sánchez, en av Europas få vänsterledare, kan förlora makten.",
-      "timeline": [ { "d": "2018", "t": "Pedro Sánchez blir premiärminister." },
-                    { "d": "Juli 2023", "t": "Oavgjort val. Sánchez sitter kvar med stöd av katalanska Junts." },
-                    { "d": "Okt 2026", "t": "Sánchez utlyser nyval efter ett historiskt nederlag i Andalusien." } ],
-      "img": "https://static01.nyt.com/images/2026/11/29/multimedia/29spain-320-pfvq/29spain-320-pfvq-mediumSquareAt3X.jpg",
-      "sources": [ { "name": "New York Times", "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results" },
-                   { "name": "DN", "url": "https://www.dn.se/varlden/spanien-till-val-hogerradikala-vox-kan-ta-historisk-plats-i-regeringen/" } ] },
-
-    { "theme": "Vetenskap", "title": "Första närbilderna på asteroiden som Nasa krockade med",
-      "what": "Europeiska rymdsonden Hera har skickat hem de första detaljerade bilderna på Dimorphos, asteroiden som Nasas sond DART krockade med med flit 2022.",
-      "means": "Nu kan forskarna se vad krocken faktiskt gjorde. Det avgör hur väl metoden skulle fungera om en asteroid en dag är på väg mot jorden.",
-      "timeline": [ { "d": "Sep 2022", "t": "DART krockar med Dimorphos. Omloppstiden kortas med cirka 33 minuter." },
-                    { "d": "Okt 2024", "t": "ESA skjuter upp Hera för att undersöka nedslagsplatsen." },
-                    { "d": "Nov 2026", "t": "Hera når asteroiderna och börjar kartlägga dem." } ],
-      "img": "https://static01.nyt.com/images/2026/11/23/25SCI-HERA-ASTEROID-DARTCAM-78-cover/25SCI-HERA-ASTEROID-DARTCAM-78-cover-mediumSquareAt3X.jpg",
-      "sources": [ { "name": "New York Times", "url": "https://www.nytimes.com/2026/11/25/science/hera-nasa-photos-dart-asteroid.html" } ] },
-
-    { "theme": "Världen", "title": "Netanyahu erbjöd rivalen att leda Israel, men inget avtal",
-      "what": "Netanyahu sa att Gadi Eisenkot kunde bli premiärminister först om de bildade en samlingsregering. Samtalen slutade utan avtal och inga nya är inplanerade.",
-      "means": "Eisenkot har uppdraget att bilda regering och vill att Likud ansluter utan Netanyahus ytterhögerallierade. Ingen sida har egen majoritet, så nyval är möjligt.",
-      "timeline": [ { "d": "2023", "t": "Eisenkot går in i krigskabinettet efter 7 oktober." },
-                    { "d": "14 nov", "t": "Netanyahu kräver samlingsregering. Eisenkot kallar det ett trick." },
-                    { "d": "I går", "t": "Netanyahu erbjuder Eisenkot att bli premiärminister först." } ],
-      "img": "https://static01.nyt.com/images/2026/11/28/multimedia/28ISRAEL-ARAB-PARTY-bpcj/28ISRAEL-ARAB-PARTY-bpcj-mediumSquareAt3X.jpg",
-      "sources": [ { "name": "New York Times", "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html" } ] },
-
-    { "theme": "Politik", "title": "Republikanerna grälar om Trumps rörelse efter valförlusten",
-      "what": "Efter mellanvalet bråkar republikanerna om vart MAGA-rörelsen ska ta vägen. Trump tar inget ansvar för förlusten, medan andra skyller på honom.",
-      "means": "Demokraterna har nu stora majoriteter i båda kamrarna. Striden handlar om vem som tar över rörelsen inför presidentvalet 2028.",
-      "timeline": [ { "d": "Nov 2024", "t": "Trump vinner och republikanerna tar båda kamrarna." },
-                    { "d": "3 nov", "t": "Partiets värsta mellanval sedan 1974, efter Watergate." },
-                    { "d": "Nov 2026", "t": "Vicepresident Vance skyller förlusten på kriget mot Iran." } ],
-      "img": "https://static01.nyt.com/images/2026/11/29/multimedia/29pol-maga-lmgk/29pol-maga-lmgk-mediumSquareAt3X.jpg",
-      "sources": [ { "name": "New York Times", "url": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html" } ] },
-
-    { "theme": "Fotboll", "title": "Arsenal och City delade på poängen efter dramatik",
-      "what": "Arsenal och Manchester City spelade 2–2 på Emirates. City ska klaga hos domarna, bland annat på att Gyökeres stoppade en nick från Gvardiol med handen.",
-      "means": "Topplagen tappar inte på varandra. Handsen på Gyökeres blir säkert veckans stora domardiskussion.",
-      "timeline": [ { "d": "Apr 2026", "t": "City vinner med 2–1 hemma mot Arsenal." },
-                    { "d": "Maj 2026", "t": "Arsenal vinner ligan för första gången sedan 2004." },
-                    { "d": "Aug 2026", "t": "Arsenal slår City med 3–0 i Community Shield." } ],
-      "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/29140026/GettyImages-2307401700-scaled-e1795978925219.jpg",
-      "sources": [ { "name": "The Athletic", "url": "https://www.nytimes.com/athletic/7821999/2026/11/29/arsenal-man-city-penalty-maresca/" } ] },
-
-    { "theme": "Världen", "title": "Ukrainas attacker djupt in i Ryssland blir allt större",
-      "what": "Ukraina slår mot rysk olja, vapen och pengar allt längre bort och oftare. Trumps regering har kritiserat attackerna.",
-      "means": "Ukraina försöker strypa finansieringen av Rysslands krig när fronten står still. Högre bränslepriser skapar spänningar med Washington.",
-      "timeline": [ { "d": "Sommaren", "t": "Attacker orsakar Rysslands värsta bränslekris sedan Sovjet." },
-                    { "d": "Okt 2026", "t": "Ukraina återupptar attacker mot raffinaderier efter en vapenvila." },
-                    { "d": "Nov 2026", "t": "Rysslands raffineringskapacitet minskar med ungefär 30 procent." } ],
-      "img": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-ukraine-air-war-01-top-kgtp/28int-ukraine-air-war-01-top-kgtp-mediumSquareAt3X-v3.jpg",
-      "sources": [ { "name": "New York Times", "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html" } ] },
-
-    { "theme": "Världen", "title": "Duterte ställs inför rätta i Haag för sitt drogkrig",
-      "what": "På måndag börjar rättegången mot Filippinernas förre president Rodrigo Duterte i Internationella brottmålsdomstolen. Han åtalas för brott mot mänskligheten.",
-      "means": "Det är första gången en före detta statschef från Asien ställs inför rätta i domstolen. Hemma är Duterte fortfarande populär.",
-      "timeline": [ { "d": "2016", "t": "Duterte blir president och trappar upp kriget mot droger." },
-                    { "d": "2019", "t": "Filippinerna lämnar domstolen på hans order." },
-                    { "d": "Mars 2025", "t": "Duterte grips och flygs till Haag." } ],
-      "img": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-icc-duterte-wtk-01-jcph/30int-icc-duterte-wtk-01-jcph-mediumSquareAt3X.jpg",
-      "sources": [ { "name": "New York Times", "url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html" } ] },
-
-    { "theme": "Musik", "title": "Beach Boys-sångaren Mike Love är död, 85 år gammal",
-      "what": "Mike Love var med och grundade Beach Boys, sjöng och skrev texter till klassiker som Surfin' U.S.A. och California Girls.",
-      "means": "Han var en viktig del av bandets stämsång men stämde också sina bandkamrater flera gånger och blev för många fans bandets skurk.",
-      "timeline": [ { "d": "1961", "t": "Love och kusinen Brian Wilson skriver bandets första hit, Surfin'." },
-                    { "d": "1998", "t": "Får ensamrätt att turnera som Beach Boys." },
-                    { "d": "Juni 2025", "t": "Brian Wilson dör, 82 år gammal." } ],
-      "img": "https://static01.nyt.com/images/2026/10/13/obituaries/00love_mike-group/00love_mike-group-mediumSquareAt3X.jpg",
-      "sources": [ { "name": "New York Times", "url": "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html" } ] },
-
-    { "theme": "Hälsa", "title": "Rekordpriset på guld sprider dödliga sjukdomar",
-      "what": "Den rekordhöga efterfrågan på guld har gett en boom för olagliga gruvor. Där sprids några av världens farligaste sjukdomar, som tuberkulos.",
-      "means": "När guldpriset stiger blir priset för det betalt av människor i fattiga länder. Smittan stannar inte i gruvorna.",
-      "timeline": [ { "d": "1903", "t": "Gruvarbete pekas ut som en riskfaktor för tuberkulos." },
-                    { "d": "2025", "t": "Guldpriset slår rekord efter rekord." },
-                    { "d": "I dag", "t": "Olagliga gruvor, bland annat på Madagaskar, blir smitthärdar." } ],
-      "img": "https://static01.nyt.com/images/2026/11/18/multimedia/29int-gold-disease-promo1/29int-gold-disease-promo1-mediumSquareAt3X.jpg",
-      "sources": [ { "name": "New York Times", "url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html" } ] },
-
-    { "theme": "Vetenskap", "title": "Homo erectus klarade sig i regnskogen",
-      "what": "Tänder från två grottor i södra Kina visar att Homo erectus levde i tät regnskog för mellan 324 000 och 184 000 år sedan.",
-      "means": "Man trodde att bara moderna människor klarade regnskogen. Fynden visar också att arten fanns kvar i Kina betydligt längre än man trott.",
-      "timeline": [ { "d": "2 milj. år", "t": "Homo erectus dyker upp i Afrika och sprids sedan till Asien." },
-                    { "d": "1891", "t": "Det första fyndet av arten, Javamänniskan, görs i Indonesien." },
-                    { "d": "Nov 2026", "t": "Två studier i Nature beskriver tänderna från Guangxi." } ],
-      "sources": [ { "name": "New York Times", "url": "https://www.nytimes.com/2026/11/27/science/homo-erectus-early-humans-china-rainforests.html" } ] },
-
-    { "theme": "Samhälle", "title": "Labbköttet skulle rädda världen. Vad hände?",
-      "what": "Kött odlat av djurceller lovades bli lösningen på köttets klimatpåverkan. Guardian undersöker varför nästan ingen tillverkar det i dag.",
-      "means": "En bra idé räcker inte. Att odla celler är dyrt och svårt att göra i stor skala, och flera länder och delstater har förbjudit det.",
-      "timeline": [ { "d": "2013", "t": "Världens första labbodlade hamburgare kostar 250 000 euro." },
-                    { "d": "2020", "t": "Singapore blir först med att tillåta försäljning." },
-                    { "d": "2023", "t": "USA tillåter labbkyckling. Italien förbjuder labbkött." } ],
-      "sources": [ { "name": "The Guardian", "url": "https://www.theguardian.com/news/ng-interactive/2026/nov/05/lab-grown-meat-save-the-world-food-revolution-climate-crisis-food-system" } ] }
-  ],
-  "quiz": [
-    { "q": "Vilket parti har sagt att det går i full opposition om Kristersson släpps fram?",
-      "a": ["Sverigedemokraterna", "Socialdemokraterna", "Vänsterpartiet"], "r": 0 },
-    { "q": "Vad var syftet med när Nasa krockade med asteroiden Dimorphos 2022?",
-      "a": ["Att hämta prover från ytan", "Att testa om man kan knuffa undan en asteroid", "Att fotografera Mars månar"], "r": 1 },
-    { "q": "Varför är tänderna från grottorna i södra Kina så överraskande?",
-      "a": ["De är de äldsta som hittats", "De tillhör en helt ny art", "De visar att arten klarade regnskog"], "r": 2 }
-  ]
+ "date": "2026-11-29",
+ "items": [
+  {
+   "theme": "Sverige",
+   "title": "Centern säger ja till Kristersson som statsminister",
+   "what": "Centerpartiets förtroenderåd röstade 36 mot 23 för att gå in i en regering med M, KD och L. Riksdagen röstar om Ulf Kristersson på måndag.",
+   "means": "Det blir första gången sedan 2014 som Centern sitter i regeringen. Partiet pekade före valet ut Magdalena Andersson som sin statsministerkandidat och har haft en röd linje mot SD. Nu säger SD att partiet går i full opposition om Kristersson släpps fram. Regeringen får en knapp marginal och flera C-ledamöter är upprörda.",
+   "timeline": [
+    {
+     "d": "13 sep",
+     "t": "Riksdagsval. Kristersson begär avsked fyra dagar senare."
+    },
+    {
+     "d": "3 nov",
+     "t": "C-ledaren Thand Ringqvist röstas ned som statsminister, 25 mot 324."
+    },
+    {
+     "d": "I dag",
+     "t": "C byter sida och säger ja till Kristersson."
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/5102ac35-f66f-42d1-9d00-df7f77ffdf51.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sverige/centern-sager-ja-till-ulf-kristersson-som-statsminister/"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Högern leder i Spaniens val och Vox kan ta plats i regeringen",
+   "what": "Med över 70 procent av rösterna räknade leder högerblocket i Spaniens nyval. Det högerradikala Vox ser ut att få ministrar för första gången.",
+   "means": "Om siffrorna håller blir det första gången sedan diktaturen tog slut på 1970-talet som extremhögern sitter i en spansk regering. Det konservativa Partido Popular, lett av Alberto Núñez Feijóo, väntas bilda regering med Vox. Pedro Sánchez har styrt i åtta år och har varit en av Europas få vänsterledare.",
+   "timeline": [
+    {
+     "d": "2018",
+     "t": "Pedro Sánchez blir premiärminister."
+    },
+    {
+     "d": "Juli 2023",
+     "t": "Oavgjort val. Sánchez sitter kvar med stöd av katalanska Junts."
+    },
+    {
+     "d": "Okt 2026",
+     "t": "Sánchez utlyser nyval efter ett historiskt nederlag i Andalusien."
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/11/29/multimedia/29spain-320-pfvq/29spain-320-pfvq-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results"
+    },
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/spanien-till-val-hogerradikala-vox-kan-ta-historisk-plats-i-regeringen/"
+    }
+   ]
+  },
+  {
+   "theme": "Vetenskap",
+   "title": "Första närbilderna på asteroiden som Nasa krockade med",
+   "what": "Europeiska rymdsonden Hera har skickat hem de första detaljerade bilderna på Dimorphos, asteroiden som Nasas sond DART krockade med med flit 2022.",
+   "means": "När DART krockade 2022 ändrades asteroidens bana, men ingen kunde se på nära håll vad som hände. Nu kan forskarna mäta kratern, asteroidens massa och hur den är uppbyggd. Det avgör hur väl metoden skulle fungera om en asteroid en dag är på väg mot jorden. Hera ska studera asteroiderna i minst sex månader.",
+   "timeline": [
+    {
+     "d": "Sep 2022",
+     "t": "DART krockar med Dimorphos. Omloppstiden kortas med cirka 33 minuter."
+    },
+    {
+     "d": "Okt 2024",
+     "t": "ESA skjuter upp Hera för att undersöka nedslagsplatsen."
+    },
+    {
+     "d": "Nov 2026",
+     "t": "Hera når asteroiderna och börjar kartlägga dem."
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/11/23/25SCI-HERA-ASTEROID-DARTCAM-78-cover/25SCI-HERA-ASTEROID-DARTCAM-78-cover-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/25/science/hera-nasa-photos-dart-asteroid.html"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Netanyahu erbjöd rivalen att leda Israel, men inget avtal",
+   "what": "Netanyahu sa att Gadi Eisenkot kunde bli premiärminister först om de bildade en samlingsregering. Samtalen slutade utan avtal och inga nya är inplanerade.",
+   "means": "Netanyahu förlorade valet och är tillförordnad premiärminister. Eisenkot har fått uppdraget att bilda regering och vill att Likud ansluter, men utan Netanyahus ytterhögerallierade. Han har tidigare avfärdat Netanyahus utspel om samlingsregering som ett trick. Ingen sida har egen majoritet i Knesset, så det kan bli nyval.",
+   "timeline": [
+    {
+     "d": "2023",
+     "t": "Eisenkot går in i krigskabinettet efter 7 oktober."
+    },
+    {
+     "d": "14 nov",
+     "t": "Netanyahu kräver samlingsregering. Eisenkot kallar det ett trick."
+    },
+    {
+     "d": "I går",
+     "t": "Netanyahu erbjuder Eisenkot att bli premiärminister först."
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/11/28/multimedia/28ISRAEL-ARAB-PARTY-bpcj/28ISRAEL-ARAB-PARTY-bpcj-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html"
+    }
+   ]
+  },
+  {
+   "theme": "Politik",
+   "title": "Republikanerna grälar om Trumps rörelse efter valförlusten",
+   "what": "Efter mellanvalet bråkar republikanerna om vart MAGA-rörelsen ska ta vägen. Trump tar inget ansvar för förlusten, medan andra skyller på honom.",
+   "means": "Det var partiets värsta mellanval sedan 1974. Många väljare var arga över levnadskostnaderna och kriget mot Iran. Nu har demokraterna stora majoriteter i båda kamrarna. Bråket handlar om vem som tar över Trumps rörelse inför presidentvalet 2028, och om partiet ska fortsätta som ett MAGA-parti.",
+   "timeline": [
+    {
+     "d": "Nov 2024",
+     "t": "Trump vinner och republikanerna tar båda kamrarna."
+    },
+    {
+     "d": "3 nov",
+     "t": "Partiets värsta mellanval sedan 1974, efter Watergate."
+    },
+    {
+     "d": "Nov 2026",
+     "t": "Vicepresident Vance skyller förlusten på kriget mot Iran."
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/11/29/multimedia/29pol-maga-lmgk/29pol-maga-lmgk-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html"
+    }
+   ]
+  },
+  {
+   "theme": "Fotboll",
+   "title": "Arsenal och City delade på poängen efter dramatik",
+   "what": "Arsenal och Manchester City spelade 2–2 på Emirates. City ska klaga hos domarna, bland annat på att Gyökeres stoppade en nick från Gvardiol med handen.",
+   "means": "City menar att det borde ha blivit straff när Gyökeres stoppade Gvardiols nick med handen, och ska skriva till domarorganisationen om flera beslut. Enligt The Athletic var det Jurriën Timber som räddade poängen åt Arsenal.",
+   "timeline": [
+    {
+     "d": "Apr 2026",
+     "t": "City vinner med 2–1 hemma mot Arsenal."
+    },
+    {
+     "d": "Maj 2026",
+     "t": "Arsenal vinner ligan för första gången sedan 2004."
+    },
+    {
+     "d": "Aug 2026",
+     "t": "Arsenal slår City med 3–0 i Community Shield."
+    }
+   ],
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/29140026/GettyImages-2307401700-scaled-e1795978925219.jpg",
+   "sources": [
+    {
+     "name": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7821999/2026/11/29/arsenal-man-city-penalty-maresca/"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Ukrainas attacker djupt in i Ryssland blir allt större",
+   "what": "Ukraina slår mot rysk olja, vapen och pengar allt längre bort och oftare. Trumps regering har kritiserat attackerna.",
+   "means": "Fronten står i stort sett still, så Ukraina försöker i stället strypa pengarna till Rysslands krig. I november träffades nio av Rysslands 35 stora raffinaderier på tio dagar, och flera regioner har infört bensinransonering. Trumps regering kritiserar attackerna, bland annat för att de driver upp bränslepriserna.",
+   "timeline": [
+    {
+     "d": "Sommaren",
+     "t": "Attacker orsakar Rysslands värsta bränslekris sedan Sovjet."
+    },
+    {
+     "d": "Okt 2026",
+     "t": "Ukraina återupptar attacker mot raffinaderier efter en vapenvila."
+    },
+    {
+     "d": "Nov 2026",
+     "t": "Rysslands raffineringskapacitet minskar med ungefär 30 procent."
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-ukraine-air-war-01-top-kgtp/28int-ukraine-air-war-01-top-kgtp-mediumSquareAt3X-v3.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Duterte ställs inför rätta i Haag för sitt drogkrig",
+   "what": "På måndag börjar rättegången mot Filippinernas förre president Rodrigo Duterte i Internationella brottmålsdomstolen. Han åtalas för brott mot mänskligheten.",
+   "means": "Under drogkriget dödades tusentals människor av polis och okända gärningsmän. Åtalet gäller mord på minst 76 personer. Det är första gången en före detta statschef från Asien ställs inför rätta i domstolen, och rättegången väntas pågå i flera år. Hemma är Duterte fortfarande populär.",
+   "timeline": [
+    {
+     "d": "2016",
+     "t": "Duterte blir president och trappar upp kriget mot droger."
+    },
+    {
+     "d": "2019",
+     "t": "Filippinerna lämnar domstolen på hans order."
+    },
+    {
+     "d": "Mars 2025",
+     "t": "Duterte grips och flygs till Haag."
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-icc-duterte-wtk-01-jcph/30int-icc-duterte-wtk-01-jcph-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html"
+    }
+   ]
+  },
+  {
+   "theme": "Musik",
+   "title": "Beach Boys-sångaren Mike Love är död, 85 år gammal",
+   "what": "Mike Love var med och grundade Beach Boys, sjöng och skrev texter till klassiker som Surfin' U.S.A. och California Girls.",
+   "means": "Love och Brian Wilson var kusiner och skrev många av bandets hits tillsammans. Love sjöng ofta lead på de tidiga surflåtarna, medan Wilson stod för de avancerade arrangemangen. Han stämde sina bandkamrater flera gånger, bland annat för att få kredit för låtar han varit med och skrivit, och vann. Många fans såg honom som bandets skurk.",
+   "timeline": [
+    {
+     "d": "1961",
+     "t": "Love och kusinen Brian Wilson skriver bandets första hit, Surfin'."
+    },
+    {
+     "d": "1998",
+     "t": "Får ensamrätt att turnera som Beach Boys."
+    },
+    {
+     "d": "Juni 2025",
+     "t": "Brian Wilson dör, 82 år gammal."
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/10/13/obituaries/00love_mike-group/00love_mike-group-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html"
+    }
+   ]
+  },
+  {
+   "theme": "Hälsa",
+   "title": "Rekordpriset på guld sprider dödliga sjukdomar",
+   "what": "Den rekordhöga efterfrågan på guld har gett en boom för olagliga gruvor. Där sprids några av världens farligaste sjukdomar, som tuberkulos.",
+   "means": "Det höga guldpriset har gjort olagliga och informella gruvor lönsamma, bland annat på Madagaskar. Gruvorna har blivit grogrund för tuberkulos, malaria och ebola. Dammet från gruvarbete skadar lungorna och ökar risken för tuberkulos. När arbetarna flyttar vidare eller hem följer smittan med.",
+   "timeline": [
+    {
+     "d": "1903",
+     "t": "Gruvarbete pekas ut som en riskfaktor för tuberkulos."
+    },
+    {
+     "d": "2025",
+     "t": "Guldpriset slår rekord efter rekord."
+    },
+    {
+     "d": "I dag",
+     "t": "Olagliga gruvor, bland annat på Madagaskar, blir smitthärdar."
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/11/18/multimedia/29int-gold-disease-promo1/29int-gold-disease-promo1-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html"
+    }
+   ]
+  },
+  {
+   "theme": "Vetenskap",
+   "title": "Homo erectus klarade sig i regnskogen",
+   "what": "Tänder från två grottor i södra Kina visar att Homo erectus levde i tät regnskog för mellan 324 000 och 184 000 år sedan.",
+   "means": "Homo erectus förknippas med öppen savann och skog. Regnskog är svår att leva i: maten är utspridd och det är svårt att ta sig fram. Kemiska spår i tänderna visar att de här individerna åt och drack i regnskogen. Fynden är också de yngsta säkert daterade spåren av arten på Kinas fastland.",
+   "timeline": [
+    {
+     "d": "2 milj. år",
+     "t": "Homo erectus dyker upp i Afrika och sprids sedan till Asien."
+    },
+    {
+     "d": "1891",
+     "t": "Det första fyndet av arten, Javamänniskan, görs i Indonesien."
+    },
+    {
+     "d": "Nov 2026",
+     "t": "Två studier i Nature beskriver tänderna från Guangxi."
+    }
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/27/science/homo-erectus-early-humans-china-rainforests.html"
+    }
+   ]
+  },
+  {
+   "theme": "Samhälle",
+   "title": "Labbköttet skulle rädda världen. Vad hände?",
+   "what": "Kött odlat av djurceller lovades bli lösningen på köttets klimatpåverkan. Guardian undersöker varför nästan ingen tillverkar det i dag.",
+   "means": "Den första labbodlade hamburgaren åts i London 2013. Den hade tagit två år att göra och betalades av Googles grundare Sergey Brin. Sedan dess har labbkött godkänts i Singapore och USA, men det har visat sig dyrt och svårt att odla celler i stor skala. Flera länder och delstater har dessutom förbjudit det.",
+   "timeline": [
+    {
+     "d": "2013",
+     "t": "Världens första labbodlade hamburgare kostar 250 000 euro."
+    },
+    {
+     "d": "2020",
+     "t": "Singapore blir först med att tillåta försäljning."
+    },
+    {
+     "d": "2023",
+     "t": "USA tillåter labbkyckling. Italien förbjuder labbkött."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/news/ng-interactive/2026/nov/05/lab-grown-meat-save-the-world-food-revolution-climate-crisis-food-system"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Vilket parti har sagt att det går i full opposition om Kristersson släpps fram?",
+   "a": [
+    "Sverigedemokraterna",
+    "Socialdemokraterna",
+    "Vänsterpartiet"
+   ],
+   "r": 0
+  },
+  {
+   "q": "Vad var syftet med när Nasa krockade med asteroiden Dimorphos 2022?",
+   "a": [
+    "Att hämta prover från ytan",
+    "Att testa om man kan knuffa undan en asteroid",
+    "Att fotografera Mars månar"
+   ],
+   "r": 1
+  },
+  {
+   "q": "Varför är tänderna från grottorna i södra Kina så överraskande?",
+   "a": [
+    "De är de äldsta som hittats",
+    "De tillhör en helt ny art",
+    "De visar att arten klarade regnskog"
+   ],
+   "r": 2
+  }
+ ]
 }
