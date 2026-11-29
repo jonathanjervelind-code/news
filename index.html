@@ -4,7 +4,7 @@
 // GitHub sparar sidan i upp till tio minuter. Den här raden frågar alltid efter senaste versionen
 // och laddar om direkt om det finns en nyare.
 (function(){
-  var V = "3"
+  var V = "4"
   fetch("version.txt?t=" + Date.now(), { cache: "no-store" }).then(function(r){ return r.text() }).then(function(v){
     v = v.trim()
     if (v && v !== V && location.search.indexOf("v=" + v) < 0) location.replace(location.pathname + "?v=" + v)
@@ -22,8 +22,8 @@
 <title>News</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <style>
-:root{color-scheme:light dark;--bg:#080808;--fg:#f5f5f3;--sub:rgba(255,255,255,.55);--line:#1c1c1c;--img:#111;--dim:rgba(255,255,255,.14);--read:rgba(255,255,255,.45);--ok:#3a8f4a}
-@media (prefers-color-scheme: light){:root{--bg:#fafaf8;--fg:#0c0c0c;--sub:rgba(0,0,0,.5);--line:#e8e8e6;--img:#ececea;--dim:rgba(0,0,0,.12);--read:rgba(0,0,0,.4)}}
+:root{color-scheme:light dark;--bg:#080808;--fg:#f5f5f3;--body:rgba(245,245,243,.68);--sub:rgba(255,255,255,.55);--line:#1c1c1c;--img:#111;--dim:rgba(255,255,255,.14);--read:rgba(255,255,255,.45);--ok:#3a8f4a}
+@media (prefers-color-scheme: light){:root{--bg:#fafaf8;--fg:#0c0c0c;--body:rgba(12,12,12,.66);--sub:rgba(0,0,0,.5);--line:#e8e8e6;--img:#ececea;--dim:rgba(0,0,0,.12);--read:rgba(0,0,0,.4)}}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
 html,body{margin:0;height:100%;min-height:100vh;min-height:100lvh;background:var(--bg);color:var(--fg);font-family:-apple-system,system-ui,sans-serif;overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-text-size-adjust:100%}
 button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:left;cursor:pointer}
@@ -41,13 +41,13 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 .nsrc{font-size:12px;line-height:16px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--sub);flex:none}
 .td{display:inline-block;width:6px;height:6px;border-radius:50%;margin:0 8px 1px 0;vertical-align:middle}
 .nh{font-size:23px;line-height:1.17;font-weight:600;letter-spacing:-.01em;margin:8px 0 0;flex:none;text-wrap:pretty}
-/* Bilden tar den plats som blir över, aldrig mer än 3:2. Blir det för lite plats visas den inte. */
-.nimg{flex:1 1 0;min-height:0;max-height:50vw;margin-top:14px;background:var(--img) center/cover no-repeat}
+/* Bilden är alltid minst en bred remsa och växer med platsen som blir över, högst 2:1 */
+.nimg{flex:1 0 0;min-height:34vw;max-height:50vw;margin-top:14px;background:var(--img) center/cover no-repeat}
 .noimg .nimg{display:none}
 .gap{flex:1 1 0;min-height:0}
-/* Ingress större, brödtext mindre och tätare under */
-.tx{font-size:18px;line-height:1.33;margin:14px 0 0;flex:none;text-wrap:pretty}
-.tx.m{font-size:15px;line-height:1.45;margin-top:10px}
+/* Ingress och brödtext i samma storlek, brödtexten lite gråare */
+.tx{font-size:16px;line-height:1.4;margin:14px 0 0;flex:none;text-wrap:pretty}
+.tx.m{margin-top:8px;color:var(--body)}
 /* Tidslinjen: senaste överst, datum ovanför texten */
 .tl{margin-top:18px;padding-top:12px;border-top:1px solid var(--line);flex:none}
 .tl .r{margin-top:10px}
@@ -152,7 +152,7 @@ function fit(){
   CARDS.forEach(function(c){
     c.classList.remove("scroll")
     var im = c.querySelector(".nimg"), inn = c.firstChild
-    if (im){ c.classList.remove("noimg"); if (im.offsetHeight < 96) c.classList.add("noimg") }
+    if (im){ c.classList.remove("noimg"); if (inn.scrollHeight > inn.clientHeight + 1) c.classList.add("noimg") }
     if (inn.scrollHeight > inn.clientHeight + 1) c.classList.add("scroll")
   })
 }

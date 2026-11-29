@@ -23,8 +23,8 @@ Allt på svenska. Enkelt och tydligt, korta meningar. Inga värdeord, ingen dram
 - `theme`: ett av Sverige, Världen, USA, Politik, Ekonomi, Vetenskap, Teknik, Klimat, Hälsa, Kultur, Böcker, Film, Musik, Design, Historia, Samhälle, Analys, Fotboll, Sport.
 - `title`: egen rubrik som säger vad som hänt. Högst 70 tecken.
 - `what`: ingressen. Vad som hänt, två meningar, högst 200 tecken.
-- `means`: brödtexten. Vad det betyder, varför det spelar roll och det sammanhang som behövs för att förstå. Tre eller fyra meningar, 280 till 380 tecken. Upprepa inte ingressen.
-- `timeline`: tre korta rader om hur vi kom hit, äldst först i filen (appen visar den senaste överst). `d` är tid ("1948", "Mars 2025", "I går"), högst 10 tecken. `t` högst 75 tecken. Kan utelämnas för nummer tolv om det inte passar.
+- `means`: brödtexten. Vad det betyder, varför det spelar roll och det sammanhang som behövs för att förstå. Tre eller fyra meningar, 260 till 340 tecken. Upprepa inte ingressen.
+- `timeline`: tre korta rader om hur vi kom hit, äldst först i filen (appen visar den senaste överst). `d` är tid ("1948", "Mars 2025", "I går"), högst 10 tecken. `t` högst 50 tecken, så att varje rad ryms på en rad. Kan utelämnas för nummer tolv om det inte passar.
 - `img`: bildadress från källan, om det finns. Annars utelämna.
 - `sources`: en till tre, `{ "name": "New York Times", "url": "..." }`. Första källan öppnas när man trycker på kortet, så den ska vara den bästa att läsa vidare i. Jonathan prenumererar på New York Times och DN: har någon av dem skrivit om händelsen ska den vara med, gärna först. Hittar du en bra artikel hos en seriös källa i webbsökningen (till exempel The Guardian, BBC, Reuters, SVT) får den läggas till. Länka alltid till själva artikeln, aldrig till en startsida. Namn skrivs som tidningen själv skriver det.
 
