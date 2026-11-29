@@ -1,6 +1,6 @@
 # Hämtar alla källor (RSS) och sparar dem i data/sources.json.
 # Körs av GitHub varje morgon, före upplagan skrivs. Ingen AI här, bara hämtning.
-import json, re, time, html, urllib.request
+import json, os, re, time, html, urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 
@@ -78,6 +78,7 @@ def fetch(feed, source, url):
     return out
 
 
+os.makedirs("data", exist_ok=True)
 items, seen, report = [], set(), {}
 for feed, source, url in FEEDS:
     try:
