@@ -1,8 +1,8 @@
-# Hämtar källorna varje morgon och sparar dem i data/sources.json.
+# Hämtar källorna tre gånger om dagen och sparar dem i data/sources.json.
 name: Hämta källor
 on:
   schedule:
-    - cron: "17 4 * * *"   # ungefär 05.17 svensk vintertid, 06.17 sommartid
+    - cron: "17 4,10,16 * * *"   # ungefär 05.17, 11.17 och 17.17 svensk vintertid
   workflow_dispatch:
   push:
     paths: ["scripts/fetch_sources.py", ".github/workflows/sources.yml"]

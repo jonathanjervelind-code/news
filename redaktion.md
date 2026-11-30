@@ -1,5 +1,12 @@
 # Redaktionen: så skrivs Dagens upplaga
 
+## Tre upplagor om dagen
+- `morgon`, klockan 06.12: det viktigaste sedan i går kväll.
+- `lunch`, klockan 12.12: det som hänt sedan morgonupplagan.
+- `kvall`, klockan 17.42: det som hänt sedan lunchupplagan.
+
+Varje upplaga har tolv nyheter och tre frågor. Lunch och kväll får inte upprepa något från dagens tidigare upplagor, om inte något verkligen nytt har hänt. Skriv då om det som är nytt. Är det en lugn dag får lunch- och kvällsupplagan gärna ha mer av det som lär en något: fördjupning, vetenskap, kultur, bakgrund.
+
 Det här läser Claude varje morgon innan upplagan skrivs. Ändra här för att ändra hur upplagan blir.
 
 ## Läsaren
@@ -7,7 +14,7 @@ Jonathan, Stockholm. Läser NYT och DN. Vill förstå det viktigaste som hänt, 
 
 ## Underlag
 - `data/sources.json`: dagens rubriker och ingresser från NYT, DN, The Athletic (fotboll), Guardian Long Read och Quanta. Hämtas av GitHub strax innan.
-- `data/archive/`: tidigare upplagor, en fil per dag. Läs de senaste sju.
+- `data/archive/`: tidigare upplagor, en fil per upplaga. Läs alla från i dag och de senaste sju dagarna.
 - Webbsökning: för att förstå varje nyhet, ta fram bakgrund och kontrollera fakta. Använd bara sökverktyget (WebSearch). Öppna inga webbsidor (WebFetch), det kräver godkännande och ingen är där för att godkänna.
 
 ## Urval: tolv nyheter
@@ -39,11 +46,12 @@ Tre frågor efter sista nyheten, om det man just läst. De ska gå att svara på
 - `r`: index för rätt svar (0, 1 eller 2).
 
 ## Fil
-Skriv `data/edition.json` och en kopia till `data/archive/ÅÅÅÅ-MM-DD.json`:
+Skriv `data/edition.json` och en kopia till `data/archive/ÅÅÅÅ-MM-DD-UPPLAGA.json`, till exempel `2026-11-30-lunch.json`:
 
 ```json
 {
   "date": "2026-11-30",
+  "slot": "lunch",
   "items": [
     { "theme": "Världen", "title": "…", "what": "…", "means": "…",
       "timeline": [ { "d": "2019", "t": "…" }, { "d": "2024", "t": "…" }, { "d": "I går", "t": "…" } ],

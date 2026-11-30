@@ -4,7 +4,7 @@
 // GitHub sparar sidan i upp till tio minuter. Den här raden frågar alltid efter senaste versionen
 // och laddar om direkt om det finns en nyare.
 (function(){
-  var V = "5"
+  var V = "6"
   fetch("version.txt?t=" + Date.now(), { cache: "no-store" }).then(function(r){ return r.text() }).then(function(v){
     v = v.trim()
     if (v && v !== V && location.search.indexOf("v=" + v) < 0) location.replace(location.pathname + "?v=" + v)
@@ -74,12 +74,18 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 .ld::after{animation-delay:-.55s}
 @keyframes orb{from{transform:rotate(0) translateX(6px)}to{transform:rotate(360deg) translateX(6px)}}
 .empty{position:fixed;left:20px;right:20px;top:calc(env(safe-area-inset-top) + 20px);font-size:15px;color:var(--sub)}
+/* Dra ner i toppen: en prick som växer, sedan ett plopp och första kortet i senaste upplagan */
+#pull{position:fixed;left:50%;top:calc(env(safe-area-inset-top) + 34px);z-index:4;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--fg);opacity:0;transform:scale(1);pointer-events:none}
+#pull.armed{transform:scale(1.8);transition:transform .18s cubic-bezier(.34,1.8,.64,1)}
+#pull.pop{opacity:0 !important;transform:scale(3.2);transition:transform .3s ease-out,opacity .3s ease-out}
+.in.spring{transition:transform .38s cubic-bezier(.2,.8,.2,1)}
 #hap{position:fixed;left:-100px;top:-100px;width:1px;height:1px;opacity:0;pointer-events:none}
 </style></head>
 <body>
 <label id="hap" aria-hidden="true"><input type="checkbox" switch></label>
 <div id="deck"></div>
 <div class="ld" id="ld"></div>
+<div id="pull"></div>
 <script>
 function $(id){ return document.getElementById(id) }
 function escH(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){ return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c] }) }
@@ -134,6 +140,7 @@ function quizCard(q, k, n){
     '<div class="opts">' + o + '</div>' + (k === n - 1 ? '<div class="score"></div>' : "") +
     '</div></section>'
 }
+function key(e){ return e.date + (e.slot ? " " + e.slot : "") }
 function draw(e){
   ED = e
   var quiz = e.quiz || [], h = e.items.map(newsCard).join("") + quiz.map(function(q, k){ return quizCard(q, k, quiz.length) }).join("")
@@ -141,7 +148,7 @@ function draw(e){
   CARDS = Array.prototype.slice.call($("deck").children)
   // Var man var: samma upplaga börjar där man slutade
   var p = lget("pos")
-  if (p && p.date === e.date){ CUR = Math.min(p.cur || 0, CARDS.length - 1); READ = p.read || {}; ANS = p.ans || {} } else { CUR = 0; READ = {}; ANS = {} }
+  if (p && p.date === key(e)){ CUR = Math.min(p.cur || 0, CARDS.length - 1); READ = p.read || {}; ANS = p.ans || {} } else { CUR = 0; READ = {}; ANS = {} }
   Object.keys(ANS).forEach(function(k){ answer(+k, ANS[k], true) })
   place(); $("ld").style.display = "none"
 }
@@ -153,7 +160,7 @@ function place(){
     c.style.visibility = Math.abs(d) > 1 ? "hidden" : ""
   })
   READ[CUR] = 1
-  if (ED) lset("pos", { date: ED.date, cur: CUR, read: READ, ans: ANS })
+  if (ED) lset("pos", { date: key(ED), cur: CUR, read: READ, ans: ANS })
 }
 
 // ----- Svep -----
@@ -170,7 +177,11 @@ $("deck").addEventListener("touchmove", function(e){
     MOVED = true
     AX = Math.abs(dx) > Math.abs(dy) ? "x" : "y"
     if (AX === "x"){ X0 = e.touches[0].clientX; dx = 0; $("deck").classList.add("drag") }
+    // Nedåt när kortet redan är högst upp: ladda om
+    var inn = CARDS[CUR] && CARDS[CUR].firstChild
+    if (AX === "y" && dy > 0 && inn && inn.scrollTop <= 0){ AX = "p"; Y0 = e.touches[0].clientY; dy = 0 }
   }
+  if (AX === "p"){ e.preventDefault(); pullTo(Math.round(110 * (1 - Math.exp(-Math.max(0, dy) / 150)))); return }
   if (AX !== "x") return
   e.preventDefault()
   // Trögt i början och slutet
@@ -178,6 +189,7 @@ $("deck").addEventListener("touchmove", function(e){
   DX = dx; place()
 }, { passive: false })
 $("deck").addEventListener("touchend", function(){
+  if (AX === "p"){ pullEnd(); AX = ""; return }
   if (AX !== "x"){ DX = 0; return }
   var W = $("deck").offsetWidth, v = DX / Math.max(1, Date.now() - T0), n = CUR
   if ((DX < -W * .2 || v < -.4) && CUR < CARDS.length - 1) n = CUR + 1
@@ -186,7 +198,24 @@ $("deck").addEventListener("touchend", function(){
   if (n !== CUR){ CUR = n; tick() }
   place()
 })
-$("deck").addEventListener("touchcancel", function(){ $("deck").classList.remove("drag"); DX = 0; AX = ""; place() })
+$("deck").addEventListener("touchcancel", function(){ if (AX === "p") pullTo(0, true); $("deck").classList.remove("drag"); DX = 0; AX = ""; place() })
+var PULLD = 0, ARMED = false
+function pullTo(px, spring){
+  var inn = CARDS[CUR] && CARDS[CUR].firstChild, d = $("pull"), arm = px >= 64
+  PULLD = px
+  if (inn){ inn.classList.toggle("spring", !!spring); inn.style.transform = px ? "translateY(" + px + "px)" : "" }
+  d.classList.remove("pop"); d.style.opacity = Math.min(1, px / 64)
+  if (arm !== ARMED){ ARMED = arm; d.classList.toggle("armed", arm); if (arm) tick(.5) }
+}
+function pullEnd(){
+  var go = ARMED, d = $("pull")
+  pullTo(0, true)
+  if (!go) return
+  plopp(); d.classList.remove("armed"); d.classList.add("pop")
+  // Till första kortet i senaste upplagan
+  if (CUR !== 0){ $("deck").classList.add("fade"); setTimeout(function(){ CUR = 0; place(); $("deck").classList.remove("fade") }, 300) }
+  refresh()
+}
 // Pilar på datorn
 document.addEventListener("keydown", function(e){
   if (e.key === "ArrowRight" && CUR < CARDS.length - 1){ CUR++; place() }
@@ -238,6 +267,17 @@ function tick(level){
     var src = AC.createBufferSource(), hp = AC.createBiquadFilter(), g = AC.createGain()
     src.buffer = CLICK; hp.type = "highpass"; hp.frequency.value = 2500; g.gain.value = level || 0.35
     src.connect(hp); hp.connect(g); g.connect(AC.destination); src.start()
+  } catch (e) {}
+}
+
+// Ett mjukt plopp: kort ton som faller i höjd
+function plopp(){
+  try {
+    if (!AC) return
+    var o = AC.createOscillator(), g = AC.createGain(), t = AC.currentTime
+    o.type = "sine"; o.frequency.setValueAtTime(620, t); o.frequency.exponentialRampToValueAtTime(240, t + .09)
+    g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.22, t + .008); g.gain.exponentialRampToValueAtTime(.001, t + .14)
+    o.connect(g); g.connect(AC.destination); o.start(t); o.stop(t + .16)
   } catch (e) {}
 }
 

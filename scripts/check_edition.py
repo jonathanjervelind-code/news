@@ -9,6 +9,7 @@ err = []
 def n(s, k, m, where):
     if len(s.get(k) or "") > m: err.append(f"{where} {k}: {len(s[k])} tecken, max {m}")
 if not e.get("date"): err.append("date saknas")
+if e.get("slot") not in ("morgon", "lunch", "kvall"): err.append("slot ska vara morgon, lunch eller kvall")
 if len(e.get("items", [])) != 12: err.append(f"{len(e.get('items', []))} nyheter, ska vara 12")
 for i, a in enumerate(e.get("items", []), 1):
     w = f"nyhet {i}"
