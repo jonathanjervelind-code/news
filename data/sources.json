@@ -1,11 +1,11 @@
 {
- "fetched": "2026-11-30T05:13:17Z",
+ "fetched": "2026-11-30T05:21:30Z",
  "report": {
   "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 17,
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 58,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 20,
-  "https://www.dn.se/rss/": 120,
-  "https://www.nytimes.com/athletic/rss/news/": 31,
+  "https://www.dn.se/rss/": 119,
+  "https://www.nytimes.com/athletic/rss/news/": 34,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
@@ -1343,16 +1343,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Erik Ohlsson: Disa Håstad gav läsarna unika inblickar i sovjetiskt vardagsliv",
-   "link": "https://www.dn.se/familj/erik-ohlsson-disa-hastad-gav-lasarna-unika-inblickar-i-sovjetiskt-vardagsliv/",
-   "desc": "Hon bjöd in läsarna till vardagen i det slutna Sovjetunionen, hon såg muren falla och Balkan brinna. DN:s Erik Ohlsson minns sin flitiga och tilltagsna kollega Disa Håstad.",
-   "img": "https://static.bonniernews.se/ba/499a680e-e0d2-4ab1-b9cb-b2d952356ccb.jpeg?io=1&width=1000",
-   "t": 1795943806000,
-   "theme": ""
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Sverige behöver nå VM – för framtiden: ”För alla som drömmer stora drömmar”",
    "link": "https://www.dn.se/sport/sverige-behover-na-vm-for-framtiden-for-alla-som-drommer-stora-drommar/",
    "desc": "VALENCIA. Sverige har en enda chans kvar att nå VM 2027. Dubbelmötet med Skottland är avgörande – för framtiden. Det säger den tidigare landslagsstjärnan Linda Sembrant: – Vi vet vad mästerskap gör för fotbollen i Sverige, och för alla som drömmer stora drömmar.",
@@ -2079,6 +2069,36 @@
    "img": "https://static.bonniernews.se/ba/3b02469f-c118-4cd2-a068-bfb80e36c48f.jpeg?io=1&width=1000",
    "t": 1795587112000,
    "theme": "Kultur"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "The Briefing: What’s the point in VAR if you’re not changing decisions like Gyokeres handball?",
+   "link": "https://www.nytimes.com/athletic/7822447/2026/11/30/premier-league-referee-var-gyokeres/",
+   "desc": "Welcome to The Briefing, where every Monday The Athletic discusses three of the biggest questions from the weekend’s Premier League action",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/29160856/arsenalCity.png",
+   "t": 1796015721000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Arsenal wanted revenge, they got relief",
+   "link": "https://www.nytimes.com/athletic/7822674/2026/11/30/arsenal-man-city-premier-league/",
+   "desc": "Arsenal fans have been desperate to see their team wrest supremacy from City. Perhaps that will not be delivered on a football pitch.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/29165806/GettyImages-2307402741-scaled-e1795989512632.jpg",
+   "t": 1796015629000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "The Pochettino vision and how he will try to implement it at Man United: 'He broke me at one point'",
+   "link": "https://www.nytimes.com/athletic/7772950/2026/11/30/mauricio-pochettinos-football-philosophy-man-utd/",
+   "desc": "These are the methods the Manchester United head coach is likely to use in an attempt to turn things around at Old Trafford",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/19111654/GettyImages-2285150237-1-scaled.jpg",
+   "t": 1796015426000,
+   "theme": "Fotboll"
   },
   {
    "feed": "athletic",
