@@ -1,416 +1,391 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "slot": "morgon",
  "items": [
   {
    "theme": "Sverige",
-   "title": "Riksdagen röstar i dag om Kristersson som statsminister",
-   "what": "Efter Centerns ja i går väntas Ulf Kristersson bli statsminister igen. Han godkänns om inte 175 ledamöter röstar nej.",
-   "means": "Statsvetare tror att bara något exceptionellt kan stoppa honom, till exempel att SD ändrar sig. SD har sagt att partiet går i full opposition. Inom C är splittringen stor. Martin Ådahl säger att han röstar nej, och flera C-företrädare som stöder Kristersson har fått hotfulla mejl. Regeringen blir skör.",
+   "title": "Kristersson vald till statsminister, men sju C-ledamöter sa nej",
+   "what": "Riksdagen valde i går Ulf Kristersson till statsminister, 78 dagar efter valet. Han leder en minoritetsregering med M, KD, L och C.",
+   "means": "Sju av Centerns 25 ledamöter röstade nej, bland dem Birgitta Ohlsson, Martin Ådahl och Muharrem Demirok. Två lade ned sina röster. Aldrig har så många i ett parti gått emot sin egen regering i en sådan omröstning. SD går i opposition, så regeringen får leta stöd för varje beslut. Enligt DN vill Kristersson presentera statsråden på fredag.",
    "timeline": [
     {
      "d": "13 sep",
-     "t": "Riksdagsval. Kristersson begär avsked."
+     "t": "Riksdagsval utan tydlig vinnare."
     },
     {
-     "d": "3 nov",
-     "t": "Thand Ringqvist röstas ned som statsminister."
+     "d": "29 nov",
+     "t": "Centerns förtroenderåd säger ja."
     },
     {
      "d": "I går",
-     "t": "C:s förtroenderåd säger ja, 36 mot 23."
+     "t": "Kristersson vald till statsminister."
     }
    ],
-   "img": "https://static.bonniernews.se/ba/b6414a9e-ad76-4a58-a4e7-eeb4a5a73b37.jpeg?io=1&width=1000",
+   "img": "https://static.bonniernews.se/ba/cb6782de-2822-48c3-bbd0-83fe3df8a241.jpeg?io=1&width=1000",
    "sources": [
     {
      "name": "DN",
-     "url": "https://www.dn.se/sverige/statsvetare-bara-nagot-exceptionellt-stoppar-regering-i-morgon/"
+     "url": "https://www.dn.se/sverige/ulf-kristersson-vald-till-statsminister/"
     },
     {
      "name": "DN",
-     "url": "https://www.dn.se/sverige/centerns-hogerfalang-pressas-med-hot-infor-omrostningen/"
+     "url": "https://www.dn.se/sverige/har-ar-de-sju-centerpartister-som-rostade-rott/"
     },
     {
-     "name": "SVT",
-     "url": "https://www.svt.se/nyheter/inrikes/c-ledningen-sager-ja-till-ulf-kristersson"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html"
     }
    ]
   },
   {
    "theme": "Världen",
-   "title": "Sánchez förlorar i Spanien och Vox kan komma in i regeringen",
-   "what": "Pedro Sánchez har erkänt sig besegrad i Spaniens val. PP och Vox fick tillsammans 184 av 350 platser.",
-   "means": "Alberto Núñez Feijóo från konservativa PP blir troligen premiärminister men behöver Vox för en majoritet. Då kan ett ytterhögerparti sitta i en spansk regering för första gången sedan Francotiden. Valdeltagandet var det högsta på årtionden. Sánchez har varit en av Trumps skarpaste kritiker i Europa.",
+   "title": "Sánchez lämnar som partiledare och Vox överväger att regera",
+   "what": "Pedro Sánchez avgår som ledare för socialistpartiet PSOE efter valförlusten i söndags. Det högerpopulistiska Vox funderar på att gå in i en regering.",
+   "means": "Högerblocket vann klart, med det högsta valdeltagandet sedan 1982. Konservativa PP:s Alberto Núñez Feijóo väntas bli premiärminister. Om Vox får ministrar blir det första gången sedan diktaturens slut som ett parti längst till höger sitter i Spaniens regering. Sánchez tänker inte heller ta sin plats i parlamentet.",
    "timeline": [
     {
-     "d": "2018",
+     "d": "Juni 2018",
      "t": "Sánchez blir premiärminister."
     },
     {
-     "d": "2023",
-     "t": "Han behåller makten med knapp marginal."
-    },
-    {
-     "d": "I söndags",
-     "t": "Högerblocket vinner egen majoritet."
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-election-ledeall-photo2-pfqk/29int-spain-election-ledeall-photo2-pfqk-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html"
-    },
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/nathan-shachar-fortsattningen-lovar-att-bli-lika-dramatisk/"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html"
-    }
-   ]
-  },
-  {
-   "theme": "Vetenskap",
-   "title": "AI har förändrat matematiken. Nu prövas den på fysiken",
-   "what": "AI-system har blivit allt bättre på att lösa svåra matematiska problem. Fysiker säger att tekniken nu blir användbar även för dem.",
-   "means": "I matematik kan ett bevis kontrolleras på papperet. I fysik måste teorier prövas mot verkligheten med experiment, och det sätter en gräns för vad AI kan göra på egen hand. Nyligen hävdade en forskare att Riemannhypotesen lösts med AI:s hjälp, ett problem från 1859. Flera matematiker är skeptiska och beviset granskas.",
-   "timeline": [
-    {
-     "d": "1859",
-     "t": "Riemann formulerar sin hypotes."
-    },
-    {
-     "d": "2000",
-     "t": "Den blir ett av sju millennieproblem."
-    },
-    {
-     "d": "November",
-     "t": "Ett AI-stött bevis väcker debatt."
-    }
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html"
-    },
-    {
-     "name": "Scientific American",
-     "url": "https://scientificamerican.com/article/no-ai-didnt-just-solve-the-thorniest-problem-in-math"
-    },
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/ekonomi/linus-larsson-man-vill-saga-at-ai-jattarna-ja-men-gor-nagot-da/"
-    }
-   ]
-  },
-  {
-   "theme": "Ekonomi",
-   "title": "Bensin och diesel blir cirka 3 kronor dyrare i morgon",
-   "what": "På tisdag försvinner den tillfälliga skattesänkningen på drivmedel. Många har tankat i förväg, men det finns gott om bränsle.",
-   "means": "Skatten sänktes i våras när kriget i Mellanöstern drev upp priserna. En sparekonom kallar höjningen en av de största på fossila drivmedel sedan oljekrisen på 1970-talet. Ändå blir bensinen i Sverige klart billigast i Norden. Energimyndigheten ser risk för lokal brist, men tror att den kan undvikas.",
-   "timeline": [
-    {
-     "d": "April",
-     "t": "Regeringen sänker skatten på drivmedel."
-    },
-    {
-     "d": "1 okt",
-     "t": "En första del av sänkningen tas bort."
-    },
-    {
-     "d": "1 dec",
-     "t": "Resten av skattelättnaden försvinner."
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/3f13d770-9e55-4663-939c-b24b938c8ac5.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/ekonomi/bensinen-billigast-i-norden-trots-hojd-skatt/"
-    },
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/ekonomi/lugnande-beskedet-gott-om-bensin-infor-prishojningen/"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Pakistan skickar soldater för att försvara Saudiarabien",
-   "what": "Pakistan sänder trupper till Saudiarabien, som är i allt hårdare strider med Houthirebellerna i Jemen. Houthierna stöds av Iran.",
-   "means": "Länderna skrev under en försvarspakt förra året. Saudiarabien har bett flera allierade om hjälp, och även Turkiet har lovat stöd. Pakistan har kärnvapen och en stor armé, men har också försökt medla och har nära band till grannlandet Iran. Kriget riskerar att dra in fler länder i regionen.",
-   "timeline": [
-    {
-     "d": "2015",
-     "t": "Saudiarabien går in i kriget i Jemen."
-    },
-    {
-     "d": "Sep 2025",
-     "t": "Pakistan och Saudiarabien sluter försvarspakt."
-    },
-    {
-     "d": "I söndags",
-     "t": "Pakistan bekräftar att trupper skickas."
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-pakistan-military-chzf/29int-pakistan-military-chzf-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
-    }
-   ]
-  },
-  {
-   "theme": "Samhälle",
-   "title": "Danskt tv-program lurade en komiker i fyra månader",
-   "what": "En dansk komiker trodde att hans dröm om att göra film hade gått i uppfyllelse. I själva verket var nästan 150 personer med i ett dolt tv-program.",
-   "means": "Upplägget liknade filmen ”The Truman Show”. TV 2 har dragit tillbaka serien, ”Alle elsker Rasmus”, och bett om ursäkt. Två av kanalens högsta chefer har lämnat och en utredning har inletts. Fallet har väckt debatt i Danmark om var gränsen går för vad dold kamera får göra med en människa.",
-   "timeline": [
-    {
-     "d": "1998",
-     "t": "”The Truman Show” har premiär."
-    },
-    {
-     "d": "I fyra mån",
-     "t": "Komikern filmas i hemlighet."
-    },
-    {
-     "d": "21 nov",
-     "t": "Två chefer på TV 2 lämnar."
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/11/24/multimedia/00denmark-show-01-htzf/00denmark-show-01-htzf-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html"
-    },
-    {
-     "name": "The Copenhagen Post",
-     "url": "https://cphpost.dk/2026-11-21/news/round-up/two-senior-executives-leave-danish-broadcaster-tv-2-after-hidden-camera-scandal/"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Kim Jong-un ska göra statsbesök i Kina",
-   "what": "Nordkoreas ledare har tackat ja till Xi Jinpings inbjudan till ett statsbesök. Det ska ske snart, enligt statliga medier.",
-   "means": "Kim har tackat nej till erbjudanden om att träffa Donald Trump, men knyter sig allt närmare Kina. Kina är Nordkoreas viktigaste handelspartner och skydd mot sanktioner. Samtidigt har Nordkorea fått stöd från Ryssland i utbyte mot soldater och vapen till kriget i Ukraina. Besöket visar vilka allierade Kim satsar på.",
-   "timeline": [
-    {
-     "d": "Sep 2025",
-     "t": "Kim på militärparad i Peking med Xi och Putin."
-    },
-    {
-     "d": "Okt",
-     "t": "Kim inviger en ny bro till Kina."
-    },
-    {
-     "d": "I söndags",
-     "t": "Statsbesöket tillkännages."
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-china-kim-mglb/30int-china-kim-mglb-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html"
-    },
-    {
-     "name": "CNN",
-     "url": "https://www.cnn.com/2026/11/29/asia/xi-jinping-invites-north-koreas-kim-jong-un-to-visit-intl-hnk"
-    }
-   ]
-  },
-  {
-   "theme": "Vetenskap",
-   "title": "Rymdsonden BepiColombo har nått Merkurius efter åtta år",
-   "what": "Den europeisk-japanska sonden har kommit fram till solens närmaste planet. Två satelliter ska nu kretsa runt och undersöka den.",
-   "means": "Merkurius är den minst utforskade av de inre planeterna. Den har en ovanligt stor järnkärna och ett eget magnetfält, och ingen vet riktigt varför. Resan tog lång tid eftersom sonden måste bromsa mot solens dragningskraft. Institutet för rymdfysik i Kiruna har bidragit till instrument ombord.",
-   "timeline": [
-    {
-     "d": "1974",
-     "t": "Mariner 10 flyger förbi Merkurius."
-    },
-    {
-     "d": "Okt 2018",
-     "t": "BepiColombo skjuts upp."
-    },
-    {
-     "d": "November",
-     "t": "Sonden når fram till Merkurius."
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/047efdd6-0f9d-409d-b581-10e514495076.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/norrsken-och-jattekarna-nu-ska-tvillingsatelliterna-utforska-merkurius/"
-    },
-    {
-     "name": "ESA",
-     "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/BepiColombo_begins_Mercury_arrival_with_MTM_separation_success"
-    }
-   ]
-  },
-  {
-   "theme": "Fotboll",
-   "title": "Manchester United föll igen, 0–4 mot Brentford",
-   "what": "Brentford vann med 4–0 på Old Trafford. Det var Mauricio Pochettinos första hemmamatch och andra raka 0–4-förlust.",
-   "means": "Pochettino tog över den 13 november, efter att Michael Carrick fått sparken. Han ses som ännu ett försök att få den forna storklubben på fötter igen. Klubben har bytt tränare många gånger sedan Alex Ferguson slutade. Missnöjet växer: i söndags kom polis till träningsanläggningen när supportrar protesterade.",
-   "timeline": [
-    {
-     "d": "2013",
-     "t": "Ferguson slutar. Klubben har sökt sedan dess."
-    },
-    {
-     "d": "13 nov",
-     "t": "Pochettino presenteras som ny tränare."
+     "d": "29 nov",
+     "t": "Högerblocket vinner valet."
     },
     {
      "d": "I går",
-     "t": "0–4 mot Brentford hemma."
+     "t": "Sánchez avgår som PSOE-ledare."
     }
    ],
-   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/iUjPbZaihzgA_9aEmLKxunihk_1440x960.jpg",
+   "img": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-spain-feijoo-bvwp/30int-spain-feijoo-bvwp-mediumSquareAt3X.jpg",
    "sources": [
     {
-     "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/live-blogs/manchester-united-vs-brentford-live-updates-premier-league-score-result/iUjPbZaihzgA/"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html"
     },
     {
      "name": "DN",
-     "url": "https://www.dn.se/sport/krisen-fortsatter-manchester-united-fornedrat-igen/"
-    },
-    {
-     "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7821060/2026/11/29/manchester-united-training-ground-police-protest/"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Estland stänger sista gränsövergången till Ryssland",
-   "what": "I morgon stänger Estland alla gränsövergångar mot Ryssland. Tusentals människor förlorar möjligheten att besöka släkt på andra sidan.",
-   "means": "Beslutet kom efter en misstänkt sabotageplan mot en estnisk drönartillverkare, som enligt Estland beställts av rysk militär underrättelsetjänst. I gränsstaden Narva talar de flesta ryska och många har familj i Ryssland. Estland förbereder också att flytta statliga tjänster till molnet ifall landet skulle invaderas.",
-   "timeline": [
-    {
-     "d": "2022",
-     "t": "Rysslands fullskaliga invasion av Ukraina."
-    },
-    {
-     "d": "15 nov",
-     "t": "Estland meddelar att gränsen ska stängas."
-    },
-    {
-     "d": "1 dec",
-     "t": "Sista övergångarna stängs."
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/d05f022e-cf38-49fa-afd5-52f210c1d145.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/sista-livlinan-kapas-mellan-estland-och-ryssland-farval-min-son/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/amp/news/2026/11/15/estonia-to-close-border-crossings-with-russia-after-attack-on-drone-maker"
+     "url": "https://www.dn.se/varlden/pedro-sanchez-avgar-som-partiledare-efter-valforlusten/"
     }
    ]
   },
   {
    "theme": "Teknik",
-   "title": "AI-fusk på högskoleprovet fällde Sydkoreas utbildningsminister",
-   "what": "En fuskskandal med AI-glasögon och dolda kameror har skakat Sydkorea. Utbildningsministern Choi Kyo-jin har avgått.",
-   "means": "Det årliga inträdesprovet till universitet avgör mycket av ungas framtid i Sydkorea. Därför blir fusk en stor politisk fråga. Ministern fick kritik för hur reglerna mot AI-fusk hanterades. Vid det senaste provet fick deltagarna tejpa över alla knappar för att stoppa dolda kameror.",
+   "title": "Nvidias Jensen Huang förhörs av kongressen om chip till Kina",
+   "what": "Nvidias vd Jensen Huang, som nyss fått tillbaka jobbet, vittnar i dag bakom stängda dörrar i representanthuset. Frågan är hur avancerade Nvidia-chip hamnade i Kina.",
+   "means": "Huang avgick i november mitt i en skandal, men återinsattes snart. Enligt Fortune hade Trump en roll i det. NYT granskar samtidigt att Trumps familj äger delar i AI-bolag som samarbetar med Nvidia. Förhören sker när AI-aktierna faller: S&P 500 har backat tre månader i rad.",
    "timeline": [
     {
-     "d": "1993",
-     "t": "Dagens inträdesprov, suneung, införs."
+     "d": "Nov 2026",
+     "t": "Huang avgår som vd mitt i en skandal."
     },
     {
-     "d": "November",
-     "t": "AI-fusk upptäcks kring provet."
+     "d": "17 nov",
+     "t": "Huang lovar att vittna i kongressen."
     },
     {
-     "d": "Förra v.",
-     "t": "Utbildningsministern avgår."
+     "d": "I dag",
+     "t": "Förhör bakom stängda dörrar."
     }
    ],
-   "img": "https://static.bonniernews.se/ba/b83fe024-40ce-40d2-88a0-018dc93c10c9.jpeg?io=1&width=1000",
+   "img": "https://static01.nyt.com/images/2026/11/30/multimedia/30db-huang-hmjl/30db-huang-hmjl-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Trump samlar sitt fredsråd när Gazaplanen står still",
+   "what": "Trump träffade i går fredsrådet för Gaza. Hans medarbetare är frustrerade över att planen dröjer och pressar Netanyahu att gå vidare.",
+   "means": "Vapenvilan från oktober 2025 skulle följas av att Hamas avväpnas, Israel drar sig tillbaka och en övergångsstyrelse tar över. Det har gått långsamt. Enligt flera medier varnar rådet för att lämna sin roll om Israel blockerar planen. Netanyahu är samtidigt upptagen av förhandlingar om en samlingsregering hemma.",
+   "timeline": [
+    {
+     "d": "Okt 2025",
+     "t": "Vapenvila i Gaza enligt Trumps plan."
+    },
+    {
+     "d": "Jan 2026",
+     "t": "Fredsrådet bildas, Israel går med."
+    },
+    {
+     "d": "I går",
+     "t": "Trump möter rådet om förseningarna."
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-gaza-bop-photo1-clbh/29int-gaza-bop-photo1-clbh-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html"
+    },
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/board-of-peace-threatens-to-quit-gaza-role-over-israeli-delays-3014537"
+    }
+   ]
+  },
+  {
+   "theme": "Vetenskap",
+   "title": "Ingen vet hur många arter det finns, och kunskapen krymper",
+   "what": "Hur många arter lever på jorden, och hur snabbt försvinner de? NYT beskriver varför svaren är så osäkra.",
+   "means": "Omkring två miljoner arter har fått vetenskapliga namn, men uppskattningarna av det verkliga antalet spretar från några miljoner till många fler. Att beskriva arter kräver taxonomer, experter som blir allt färre. Utan dem går det inte heller att veta hur många arter som dör ut, eller vilka.",
+   "timeline": [
+    {
+     "d": "1758",
+     "t": "Linné ger arter namn i två led."
+    },
+    {
+     "d": "2011",
+     "t": "Studie skattar 8,7 miljoner arter."
+    },
+    {
+     "d": "I går",
+     "t": "NYT: taxonomerna blir färre."
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/11/16/multimedia/16SCI-UNKNOWNS-TAXONOMY-promo-3x2/16SCI-UNKNOWNS-TAXONOMY-promo-3x2-mediumSquareAt3X-v2.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/30/science/how-many-species-are-out-there.html"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Sarkozy förlorar överklagandet om pengar från Libyen",
+   "what": "En appellationsdomstol i Paris fastställde att Nicolas Sarkozy är skyldig till brottslig sammansvärjning och står fast vid fem års fängelse. Han tar fallet till högsta instans.",
+   "means": "Domstolen anser att Sarkozy var med i en plan att få pengar från Muammar Khaddafis regim till valkampanjen 2007. Han blev 2025 den förste tidigare presidenten i Frankrike sedan andra världskriget att sitta i fängelse, men släpptes efter tre veckor i väntan på överklagandet. Han nekar till brott.",
+   "timeline": [
+    {
+     "d": "2007",
+     "t": "Sarkozy väljs till president."
+    },
+    {
+     "d": "Okt 2025",
+     "t": "Sarkozy börjar avtjäna straffet."
+    },
+    {
+     "d": "I går",
+     "t": "Hovrätten fastställer domen."
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/11/30/world/europe/30vid-france-sarkozy-cover-image/30vid-france-sarkozy-cover-image-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/france/20261130-former-french-president-sarkozy-loses-appeal-against-conspiracy-conviction-will-go-to-top-court"
+    }
+   ]
+  },
+  {
+   "theme": "Klimat",
+   "title": "Los Angeles varnas för livsfarliga översvämningar i dag",
+   "what": "Södra Kalifornien väntas få ett av de kraftigaste regnovädren på länge i dag. Boende nära områden som brann 2025 har fått evakueringsvarningar.",
+   "means": "Vädertjänsten har gett den högsta risknivån, fyra av fyra, för plötsliga översvämningar. Mark som har bränt kan inte suga upp vatten, så regnet kan dra med sig lera och sten ner mot hus. Ovädret kommer kort efter en jordbävning som skakade staden, och i ett år med ett starkt El Niño.",
+   "timeline": [
+    {
+     "d": "Jan 2025",
+     "t": "Stora bränder i Los Angeles."
+    },
+    {
+     "d": "2026",
+     "t": "Ett kraftigt El Niño bildas."
+    },
+    {
+     "d": "I dag",
+     "t": "Högsta varning för översvämning."
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/11/30/multimedia/30wea-castorms-wcbt/30wea-castorms-wcbt-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/30/weather/la-rain-el-nino-california.html"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Libanon griper syrisk general som pekas ut för gasattacker",
+   "what": "Libanon har gripit Bassam al-Hassan, general under Bashar al-Assad. Han är efterlyst av Frankrike för kemvapenattackerna i Ghouta 2013.",
+   "means": "Al-Hassan flydde från Syrien när Assads regim föll i december 2024. Han kopplas också till försvinnandet av den amerikanske journalisten Austin Tice 2012. Nu kan han lämnas ut till Frankrike. Gripandet är ett av få där en högt uppsatt person från Assads tid kan ställas inför rätta.",
+   "timeline": [
+    {
+     "d": "Aug 2012",
+     "t": "Journalisten Austin Tice försvinner."
+    },
+    {
+     "d": "Aug 2013",
+     "t": "Kemvapenattack i Ghouta."
+    },
+    {
+     "d": "Dec 2024",
+     "t": "Assads regim faller."
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-Lebanon-Enforcer-vblh/30int-Lebanon-Enforcer-vblh-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks"
+    }
+   ]
+  },
+  {
+   "theme": "Historia",
+   "title": "Kongressrapport: CIA följde Oswald i åratal före Kennedymordet",
+   "what": "CIA sa att Lee Harvey Oswald var nästan okänd före mordet på John F Kennedy. En ny rapport från kongressen säger att han följts noga i flera år.",
+   "means": "Rapporten anklagar CIA för att ha dolt sanningen i decennier, också för Warrenkommissionen. Enligt rapporten läste CIA Oswalds post. Det betyder inte att CIA låg bakom mordet, men att myndigheten visste mer än den sagt. Det har gett ny näring åt frågor som aldrig riktigt dött.",
+   "timeline": [
+    {
+     "d": "1963",
+     "t": "Kennedy skjuts i Dallas."
+    },
+    {
+     "d": "1964",
+     "t": "Warrenkommissionen: Oswald var ensam."
+    },
+    {
+     "d": "2025",
+     "t": "Tusentals hemliga JFK-filer släpps."
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/ba639cf0-83d5-4b88-be30-17beb0db7370.jpeg?io=1&width=1000",
    "sources": [
     {
      "name": "DN",
-     "url": "https://www.dn.se/varlden/ai-glasogon-och-minikameror-fuskskandal-skakar-sydkorea/"
+     "url": "https://www.dn.se/varlden/rapport-cia-ljog-om-overvakning-av-kennedymordare/"
     },
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/11/23/south-koreas-education-minister-resigns-after-backlash-over-ai-exam-cheating-rules"
+     "name": "Ynetnews",
+     "url": "https://www.ynetnews.com/article/bkjiyiikqx"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Erdoğans rival tog en ny examen från fängelset",
+   "what": "Turkiet ogiltigförklarade Ekrem İmamoğlus universitetsexamen. Nu har den fängslade förre borgmästaren i Istanbul fått en examen från ett universitet i Bryssel.",
+   "means": "I Turkiet krävs en universitetsexamen för att få ställa upp som president. Att den gamla examen ströks sågs som ett sätt att stoppa Erdoğans starkaste utmanare. Den nya examen löser inte allt: en turkisk åklagare har inlett en utredning och İmamoğlu sitter fortfarande fängslad.",
+   "timeline": [
+    {
+     "d": "2019",
+     "t": "İmamoğlu vinner borgmästarvalet."
+    },
+    {
+     "d": "Mars 2025",
+     "t": "Examen ogiltig, İmamoğlu grips."
+    },
+    {
+     "d": "I går",
+     "t": "Belgisk examen blir känd."
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-turkey-opposition-01-tkcb/30int-turkey-opposition-01-tkcb-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/30/world/europe/turkey-erdogan-ekrem-imamoglu.html"
+    },
+    {
+     "name": "Balkan Insight",
+     "url": "https://balkaninsight.com/2026/11/30/jailed-imamoglu-earns-belgian-degree-still-faces-barriers-to-turkish-presidential-run/bi"
+    }
+   ]
+  },
+  {
+   "theme": "Fotboll",
+   "title": "Tränare får utmana domslut med video i engelsk test",
+   "what": "EFL ska testa Fifas videosystem FVS i EFL Trophy 2027. Där får tränarna själva begära att en situation granskas, i stället för att en VAR-domare gör det.",
+   "means": "FVS är billigare än VAR och kräver inga domare i ett videorum, vilket passar lägre divisioner. Samtidigt visar bråket efter Arsenal–City hur omstritt VAR är. City har skrivit till domarorganisationen Pro Ref om fem beslut, bland annat Gyökeres hand, och frågar varför ingen ursäkt kom direkt.",
+   "timeline": [
+    {
+     "d": "2019",
+     "t": "VAR införs i Premier League."
+    },
+    {
+     "d": "29 nov",
+     "t": "Arsenal–City 2–2 efter omstridda beslut."
+    },
+    {
+     "d": "I går",
+     "t": "EFL meddelar test av FVS."
+    }
+   ],
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/30120548/GettyImages-2307484056-1-scaled.jpg",
+   "sources": [
+    {
+     "name": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7826198/2026/11/30/efl-to-trial-alternative-to-var-allowing-managers-to-challenge-decisions/"
+    },
+    {
+     "name": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7825323/2026/11/30/man-city-arsenal-penalty-decision/"
     }
    ]
   },
   {
    "theme": "Kultur",
-   "title": "Escher kunde ingen matematik men inspirerade matematiker",
-   "what": "M.C. Escher saknade utbildning i matematik. Ändå har hans bilder blivit en källa till nya idéer för matematiker, visar en ny utställning.",
-   "means": "Escher lärde sig fylla en yta med mönster utan glipor efter att ha sett de mauriska mosaikerna i Alhambra. I serien ”Cirkelgräns” avbildade han en böjd, hyperbolisk värld där figurerna krymper mot kanten. Matematiker har senare visat att hans ”Bildgalleri” följer exakt matematik, och kunnat fylla i den tomma fläcken i mitten.",
-   "timeline": [
-    {
-     "d": "1936",
-     "t": "Escher studerar mosaikerna i Alhambra."
-    },
-    {
-     "d": "1958",
-     "t": "Den första ”Cirkelgräns” blir klar."
-    },
-    {
-     "d": "2003",
-     "t": "Matematiker förklarar ”Bildgalleri”."
-    }
-   ],
-   "img": "https://www.quantamagazine.org/wp-content/uploads/2042/11/ImageGallery_EscherMath-crSEENOTES-Default.webp",
+   "title": "Därför tittar vi på människor som pratar i fåtöljer",
+   "what": "Vi lever i en visuell tid, men en bild återkommer ständigt: två eller tre personer med stora mikrofoner som pratar. Guardian Long Read undersöker varför.",
+   "means": "Poddar har blivit video och samtalet har blivit en egen genre, från historia och politik till brott. Formatet är billigt att göra och känns personligt, som att sitta med i rummet. Texten frågar vad det gör med hur vi tar till oss kunskap när förklaringar kommer som samtal mellan några få röster.",
+   "img": "https://i.guim.co.uk/img/media/1517f6530275b50f14b9dd20bdad7762533e1efb/0_1316_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=8ff9958132ddd5b361afc112841b7bbe",
    "sources": [
     {
-     "name": "Quanta Magazine",
-     "url": "https://www.quantamagazine.org/how-m-c-eschers-art-creates-bizarre-mathematical-worlds-20261118/"
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/news/2026/dec/01/the-rest-is-chat-how-we-became-obsessed-with-watching-people-talk"
     }
    ]
   }
  ],
  "quiz": [
   {
-   "q": "Hur många nej-röster krävs i riksdagen för att stoppa Kristersson?",
+   "q": "Hur många centerpartister röstade nej till Kristersson som statsminister?",
    "a": [
-    "176",
-    "175",
-    "Fler nej än ja"
+    "Två",
+    "Sju",
+    "Tolv"
    ],
    "r": 1
   },
   {
-   "q": "Varför har Estland bestämt sig för att stänga gränsen mot Ryssland?",
+   "q": "Varför är İmamoğlus nya examen viktig?",
    "a": [
-    "Ryska trupper vid gränsen",
-    "Flyktingströmmar från Ryssland",
-    "En misstänkt sabotageplan"
+    "Den förkortar hans straff",
+    "Den gör honom till borgmästare",
+    "Examen krävs för att bli president"
    ],
    "r": 2
   },
   {
-   "q": "Varför är AI enligt fysiker begränsad i fysiken jämfört med matematiken?",
+   "q": "Vad vill kongressen veta av Jensen Huang?",
    "a": [
-    "Teorier måste prövas mot verkligheten",
-    "Fysiken saknar formler",
-    "Fysiker vägrar använda AI"
+    "Hur Nvidia-chip hamnade i Kina",
+    "Varför AI-aktierna faller",
+    "Vem som ska efterträda honom"
    ],
    "r": 0
   }
