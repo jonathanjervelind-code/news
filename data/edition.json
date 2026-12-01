@@ -1,393 +1,402 @@
 {
- "date": "2026-12-01",
- "slot": "morgon",
- "items": [
-  {
-   "theme": "Sverige",
-   "title": "Kristersson vald till statsminister, men sju C-ledamöter sa nej",
-   "what": "Riksdagen valde i går Ulf Kristersson till statsminister, 78 dagar efter valet. Han leder en minoritetsregering med M, KD, L och C.",
-   "means": "Sju av Centerns 25 ledamöter röstade nej, bland dem Birgitta Ohlsson, Martin Ådahl och Muharrem Demirok. Två lade ned sina röster. Aldrig har så många i ett parti gått emot sin egen regering i en sådan omröstning. SD går i opposition, så regeringen får leta stöd för varje beslut. Enligt DN vill Kristersson presentera statsråden på fredag.",
-   "timeline": [
+  "date": "2026-12-01",
+  "slot": "lunch",
+  "items": [
     {
-     "d": "13 sep",
-     "t": "Riksdagsval utan tydlig vinnare."
+      "theme": "Sverige",
+      "title": "Vargjakt, skog och vård: det här vill nya regeringen göra",
+      "what": "DN har gått igenom Kristerssons politiska plan för fyrpartiregeringen. Den innehåller mer vargjakt, bättre villkor för skogsbruket och vård i hela landet.",
+      "means": "Punkterna är valda för att passa Centern, som nu går in i regeringen. Men C ska också stå bakom den strama migrationspolitiken och de låga bränsleskatterna från Tidösamarbetet, som partiet kritiserade i fyra år. Regeringen har inte egen majoritet och behöver SD för att få igenom sina förslag.",
+      "timeline": [
+        {
+          "d": "Okt 2022",
+          "t": "Tidöavtalet mellan M, KD, L och SD."
+        },
+        {
+          "d": "13 sep",
+          "t": "Riksdagsval utan tydlig vinnare."
+        },
+        {
+          "d": "I går",
+          "t": "Kristersson vald, med C i regeringen."
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/d761c5c0-d25f-4e5a-83f2-6be975248ac6.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sverige/har-ar-politiken-som-kristerssons-nya-regering-ska-driva/"
+        },
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sverige/har-ar-stegen-som-aterstar-i-regeringsbildningen/"
+        },
+        {
+          "name": "Sveriges Radio",
+          "url": "https://www.sverigesradio.se/artikel/kristersson-vald-nasta-steg-i-regeringsbildningen-2026"
+        }
+      ]
     },
     {
-     "d": "29 nov",
-     "t": "Centerns förtroenderåd säger ja."
+      "theme": "Världen",
+      "title": "Kim Jong-un kom till Peking med pansartåg",
+      "what": "Nordkoreas ledare Kim Jong-un har kommit till Peking för sitt första statsbesök i Kina. Han reste med sitt bepansrade tåg och ska träffa Xi Jinping.",
+      "means": "Kim har varit i Kina flera gånger, men aldrig på statsbesök. Senast en nordkoreansk ledare gjorde det var hans farfar 1982. Nordkorea är beroende av Kina för handel och mat. Enligt DN har Kina slutat tala om Kims kärnvapen, och det är just det han vill att resten av världen också ska göra.",
+      "timeline": [
+        {
+          "d": "1982",
+          "t": "Kim Il-sung gör statsbesök i Kina."
+        },
+        {
+          "d": "Sep 2025",
+          "t": "Kim på militärparad i Peking med Xi."
+        },
+        {
+          "d": "I dag",
+          "t": "Kim anländer för sitt första statsbesök."
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/4e80f3c3-4b60-4ece-b51c-2e65995679e9.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/varlden/torbjorn-petersson-kims-nya-status-kina-har-slutat-tala-om-hans-karnvapen/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+        },
+        {
+          "name": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261201/kim-jong-un-arrives-in-beijing-for-1st-state-visit-to-china"
+        }
+      ]
     },
     {
-     "d": "I går",
-     "t": "Kristersson vald till statsminister."
+      "theme": "Teknik",
+      "title": "Kanada kan stänga e-tjänster efter AI-stödd hackerattack",
+      "what": "Kanadas regering säger att hackare i flera veckor har tagit sig in i statliga webbtjänster. De verkar ha använt AI-verktyg, och vissa tjänster kan behöva stängas.",
+      "means": "AI kan göra det snabbare att hitta svagheter och pröva många vägar in samtidigt. Det gör försvaret svårare för myndigheter med gamla system. Att stänga tjänster skyddar systemen men drabbar medborgare som behöver dem. Fallet visar hur AI-verktyg nu används i attacker mot stater, inte bara i laboratorier.",
+      "timeline": [
+        {
+          "d": "Nov 2025",
+          "t": "Första kända intrången där AI gjorde jobbet."
+        },
+        {
+          "d": "Nov 2026",
+          "t": "Intrången i Kanadas tjänster börjar."
+        },
+        {
+          "d": "I dag",
+          "t": "Regeringen varnar för avstängda tjänster."
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-canada-hacked-qclh/01int-canada-hacked-qclh-mediumSquareAt3X-v2.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks"
+        }
+      ]
+    },
+    {
+      "theme": "Världen",
+      "title": "Ukrainas attacker mot ryska fartyg långt bort oroar allierade",
+      "what": "Ukraina angriper ryska fartyg allt längre från fronten, i Medelhavet och Östersjön. Flera allierade har uttryckt oro, skriver New York Times.",
+      "means": "Målet är att strypa Rysslands intäkter från olja, som ofta fraktas med en skuggflotta av gamla tankfartyg. Men attackerna sker nära europeiska länder och kan skada miljö och sjöfart. Frågan är hur långt folkrätten tillåter ett land i krig att slå till mot fartyg på internationellt vatten.",
+      "timeline": [
+        {
+          "d": "Feb 2022",
+          "t": "Ryssland invaderar Ukraina."
+        },
+        {
+          "d": "Dec 2025",
+          "t": "Ukraina träffar tankfartyg i Medelhavet."
+        },
+        {
+          "d": "I dag",
+          "t": "NYT: allierade oroas av attackerna."
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/11/28/multimedia/01int-ukraine-strikes-legality-000002/01int-ukraine-strikes-legality-000002-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html"
+        },
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/varlden/kriget-kommer-nara-finlandssvenskarna-i-skargarden-far-sova-med-laddad-bossa/"
+        }
+      ]
+    },
+    {
+      "theme": "Hälsa",
+      "title": "Alzheimer sprids snabbare i hjärnan hos yngre sjuka",
+      "what": "Hos dem som får alzheimer tidigt i livet sprids proteinet tau snabbare i hjärnan. Det visar ny forskning som New York Times skriver om.",
+      "means": "Tau bildar giftiga klumpar som skadar hjärnceller, och spridningen följer hur sjukdomen förvärras. Att den går fortare hos yngre kan förklara varför tidig alzheimer ofta går snabbare. Fyndet kan peka mot ett nytt sätt att angripa sjukdomen: att bromsa själva spridningen av tau.",
+      "timeline": [
+        {
+          "d": "1906",
+          "t": "Alois Alzheimer beskriver sjukdomen."
+        },
+        {
+          "d": "2023",
+          "t": "Läkemedel mot plack godkänns i USA."
+        },
+        {
+          "d": "Nov 2026",
+          "t": "Studie: tau sprids snabbare hos yngre."
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/11/26/multimedia/00SCI-EARLY-ALZHEIMERS-01-ftgc/00SCI-EARLY-ALZHEIMERS-01-ftgc-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/science/early-onset-alzheimers-tau-spread.html"
+        },
+        {
+          "name": "EurekAlert!",
+          "url": "https://www.eurekalert.org/news-releases/1150041"
+        }
+      ]
+    },
+    {
+      "theme": "Ekonomi",
+      "title": "NYT: Binance-chef flyttade pengar kopplade till knarksmugglare",
+      "what": "Interna dokument visar att en chef på kryptobörsen Binance flyttade pengar med kopplingar till narkotikahandel. Börsen ska också ha hjälpt Irans militär.",
+      "means": "Binance är världens största kryptobörs. 2023 erkände företaget brott mot reglerna mot penningtvätt och lovade bättring. Enligt granskningen visste Binance om chefens transaktioner i över ett år innan kontot begränsades. Grundaren Changpeng Zhao benådades av Trump 2025, vilket gör frågan politisk i USA.",
+      "timeline": [
+        {
+          "d": "Nov 2023",
+          "t": "Binance erkänner brott mot penningtvättsregler."
+        },
+        {
+          "d": "Okt 2025",
+          "t": "Trump benådar grundaren Changpeng Zhao."
+        },
+        {
+          "d": "I dag",
+          "t": "NYT avslöjar pengar kopplade till karteller."
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/11/16/multimedia/00inv-binance-cbgj/00inv-binance-cbgj-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/us/binance-drug-traffickers-iran-north-korea.html"
+        }
+      ]
+    },
+    {
+      "theme": "USA",
+      "title": "Högsta domstolen prövar i morgon om delstater får förbjuda AR-15",
+      "what": "USA:s högsta domstol hör i morgon argument om förbud mot halvautomatiska gevär som AR-15. Frågan är om de skyddas av rätten att bära vapen.",
+      "means": "Domstolen har sagt att vapen i vanlig användning skyddas av konstitutionen. Vapenindustrin hävdar att AR-15 är så vanligt att det inte kan förbjudas. Motståndarna säger att det är ett krigsvapen som använts i flera masskjutningar. Ett utslag kan påverka förbud i ett tiotal delstater.",
+      "timeline": [
+        {
+          "d": "2008",
+          "t": "Domstolen: rätt att ha vapen i hemmet."
+        },
+        {
+          "d": "2022",
+          "t": "Vapenlagar ska prövas mot historien."
+        },
+        {
+          "d": "I morgon",
+          "t": "Muntlig förhandling om AR-15-förbud."
+        }
+      ],
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-ar-15-semiautomatic-rifle-ban.html"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/supreme-court-to-weigh-ban-ar-15-rifles-guns/"
+        }
+      ]
+    },
+    {
+      "theme": "Musik",
+      "title": "Punken fyller 50: svordomarna i tv som gjorde Sex Pistols kända",
+      "what": "För 50 år sedan, den 1 december 1976, svor Sex Pistols i direktsänd brittisk tv. Det blev en skandal och gjorde punken känd över en natt.",
+      "means": "Bandet var inhopp i programmet Today efter att Queen lämnat återbud. Programledaren Bill Grundy eggade dem, och gitarristen Steve Jones svarade med svordomar. Grundy stängdes av och tidningarna rasade. I DN skriver Daniel Strand om punken som en protest från en generation utan framtidstro.",
+      "timeline": [
+        {
+          "d": "Nov 1976",
+          "t": "Debutsingeln Anarchy in the UK släpps."
+        },
+        {
+          "d": "1 dec 1976",
+          "t": "Svordomarna i Bill Grundys tv-program."
+        },
+        {
+          "d": "Jan 1978",
+          "t": "Sex Pistols splittras efter USA-turné."
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/3f095501-bdb5-4a39-a487-e8e5528cce37.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/kultur/daniel-strand-grattis-pa-50-arsdagen-punkjavel/"
+        },
+        {
+          "name": "Sveriges Radio",
+          "url": "https://www.sverigesradio.se/artikel/6192674"
+        }
+      ]
+    },
+    {
+      "theme": "Sport",
+      "title": "Damlandslaget möter Skottland i kväll om en plats i VM",
+      "what": "Sverige spelar första playoffmatchen mot Skottland i Paisley i kväll. Returen spelas på lördag och avgör vem som går till VM 2027 i Brasilien.",
+      "means": "En gul vädervarning gäller i västra Skottland. På måndagens träning blåste det så hårt att ett mål välte. Förbundskapten Tony Gustavsson möter sin tidigare kollega Melissa Andreatta, som nu leder Skottland. Sverige har tagit medalj i flera av de senaste VM-turneringarna och vill inte missa det här.",
+      "timeline": [
+        {
+          "d": "2023",
+          "t": "Sverige tar brons i VM."
+        },
+        {
+          "d": "I går",
+          "t": "Ett mål blåser omkull på träningen."
+        },
+        {
+          "d": "5 dec",
+          "t": "Returmatchen avgör VM-platsen."
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/4b38adda-6fa0-4d01-8f01-943e2ea718fa.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sport/vadervarning-under-sveriges-vm-playoff-typiskt-skottland/"
+        },
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sport/en-vm-chans-kvar-da-kommer-det-smalla-alskar-det/"
+        }
+      ]
+    },
+    {
+      "theme": "Kultur",
+      "title": "E-Type och Arja Saijonmaa ska tävla i Melodifestivalen",
+      "what": "De 30 bidragen i Melodifestivalen 2027 är presenterade. Bland artisterna finns E-Type, Arja Saijonmaa, komikern Per Andersson och återförenade EMD.",
+      "means": "Melodifestivalen är ett av Sveriges mest sedda tv-program och väljer vem som ska representera landet i Eurovision. Årets lista blandar nya namn med artister som var stora på 1970-, 90- och 00-talet. Det är ett sätt för SVT att locka flera generationer framför tv:n samtidigt.",
+      "timeline": [
+        {
+          "d": "1959",
+          "t": "Första svenska uttagningen till Eurovision."
+        },
+        {
+          "d": "1974",
+          "t": "ABBA vinner Eurovision med Waterloo."
+        },
+        {
+          "d": "I dag",
+          "t": "Alla 30 artister för 2027 presenteras."
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/d69e0255-a7bf-486b-b043-172dd44f0a88.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/kultur/e-type-tavlar-i-melodifestivalen-har-ar-alla-artister/"
+        }
+      ]
+    },
+    {
+      "theme": "Fotboll",
+      "title": "Maresca väntar fortfarande på en ursäkt efter Arsenalmatchen",
+      "what": "Manchester City har inte fått någon ursäkt från domarorganisationen Pro Ref efter helgens 2–2 mot Arsenal. Det säger tränaren Enzo Maresca.",
+      "means": "Matchen hade flera omdiskuterade beslut, och både City och Arsenal var missnöjda. Maresca säger att en ursäkt är viktig för hela världen, eftersom det som hände var konstigt. Han vill alltså att domarna offentligt erkänner fel. Pressen på domarna ökar när poängen i toppen avgörs av enstaka beslut.",
+      "timeline": [
+        {
+          "d": "2019",
+          "t": "VAR införs i Premier League."
+        },
+        {
+          "d": "Helgen",
+          "t": "Arsenal–City 2–2 efter omstridda beslut."
+        },
+        {
+          "d": "I dag",
+          "t": "Maresca: ingen ursäkt från domarna."
+        }
+      ],
+      "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01053633/GettyImages-2307430130-scaled.jpg",
+      "sources": [
+        {
+          "name": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7827362/2026/12/01/man-city-arsenal-penalty-decision-apology/"
+        }
+      ]
+    },
+    {
+      "theme": "Vetenskap",
+      "title": "Cellens egen DNA-reparation är det som får gensaxen att fungera",
+      "what": "Varje cell får tusentals skador på sitt DNA varje dag och lagar dem hela tiden. Quanta förklarar hur genredigering bygger på just de reparationerna.",
+      "means": "Gensaxen CRISPR klipper bara av DNA. Det är cellen som lagar snittet, antingen snabbt och slarvigt eller exakt med en mall. Slarvet kan slå ut en gen, mallen kan skriva in en ny. Nyare metoder ändrar enskilda bokstäver utan att klippa av hela strängen, för att styra reparationen bättre.",
+      "timeline": [
+        {
+          "d": "2012",
+          "t": "CRISPR visas kunna klippa DNA på beställning."
+        },
+        {
+          "d": "2015",
+          "t": "Nobelpris för hur celler lagar DNA."
+        },
+        {
+          "d": "2023",
+          "t": "Första CRISPR-behandlingen godkänns."
+        }
+      ],
+      "img": "https://www.quantamagazine.org/wp-content/uploads/2026/11/DNA-Repair-cr-Ada-Zejun-Shen-Default.webp",
+      "sources": [
+        {
+          "name": "Quanta Magazine",
+          "url": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/"
+        }
+      ]
     }
-   ],
-   "img": "https://static.bonniernews.se/ba/cb6782de-2822-48c3-bbd0-83fe3df8a241.jpeg?io=1&width=1000",
-   "sources": [
+  ],
+  "quiz": [
     {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/ulf-kristersson-vald-till-statsminister/"
+      "q": "Varför är Kims resa till Peking speciell?",
+      "a": [
+        "Han har aldrig varit i Kina",
+        "Det är hans första statsbesök där",
+        "Han flög för första gången"
+      ],
+      "r": 1
     },
     {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/har-ar-de-sju-centerpartister-som-rostade-rott/"
+      "q": "Vilken roll har cellen när gensaxen CRISPR används?",
+      "a": [
+        "Den lagar snittet som saxen gör",
+        "Den tillverkar själva saxen",
+        "Den stoppar all redigering"
+      ],
+      "r": 0
     },
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html"
+      "q": "Vad är den centrala frågan i målet om AR-15?",
+      "a": [
+        "Om gevären kan exporteras",
+        "Om polisen får bära dem",
+        "Om de är så vanliga att de skyddas"
+      ],
+      "r": 2
     }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Sánchez lämnar som partiledare och Vox överväger att regera",
-   "what": "Pedro Sánchez avgår som ledare för socialistpartiet PSOE efter valförlusten i söndags. Det högerpopulistiska Vox funderar på att gå in i en regering.",
-   "means": "Högerblocket vann klart, med det högsta valdeltagandet sedan 1982. Konservativa PP:s Alberto Núñez Feijóo väntas bli premiärminister. Om Vox får ministrar blir det första gången sedan diktaturens slut som ett parti längst till höger sitter i Spaniens regering. Sánchez tänker inte heller ta sin plats i parlamentet.",
-   "timeline": [
-    {
-     "d": "Juni 2018",
-     "t": "Sánchez blir premiärminister."
-    },
-    {
-     "d": "29 nov",
-     "t": "Högerblocket vinner valet."
-    },
-    {
-     "d": "I går",
-     "t": "Sánchez avgår som PSOE-ledare."
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-spain-feijoo-bvwp/30int-spain-feijoo-bvwp-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html"
-    },
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/pedro-sanchez-avgar-som-partiledare-efter-valforlusten/"
-    }
-   ]
-  },
-  {
-   "theme": "Teknik",
-   "title": "Nvidias Jensen Huang förhörs av kongressen om chip till Kina",
-   "what": "Nvidias vd Jensen Huang, som nyss fått tillbaka jobbet, vittnar i dag bakom stängda dörrar i representanthuset. Frågan är hur avancerade Nvidia-chip hamnade i Kina.",
-   "means": "Huang avgick i november mitt i en skandal, men återinsattes snart. Enligt Fortune hade Trump en roll i det. NYT granskar samtidigt att Trumps familj äger delar i AI-bolag som samarbetar med Nvidia. Förhören sker när AI-aktierna faller: S&P 500 har backat tre månader i rad.",
-   "timeline": [
-    {
-     "d": "Nov 2026",
-     "t": "Huang avgår som vd mitt i en skandal."
-    },
-    {
-     "d": "17 nov",
-     "t": "Huang lovar att vittna i kongressen."
-    },
-    {
-     "d": "I dag",
-     "t": "Förhör bakom stängda dörrar."
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/11/30/multimedia/30db-huang-hmjl/30db-huang-hmjl-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Trump samlar sitt fredsråd när Gazaplanen står still",
-   "what": "Trump träffade i går fredsrådet för Gaza. Hans medarbetare är frustrerade över att planen dröjer och pressar Netanyahu att gå vidare.",
-   "means": "Vapenvilan från oktober 2025 skulle följas av att Hamas avväpnas, Israel drar sig tillbaka och en övergångsstyrelse tar över. Det har gått långsamt. Enligt flera medier varnar rådet för att lämna sin roll om Israel blockerar planen. Netanyahu är samtidigt upptagen av förhandlingar om en samlingsregering hemma.",
-   "timeline": [
-    {
-     "d": "Okt 2025",
-     "t": "Vapenvila i Gaza enligt Trumps plan."
-    },
-    {
-     "d": "Jan 2026",
-     "t": "Fredsrådet bildas, Israel går med."
-    },
-    {
-     "d": "I går",
-     "t": "Trump möter rådet om förseningarna."
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-gaza-bop-photo1-clbh/29int-gaza-bop-photo1-clbh-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html"
-    },
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/middle-east/board-of-peace-threatens-to-quit-gaza-role-over-israeli-delays-3014537"
-    }
-   ]
-  },
-  {
-   "theme": "Vetenskap",
-   "title": "Ingen vet hur många arter det finns, och kunskapen krymper",
-   "what": "Hur många arter lever på jorden, och hur snabbt försvinner de? NYT beskriver varför svaren är så osäkra.",
-   "means": "Omkring två miljoner arter har fått vetenskapliga namn, men uppskattningarna av det verkliga antalet spretar från några miljoner till många fler. Att beskriva arter kräver taxonomer, experter som blir allt färre. Utan dem går det inte heller att veta hur många arter som dör ut, eller vilka.",
-   "timeline": [
-    {
-     "d": "1758",
-     "t": "Linné ger arter namn i två led."
-    },
-    {
-     "d": "2011",
-     "t": "Studie skattar 8,7 miljoner arter."
-    },
-    {
-     "d": "I går",
-     "t": "NYT: taxonomerna blir färre."
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/11/16/multimedia/16SCI-UNKNOWNS-TAXONOMY-promo-3x2/16SCI-UNKNOWNS-TAXONOMY-promo-3x2-mediumSquareAt3X-v2.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/30/science/how-many-species-are-out-there.html"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Sarkozy förlorar överklagandet om pengar från Libyen",
-   "what": "En appellationsdomstol i Paris fastställde att Nicolas Sarkozy är skyldig till brottslig sammansvärjning och står fast vid fem års fängelse. Han tar fallet till högsta instans.",
-   "means": "Domstolen anser att Sarkozy var med i en plan att få pengar från Muammar Khaddafis regim till valkampanjen 2007. Han blev 2025 den förste tidigare presidenten i Frankrike sedan andra världskriget att sitta i fängelse, men släpptes efter tre veckor i väntan på överklagandet. Han nekar till brott.",
-   "timeline": [
-    {
-     "d": "2007",
-     "t": "Sarkozy väljs till president."
-    },
-    {
-     "d": "Okt 2025",
-     "t": "Sarkozy börjar avtjäna straffet."
-    },
-    {
-     "d": "I går",
-     "t": "Hovrätten fastställer domen."
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/11/30/world/europe/30vid-france-sarkozy-cover-image/30vid-france-sarkozy-cover-image-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/france/20261130-former-french-president-sarkozy-loses-appeal-against-conspiracy-conviction-will-go-to-top-court"
-    }
-   ]
-  },
-  {
-   "theme": "Klimat",
-   "title": "Los Angeles varnas för livsfarliga översvämningar i dag",
-   "what": "Södra Kalifornien väntas få ett av de kraftigaste regnovädren på länge i dag. Boende nära områden som brann 2025 har fått evakueringsvarningar.",
-   "means": "Vädertjänsten har gett den högsta risknivån, fyra av fyra, för plötsliga översvämningar. Mark som har bränt kan inte suga upp vatten, så regnet kan dra med sig lera och sten ner mot hus. Ovädret kommer kort efter en jordbävning som skakade staden, och i ett år med ett starkt El Niño.",
-   "timeline": [
-    {
-     "d": "Jan 2025",
-     "t": "Stora bränder i Los Angeles."
-    },
-    {
-     "d": "2026",
-     "t": "Ett kraftigt El Niño bildas."
-    },
-    {
-     "d": "I dag",
-     "t": "Högsta varning för översvämning."
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/11/30/multimedia/30wea-castorms-wcbt/30wea-castorms-wcbt-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/30/weather/la-rain-el-nino-california.html"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Libanon griper syrisk general som pekas ut för gasattacker",
-   "what": "Libanon har gripit Bassam al-Hassan, general under Bashar al-Assad. Han är efterlyst av Frankrike för kemvapenattackerna i Ghouta 2013.",
-   "means": "Al-Hassan flydde från Syrien när Assads regim föll i december 2024. Han kopplas också till försvinnandet av den amerikanske journalisten Austin Tice 2012. Nu kan han lämnas ut till Frankrike. Gripandet är ett av få där en högt uppsatt person från Assads tid kan ställas inför rätta.",
-   "timeline": [
-    {
-     "d": "Aug 2012",
-     "t": "Journalisten Austin Tice försvinner."
-    },
-    {
-     "d": "Aug 2013",
-     "t": "Kemvapenattack i Ghouta."
-    },
-    {
-     "d": "Dec 2024",
-     "t": "Assads regim faller."
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-Lebanon-Enforcer-vblh/30int-Lebanon-Enforcer-vblh-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks"
-    }
-   ]
-  },
-  {
-   "theme": "Historia",
-   "title": "Kongressrapport: CIA följde Oswald i åratal före Kennedymordet",
-   "what": "CIA sa att Lee Harvey Oswald var nästan okänd före mordet på John F Kennedy. En ny rapport från kongressen säger att han följts noga i flera år.",
-   "means": "Rapporten anklagar CIA för att ha dolt sanningen i decennier, också för Warrenkommissionen. Enligt rapporten läste CIA Oswalds post. Det betyder inte att CIA låg bakom mordet, men att myndigheten visste mer än den sagt. Det har gett ny näring åt frågor som aldrig riktigt dött.",
-   "timeline": [
-    {
-     "d": "1963",
-     "t": "Kennedy skjuts i Dallas."
-    },
-    {
-     "d": "1964",
-     "t": "Warrenkommissionen: Oswald var ensam."
-    },
-    {
-     "d": "2025",
-     "t": "Tusentals hemliga JFK-filer släpps."
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/ba639cf0-83d5-4b88-be30-17beb0db7370.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/rapport-cia-ljog-om-overvakning-av-kennedymordare/"
-    },
-    {
-     "name": "Ynetnews",
-     "url": "https://www.ynetnews.com/article/bkjiyiikqx"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Erdoğans rival tog en ny examen från fängelset",
-   "what": "Turkiet ogiltigförklarade Ekrem İmamoğlus universitetsexamen. Nu har den fängslade förre borgmästaren i Istanbul fått en examen från ett universitet i Bryssel.",
-   "means": "I Turkiet krävs en universitetsexamen för att få ställa upp som president. Att den gamla examen ströks sågs som ett sätt att stoppa Erdoğans starkaste utmanare. Den nya examen löser inte allt: en turkisk åklagare har inlett en utredning och İmamoğlu sitter fortfarande fängslad.",
-   "timeline": [
-    {
-     "d": "2019",
-     "t": "İmamoğlu vinner borgmästarvalet."
-    },
-    {
-     "d": "Mars 2025",
-     "t": "Examen ogiltig, İmamoğlu grips."
-    },
-    {
-     "d": "I går",
-     "t": "Belgisk examen blir känd."
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-turkey-opposition-01-tkcb/30int-turkey-opposition-01-tkcb-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/30/world/europe/turkey-erdogan-ekrem-imamoglu.html"
-    },
-    {
-     "name": "Balkan Insight",
-     "url": "https://balkaninsight.com/2026/11/30/jailed-imamoglu-earns-belgian-degree-still-faces-barriers-to-turkish-presidential-run/bi"
-    }
-   ]
-  },
-  {
-   "theme": "Fotboll",
-   "title": "Tränare får utmana domslut med video i engelsk test",
-   "what": "EFL ska testa Fifas videosystem FVS i EFL Trophy 2027. Där får tränarna själva begära att en situation granskas, i stället för att en VAR-domare gör det.",
-   "means": "FVS är billigare än VAR och kräver inga domare i ett videorum, vilket passar lägre divisioner. Samtidigt visar bråket efter Arsenal–City hur omstritt VAR är. City har skrivit till domarorganisationen Pro Ref om fem beslut, bland annat Gyökeres hand, och frågar varför ingen ursäkt kom direkt.",
-   "timeline": [
-    {
-     "d": "2019",
-     "t": "VAR införs i Premier League."
-    },
-    {
-     "d": "29 nov",
-     "t": "Arsenal–City 2–2 efter omstridda beslut."
-    },
-    {
-     "d": "I går",
-     "t": "EFL meddelar test av FVS."
-    }
-   ],
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/30120548/GettyImages-2307484056-1-scaled.jpg",
-   "sources": [
-    {
-     "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7826198/2026/11/30/efl-to-trial-alternative-to-var-allowing-managers-to-challenge-decisions/"
-    },
-    {
-     "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7825323/2026/11/30/man-city-arsenal-penalty-decision/"
-    }
-   ]
-  },
-  {
-   "theme": "Kultur",
-   "title": "Därför tittar vi på människor som pratar i fåtöljer",
-   "what": "Vi lever i en visuell tid, men en bild återkommer ständigt: två eller tre personer med stora mikrofoner som pratar. Guardian Long Read undersöker varför.",
-   "means": "Poddar har blivit video och samtalet har blivit en egen genre, från historia och politik till brott. Formatet är billigt att göra och känns personligt, som att sitta med i rummet. Texten frågar vad det gör med hur vi tar till oss kunskap när förklaringar kommer som samtal mellan några få röster.",
-   "img": "https://i.guim.co.uk/img/media/1517f6530275b50f14b9dd20bdad7762533e1efb/0_1316_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=8ff9958132ddd5b361afc112841b7bbe",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/news/2026/dec/01/the-rest-is-chat-how-we-became-obsessed-with-watching-people-talk"
-    }
-   ]
-  }
- ],
- "quiz": [
-  {
-   "q": "Hur många centerpartister röstade nej till Kristersson som statsminister?",
-   "a": [
-    "Två",
-    "Sju",
-    "Tolv"
-   ],
-   "r": 1
-  },
-  {
-   "q": "Varför är İmamoğlus nya examen viktig?",
-   "a": [
-    "Den förkortar hans straff",
-    "Den gör honom till borgmästare",
-    "Examen krävs för att bli president"
-   ],
-   "r": 2
-  },
-  {
-   "q": "Vad vill kongressen veta av Jensen Huang?",
-   "a": [
-    "Hur Nvidia-chip hamnade i Kina",
-    "Varför AI-aktierna faller",
-    "Vem som ska efterträda honom"
-   ],
-   "r": 0
-  }
- ]
+  ]
 }
