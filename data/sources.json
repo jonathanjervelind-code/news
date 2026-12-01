@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-01T05:13:32Z",
+ "fetched": "2026-12-01T06:25:54Z",
  "report": {
-  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 19,
+  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 20,
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 52,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 20,
-  "https://www.dn.se/rss/": 123,
-  "https://www.nytimes.com/athletic/rss/news/": 25,
+  "https://www.dn.se/rss/": 124,
+  "https://www.nytimes.com/athletic/rss/news/": 31,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
@@ -57,7 +57,7 @@
    "link": "https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html",
    "desc": "Weather forecasters have issued one of their most intense rain warnings for Tuesday.",
    "img": "https://static01.nyt.com/images/2026/11/30/multimedia/30wea-castorms-wcbt/30wea-castorms-wcbt-mediumSquareAt3X.jpg",
-   "t": 1796081833000,
+   "t": 1796101992000,
    "theme": ""
   },
   {
@@ -99,6 +99,16 @@
    "img": "https://static01.nyt.com/images/2026/11/30/multimedia/30biz-markets-qbgc/30biz-markets-qbgc-mediumSquareAt3X.jpg",
    "t": 1796072730000,
    "theme": "Ekonomi"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+   "link": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+   "desc": "Hackers apparently using “A.I.-enabled tools” have been compromising online government services and sites for several weeks, the government said.",
+   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-canada-hacked-qclh/01int-canada-hacked-qclh-mediumSquareAt3X.jpg",
+   "t": 1796105228000,
+   "theme": "Världen"
   },
   {
    "feed": "nyt",
@@ -166,9 +176,19 @@
    "title": "North Korean Leaders Usually Travel Abroad by Train — and in Style",
    "link": "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html",
    "desc": "​Kim Jong-un is taking a slow-moving, bulletproof train dubbed “The Sun” to China. Luxurious rail trips are something of a family tradition for the Kim dynasty.",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-nkorea-kim-train-01-twgc/01int-nkorea-kim-train-01-twgc-mediumSquareAt3X.jpg",
-   "t": 1796095308000,
+   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-nkorea-kim-train-bltc/01int-nkorea-kim-train-bltc-mediumSquareAt3X.jpg",
+   "t": 1796105045000,
    "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "I Was Foreign Minister of Britain. Trump Has Taught Us Not to Bank on America.",
+   "link": "https://www.nytimes.com/2026/12/01/opinion/david-lammy-brexit-trump.html",
+   "desc": "It is now obvious that Britain needs to be back in a powerful bloc — one that we can help shape — for both security and prosperity.",
+   "img": "https://static01.nyt.com/images/2026/12/01/opinion/01lammy/01lammy-mediumSquareAt3X.jpg",
+   "t": 1796104804000,
+   "theme": ""
   },
   {
    "feed": "nyt",
@@ -178,16 +198,6 @@
    "desc": "The amount America spends on health care is already huge, and it’s growing fast.",
    "img": "https://static01.nyt.com/images/2026/11/30/opinion/30carroll-image/30carroll-image-mediumSquareAt3X.jpg",
    "t": 1796074455000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "What the World’s Richest Man Did to the World’s Poorest Children",
-   "link": "https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html",
-   "desc": "In South Sudan, I discovered more deaths as a result of Elon Musk’s U.S.A.I.D. cuts.",
-   "img": "https://static01.nyt.com/images/2026/11/29/multimedia/00kristof-aid-13-kqpg/00kristof-aid-13-kqpg-mediumSquareAt3X-v2.jpg",
-   "t": 1795868407000,
    "theme": ""
   },
   {
@@ -337,7 +347,7 @@
    "link": "https://www.nytimes.com/2026/11/30/world/spain-election-europe-right.html",
    "desc": "A strong showing by the far right in Spain this weekend could be the first in a wave of elections that ultimately remakes the E.U.",
    "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-theworld-eu-far-right-01-lmkw-promo/01int-theworld-eu-far-right-01-lmkw-promo-mediumSquareAt3X.jpg",
-   "t": 1796078545000,
+   "t": 1796104000000,
    "theme": "Världen"
   },
   {
@@ -671,16 +681,6 @@
    "theme": "Världen"
   },
   {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
-   "link": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
-   "desc": "Fatih Birol, head of the International Energy Agency, said that market forces, data centers and energy security are driving the clean transition anyway.",
-   "img": "https://static01.nyt.com/images/2026/11/27/multimedia/27biz-electric-future-kjtf/27biz-electric-future-kjtf-mediumSquareAt3X.jpg",
-   "t": 1795792738000,
-   "theme": "Ekonomi"
-  },
-  {
    "feed": "nyt-sci",
    "source": "New York Times",
    "title": "How Many Species Still Exist?",
@@ -869,6 +869,36 @@
    "img": "https://static01.nyt.com/images/2026/11/26/multimedia/18obit-hooton-03-gpht-print1/18obit-hooton-03-gpht-mediumSquareAt3X.jpg",
    "t": 1795374604000,
    "theme": "USA"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Johan Croneman: Hennes tal var det sämsta någonsin i svensk tv-historia",
+   "link": "https://www.dn.se/kultur/johan-croneman-hennes-tal-var-det-samsta-nagonsin-i-svensk-tv-historia/",
+   "desc": "Elisabeth Thand Ringqvists försök att övertyga alla tokblåsta centerväljare var en smärre katastrof. Grattis Jimmie Åkesson – du knäckte det sista borgerliga partiet, skriver Johan Croneman.",
+   "img": "https://static.bonniernews.se/ba/7354354a-66c3-4842-a55a-117ff5df4193.jpeg?io=1&width=1000",
+   "t": 1796106027000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Lisa Edwinsson: Ny glöd i landslaget – tacka ”ratade” spelarna för det",
+   "link": "https://www.dn.se/sport/lisa-edwinsson-ny-glod-i-landslaget-tacka-ratade-spelarna-for-det/",
+   "desc": "PAISLEY. I juni gav Fridolina Rolfö Tony Gustavsson andrum över sommaren. I oktober visade Anna Anvegård precis hur viktig hon kan vara för landslaget. När biljetten till fotbolls-VM nu ska spelas hem är det förbundskaptenens ”ratade” spelare som lyft ett stukat svenskt självförtroende.",
+   "img": "https://static.bonniernews.se/ba/0c90ba80-2178-4639-8b20-e2a22c28f1dd.jpeg?io=1&width=1000",
+   "t": 1796103856000,
+   "theme": "Sport"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Aron Lund: Vissa människor kan offra allt för hopplösa odds – och vissa kan inte låta bli",
+   "link": "https://www.dn.se/ledare/aron-lund-vissa-manniskor-kan-offra-allt-for-hopplosa-odds-och-vissa-kan-inte-lata-bli/",
+   "desc": "Den syriske dissidentledaren Riad Seif har avlidit. Vad får en människa att offra allt för sina principer? KOLUMNEN. Aron Lund är fristående kolumnist på DN:s ledarsida, Mellanösternanalytiker knuten till bland annat Utrikespolitiska institutet och arbetar till vardags på Totalförsvarets forskningsinstitut.",
+   "img": "https://static.bonniernews.se/ba/6832d269-9521-4347-8667-adf0d0a2424a.jpeg?io=1&width=1000",
+   "t": 1796102742000,
+   "theme": "Analys"
   },
   {
    "feed": "dn",
@@ -1973,26 +2003,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Björn Wiman: Därför fortsätter striderna kring Sveriges mest bläddrade bok",
-   "link": "https://www.dn.se/kultur/bjorn-wiman-darfor-fortsatter-striderna-kring-sveriges-mest-bladdrade-bok/",
-   "desc": "På första advent befäster den svenska psalmboken sin ställning som projektionsyta för tidens konflikter. Dess fascinerande historia visar hur kulturarvet behöver både förnyas och försvaras, skriver Björn Wiman.",
-   "img": "https://static.bonniernews.se/ba/714ffdb1-7758-445c-b992-43ef906302c3.jpeg?io=1&width=1000",
-   "t": 1795931553000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Därför bär män dunväst – oavsett årstid",
-   "link": "https://www.dn.se/kultur/darfor-bar-man-dunvast-oavsett-arstid/",
-   "desc": "Vid sidan av fotbollsplanerna, i stan, på kontor – mitt i sommaren och smällkalla vintern. De finns överallt och hela tiden: papporna i väst. Annah Björk har luskat i vad plagget egentligen fyller för funktion. Har männen fått en egen... pappakorv?",
-   "img": "https://static.bonniernews.se/ba/dbec226c-92a9-4d64-b852-e3c5cd1fc630.jpeg?io=1&width=1000",
-   "t": 1795930536000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Insändare. Om C röstar ja till SD-beroende lämnar jag partiet",
    "link": "https://www.dn.se/insandare/om-c-rostar-ja-till-sd-beroende-lamnar-jag-partiet/",
    "desc": "INSÄNDARE. Liberalismen står för mig för personlig frihet, jämställdhet och öppenhet mot omvärlden – samma idéer som SD bekämpar. Om partiet slutligen landar i att delta i en SD-beroende regering, tackar jag i sådana fall för många härliga år i Centerpartiet, skriver Johan Duvdahl (C), gruppledare i Bromma stadsdelsnämnd.",
@@ -2103,11 +2113,91 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Chuba Hubbard, Panthers claim big win over Buccaneers on ‘Monday Night Football’: Live updates, reaction",
+   "title": "How Chuba Hubbard, Panthers claimed key win over Buccaneers on ‘Monday Night Football’",
    "link": "https://www.nytimes.com/athletic/live-blogs/panthers-vs-buccaneers-live-score-updates-nfl-mnf-result/7mso18HdVebH/",
-   "desc": "Follow live reaction as Carolina wins its critical NFC South matchup 38-20 in Tampa to wrap Week 12.",
+   "desc": "Carolina (6-5) won NFC South matchup 38-20 to strengthen grip on division and wrap Week 12.",
    "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/7mso18HdVebH_jdLmtkEyyDkn_1440x976.jpg",
-   "t": 1796101925000,
+   "t": 1796103609000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Inside Newcastle Q&A: Will Jaissle need to sell before he can strengthen his front line?",
+   "link": "https://www.nytimes.com/athletic/7824429/2026/12/01/newcastle-qa-jaissle-transfers/",
+   "desc": "The latest Q&A included queries about where Newcastle's goals will come from, and whether the club has the capacity to spend in January",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30113139/GettyImages-2299368264-scaled-e1796056345697.jpg",
+   "t": 1796102829000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Tottenham proving reports of possession football’s death were greatly exaggerated",
+   "link": "https://www.nytimes.com/athletic/7811680/2026/12/01/tottenham-de-zerbi-possession/",
+   "desc": "In an era when the most successful teams have relied so heavily on physicality and set-pieces, Spurs have gone the other way",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/30115233/GettyImages-2301016177-scaled-e1796057619182.jpg",
+   "t": 1796102712000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Emery's Villa plan to be passive in some areas - but is it now hurting them?",
+   "link": "https://www.nytimes.com/athletic/7824535/2026/12/01/aston-villa-pasive-tactics/",
+   "desc": "Aston Villa have never been a high-pressing team under Emery, but their more passive approach is becoming a problem in the penalty boxes",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/30112320/GettyImages-2307271083-scaled.jpg",
+   "t": 1796102637000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Manchester United need reinforcements in January – so who should they target?",
+   "link": "https://www.nytimes.com/athletic/7816090/2026/12/01/manchester-united-transfers-centre-backs-strikers-left-backs/",
+   "desc": "The Athletic assesses how Mauricio Pochettino's struggling squad can be strengthened during the January transfer window",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/30105415/toneybassey.png",
+   "t": 1796102430000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Alexander Isak looked exhausted against Everton. Andoni Iraola must handle him carefully",
+   "link": "https://www.nytimes.com/athletic/7824635/2026/12/01/isak-ekitiki-iraola-liverpool/",
+   "desc": "The striker appeared shattered at full time against Everton. The issue for his head coach is a lack of viable alternatives",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30152148/GettyImages-2306877635-scaled.jpg",
+   "t": 1796102195000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "None of the 'Big Six' in our top six and Man United bottom again. Who won the Premier League weekend?",
+   "link": "https://www.nytimes.com/athletic/7824709/2026/12/01/none-of-the-big-six-in-our-top-six-and-man-united-bottom-again-who-won-the-premier-league-weekend/",
+   "desc": "We watched every minute of top-flight action on matchday 12 and this is our ranking of how each team performed",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/30111651/1201_PL.jpg",
+   "t": 1796102123000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "JJ Redick says opponents use 'football rules' against Luka Dončić: 'Gotta get used to it'",
+   "link": "https://www.nytimes.com/athletic/7827009/2026/12/01/jj-redick-luka-doncic-football-rules-lakers-fouls-nba/",
+   "desc": "Dončić shot 11.1 free throws per game over his first 12 appearances this season, but that's since dipped to 6.4.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/30232421/GettyImages-2307620808.jpg",
+   "t": 1796102096000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Premier League predictions: Newcastle vs Man Utd, Liverpool vs Sunderland and the rest of GW13",
+   "link": "https://www.nytimes.com/athletic/7825004/2026/12/01/premier-league-predictions-gw13/",
+   "desc": "Who do our writers back this week? Are they, the algorithm, a child or the subscribers top of the leaderboard? Here is The Athletic's guide",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30111701/gameweek-13-promo.png",
+   "t": 1796102026000,
    "theme": "Fotboll"
   },
   {
@@ -2288,26 +2378,6 @@
    "desc": "\"Sam didn't play his best football and didn't play good enough for us to win in that game,\" Macdonald said. \"But our offense didn't.\"",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/30095116/GettyImages-2307412868-scaled-e1796064696997.jpg",
    "t": 1796062140000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "College football odds for conference title games: Georgia, Indiana are huge favorites",
-   "link": "https://www.nytimes.com/athletic/7825290/2026/11/30/college-football-conference-championship-game-odds-georgia-indiana/",
-   "desc": "The 10 conference championship game matchups are set. Two of the power conference title games have big spreads while two are close.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/30122245/GettyImages-2306802247-scaled.jpg",
-   "t": 1796061384000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Why Sunday night was the end for Deshaun Watson and the Cleveland Browns",
-   "link": "https://www.nytimes.com/athletic/7824901/2026/11/30/deshaun-watson-cleveland-browns-trade-legacy-injury-end/",
-   "desc": "It’s entirely possible he played the last football game of his life Sunday night. It should certainly be the last one he plays in Cleveland.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/30103322/GettyImages-2307005451-scaled.jpg",
-   "t": 1796060759000,
    "theme": "Fotboll"
   },
   {
