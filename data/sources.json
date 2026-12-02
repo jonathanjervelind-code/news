@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-02T06:12:39Z",
+ "fetched": "2026-12-02T11:13:57Z",
  "report": {
-  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 21,
-  "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 52,
+  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 25,
+  "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 53,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 20,
-  "https://www.dn.se/rss/": 122,
-  "https://www.nytimes.com/athletic/rss/news/": 37,
+  "https://www.dn.se/rss/": 120,
+  "https://www.nytimes.com/athletic/rss/news/": 25,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
@@ -23,21 +23,31 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "White House Confirms Lutnick Will Testify, Reversing Earlier Refusal",
-   "link": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
-   "desc": "The administration said Commerce Secretary Howard Lutnick would appear before the Senate Banking Committee, after lawmakers said earlier that he had refused.",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-lutnick-hfpb/01dc-lutnick-hfpb-mediumSquareAt3X.jpg",
-   "t": 1796183464000,
+   "title": "Silicon Valley’s A.I. Giants Have Become Prize Targets for Spies",
+   "link": "https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html",
+   "desc": "Even before the Jensen Huang scandal, intelligence officers and major tech firms worried about a growing threat from foreign adversaries. The Trump administration showed little interest.",
+   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-valley-spying-10-kpgl/02biz-valley-spying-10-kpgl-mediumSquareAt3X.jpg",
+   "t": 1796205776000,
    "theme": "Ekonomi"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang",
-   "link": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
-   "desc": "Corporate filings show that nearly 400 servers equipped with some of Nvidia’s most powerful A.I. chips ended up at companies tied to Alice Huang and her family.",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01Biz-Nvidia-China-01-mtjp/01Biz-Nvidia-China-01-mtjp-mediumSquareAt3X.jpg",
-   "t": 1796172642000,
+   "title": "Nvidia’s Top Lawyer to Testify Before Congress Behind Closed Doors",
+   "link": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+   "desc": "Tim Teter, Nvidia’s general counsel for almost a decade, is at the center of a growing cloud of scrutiny around the company.",
+   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-nvidia-hearings-qgjv/02biz-nvidia-hearings-qgjv-mediumSquareAt3X.jpg",
+   "t": 1796205847000,
+   "theme": "Teknik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "White House Confirms Lutnick Will Testify, Reversing Earlier Refusal",
+   "link": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
+   "desc": "The administration said Commerce Secretary Howard Lutnick would appear before the Senate Banking Committee, after lawmakers said earlier that he had refused.",
+   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-lutnick-hfpb/01dc-lutnick-hfpb-mediumSquareAt3X.jpg",
+   "t": 1796183464000,
    "theme": "Ekonomi"
   },
   {
@@ -63,12 +73,72 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Warren Buffett Remembered by Bill Gates, Tim Cook and More Business Leaders",
-   "link": "https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html",
-   "desc": "Warren Buffett was celebrated for providing a homespun model to generations of business leaders and investors.",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01biz-buffett-reax-pfgq/01biz-buffett-reax-pfgq-mediumSquareAt3X.jpg",
-   "t": 1796174954000,
+   "title": "Warren Buffett Had a Taste for Junk Food. So Did His Portfolio.",
+   "link": "https://www.nytimes.com/2026/12/02/business/warren-buffett-diet-mcdonalds-coca-cola.html",
+   "desc": "The billionaire investor, who died on Tuesday at 96, favored long-term holdings in strong brands with loyal customers, like himself.",
+   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02xp-buffett-diet-hwmg/02xp-buffett-diet-hwmg-mediumSquareAt3X.jpg",
+   "t": 1796202695000,
    "theme": "Ekonomi"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Supreme Court to Consider Constitutionality of Bans on AR-15-Style Rifles",
+   "link": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html",
+   "desc": "A pair of major Second Amendment cases test the constitutionality of state and local laws, including one from Connecticut passed after the mass shooting at Sandy Hook Elementary School.",
+   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-scotus-khqf/02dc-scotus-khqf-mediumSquareAt3X.jpg",
+   "t": 1796205792000,
+   "theme": "Politik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Tracking Assault Weapons Bans Across the Country as Court Battles Continue",
+   "link": "https://www.nytimes.com/2026/09/19/us/politics/assault-weapons-bans-court-cases.html",
+   "desc": "Regulations in more than 10 states are at stake as the Supreme Court hears challenges to assault weapons bans in Connecticut and Illinois.",
+   "img": "https://static01.nyt.com/images/2026/09/18/multimedia/2026-08-26-assault-weapon-bans-index/2026-08-26-assault-weapon-bans-index-mediumSquareAt3X-v8.png",
+   "t": 1796052217000,
+   "theme": "Politik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "How The New York Times Covers Supreme Court Arguments",
+   "link": "https://www.nytimes.com/2026/12/02/insider/how-reporters-cover-supreme-court-arguments.html",
+   "desc": "A limited number of journalists are allowed in the courtroom, where cameras and cellphones are banned. Here’s how they capture the arguments, the justices and the key moments for readers.",
+   "img": "https://static01.nyt.com/images/2026/12/03/multimedia/00backstory-scotus-vqlb/00backstory-scotues-vqlb-mediumSquareAt3X.jpg",
+   "t": 1796205841000,
+   "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "What to Know About the Storm That Pummeled Southern California",
+   "link": "https://www.nytimes.com/2026/12/02/us/la-rain-floods-california-storm.html",
+   "desc": "The severe weather set off raging currents that swept through communities across the region. Damage assessments in the worst-hit areas could take days, officials said.",
+   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02xp-ca-storm-wtk-ptql/02xp-ca-storm-wtk-ptql-mediumSquareAt3X.jpg",
+   "t": 1796202956000,
+   "theme": "USA"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "In Hard-Hit Ventura County, Thousand Oaks Gets More Than 10 Inches of Rain",
+   "link": "https://www.nytimes.com/2026/12/01/weather/ventura-county-thousand-oaks-rain.html",
+   "desc": "Residents described seeing cars floating down roads. A man, 72, was missing after water and debris crashed through his hillside home.",
+   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01california-storm-venturacounty2-pcfw/01california-storm-venturacounty2-pcfw-mediumSquareAt3X-v2.jpg",
+   "t": 1796182557000,
+   "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Best Movies of 2026",
+   "link": "https://www.nytimes.com/2026/12/02/movies/best-movies-2026.html",
+   "desc": "Our film critics rank their 10 favorites of the year.",
+   "img": "",
+   "t": 1796205777000,
+   "theme": "Film"
   },
   {
    "feed": "nyt",
@@ -87,98 +157,98 @@
    "link": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html",
    "desc": "Average global temperatures have topped 2 degrees Celsius above preindustrial levels for nearly two weeks, a streak with no modern precedent.",
    "img": "https://static01.nyt.com/images/2026/12/01/multimedia/2026-el-nino-tracker-globalairanom-dec2026/2026-el-nino-tracker-globalairanom-dec2026-mediumSquareAt3X.png",
-   "t": 1796169605000,
+   "t": 1796194179000,
    "theme": "Klimat"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "In Hard-Hit Ventura County, Thousand Oaks Gets More Than 10 Inches of Rain",
-   "link": "https://www.nytimes.com/2026/12/01/weather/ventura-county-thousand-oaks-rain.html",
-   "desc": "Residents described seeing cars floating down roads. A man, 72, was missing after water and debris crashed through his hillside home.",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01california-storm-venturacounty2-pcfw/01california-storm-venturacounty2-pcfw-mediumSquareAt3X-v2.jpg",
-   "t": 1796182557000,
+   "title": "Federal Campaign Watchdog Hobbled as 2028 Race Looms",
+   "link": "https://www.nytimes.com/2026/12/02/us/politics/federal-election-commission-paralysis.html",
+   "desc": "The Federal Election Commission, which has not met in 19 months, has a backlog of more than 300 cases. Dozens are likely to be dismissed altogether.",
+   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02pol-fec-01-zpfv/02pol-fec-01-zpfv-mediumSquareAt3X-v2.jpg",
+   "t": 1796205762000,
+   "theme": "Politik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Emails Describe Closing of Corruption Investigation Into Tom Homan, Trump’s Border Czar",
+   "link": "https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html",
+   "desc": "One message cites “resource limitations” in stopping the investigation of a senior Trump adviser, Tom Homan, who was said to have accepted $50,000 in cash from undercover F.B.I. agents.",
+   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-homan-emails-kfjz/02dc-homan-emails-kfjz-mediumSquareAt3X.jpg",
+   "t": 1796205854000,
+   "theme": "Politik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Why Is Cell Service in the Subway So Bad?",
+   "link": "https://www.nytimes.com/2026/12/02/nyregion/nyc-subway-internet-wifi-cell-service.html",
+   "desc": "Nearly two decades after transit officials signed a deal to bring internet and phone service to the New York City subway, dead zones abound, and many riders have complained of slower speeds.",
+   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/02met-subway-cellular-cpfj/02met-subway-cellular-cpfj-mediumSquareAt3X.jpg",
+   "t": 1796198405000,
    "theme": ""
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "The 10 Best Books of 2026",
-   "link": "https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html",
-   "desc": "The staff of The New York Times Book Review choose the year’s top fiction and nonfiction.",
-   "img": "https://static01.nyt.com/images/2026/12/13/books/13TBR-BEST-BOOKS-TENBEST/13TBR-BEST-BOOKS-TENBEST-mediumSquareAt3X.png",
-   "t": 1796142304000,
-   "theme": "Böcker"
+   "title": "Mamdani’s Plan for New York City’s Streets: 5 Takeaways",
+   "link": "https://www.nytimes.com/2026/12/01/nyregion/mamdani-nyc-street-safety-plan.html",
+   "desc": "Mayor Zohran Mamdani released a sweeping plan to make the city’s streets safer for pedestrians and cyclists. It could take at least a decade to accomplish.",
+   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01met-streets-plan-01-lqcw/01met-streets-plan-01-lqcw-mediumSquareAt3X.jpg",
+   "t": 1796165464000,
+   "theme": ""
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Playing the Inside Game, Schumer Returns as Majority Leader",
-   "link": "https://www.nytimes.com/2026/12/01/us/politics/schumer-majority-leader-insider.html",
-   "desc": "The veteran of almost 50 years in Congress held off a challenge as his colleagues took a look and voted their own interests, not the demands of activist groups.",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-schumer-reelection-mzhq/01dc-schumer-reelection-mzhq-mediumSquareAt3X.jpg",
-   "t": 1796156476000,
-   "theme": "Politik"
+   "title": "Ukraine Women Raped by Russian Soldiers Seek Justice",
+   "link": "https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html",
+   "desc": "Iryna Dovhan knew she was not alone in accusing Russian soldiers of rape. Then she set out to prove it.",
+   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02Ukraine-activist-01-zvjh/02Ukraine-activist-01-zvjh-mediumSquareAt3X.jpg",
+   "t": 1796205727000,
+   "theme": "Världen"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "House Passes Another Epstein Files Bill, Defying G.O.P. Leaders",
-   "link": "https://www.nytimes.com/2026/12/01/us/politics/epstein-files-bill-house.html",
-   "desc": "It was the second time that rank-and-file Republicans joined Democrats to force action on a measure to compel the Justice Department to release files related to its inquiry into Jeffrey Epstein.",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-cong-epstein-bqct/01dc-cong-epstein-bqct-mediumSquareAt3X.jpg",
-   "t": 1796169169000,
-   "theme": "Politik"
+   "title": "A Mix of Sorrow, Anger and Cheer as Filipinos Watch Duterte’s Trial",
+   "link": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
+   "desc": "Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.",
+   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-philippines-duterte-scene-01-czlw/02int-philippines-duterte-scene-01-czlw-mediumSquareAt3X.jpg",
+   "t": 1796205853000,
+   "theme": "Världen"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Vance Says Republicans Sent Message Only ‘Communists’ Could Fix Health Care",
-   "link": "https://www.nytimes.com/2026/12/01/us/politics/vance-republicans-health-care-alabama.html",
-   "desc": "JD Vance’s speech in Alabama came as he was navigating precarious political terrain after the midterm elections, and weighing whether to run for president.",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-vance-lqth/01dc-vance-lqth-mediumSquareAt3X.jpg",
-   "t": 1796166058000,
-   "theme": "Politik"
+   "title": "A Case for Impeaching Trump",
+   "link": "https://www.nytimes.com/2026/12/02/opinion/trump-impeach-nvidia.html",
+   "desc": "Nvidia is only the latest of President Trump’s arguably impeachable offenses.",
+   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02toobin-wckp/02toobin-wckp-mediumSquareAt3X.jpg",
+   "t": 1796205799000,
+   "theme": ""
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Michael Caine Dies at 93: Oscar-Winning Actor Appeared in More Than 100 Films",
-   "link": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html",
-   "desc": "He rose from poverty to act in over 100 movies, like “Alfie,” “Hannah and Her Sisters” and three Batman pictures, and he won two Academy Awards.",
-   "img": "https://static01.nyt.com/images/2020/12/24/obituaries/00Caine2/00Caine2-mediumSquareAt3X.jpg",
-   "t": 1796163464000,
-   "theme": "Film"
+   "title": "A.I. Has a Terrorism Problem",
+   "link": "https://www.nytimes.com/2026/12/02/opinion/ai-terrorism-boko-haram.html",
+   "desc": "The A.I. emergency we aren’t paying enough attention to.",
+   "img": "",
+   "t": 1796205729000,
+   "theme": ""
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Michael Caine: A Life in Pictures",
-   "link": "https://www.nytimes.com/2026/12/01/movies/michael-caine-pictures-photos.html",
-   "desc": "Caine, a six-time Oscar nominee, was known for his prolific output and Cockney accent.",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01cul-caine-lip-jpqc/01cul-caine-lip-jpqc-mediumSquareAt3X.jpg",
-   "t": 1796184060000,
-   "theme": "Film"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "John Wayne’s Name Will Be Removed From Orange County Airport Over Racist Comments",
-   "link": "https://www.nytimes.com/2026/12/01/us/john-wayne-airport-name.html",
-   "desc": "Orange County, Calif., officials voted to remove the name of Mr. Wayne, the famed Western actor, because of racist comments he made in 1971.",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01nat-john-wayne-airport-pjcm/01nat-john-wayne-airport-pjcm-mediumSquareAt3X.jpg",
-   "t": 1796172348000,
-   "theme": "USA"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Airport Names Keep Getting Bumped Over Politics, Prestige and the Past",
-   "link": "https://www.nytimes.com/2026/12/01/us/airport-name-changes-john-wayne-california.html",
-   "desc": "California’s fifth-busiest airport will no longer be named after John Wayne, whose 1971 comments condoning white supremacy contributed to the change. It’s the latest U.S. airport to become a political flashpoint.",
-   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02xp-airport-names-fkzl/02xp-airport-names-fkzl-mediumSquareAt3X.jpg",
-   "t": 1796178770000,
-   "theme": "USA"
+   "title": "A Gift Rug With Trump’s Face on It Floored Jimmy Kimmel",
+   "link": "https://www.nytimes.com/2026/12/02/arts/television/jimmy-kimmel-trump-gift-rug.html",
+   "desc": "Kimmel said the personalized gift from the president of Azerbaijan showed he “has obviously been paying attention to how to get Trump to play nice.”",
+   "img": "",
+   "t": 1796193298000,
+   "theme": "Kultur"
   },
   {
    "feed": "nyt",
@@ -186,39 +256,19 @@
    "title": "Commission Pushes to Create a National Museum on Asian American History",
    "link": "https://www.nytimes.com/2026/12/02/us/politics/smithsonian-asian-american-pacific-islander-museum.html",
    "desc": "There’s pressure on Congress to create an Asian American and Pacific Islander museum. But Trump officials are not fans of the Smithsonian’s presentation of history.",
-   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02nat-asian-museum-mvbj/02nat-asian-museum-mvbj-mediumSquareAt3X.jpg",
+   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02nat-asian-museum-mvbj/02nat-asian-museum-mvbj-mediumSquareAt3X-v2.jpg",
    "t": 1796187665000,
    "theme": "Politik"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Trump and His Team Have Sided With the Enemy",
-   "link": "https://www.nytimes.com/2026/12/01/opinion/trump-witkoff-kushner-russia-putin-ukraine.html",
-   "desc": "The U.S. has supported unsavory leaders in the past, but the sycophancy directed at Vladimir Putin is unique.",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01friedman-zmbl/01friedman-zmbl-mediumSquareAt3X.jpg",
-   "t": 1796178802000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Bukele Has Outgrown El Salvador",
-   "link": "https://www.nytimes.com/2026/12/02/opinion/bukele-haiti-gangs-el-salvador.html",
-   "desc": "El Salvador’s leader is expanding his reach.",
-   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02freeman-wfct/02freeman-wfct-mediumSquareAt3X.jpg",
-   "t": 1796191588000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Two Youths, 12 and 17, Charged With Attempted Murder in Subway Attack",
-   "link": "https://www.nytimes.com/2026/12/01/nyregion/brooklyn-subway-attack-charges.html",
-   "desc": "A man, an immigrant from China, suffered severe head injuries in the assault in Brooklyn. His cousin said he was in a coma on life support. “He never woke up,” he said.",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01met-subway-attack-hqkg/01met-subway-attack-hqkg-mediumSquareAt3X.jpg",
-   "t": 1796183685000,
-   "theme": ""
+   "title": "The Indiana Trucker Documenting Life as a Wife Under the Taliban",
+   "link": "https://www.nytimes.com/2026/12/02/world/asia/alex-sunny-afghanistan-tiktok.html",
+   "desc": "Alexandrah Sundouqah went to Afghanistan for love, and she uses her TikTok feed to show “good things” in a troubled country. Is she whitewashing the Taliban?",
+   "img": "https://static01.nyt.com/images/2026/11/25/multimedia/25int-ticktock-afghanistan01-photo-fvhb/25int-ticktock-afghanistan01-photo-fvhb-mediumSquareAt3X.jpg",
+   "t": 1796207527000,
+   "theme": "Världen"
   },
   {
    "feed": "nyt",
@@ -233,11 +283,51 @@
   {
    "feed": "nyt",
    "source": "New York Times",
+   "title": "As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets",
+   "link": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html",
+   "desc": "With the far right close to ruling a German state for the first time since 1945, officials are making it harder for its leaders to obstruct investigations into extremism.",
+   "img": "https://static01.nyt.com/images/2026/11/25/multimedia/25germany-AFD-01-qcmj/25germany-AFD-01-qcmj-mediumSquareAt3X.jpg",
+   "t": 1796187667000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift",
+   "link": "https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html",
+   "desc": "In an interview with The Times, a confident Ousmane Sonko, the populist parliamentary leader in Senegal, sounded like an all-but-declared presidential candidate.",
+   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-senegal-sonko-promo-klcg/02int-senegal-sonko-promo-klcg-mediumSquareAt3X.jpg",
+   "t": 1796205793000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
    "title": "What Did North Korea’s Kim Jong-un Get in Beijing?",
    "link": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
    "desc": "The North Korean leader’s strategic value for both China and Russia has increased as Mr. Kim’s goal has remained unchanged: to be accepted as a nuclear power.",
    "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-nkorea-assess-01-mvtq/01int-nkorea-assess-01-mvtq-mediumSquareAt3X-v4.jpg",
    "t": 1796137586000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
+   "link": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
+   "desc": "Canada, the province of Ontario and a union are in talks with the car-maker Stellantis on reversing the plant sale and resuming production.",
+   "img": "https://static01.nyt.com/images/2026/11/28/multimedia/28CANADA-TARIFFS-AUTOS-01-twfv/28CANADA-TARIFFS-AUTOS-01-twfv-mediumSquareAt3X.jpg",
+   "t": 1796205785000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?",
+   "link": "https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html",
+   "desc": "The state of Victoria had been a leftist stronghold for decades. Voters’ distrust in major parties, fueled by cost-of-living pressures, delivered a tectonic shift.",
+   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-oz-vic-election-01-vmpj/02int-oz-vic-election-01-vmpj-mediumSquareAt3X-v2.jpg",
+   "t": 1796192382000,
    "theme": "Världen"
   },
   {
@@ -263,36 +353,6 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "French ISIS Propagandist Sentenced to 16 Years in Prison",
-   "link": "https://www.nytimes.com/2026/12/01/world/europe/france-emilie-konig-isis.html",
-   "desc": "Émilie König, who left France to join the Islamic State more than a decade ago, was found guilty of conspiring to prepare acts of terrorism.",
-   "img": "https://static01.nyt.com/images/2026/12/01/world/01int-france-islamic-state-001/01int-france-islamic-state-001-mediumSquareAt3X.jpg",
-   "t": 1796153058000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
-   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
-   "desc": "Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran. Gadi Eisenkot is trying to oust Mr. Netanyahu before he can.",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-israel-race-01-pgmb/01int-israel-race-01-pgmb-mediumSquareAt3X.jpg",
-   "t": 1796144362000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Israeli Extremists Attack 2 Churches in West Bank",
-   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
-   "desc": "The buildings were vandalized and set on fire, local officials said. The U.S. ambassador said “Israeli terrorists” were behind the attacks, and called on Israel to arrest the perpetrators.",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-westbank-violence-01-qhmf/01int-westbank-violence-01-qhmf-mediumSquareAt3X.jpg",
-   "t": 1796182559000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
    "title": "Ukraine Tests Limits of Law With Strikes on Distant Russian Ships",
    "link": "https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html",
    "desc": "Allies have expressed concern as attacks in the Mediterranean and Baltic Seas have risked affecting European countries.",
@@ -313,71 +373,11 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "A Japanese Journalist Who Loved Russia Is Now Being Held on Spy Charges",
-   "link": "https://www.nytimes.com/2026/12/01/world/asia/japan-journalist-detained-russia-yuki-imai.html",
-   "desc": "Colleagues describe Yuki Imai as a dedicated reporter with a deep affection for Russian culture and history. He was detained in October, separating him from his wife and daughter.",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-japan-journalist-01-wkgp/01int-japan-journalist-01-wkgp-mediumSquareAt3X.jpg",
-   "t": 1796178906000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
    "title": "As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It",
    "link": "https://www.nytimes.com/2026/12/01/world/europe/trump-us-icc-sanctions.html",
    "desc": "The United States wants major changes to the International Criminal Court. Defenders argue that making concessions to American demands could undermine the global justice system.",
    "img": "https://static01.nyt.com/images/2026/11/30/world/30int-icc-attack-top-art-wb/30int-icc-attack-top-art-wb-mediumSquareAt3X.jpg",
    "t": 1796119251000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "The Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?",
-   "link": "https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html",
-   "desc": "Vox, a far-right party, is riding higher than any nationalist force since the end of Spain’s dictatorship, but the extent of its influence has yet to be decided.",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-spain-assess-01-htlk/01int-spain-assess-01-htlk-mediumSquareAt3X.jpg",
-   "t": 1796113738000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "North Korean Leaders Usually Travel Abroad by Train — and in Style",
-   "link": "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html",
-   "desc": "​Kim Jong-un is taking a slow-moving, bulletproof train dubbed “The Sun” to China. Luxurious rail trips are something of a family tradition for the Kim dynasty.",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-nkorea-kim-train-bltc/01int-nkorea-kim-train-bltc-mediumSquareAt3X.jpg",
-   "t": 1796105045000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
-   "link": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-   "desc": "Hackers apparently using “A.I.-enabled tools” have been compromising online government services and sites for several weeks, the government said.",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-canada-hacked-qclh/01int-canada-hacked-qclh-mediumSquareAt3X-v2.jpg",
-   "t": 1796167008000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "The Indiana Trucker Documenting Life as a Wife Under the Taliban",
-   "link": "https://www.nytimes.com/2026/12/02/world/asia/alex-sunny-afghanistan-tiktok.html",
-   "desc": "Alexandrah Sundouqah went to Afghanistan for love, and she uses her TikTok feed to show “good things” in a troubled country. Is she whitewashing the Taliban?",
-   "img": "https://static01.nyt.com/images/2026/11/25/multimedia/25int-ticktock-afghanistan01-photo-fvhb/25int-ticktock-afghanistan01-photo-fvhb-mediumSquareAt3X.jpg",
-   "t": 1796188883000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets",
-   "link": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html",
-   "desc": "With the far right close to ruling a German state for the first time since 1945, officials are making it harder for its leaders to obstruct investigations into extremism.",
-   "img": "https://static01.nyt.com/images/2026/11/25/multimedia/25germany-AFD-01-qcmj/25germany-AFD-01-qcmj-mediumSquareAt3X.jpg",
-   "t": 1796187667000,
    "theme": "Världen"
   },
   {
@@ -433,6 +433,16 @@
   {
    "feed": "nyt",
    "source": "New York Times",
+   "title": "French ISIS Propagandist Sentenced to 16 Years in Prison",
+   "link": "https://www.nytimes.com/2026/12/01/world/europe/france-emilie-konig-isis.html",
+   "desc": "Émilie König, who left France to join the Islamic State more than a decade ago, was found guilty of conspiring to prepare acts of terrorism.",
+   "img": "https://static01.nyt.com/images/2026/12/01/world/01int-france-islamic-state-001/01int-france-islamic-state-001-mediumSquareAt3X.jpg",
+   "t": 1796153058000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
    "title": "Democrats Put Climate Policy in Stealth Mode",
    "link": "https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html",
    "desc": "As they prepare to take control of Congress and several statehouses, Democrats are adopting a quieter approach to addressing climate change.",
@@ -453,12 +463,72 @@
   {
    "feed": "nyt",
    "source": "New York Times",
+   "title": "Israeli Extremists Attack 2 Churches in West Bank",
+   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+   "desc": "The buildings were vandalized and set on fire, local officials said. The U.S. ambassador said “Israeli terrorists” were behind the attacks, and called on Israel to arrest the perpetrators.",
+   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-westbank-violence-01-qhmf/01int-westbank-violence-01-qhmf-mediumSquareAt3X.jpg",
+   "t": 1796182559000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
+   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+   "desc": "Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran. Gadi Eisenkot is trying to oust Mr. Netanyahu before he can.",
+   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-israel-race-01-pgmb/01int-israel-race-01-pgmb-mediumSquareAt3X.jpg",
+   "t": 1796144362000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "A Japanese Journalist Who Loved Russia Is Now Being Held on Spy Charges",
+   "link": "https://www.nytimes.com/2026/12/01/world/asia/japan-journalist-detained-russia-yuki-imai.html",
+   "desc": "Colleagues describe Yuki Imai as a dedicated reporter with a deep affection for Russian culture and history. He was detained in October, separating him from his wife and daughter.",
+   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-japan-journalist-01-wkgp/01int-japan-journalist-01-wkgp-mediumSquareAt3X.jpg",
+   "t": 1796178906000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+   "link": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+   "desc": "Hackers apparently using “A.I.-enabled tools” have been compromising online government services and sites for several weeks, the government said.",
+   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-canada-hacked-qclh/01int-canada-hacked-qclh-mediumSquareAt3X-v2.jpg",
+   "t": 1796167008000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "The Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?",
+   "link": "https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html",
+   "desc": "Vox, a far-right party, is riding higher than any nationalist force since the end of Spain’s dictatorship, but the extent of its influence has yet to be decided.",
+   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-spain-assess-01-htlk/01int-spain-assess-01-htlk-mediumSquareAt3X.jpg",
+   "t": 1796113738000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
    "title": "U.N. Releases ‘Nature Relationship Index’ to Compare Countries",
    "link": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
    "desc": "A handful of rich nations are top performers on a new U.N. index that assesses human bonds with the environment. Other wealthy countries are near the bottom of the pack.",
    "img": "https://static01.nyt.com/images/2026/12/01/climate/01cli-UN-nature/01cli-UN-nature-mediumSquareAt3X.jpg",
    "t": 1796158645000,
    "theme": "Klimat"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "North Korean Leaders Usually Travel Abroad by Train — and in Style",
+   "link": "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html",
+   "desc": "​Kim Jong-un is taking a slow-moving, bulletproof train dubbed “The Sun” to China. Luxurious rail trips are something of a family tradition for the Kim dynasty.",
+   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-nkorea-kim-train-bltc/01int-nkorea-kim-train-bltc-mediumSquareAt3X.jpg",
+   "t": 1796105045000,
+   "theme": "Världen"
   },
   {
    "feed": "nyt",
@@ -691,46 +761,6 @@
    "theme": "Världen"
   },
   {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
-   "link": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html",
-   "desc": "Kyiv will bar journalists from reporting details of Russian strikes against critical infrastructure.",
-   "img": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-ukraine-media-zctw/29int-ukraine-media-zctw-mediumSquareAt3X.jpg",
-   "t": 1795957255000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
-   "link": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
-   "desc": "The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.",
-   "img": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-pakistan-military-chzf/29int-pakistan-military-chzf-mediumSquareAt3X.jpg",
-   "t": 1795953724000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
-   "link": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
-   "desc": "Illegal mining has boomed to meet a record-breaking demand for the precious metal. The mines have become incubators of some of the world’s deadliest diseases.",
-   "img": "https://static01.nyt.com/images/2026/11/18/multimedia/29int-gold-disease-promo1/29int-gold-disease-promo1-mediumSquareAt3X-v2.jpg",
-   "t": 1795980219000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "How Demand for Gold Is Fueling Tuberculosis",
-   "link": "https://www.nytimes.com/video/world/africa/100000011274986/how-demand-for-gold-is-fueling-tuberculosis.html",
-   "desc": "Rising demand for gold is fueling a boom in illegal and informal mines in Madagascar. Our reporter Justin Scheck investigates how conditions in those mines are contributing to a surge in tuberculosis among miners.",
-   "img": "",
-   "t": 1795964741000,
-   "theme": ""
-  },
-  {
    "feed": "nyt-sci",
    "source": "New York Times",
    "title": "A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.",
@@ -903,6 +933,126 @@
   {
    "feed": "dn",
    "source": "DN",
+   "title": "Vittnesmål från 400 muslimer: Föreställning om att man är outbildad och svag",
+   "link": "https://www.dn.se/sverige/vittnesmal-fran-400-muslimer-forestallning-om-att-man-ar-outbildad-och-svag/",
+   "desc": "Föräldrar ber sina döttrar ta av sig slöjan för att slippa diskriminering. Personer byter namn för att kunna få jobb. En ny rapport ger en mörk bild av muslimers verklighet i Sverige i dag. – När man bär slöja möts man ibland av föreställningar om att man är outbildad, okunnig eller svag, säger 20-åriga Idil.",
+   "img": "https://static.bonniernews.se/ba/08658610-d0c5-4467-b6be-5fe0f69a9c29.jpeg?io=1&width=1000",
+   "t": 1796209991000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Mörk och vemodig berättelse om det omöjliga i att hitta hem",
+   "link": "https://www.dn.se/kultur/mork-och-vemodig-berattelse-om-det-omojliga-i-att-hitta-hem/",
+   "desc": "Det tar tid att få romanen ”Planterhaug” att öppna sig för sina läsare. Men det är en skakande historia, skriver Ingrid Elam om årets vinnare av Nordiska Rådets litteraturpris.",
+   "img": "https://static.bonniernews.se/ba/e7158b07-a897-4426-8e2b-77ee1d417080.jpeg?io=1&width=1000",
+   "t": 1796209148000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Bröderna skriver historia: ”Kommer bära med sig det hela livet”",
+   "link": "https://www.dn.se/sport/broderna-skriver-historia-kommer-bara-med-sig-det-hela-livet/",
+   "desc": "Startskottet gick i barndomshemmets garage. Därifrån har bröderna Kalentun tagit sig hela vägen till svenska landslaget. Nu gör de VM-debut tillsammans. – Att få spela ett VM tillsammans med sin bror är väldigt sjukt och det är jag otroligt tacksam över.",
+   "img": "https://static.bonniernews.se/ba/1dfb67f1-312f-445c-a719-ae351da9e213.jpeg?io=1&width=1000",
+   "t": 1796208815000,
+   "theme": "Sport"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Peter Alestig: Dubbel fossilchock slår mot Sverige – här är orsaken",
+   "link": "https://www.dn.se/ekonomi/peter-alestig-dubbel-fossilchock-slar-mot-sverige-har-ar-orsaken/",
+   "desc": "Nu höjs priset på bensin och diesel med tre kronor. Samtidigt skenar elpriserna i södra Sverige. Detta är den fossila chock som experterna varnat för – och det är bara början, oavsett hur det låter i den politiska debatten. Men det finns en ljusglimt i sammanhanget.",
+   "img": "https://static.bonniernews.se/ba/73141d7f-d0e2-4dbd-b58d-352e5b319dcf.jpeg?io=1&width=1000",
+   "t": 1796208797000,
+   "theme": "Ekonomi"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Ministern: Tidsfråga innan vi ser dödsfall i Europa",
+   "link": "https://www.dn.se/varlden/ministern-tidsfraga-innan-vi-ser-dodsfall-i-europa/",
+   "desc": "Natoländerna söker rätt sätt för att stoppa hybridattacker och ryska drönare och robotar. – Det är bara en tidsfråga innan vi ser dödsfall i Europa, varnar utrikesminister Maria Malmer Stenergard (M) på sitt sista Natomöte.",
+   "img": "https://static.bonniernews.se/ba/2dc09cc3-b471-43bc-a0dc-798a1b61d4d0.jpeg?io=1&width=1000",
+   "t": 1796207437000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Bilderna från rammad asteroidmåne fick forskare att gråta",
+   "link": "https://www.dn.se/varlden/bilderna-fran-rammad-asteroidmane-fick-forskare-att-grata/",
+   "desc": "Kan vi skydda jorden mot asteroider? För fyra år sedan rammade Nasa asteroidmånen Dimorphos med en rymdsond för att få den ur kurs. Nu vet vi hur det gick. – Jag såg forskare gråta när de fick se bilderna, säger Ian Carnelli på europeiska rymdstyrelsen Esa.",
+   "img": "https://static.bonniernews.se/ba/8774fc51-d756-46e9-b066-65bfe6755dfa.jpeg?io=1&width=1000",
+   "t": 1796205592000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Artisten Plura sjuk – avslutar karriären",
+   "link": "https://www.dn.se/kultur/artisten-plura-sjuk-avslutar-karriaren/",
+   "desc": "Den folkkära musikern Plura Jonsson meddelar att han avslutar sin karriär. 75-åringen har drabbats av en form av Parkinsons sjukdom.",
+   "img": "https://static.bonniernews.se/ba/be17512f-1969-435f-ae73-70385c8ff2ba.jpeg?io=1&width=1000",
+   "t": 1796203645000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Detta stämmer om ryktena om en krypteringskatastrof",
+   "link": "https://www.dn.se/ekonomi/detta-stammer-om-ryktena-om-en-krypteringskatastrof/",
+   "desc": "Har internets viktigaste kryptering hackats med hjälp av AI? Rykten om en katastrofal händelse har surrat en tid. Nu vet vi vad som låg bakom, och det är inte vad vissa befarade.",
+   "img": "https://static.bonniernews.se/ba/333d94fd-f68b-42b8-9284-da07ef68b20d.jpeg?io=1&width=1000",
+   "t": 1796201052000,
+   "theme": "Ekonomi"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Doldisens ”fula” mål ger Sverige sambavibbar: ”Tar den rollen”",
+   "link": "https://www.dn.se/sport/doldisens-fula-mal-ger-sverige-sambavibbar-tar-den-rollen/",
+   "desc": "PAISLEY. Det var inte vackert. Men det var ett mål som ger Sverige sambavibbar. Beata Olsson heter landslagsdoldisen som presenterade sig på allvar i playoffet till fotbolls-VM i Brasilien. – Det var ju jättefult, var det inte det? Men det spelar ingen roll, säger hon och skrattar.",
+   "img": "https://static.bonniernews.se/ba/c5cdd82d-9efb-4930-a0fb-a2ad8713f75e.jpeg?io=1&width=1000",
+   "t": 1796199128000,
+   "theme": "Sport"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Ingmar Nevéus: Buffett var en sorts kapitalist som knappt finns längre i USA",
+   "link": "https://www.dn.se/varlden/ingmar-neveus-buffett-var-en-sorts-kapitalist-som-knappt-finns-langre-i-usa/",
+   "desc": "NEW YORK. Det var en ödets ironi att Warren Buffett gick ur tiden samtidigt som Jensen Huang förhördes i USA:s kongress om otrohet, säkerhetsrisker och korruption. Att föreställa sig två mer olika kapitalister än Buffett och Huang är svårt.",
+   "img": "https://static.bonniernews.se/ba/5570e2de-df4d-498d-9702-9f10bf385f28.jpeg?io=1&width=1000",
+   "t": 1796197040000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Sidse Babett Knudsen: ”Dagens unga män har inget utrymme att testa sig fram sexuellt”",
+   "link": "https://www.dn.se/kultur/sidse-babett-knudsen-dagens-unga-man-har-inget-utrymme-att-testa-sig-fram-sexuellt/",
+   "desc": "I danska Oscarsbidraget ”Dubbelfel” spelar hon en tennistokig tigermamma som är beredd att gå över lik för att sonen ska lyckas. Fredrik Sahlin har pratat med Sidse Babett Knudsen om fascinationen för de mörka mammarollerna och en karriär som sträcker sig från statsminister i ”Borgen” till en dansk Ozempic-spruta i ”The Simpsons”.",
+   "img": "https://static.bonniernews.se/ba/6cd33353-d1e2-493a-9b6d-4390cb1c00de.jpeg?io=1&width=1000",
+   "t": 1796196821000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Sanna: Ingen vill träffa en chef i badrock",
+   "link": "https://www.dn.se/kultur/sanna-ingen-vill-traffa-en-chef-i-badrock/",
+   "desc": "I hotellhissen och bastun pågår ett tyst samspel: vi ser – men låtsas inte göra det. I dag är Sanna på hotell i Warszawa och låtsas att hon inte förstår franska.",
+   "img": "https://static.bonniernews.se/ba/b1d20e05-0937-4830-aef4-769d600b7fa0.jpeg?io=1&width=1000",
+   "t": 1796193000000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
    "title": "Kyiv Independent: Allt svårare att granska Zelenskyj",
    "link": "https://www.dn.se/kultur/kyiv-independent-allt-svarare-att-granska-zelenskyj/",
    "desc": "KIEV. Över en natt blev Kyiv Independent omvärldens fönster mot krigets Ukraina. Nu firar tidningen fem år med en fortsatt växande läsarskara – men granskningen av den yttersta makten försvåras. – Det har blivit allt svårare att få tillgång till Zelenskyj, säger tidningens biträdande chefredaktör Toma Istomina.",
@@ -913,7 +1063,7 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Kulturdebatt. Marcia Sá Cavalcante Schuback: Glädjens politik klarar sig utan hopp",
+   "title": "Marcia Sá Cavalcante Schuback: Glädjens politik klarar sig utan hopp",
    "link": "https://www.dn.se/kultur/marcia-sa-cavalcante-schuback-gladjens-politik-klarar-sig-utan-hopp/",
    "desc": "Efter framgången i presidentvalet står Brasiliens Lula inför svåra kompromisser. Marcia Sá Cavalcante Schuback resonerar kring vad som finns att lära av hans kampanj – och slår ett slag för politisk närvaro i nuet snarare än hopp om framtiden.",
    "img": "https://static.bonniernews.se/ba/275745e9-19dd-4106-b118-e46a613435dd.jpeg?io=1&width=1000",
@@ -995,7 +1145,7 @@
    "source": "DN",
    "title": "Bianca Ingrosso: ”Det har gjort sjukt stor skillnad för relationen till min kropp”",
    "link": "https://www.dn.se/insidan/bianca-ingrosso-det-har-gjort-sjukt-stor-skillnad-for-relationen-till-min-kropp/",
-   "desc": "En spådam siade om att det här var året då Bianca Ingrosso skulle träffa sin kille. Och mycket riktigt: nu lever de sitt bästa liv tillsammans. I lucka 2 i DN:s julkalender berättar hon hur han har hjälpt henne att få en bättre relation till sin kropp genom affirmationer.",
+   "desc": "En spådam siade om att det här var året då Bianca Ingrosso skulle träffa sin kille. Och mycket riktigt: nu gör de affirmationer tillsammans. I lucka 2 av DN:s julkalender berättar hon hur han har hjälpt henne att få en bättre relation till sin kropp.",
    "img": "https://static.bonniernews.se/ba/cb55a2d1-b655-41e5-8c11-07960d3b6caa.jpeg?io=1&width=1000",
    "t": 1796185181000,
    "theme": ""
@@ -1289,16 +1439,6 @@
    "img": "https://static.bonniernews.se/ba/8edf5e9d-ea8f-46b3-aa94-7b43b656442f.jpeg?io=1&width=1000",
    "t": 1796133596000,
    "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "“Jag är aslack att de fumlat bort det här”",
-   "link": "https://www.dn.se/podd/armstrong-sokolnicki/jag-ar-aslack-att-de-fumlat-bort-det-har/",
-   "desc": "Till slut fick Sverige en regering och Kirsty och Amanda försöker hålla modet uppe trots att de båda sörjer. Varför tar Ebba Busch åt sig äran? Hur kommer ministerposterna fördelas? Och vad hände egentligen när Kirsty gästade “Politikbyrån”?",
-   "img": "https://static.bonniernews.se/gcs/bilder/podspace/qyfpdztc7qht4mkzodijecezjvfiru2taq6ksfflivdypn3u52la.png?io=1&width=1000",
-   "t": 1796133367000,
-   "theme": ""
   },
   {
    "feed": "dn",
@@ -1933,26 +2073,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Pedro Sánchez avgår som partiledare efter valförlusten",
-   "link": "https://www.dn.se/varlden/pedro-sanchez-avgar-som-partiledare-efter-valforlusten/",
-   "desc": "PARIS. Det blev en klar seger för högerblocket i helgens val i Spanien – och det högsta valdeltagandet sedan 1982. USA:s president Donald Trump firar resultatet, tillsammans med andra högernationalistiska ledare. Nu meddelar Pedro Sánchez att han avgår som socialistpartiet PSOE:s ledare.",
-   "img": "https://static.bonniernews.se/ba/9a80cdd6-aca5-4108-a0c3-cccfb8ed3d12.jpeg?io=1&width=1000",
-   "t": 1796037662000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Här är stegen som återstår i regeringsbildningen",
-   "link": "https://www.dn.se/sverige/har-ar-stegen-som-aterstar-i-regeringsbildningen/",
-   "desc": "När riksdagen nu utsett Ulf Kristersson (M) till statsminister för en fyrpartiregering med M, KD, L och C går regeringsbildningen vidare. Enligt källor till DN siktar Kristersson på att ha sina nya statsråd på plats redan på fredag.",
-   "img": "https://static.bonniernews.se/ba/b03da0cc-ca4a-4802-aeaf-00ccbc7747fe.jpeg?io=1&width=1000",
-   "t": 1796036848000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Tänk om han geniförklarade henne – i stället för sin kompis",
    "link": "https://www.dn.se/kultur/tank-om-han-geniforklarade-henne-i-stallet-for-sin-kompis/",
    "desc": "Scenkollektivet Rostvits uppsättning handlar om ung författare och hennes unga kulturman. Är de dömda att upprepa tidigare generationers heterogroll? ”Kärleken” är en välspelad rekonstruktion av ett krossat hjärta, skriver DN:s Jacob Lundström.",
@@ -1963,92 +2083,12 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Expresident i rätten – anklagas för tusentals människors död",
-   "link": "https://www.dn.se/varlden/expresident-i-ratten-anklagas-for-tusentals-manniskors-dod/",
-   "desc": "PEKING. Rättegången mot Filippinernas tidigare president Rodrigo Duterte vid Internationella brottsmålsdomstolen (ICC) har inletts. Han står anklagad för brott mot mänskligheten som ytterst ansvarig för att tusentals invånare dödades mellan 2011 och 2019 i hans ”krig mot droger”.",
-   "img": "https://static.bonniernews.se/ba/3eb1b04e-bf38-44c4-804a-a8ecd20d9449.jpeg?io=1&width=1000",
-   "t": 1796033742000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Kristina Lindquist: Den som skyller på Vänsterpartiet erkänner att liberaler inte går att lita på",
-   "link": "https://www.dn.se/kultur/kristina-lindquist-den-som-skyller-pa-vansterpartiet-erkanner-att-liberaler-inte-gar-att-lita-pa/",
-   "desc": "Centerpartiet har bytt sida. Den som väljer att lägga skulden på Vänsterpartiet går med på att ansvaret för att bekämpa fascism alltid kommer att ligga på vänstern, skriver Kristina Lindquist.",
-   "img": "https://static.bonniernews.se/ba/6a5847c8-7b10-4e12-af34-883ab11f0e10.jpeg?io=1&width=1000",
-   "t": 1796031150000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Statsvetaren om C-ledamöterna: ”Aldrig hänt förut”",
-   "link": "https://www.dn.se/sverige/statsvetaren-om-c-ledamoterna-aldrig-hant-forut/",
-   "desc": "Ulf Kristersson har vind i seglen inför statsministeromröstningen. Samtidigt riktas blickarna mot C och de ledamöter som tänker fatta det historiska beslutet att rösta rött. – Det är ett parti som är splittrat och står på randen till en partisprängning, säger statsvetaren Tommy Möller.",
-   "img": "https://static.bonniernews.se/ba/d50e3341-9c66-4b23-9773-3b21556837de.jpeg?io=1&width=1000",
-   "t": 1796029365000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Den borgerliga kärnfamiljens begär spårar ur på Göteborgsoperan",
    "link": "https://www.dn.se/kultur/den-borgerliga-karnfamiljens-begar-sparar-ur-pa-goteborgsoperan/",
    "desc": "Danskompaniet återvänder hem – och har med sig Europaturnéns världspremiär ”See you Sunday” till Göteborg. Det är en riktigt lyckad mekanisk balett som både experimenterar och skapar obehag, skriver Josefine Wikström.",
    "img": "https://static.bonniernews.se/ba/97d3e436-7b6f-41c7-9dbd-3a4fa21be640.jpeg?io=1&width=1000",
    "t": 1796028111000,
    "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Amat Levin: Europa skyr inga medel för att avlägsna oönskade människor",
-   "link": "https://www.dn.se/kultur/amat-levin-europa-skyr-inga-medel-for-att-avlagsna-oonskade-manniskor/",
-   "desc": "Flera EU-länder förhandlar om att skicka asylsökande som fått avslag till en ”återvändandehubb” i Rwanda. Utan att kunna visa hur de ska garantera rättssäkerheten i praktiken, skriver Amat Levin.",
-   "img": "https://static.bonniernews.se/ba/5fad1145-9ec3-4ca1-928f-00d2673db44b.jpeg?io=1&width=1000",
-   "t": 1796024578000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Google fortsatte bygge av datacenter i Belgien – trots nekat bygglov",
-   "link": "https://www.dn.se/varlden/google-fortsatte-bygge-av-datacenter-i-belgien-trots-nekat-bygglov/",
-   "desc": "Belgiska myndigheter har beordrat Google att stoppa bygget av ett stort datacenter. Den amerikanska jätten hade fortsatt med projektet – trots att deras senaste bygglov inte godkänts, skriver The Guardian.",
-   "img": "https://static.bonniernews.se/ba/7ea871c5-735c-4594-aff0-e78f0804a3c3.jpeg?io=1&width=1000",
-   "t": 1796023213000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Mats J: Dundermedicinen förvandlar mig till norrman",
-   "link": "https://www.dn.se/kultur/mats-j-sa-gick-det-till-nar-jag-nastan-blev-dopad/",
-   "desc": "I dag är Mats J hos läkaren och får medicin. Och en flera år lång trötthet blåser plötsligt bort.",
-   "img": "https://static.bonniernews.se/ba/8dabe3d9-d2cd-493a-a0a8-62206a087e4c.jpeg?io=1&width=1000",
-   "t": 1796020200000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Haak – en nyckelspelare i två helt olika roller",
-   "link": "https://www.dn.se/sport/haak-en-nyckelspelare-i-tva-helt-olika-roller/",
-   "desc": "Dubbla EM-rekord, ligatitel och cupvinst är motiveringen till hennes sjätte nominering till Idrottsgalan. Isabelle Haak är en stjärna i både klubb- och landslag, men hennes roller skiljer sig åt. – Vi är mer underdogs i landslaget. Då blir pressen mindre.",
-   "img": "https://static.bonniernews.se/ba/187e460f-e546-4b67-867b-95bff985b2da.jpeg?io=1&width=1000",
-   "t": 1796019947000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Dementa och anhöriga lämnas ensamma efter diagnos",
-   "link": "https://www.dn.se/sverige/dementa-och-anhoriga-lamnas-ensamma-efter-diagnos/",
-   "desc": "Efter det tunga beskedet om demens blir det ofta tyst från vården. I stället får anhöriga ta ansvaret. – Du får en diagnos men där tar det stopp, säger Maria Reinius, utredare på Myndigheten för vård- och omsorgsanalys – som är kritisk i en ny rapport.",
-   "img": "https://static.bonniernews.se/ba/d5dd7371-ec93-44a0-9f34-96227773c1b4.jpeg?io=1&width=1000",
-   "t": 1796017562000,
-   "theme": "Sverige"
   },
   {
    "feed": "dn",
@@ -2083,26 +2123,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Genialt enkelt om fjärdeklassaren Naima och svartsjukan",
-   "link": "https://www.dn.se/kultur/genialt-enkelt-om-fjardeklassaren-naima-och-svartsjukan/",
-   "desc": "Världen gungar när Naima får ytterligare ett syskon. Dessutom gör en ny tjej i klassen anspråk på hennes kompis. Martin Hellström läser om svarta känslor.",
-   "img": "https://static.bonniernews.se/ba/df83e174-07ba-44ba-9382-084215b64dee.jpeg?io=1&width=1000",
-   "t": 1795874853000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Julens godaste godis gör du själv",
-   "link": "https://www.dn.se/mat-dryck/julens-godaste-godis-gor-du-sjalv/",
-   "desc": "Att göra eget julgodis är både roligt och gott! Testa kola med flingsalt och knapriga marconamandlar, uppdaterad dubbelnougat eller små mintkakor. Enda risken är att de är uppätna innan jul... Recept: Gunilla von Heland/Allt om Mat Foto: Per Ranung",
-   "img": "https://static.bonniernews.se/ba/06bccebd-42bc-4aca-9f79-44eaa575cbb1.jpeg?io=1&width=1000",
-   "t": 1795842000000,
-   "theme": ""
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Huangs karriär är en Hollywoodsaga – men ingen vet hur den slutar",
    "link": "https://www.dn.se/varlden/huangs-karriar-ar-en-hollywoodsaga-men-ingen-vet-hur-den-slutar/",
    "desc": "NEW YORK. Han var en kortväxt invandrarpojke som blev nedbrottad på skolgården i Kentucky. 53 år senare mobbar Jensen Huang sina anställda – som avgudar honom. Efter en paus på elva dagar har Nvidia-vd:n gjort comeback som en av världens mäktigaste män. Vem är mannen bakom myten?",
@@ -2111,153 +2131,73 @@
    "theme": "Världen"
   },
   {
-   "feed": "dn",
-   "source": "DN",
-   "title": "DN:s expert tipsar om årets bästa glögg",
-   "link": "https://www.dn.se/mat-dryck/dns-expert-tipsar-om-arets-basta-glogg/",
-   "desc": "Aldrig har julen smakat så mycket och så bra! Alf Tumble har släden full med juldryck, från glögg och färdiga cocktails till smakrikt alkoholfritt.",
-   "img": "https://static.bonniernews.se/ba/d8544d47-1c8f-4152-8617-e9392cdff6cd.jpeg?io=1&width=1000",
-   "t": 1795669200000,
-   "theme": ""
-  },
-  {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Crystal Palace have lost six in a row and are bottom. How do they stop the walls closing in?",
-   "link": "https://www.nytimes.com/athletic/7821842/2026/12/02/crystal-palace-frank-psychology-mentality-relegation/",
-   "desc": "A quirk of the fixture calendar, and recent results, could see history repeat itself if Palace lose at Chelsea and Aston Villa this week",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01113108/GettyImages-2307384263-scaled.jpg",
-   "t": 1796189453000,
+   "title": "Manchester United are the best thing on TV right now. This is why",
+   "link": "https://www.nytimes.com/athletic/7827401/2026/12/02/manchester-united-tv-channel-live/",
+   "desc": "Despairing executives, Neville's meltdowns, the lap of shame - this is the series that has it all",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01115225/2-photos-3.jpg",
+   "t": 1796209248000,
    "theme": "Fotboll"
   },
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Will Mikel Arteta's touchline ban make much difference to Arsenal? What are the restrictions?",
-   "link": "https://www.nytimes.com/athletic/7828299/2026/12/02/mikel-arteta-arsenal-touchline-ban/",
-   "desc": "This is Arteta’s third touchline ban in his seven years — but how much will it actually effect him and his players?",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01143245/GettyImages-1843028062-scaled-e1796153590833.jpg",
-   "t": 1796189327000,
+   "title": "Inside U.S. soccer’s most prolific academy, and the school that supercharges it",
+   "link": "https://www.nytimes.com/athletic/7825052/2026/12/02/philadelphia-union-high-school-ysc-academy-mls-usmnt/",
+   "desc": "There's nothing like Philadelphia's youth setup in U.S. soccer, and it has a knock-on effect for the USMNT, too. We got an unfiltered look",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01095229/1202_UnionAcademy-scaled.jpg",
+   "t": 1796209244000,
    "theme": "Fotboll"
   },
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Morgan Gibbs-White is Forest's most important player. Can Oliver Glasner convince him to stay?",
-   "link": "https://www.nytimes.com/athletic/7827621/2026/12/02/morgan-gibbs-white-forest-contract-future/",
-   "desc": "The second-highest scoring player in the Premier League this calendar year has 18 months left on his contract",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01103747/GettyImages-2299679963.jpg",
-   "t": 1796188864000,
+   "title": "How a 24-team College Football Playoff bracket would look with 2026's penultimate rankings",
+   "link": "https://www.nytimes.com/athletic/7830035/2026/12/02/college-football-playoff-rankings-24-team-bracket/",
+   "desc": "ESPN execs would be doing cartwheels over some of the early-round matchups the latest rankings would set in a 24-team bracket.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02001518/GettyImages-2306706026-scaled-e1796188556519.jpg",
+   "t": 1796209239000,
    "theme": "Fotboll"
   },
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Should Barcelona fear Atletico more than Real Madrid?",
-   "link": "https://www.nytimes.com/athletic/7828078/2026/12/02/barcelona-atletico-madrid-real-madrid-la-liga/",
-   "desc": "La Liga champions beat Diego Simeone's side 2-1 last month, but have good reason to be wary before Wednesday's Camp Nou rematch",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01121032/GettyImages-2303741853-1-scaled.jpg",
-   "t": 1796188831000,
+   "title": "Dabo Swinney's not going anywhere. But this offseason at Clemson will still be different",
+   "link": "https://www.nytimes.com/athletic/7829807/2026/12/02/dabo-swinney-clemson-transfer-portal-front-office/",
+   "desc": "Clemson’s administration and Swinney’s fans still want to see the Tigers' winningest coach succeed, but he’s made things harder than needed.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01230508/2026-11-28T212143Z_666160073_MT1USATODAY30466514_RTRMADP_3_NCAA-FOOTBALL-SOUTH-CAROLINA-AT-CLEMSON-e1796184333106.jpg",
+   "t": 1796209236000,
    "theme": "Fotboll"
   },
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "What are Jose Mourinho's Real Madrid still missing?",
-   "link": "https://www.nytimes.com/athletic/7828356/2026/12/02/real-madrid-la-liga-mourinho-real-sociedad-alaves/",
-   "desc": "Defeat by Deportivo Alaves on Saturday saw Real Madrid slip six points behind Barcelona in La Liga, following an extremely positive run",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01124318/GettyImages-2307367372-scaled.jpg",
-   "t": 1796188821000,
+   "title": "Fantasy football Week 13 trade values: Ride Harold Fannin 'to the moon'",
+   "link": "https://www.nytimes.com/athletic/7828918/2026/12/02/fantasy-football-week-13-trade-values-ride-harold-fannin-to-the-moon/",
+   "desc": "Joseph Bryan is back for more trade valuations, including fantasy football buy ratings for Harold Fannin, Emmett Johnson and more.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01165417/2026-11-15T204234Z_1766265600_MT1USATODAY30359933_RTRMADP_3_NFL-HOUSTON-TEXANS-AT-CLEVELAND-BROWNS-scaled.jpg",
+   "t": 1796209222000,
    "theme": "Fotboll"
   },
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Directors of football are increasingly accountable. Is that good and, in Man United's case, is it fair?",
-   "link": "https://www.nytimes.com/athletic/7829146/2026/12/02/director-football-wilcox-manchester-united-ashworth-ratcliffe-glazers/",
-   "desc": "The sacking of Jason Wilcox by Manchester United poses questions as to what the club want their sporting director actually to be",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01180011/GettyImages-2303375743-scaled-e1796166077348.jpg",
-   "t": 1796188515000,
+   "title": "Premier League panel backs Leny Yoro red card after FA overturn ban",
+   "link": "https://www.nytimes.com/athletic/7830496/2026/12/02/leny-yoro-red-card-manchester-united-liverpool/",
+   "desc": "The 21-year-old was sent off in the eighth minute of Manchester United's recent trip to Liverpool for a challenge on Alexander Isak.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02053136/GettyImages-2306363860-scaled.jpg",
+   "t": 1796208022000,
    "theme": "Fotboll"
   },
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Why has Cole Palmer's goal threat for Chelsea almost completely disappeared?",
-   "link": "https://www.nytimes.com/athletic/7828798/2026/12/02/cole-palmer-chelsea-midfield-alonso/",
-   "desc": "The England forward has increasingly found himself operating in a slightly deeper role in midfield since the September international break",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01155553/GettyImages-2304134813-scaled-e1796158572805.jpg",
-   "t": 1796188306000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Bradley Barcola has taken 17 Premier League shots and got one on target. What's going on?",
-   "link": "https://www.nytimes.com/athletic/7825976/2026/12/02/bradley-barcola-liverpool-shooting/",
-   "desc": "Liverpool's £123m summer signing from PSG needs time to bed in but coach Andoni Iraola could do with him sharpening up in front of goal",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01054157/GettyImages-2303194999-1-scaled-e1796121738264.jpg",
-   "t": 1796188223000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "It's no surprise Enzo Maresca punished Rayan Cherki. They have a 'carrot and stick' relationship",
-   "link": "https://www.nytimes.com/athletic/7827398/2026/12/02/enzo-maresca-rayan-cherki-manchester-city/",
-   "desc": "The mercurial attacking midfielder was left out of the squad for Arsenal but Manchester City's manager has drawn a line in the sand",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01085507/GettyImages-2300976975-scaled-e1796133438885.jpg",
-   "t": 1796188222000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Transfers for 2027: Which players will be most prominent in the market?",
-   "link": "https://www.nytimes.com/athletic/7824488/2026/12/02/big-transfers-2027-football/",
-   "desc": "Here are the 15 players most likely to cause a stir next season — according to industry experts we talked to...",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01133927/Market_deals.png",
-   "t": 1796188216000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Lewis Hall: Manchester United's one that got away, Newcastle United's one that stayed",
-   "link": "https://www.nytimes.com/athletic/7827984/2026/12/02/lewis-hall-manchester-united-newcastle-united/",
-   "desc": "Despite the noise of the summer, the 22-year-old left-back did not move to Old Trafford — he's signed a new contract and has kicked on",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01110438/GettyImages-2306269001-scaled.jpg",
-   "t": 1796188215000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Mamadou Sangare interview: 'Brentford can aim for the Champions League'",
-   "link": "https://www.nytimes.com/athletic/7827897/2026/12/02/mamadou-sangare-interview-brentford/",
-   "desc": "The Mali midfielder made an instant impression in the Premier League and wants to become one of the world's best midfielders",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01113457/GettyImages-2306905005-scaled.jpg",
-   "t": 1796188172000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Why fearless Brentford will relish playing Arsenal and Manchester City this week",
-   "link": "https://www.nytimes.com/athletic/7827358/2026/12/02/brentford-top-six-tactics-arsenal-manchester-city/",
-   "desc": "Keith Andrews' side in are in good form and pose multiple threats. No away team relishes a trip to the Gtech Community Stadium",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01124535/GettyImages-2307284397-scaled.jpg",
-   "t": 1796187769000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "NFL Week 13 fantasy football rankings: Lineup need-to-knows for the playoff push",
-   "link": "https://www.nytimes.com/athletic/7828708/2026/12/02/nfl-week-13-fantasy-football-rankings/",
-   "desc": "Jake Ciely runs through what you need to know to win the week and provides his Week 13 rankings.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01165408/2026-11-29T174421Z_799033842_MT1USATODAY30475050_RTRMADP_3_NFL-SEATTLE-SEAHAWKS-AT-SAN-FRANCISCO-49ERS-scaled.jpg",
-   "t": 1796187606000,
+   "title": "How Jamaica humbled the USWNT: ‘We ain’t no small axe no more, we're a chainsaw’",
+   "link": "https://www.nytimes.com/athletic/7830232/2026/12/02/jamaica-uswnt-concacaf/",
+   "desc": "A historic first win against the U.S proved how far the Caribbean nation has come ahead of next year's Women's World Cup",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02021444/GettyImages-2307771493-scaled.jpg",
+   "t": 1796205635000,
    "theme": "Fotboll"
   },
   {
@@ -2278,26 +2218,6 @@
    "desc": "Georgia, Utah and Texas lead the College Football Playoff rankings entering championship week.",
    "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/mHj4JDm8IFy6_HsXCTqK2TRDB_1440x960.jpg",
    "t": 1796179089000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "2026 College Football Playoff projections: Latest odds for 12-team bracket",
-   "link": "https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/",
-   "desc": "",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/08/25174814/CFB_PlayoffProj_BracketPromo.jpg",
-   "t": 1796177410000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Ding dong, Alabama’s dead … so what will we complain about now?",
-   "link": "https://www.nytimes.com/athletic/7829487/2026/12/01/alabama-football-college-football-playoff-ranking/",
-   "desc": "The people who take this job seriously and spend a lot of time on it adjusted accordingly, and correctly.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01193644/2026-11-28T234600Z_1045935135_MT1USATODAY30468797_RTRMADP_3_NCAA-FOOTBALL-AUBURN-AT-ALABAMA-scaled.jpg",
-   "t": 1796172447000,
    "theme": "Fotboll"
   },
   {
@@ -2333,31 +2253,11 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "In Hiromi Itoh, Cubs again see opportunity emerging from NPB",
-   "link": "https://www.nytimes.com/athletic/7821626/2026/12/01/hiromi-itoh-cubs-npb-japan/",
-   "desc": "Itoh, 29, has a deep arsenal that the Cubs believe they can help him maximize in his transition to MLB.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/29134435/GettyImages-2265231826-scaled.jpg",
-   "t": 1796160736000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
    "title": "Cowboys waive veteran edge rusher Von Miller, who had 1 sack in 12 games",
    "link": "https://www.nytimes.com/athletic/7828929/2026/12/01/dallas-cowboys-waive-von-miller-pass-rusher/",
    "desc": "Miller, a likely future Pro Football Hall of Famer, averaged less than 18 defensive snaps per game this season.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01160027/2026-11-15T231854Z_478686124_MT1USATODAY30371255_RTRMADP_3_NFL-SAN-FRANCISCO-49ERS-AT-DALLAS-COWBOYS-scaled.jpg",
    "t": 1796160693000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Ukraine 0 England 4: Sarina Wiegman's side on brink of World Cup qualification",
-   "link": "https://www.nytimes.com/athletic/7828633/2026/12/01/england-ukraine-wiegman-russo-stanway/",
-   "desc": "England laboured through most of the first half in Murcia, Spain, but ended up securing a four-goal advantage to take into Saturday's return",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01150113/GettyImages-2307710953-scaled.jpg",
-   "t": 1796157576000,
    "theme": "Fotboll"
   },
   {
@@ -2448,16 +2348,6 @@
    "desc": "The downhill skier suffered serious brain injuries in an accident in 2024 but returns in Colorado this week",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01081308/GettyImages-2306719275-scaled.jpg",
    "t": 1796132733000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Barcelona's Frenkie de Jong could miss rest of 2026 with calf injury",
-   "link": "https://www.nytimes.com/athletic/7827662/2026/12/01/barcelona-frenkie-de-jong-injury-calf-2027/",
-   "desc": "The Netherlands international has made just seven appearances for Flick’s side so far this season.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/08/14090106/GettyImages-2270874828-scaled-e1796132188655.jpg",
-   "t": 1796132305000,
    "theme": "Fotboll"
   },
   {
