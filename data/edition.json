@@ -1,415 +1,401 @@
 {
-  "date": "2026-12-02",
-  "slot": "morgon",
-  "items": [
+ "date": "2026-12-02",
+ "slot": "lunch",
+ "items": [
+  {
+   "theme": "Sverige",
+   "title": "400 muslimer vittnar om fördomar och diskriminering i Sverige",
+   "what": "En ny rapport bygger på vittnesmål från 400 muslimer i Sverige. Den ger en mörk bild av hur de bemöts i vardagen.",
+   "means": "Föräldrar ber sina döttrar att ta av sig slöjan för att slippa diskriminering. Andra byter namn för att få jobb. Många möts av föreställningen att de är outbildade och svaga. Att namnet påverkar chansen till en intervju har forskning visat länge. Rapporten visar hur människor anpassar sina liv efter det.",
+   "timeline": [
     {
-      "theme": "Ekonomi",
-      "title": "Warren Buffett är död, 96 år gammal",
-      "what": "Investeraren Warren Buffett har dött. Han byggde Berkshire Hathaway till ett av världens största bolag och var länge en av världens rikaste.",
-      "means": "Buffett var känd för att köpa bra bolag och sedan vänta, ofta i årtionden. Ändå rådde han de flesta att inte försöka slå marknaden, utan spara i billiga indexfonder. Han lovade bort större delen av sin förmögenhet. I januari lämnade han vd-posten till Greg Abel och i september även ordförandeposten.",
-      "timeline": [
-        {
-          "d": "1965",
-          "t": "Tar över textilbolaget Berkshire Hathaway"
-        },
-        {
-          "d": "Jan 2026",
-          "t": "Lämnar vd-posten till Greg Abel"
-        },
-        {
-          "d": "I går",
-          "t": "Dör, 96 år gammal"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01obit_buffett_warren-FINAL-fztw/01obit_buffett_warren-FINAL-fztw-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html"
-        },
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/ekonomi/hans-strandberg-warren-buffett-visade-att-talamod-lonar-sig/"
-        },
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/01/your-money/warren-buffett-investing-index-funds.html"
-        }
-      ]
+     "d": "2005",
+     "t": "Statlig utredning samlar röster om diskriminering"
     },
     {
-      "theme": "Teknik",
-      "title": "Nvidia-chefen förhördes i tolv timmar om sin affär",
-      "what": "Jensen Huang sa till kongressen att han inte tror att han avslöjat hemligheter för Alice Huang. Ledamöterna säger att han inte svarade på viktiga frågor.",
-      "means": "Frågan är om Nvidias mest avancerade AI-chip, som inte får säljas till Kina, ändå hamnat där. Enligt NYT visar bolagshandlingar att nästan 400 servrar med sådana chip finns hos företag med band till Alice Huang och hennes familj. Huang sa att han inte trodde att hon var en kinesisk spion. Handelsministern Lutnick ska nu vittna i senaten.",
-      "timeline": [
-        {
-          "d": "Nov 2026",
-          "t": "Huangs affär med Alice Huang blir känd"
-        },
-        {
-          "d": "I går",
-          "t": "Tolv timmars förhör i representanthuset"
-        },
-        {
-          "d": "Snart",
-          "t": "Handelsminister Lutnick vittnar i senaten"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/01/multimedia/dc-huang-new-1-lpgf/dc-huang-new-1-lpgf-mediumSquareAt3X-v3.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html"
-        },
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html"
-        },
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
-        }
-      ]
+     "d": "Nov 2026",
+     "t": "Jobbsökande frågas om hon är radikal muslim"
     },
     {
-      "theme": "Film",
-      "title": "Michael Caine är död, 93 år gammal",
-      "what": "Den brittiske skådespelaren Michael Caine har dött. Han gjorde över hundra filmer och vann två Oscar.",
-      "means": "Caine växte upp fattig i London och behöll sin cockney-dialekt när andra brittiska stjärnor talade överklassengelska. Det gjorde honom till en ny sorts filmstjärna på 1960-talet. Han vann Oscar för Hannah och hennes systrar och Ciderhusreglerna. Yngre publik känner honom som butlern Alfred i Batmanfilmerna.",
-      "timeline": [
-        {
-          "d": "1966",
-          "t": "Slår igenom som kvinnokarlen i Alfie"
-        },
-        {
-          "d": "1987",
-          "t": "Första Oscar, för Hannah och hennes systrar"
-        },
-        {
-          "d": "2023",
-          "t": "Slutar spela film, 90 år gammal"
-        }
-      ],
-      "img": "https://static.bonniernews.se/ba/3f19eef3-f291-482e-a1c5-4e2450af407c.jpeg?io=1&width=1000",
-      "sources": [
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/kultur/marten-blomkvist-michael-caine-fick-det-konstlosa-att-glittra/"
-        },
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html"
-        }
-      ]
-    },
-    {
-      "theme": "Klimat",
-      "title": "Jorden har varit över två graders uppvärmning i två veckor",
-      "what": "Jordens medeltemperatur har legat mer än två grader över förindustriell nivå i nästan två veckor. Något liknande har inte hänt i modern tid.",
-      "means": "Det betyder inte att Parisavtalets mål redan är passerat. Målen gäller medelvärden över många år, inte enskilda dagar. Men dagarna visar vart det går. En kraftig El Niño, som värmer upp Stilla havet, lägger sig ovanpå den långsiktiga uppvärmningen. Oktober var den varmaste som uppmätts, och 2027 väntas bli ännu varmare.",
-      "timeline": [
-        {
-          "d": "2015",
-          "t": "Parisavtalet: helst under 1,5 grader"
-        },
-        {
-          "d": "Okt 2026",
-          "t": "Varmaste oktober som uppmätts"
-        },
-        {
-          "d": "Nov 2026",
-          "t": "Över två grader dag efter dag"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/01/multimedia/2026-el-nino-tracker-globalairanom-dec2026/2026-el-nino-tracker-globalairanom-dec2026-mediumSquareAt3X.png",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html"
-        },
-        {
-          "name": "Scientific American",
-          "url": "https://www.scientificamerican.com/article/earth-just-saw-the-most-anomalously-hot-day-ever-on-record/"
-        }
-      ]
-    },
-    {
-      "theme": "Sverige",
-      "title": "Utrikesminister Malmer Stenergard lämnar politiken",
-      "what": "Maria Malmer Stenergard (M) slutar som utrikesminister och lämnar politiken. Hon avfärdar uppgifter om att hon skulle ha blivit petad.",
-      "means": "Beskedet kommer dagarna innan Kristersson presenterar sin nya regering på fredag. Med Centerpartiet i regeringen väntas flera ministrar bytas ut, och fler kan försvinna. Malmer Stenergard blev migrationsminister 2022 och tog över UD 2024. Vem som blir ny utrikesminister är ännu inte klart.",
-      "timeline": [
-        {
-          "d": "Okt 2022",
-          "t": "Blir migrationsminister"
-        },
-        {
-          "d": "Sep 2024",
-          "t": "Blir utrikesminister efter Billström"
-        },
-        {
-          "d": "I går",
-          "t": "Säger att hon lämnar politiken"
-        }
-      ],
-      "img": "https://static.bonniernews.se/ba/0a65fe54-0c60-4ffb-bad7-5a0bab5e796d.jpeg?io=1&width=1000",
-      "sources": [
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/sverige/maria-malmer-stenergard-lamnar-politiken-vemodigt/"
-        },
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/sverige/de-tippas-bli-nya-ministrar-och-de-vantas-lamna/"
-        },
-        {
-          "name": "Altinget",
-          "url": "https://www.altinget.se/artikel/malmer-stenergard-lamnar-politiken-lite-vemodigt"
-        }
-      ]
-    },
-    {
-      "theme": "Världen",
-      "title": "Över 200 döda när migrantbåt kantrade utanför Mauretanien",
-      "what": "En båt med hundratals migranter från Senegal kapsejsade utanför Mauretanien. Enligt BBC dog minst 224 personer.",
-      "means": "Båten var på väg mot Spanien via Atlanten, en av världens farligaste migrationsvägar. Färderna i stora fiskebåtar mot Kanarieöarna kan ta över en vecka på öppet hav. Många båtar startar från Senegal och Mauretanien. Bara i november har flera båtar förlist utanför Senegal och Mauretanien.",
-      "timeline": [
-        {
-          "d": "2006",
-          "t": "Tiotusentals tar sig båtvägen till Kanarieöarna"
-        },
-        {
-          "d": "Nov 2026",
-          "t": "Flera dödliga förlisningar vid Senegal"
-        },
-        {
-          "d": "I går",
-          "t": "Minst 224 döda utanför Mauretanien"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-mauritania-boat-bmjq/01int-mauritania-boat-bmjq-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html"
-        },
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/varlden/over-2-000-migranter-doda-i-batolycka-utanfor-afrika/"
-        }
-      ]
-    },
-    {
-      "theme": "Vetenskap",
-      "title": "Anthropic hittade svaghet i ny kryptering, men bara i teorin",
-      "what": "Efter rykten om att internets kryptering knäckts publicerade AI-bolaget Anthropic sitt fynd. Det gäller en teoretisk attack, inte ett praktiskt intrång.",
-      "means": "En ännu inte släppt Claude-modell hittade en möjlig väg runt så kallad gitterbaserad kryptering. Den är tänkt att ersätta dagens RSA när kvantdatorer blir starka nog. Experter säger att attacken inte går att genomföra i praktiken och inte hotar RSA. Men det visar att AI börjar kunna hjälpa till med svår matematisk forskning.",
-      "timeline": [
-        {
-          "d": "1977",
-          "t": "RSA-krypteringen uppfinns"
-        },
-        {
-          "d": "2024",
-          "t": "USA fastställer kvantsäker kryptering"
-        },
-        {
-          "d": "I går",
-          "t": "Anthropic publicerar sina fynd"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01SCI-ENCRYPTION-QA-01-tfqw/01SCI-ENCRYPTION-QA-01-tfqw-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html"
-        },
-        {
-          "name": "Fortune",
-          "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/"
-        }
-      ]
-    },
-    {
-      "theme": "USA",
-      "title": "Representanthuset kräver Epsteinakterna igen, mot ledningen",
-      "what": "Representanthuset röstade med stor majoritet för en ny lag om justitiedepartementets Epsteinutredning. Det är andra gången vanliga republikaner trotsar sin ledning i frågan.",
-      "means": "Den första lagen 2025 tvingade fram en publicering, men stora delar av materialet hölls inne eller maskades. Den nya lagen, driven av republikanen Thomas Massie, ska göra det svårare att undanhålla filer och öppna för stämningar mot departementet. Den behöver nu också gå igenom senaten.",
-      "timeline": [
-        {
-          "d": "2019",
-          "t": "Epstein dör i häktet i New York"
-        },
-        {
-          "d": "Nov 2025",
-          "t": "Första lagen om Epsteinakterna antas"
-        },
-        {
-          "d": "I går",
-          "t": "Representanthuset antar en andra lag"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-cong-epstein-bqct/01dc-cong-epstein-bqct-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/01/us/politics/epstein-files-bill-house.html"
-        },
-        {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/politics/congress/house-vote-second-epstein-files-bill-thomas-massie-justice-department-rcna612197"
-        }
-      ]
-    },
-    {
-      "theme": "Sport",
-      "title": "Damlandslaget vann med 2–0 i Skottland och är nära VM",
-      "what": "Sverige slog Skottland med 2–0 i Paisley i första playoffmötet om en plats i VM. Returen avgör vem som går till VM.",
-      "means": "Sverige hade knappt bollen de första 42 minuterna men höll nollan. Med två mål till godo räcker det långt i returen, som spelas inomhus på konstgräs. VM spelas i Brasilien i sommar, det första i Sydamerika. Sverige har tagit medalj i de senaste VM-turneringarna, senast brons 2023.",
-      "timeline": [
-        {
-          "d": "2023",
-          "t": "Brons i VM i Australien och Nya Zeeland"
-        },
-        {
-          "d": "I går",
-          "t": "2–0 mot Skottland i Paisley"
-        },
-        {
-          "d": "Sommaren",
-          "t": "VM i Brasilien"
-        }
-      ],
-      "img": "https://static.bonniernews.se/ba/80f6bc8c-e4a4-44ef-a0fd-d036ac251108.jpeg?io=1&width=1000",
-      "sources": [
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/sport/folj-direkt-fotbollsdamerna-jagar-vm-plats/"
-        },
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/sport/johan-esk-plast-och-stangt-tak-oppnar-for-en-svensk-vm-sommar/"
-        }
-      ]
-    },
-    {
-      "theme": "Samhälle",
-      "title": "John Waynes namn tas bort från flygplatsen i Orange County",
-      "what": "Politikerna i Orange County i Kalifornien har röstat för att ta bort westernstjärnans namn från flygplatsen. Skälet är rasistiska uttalanden han gjorde 1971.",
-      "means": "I en intervju 1971 sa Wayne att han trodde på vit överhöghet. Flygplatsen fick hans namn när han dog 1979 och har haft en staty av honom. Beslutet fattades längs partilinjerna och den ska åter heta Orange County Airport. Namn på flygplatser har blivit en politisk stridsfråga i flera delar av USA.",
-      "timeline": [
-        {
-          "d": "1979",
-          "t": "Flygplatsen får John Waynes namn"
-        },
-        {
-          "d": "2020",
-          "t": "Lokala politiker kräver ett namnbyte"
-        },
-        {
-          "d": "I går",
-          "t": "Beslut att ta bort namnet"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01nat-john-wayne-airport-pjcm/01nat-john-wayne-airport-pjcm-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/01/us/john-wayne-airport-name.html"
-        },
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/01/us/airport-name-changes-john-wayne-california.html"
-        }
-      ]
-    },
-    {
-      "theme": "Fotboll",
-      "title": "Arsenal möter formstarka Brentford i kväll, Rice osäker",
-      "what": "Arsenal spelar borta mot Brentford i kväll. Declan Rice är osäker, och Arteta säger att laget fortfarande har många domslut till godo.",
-      "means": "Brentford under Keith Andrews är i bra form och möter både Arsenal och Manchester City den här veckan. Få bortalag trivs på deras hemmaplan. Efter oavgjort mot City i helgen klagade Arteta på domsluten. Bukayo Saka är också skadad. Saknas Rice blir mittfältet tunt i en tät vintermånad.",
-      "timeline": [
-        {
-          "d": "I helgen",
-          "t": "Oavgjort mot Manchester City"
-        },
-        {
-          "d": "I går",
-          "t": "Arteta: vi har domslut till godo"
-        },
-        {
-          "d": "I kväll",
-          "t": "Brentford–Arsenal"
-        }
-      ],
-      "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01124535/GettyImages-2307284397-scaled.jpg",
-      "sources": [
-        {
-          "name": "The Athletic",
-          "url": "https://www.nytimes.com/athletic/7827358/2026/12/02/brentford-top-six-tactics-arsenal-manchester-city/"
-        },
-        {
-          "name": "The Athletic",
-          "url": "https://www.nytimes.com/athletic/7827755/2026/12/01/arsenal-man-city-var-penalty-referee/"
-        }
-      ]
-    },
-    {
-      "theme": "Vetenskap",
-      "title": "Jakten på mörk materia letar nu efter något extremt lätt",
-      "what": "Fysiker hittar på nya experiment för att leta efter mörk materia. De letar efter partiklar så lätta att de beter sig mer som vågor än som kulor.",
-      "means": "Universum innehåller ungefär fem gånger mer mörk materia än vanlig materia, men ingen vet vad den är. I årtionden letade man efter tunga partiklar, utan att hitta något. Nu prövas idén om ultralätta partiklar. De skulle fylla rummet som en svag svängning, som kanske kan märkas i atomur och känsliga mätare.",
-      "timeline": [
-        {
-          "d": "1933",
-          "t": "Zwicky ser att galaxhopar saknar massa"
-        },
-        {
-          "d": "1970-tal",
-          "t": "Vera Rubin mäter hur galaxer roterar"
-        },
-        {
-          "d": "2020-tal",
-          "t": "Sökandet efter tunga partiklar ger inget"
-        }
-      ],
-      "img": "https://www.quantamagazine.org/wp-content/uploads/2026/11/UltralightDarkMatter-crCelsiusPictor-Default.webp",
-      "sources": [
-        {
-          "name": "Quanta",
-          "url": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/"
-        }
-      ]
+     "d": "I dag",
+     "t": "Rapport med 400 vittnesmål"
     }
-  ],
-  "quiz": [
+   ],
+   "img": "https://static.bonniernews.se/ba/08658610-d0c5-4467-b6be-5fe0f69a9c29.jpeg?io=1&width=1000",
+   "sources": [
     {
-      "q": "Vad rådde Warren Buffett de flesta vanliga sparare att göra?",
-      "a": [
-        "Välja enskilda aktier",
-        "Spara i billiga indexfonder",
-        "Köpa guld"
-      ],
-      "r": 1
+     "name": "DN",
+     "url": "https://www.dn.se/sverige/vittnesmal-fran-400-muslimer-forestallning-om-att-man-ar-outbildad-och-svag/"
     },
     {
-      "q": "Varför betyder två veckor över två grader inte att Parisavtalet brutits?",
-      "a": [
-        "Målet gäller medel över många år",
-        "Mätningarna är osäkra",
-        "Avtalet gäller bara 2030"
-      ],
-      "r": 0
-    },
-    {
-      "q": "Vad gällde Anthropics krypteringsfynd?",
-      "a": [
-        "Ett praktiskt intrång i RSA",
-        "Ett läckt lösenord",
-        "En teoretisk attack på ny kryptering"
-      ],
-      "r": 2
+     "name": "Arbetet",
+     "url": "https://arbetet.se/2026/11/16/kvinna-sokte-jobb-och-fick-svaret-ar-du-radikal-muslim/"
     }
-  ]
+   ]
+  },
+  {
+   "theme": "Teknik",
+   "title": "Nvidias chefsjurist ska förhöras av kongressen bakom stängda dörrar",
+   "what": "Tim Teter, Nvidias chefsjurist i nästan tio år, ska vittna inför kongressen. Förhöret hålls inte offentligt.",
+   "means": "Granskningen gäller om Nvidias mest avancerade AI-chip hamnat i Kina trots exportförbud. Enligt CBS ledde Teter en lobbykampanj för över 10 miljoner dollar för att få sälja chip till Kina, mot säkerhetsexperters invändningar. Vita huset har också ändrat sig: handelsminister Lutnick ska vittna i senaten.",
+   "timeline": [
+    {
+     "d": "Nov 2026",
+     "t": "Jensen Huangs affär med Alice Huang blir känd"
+    },
+    {
+     "d": "I går",
+     "t": "Huang förhörs i tolv timmar"
+    },
+    {
+     "d": "Snart",
+     "t": "Chefsjuristen och Lutnick ska vittna"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-nvidia-hearings-qgjv/02biz-nvidia-hearings-qgjv-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html"
+    }
+   ]
+  },
+  {
+   "theme": "Vetenskap",
+   "title": "Dansk jägare för 6 000 år sedan såg jordbruket komma",
+   "what": "Ett skelett som grävdes fram på en dansk ö 1956 tillhörde en av Danmarks sista jägare och samlare. Nya analyser visar att han levde när jordbruket kom.",
+   "means": "Som pojke åt Rødhalsmannen mest mat från havet, som jägare vid kusten gjort i tusentals år. Hans tänder tyder på att kosten ändrades under hans liv, när de första bönderna kom. Övergången till jordbruk är en av de största förändringarna i människans historia. Sällan går den att följa i ett enda liv. Göteborgs universitet deltog i studien.",
+   "timeline": [
+    {
+     "d": "4000 f.Kr.",
+     "t": "Jordbruket når södra Skandinavien"
+    },
+    {
+     "d": "1956",
+     "t": "Skelettet grävs fram i Danmark"
+    },
+    {
+     "d": "Nov 2026",
+     "t": "Studie: han var med om skiftet"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/19SCI-RODHALS-MAN-01-gwfc/19SCI-RODHALS-MAN-01-gwfc-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/24/science/rodhals-man-neolithic-farming-witness.html"
+    },
+    {
+     "name": "Göteborgs universitet",
+     "url": "https://www.gu.se/en/news/archaeologists-uncover-a-witness-to-the-neolithic-revolution"
+    },
+    {
+     "name": "Antiquity",
+     "url": "https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Malmer Stenergard i Nato: snart dödsfall av hybridattacker",
+   "what": "Natoländerna diskuterar hur de ska stoppa hybridattacker och ryska drönare och robotar. Det är en tidsfråga innan någon dör i Europa, säger Sveriges utrikesminister.",
+   "means": "Hybridattacker är sabotage, drönare över flygplatser och andra angrepp som inte är öppet krig. Frågan är hur långt Nato kan gå utan att bli part i kriget. Litauen vill skjuta ned ryska robotar över Ukraina, medan Sverige tvekar. Det var Maria Malmer Stenergards sista Natomöte, eftersom hon lämnar politiken.",
+   "timeline": [
+    {
+     "d": "Mars 2024",
+     "t": "Sverige går med i Nato"
+    },
+    {
+     "d": "I går",
+     "t": "Malmer Stenergard lämnar politiken"
+    },
+    {
+     "d": "I dag",
+     "t": "Hennes sista Natomöte"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/2dc09cc3-b471-43bc-a0dc-798a1b61d4d0.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/ministern-tidsfraga-innan-vi-ser-dodsfall-i-europa/"
+    },
+    {
+     "name": "Europaportalen",
+     "url": "https://www.europaportalen.se/2026/12/litauen-vill-skjuta-ned-ryska-robotar-over-ukraina-sverige-tvekar"
+    }
+   ]
+  },
+  {
+   "theme": "Klimat",
+   "title": "Över 250 millimeter regn i Thousand Oaks när stormen drog fram",
+   "what": "Stormen i södra Kalifornien gav forsande vatten som drog genom flera samhällen. En 72-årig man saknas sedan vatten och lera trängt in i hans hus.",
+   "means": "Det kan ta dagar att se hur stora skadorna är i de värst drabbade områdena. Ventura County fick mest: invånare såg bilar flyta nedför gatorna. Områden som brunnit är särskilt utsatta, eftersom marken inte håller kvar regnet. En kraftig El Niño väntas ge fler sådana stormar i vinter.",
+   "timeline": [
+    {
+     "d": "Jan 2025",
+     "t": "Stora bränder kring Los Angeles"
+    },
+    {
+     "d": "I måndags",
+     "t": "Varning för livsfarliga översvämningar"
+    },
+    {
+     "d": "I går",
+     "t": "Över 250 mm regn i Thousand Oaks"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01california-storm-venturacounty2-pcfw/01california-storm-venturacounty2-pcfw-mediumSquareAt3X-v2.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/02/us/la-rain-floods-california-storm.html"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/01/weather/ventura-county-thousand-oaks-rain.html"
+    }
+   ]
+  },
+  {
+   "theme": "Böcker",
+   "title": "Samisk roman om att inte hitta hem vann Nordiska rådets pris",
+   "what": "Norske Sigbjørn Skåden fick i höstas Nordiska rådets litteraturpris för romanen ”Planterhaug”. Nu recenserar DN den: mörk, vemodig och skakande.",
+   "means": "Det är första gången på 35 år som priset går till ett verk på samiska. Förra gången var 1991, då Nils-Aslak Valkeapää vann. Romanen handlar om det omöjliga i att hitta hem. Den tar tid att öppna sig, skriver Ingrid Elam. Norge vann i år alla Nordiska rådets kulturpriser.",
+   "timeline": [
+    {
+     "d": "1991",
+     "t": "Valkeapää: första samiska vinnaren"
+    },
+    {
+     "d": "Okt 2026",
+     "t": "Skåden får priset för ”Planterhaug”"
+    },
+    {
+     "d": "I dag",
+     "t": "DN recenserar romanen"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/e7158b07-a897-4426-8e2b-77ee1d417080.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/kultur/mork-och-vemodig-berattelse-om-det-omojliga-i-att-hitta-hem/"
+    },
+    {
+     "name": "Nordiska rådet",
+     "url": "https://www.norden.org/sv/nominee/vinnare-av-nordiska-radets-litteraturpris-2026"
+    },
+    {
+     "name": "SVT",
+     "url": "https://www.svt.se/kultur/norsksamiska-sigbj-rn-skaden-krossar-fordomar-om-samisk-litteratur"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Tysk säkerhetstjänst skyddar hemligheter inför AfD-styre",
+   "what": "AfD är nära att ta makten i delstaten Sachsen-Anhalt. Tjänstemän gör det nu svårare för partiets ledare att hindra utredningar om extremism.",
+   "means": "Det skulle vara första gången sedan 1945 som yttersta högern styr en tysk delstat. Delstaten har en egen författningsskyddsmyndighet, som övervakar extremister, även inom AfD. Med makten skulle partiet få insyn i myndigheten som granskar det. Lantdagen har kallats till ett extra möte för att välja ny regeringschef.",
+   "timeline": [
+    {
+     "d": "Maj 2025",
+     "t": "Säkerhetstjänsten kallar AfD extremistiskt"
+    },
+    {
+     "d": "Sept 2026",
+     "t": "AfD vinner valet i Sachsen-Anhalt"
+    },
+    {
+     "d": "Nov 2026",
+     "t": "Extra möte för att välja regeringschef"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/11/25/multimedia/25germany-AFD-01-qcmj/25germany-AFD-01-qcmj-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html"
+    },
+    {
+     "name": "Chatham House",
+     "url": "https://www.chathamhouse.org/2026/09/afds-victory-saxony-anhalt-marks-turning-point-germany-perspective-important"
+    }
+   ]
+  },
+  {
+   "theme": "Ekonomi",
+   "title": "Försvarsindustrin har femdubblats, men saknar folk",
+   "what": "Den svenska försvarsindustrins omsättning har femdubblats på fem år. Nu hotar brist på arbetskraft de stora affärerna.",
+   "means": "I förra veckan fick BAE Systems Hägglunds i Örnsköldsvik en order på stridsfordon 90 värd över 60 miljarder kronor, den största i bolagets historia. Europas upprustning ger beställningar i flera år framåt. Men det är svårt att hitta tillräckligt många som kan bygga fordonen.",
+   "timeline": [
+    {
+     "d": "Feb 2022",
+     "t": "Rysslands fullskaliga invasion av Ukraina"
+    },
+    {
+     "d": "Förra v.",
+     "t": "Hägglunds får order på över 60 miljarder"
+    },
+    {
+     "d": "I dag",
+     "t": "Industrin varnar för brist på folk"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/93685d61-8f10-46a1-be0d-c1055c949fdd.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sverige/hotet-mot-forsvarsindustrins-miljardaffarer-brist-pa-arbetskraft/"
+    },
+    {
+     "name": "SVT",
+     "url": "https://www.svt.se/nyheter/ekonomi/historisk-forsvarsaffar-i-hamn-jatteorder-pa-stridsfordon-90"
+    }
+   ]
+  },
+  {
+   "theme": "Musik",
+   "title": "Plura Jonsson slutar som artist",
+   "what": "Eldkvarns sångare Plura Jonsson avslutar sin karriär. Den 75-årige musikern har drabbats av en form av Parkinsons sjukdom.",
+   "means": "Plura har skrivit och sjungit med Eldkvarn i över femtio år. Bandet startade han med sin bror Carla. Många känner honom också från tv-programmet Pluras kök. Beskedet betyder att en av de längsta karriärerna i svensk rock tar slut.",
+   "timeline": [
+    {
+     "d": "1951",
+     "t": "Plura Jonsson föds"
+    },
+    {
+     "d": "1971",
+     "t": "Bildar Eldkvarn med brodern Carla"
+    },
+    {
+     "d": "I dag",
+     "t": "Avslutar karriären"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/be17512f-1969-435f-ae73-70385c8ff2ba.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/kultur/artisten-plura-sjuk-avslutar-karriaren/"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Labor krossades i Victoria, Australiens vänsterfäste",
+   "what": "Liberalerna under Jess Wilson vann valet i delstaten Victoria. Labor, som styrt sedan 2014, fick ett historiskt dåligt resultat.",
+   "means": "Victoria har i årtionden varit vänsterns starkaste fäste i Australien. Höga levnadskostnader och misstro mot de stora partierna låg bakom skiftet. Det är fortfarande oklart om Labor ens blir största oppositionsparti, sedan One Nation också gått fram. Nu frågar sig många vad det betyder för premiärminister Albaneses Labor.",
+   "timeline": [
+    {
+     "d": "2014",
+     "t": "Labor tar makten i Victoria"
+    },
+    {
+     "d": "2023",
+     "t": "Jacinta Allan blir delstatens premiär"
+    },
+    {
+     "d": "I lördags",
+     "t": "Liberalerna vinner stort"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-oz-vic-election-01-vmpj/02int-oz-vic-election-01-vmpj-mediumSquareAt3X-v2.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-11-30/victoria-votes-labor-election-defeat-without-parallel/107440392"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election"
+    }
+   ]
+  },
+  {
+   "theme": "Fotboll",
+   "title": "Jamaica slog USA för första gången och tog sig till final",
+   "what": "Jamaica vann med 1–0 mot USA i semifinalen i Concacafs mästerskap för damer. Det är Jamaicas första seger någonsin mot USA.",
+   "means": "USA är ett av världens bästa damlag och har vunnit VM fyra gånger. Förlusten gör att laget kan hamna sämre i lottningen inför VM i Brasilien nästa år. För Jamaica visar segern hur långt laget kommit. ”Vi är ingen liten yxa längre, vi är en motorsåg”, hette det efteråt.",
+   "timeline": [
+    {
+     "d": "2019",
+     "t": "Jamaica spelar sitt första VM"
+    },
+    {
+     "d": "2023",
+     "t": "Jamaica går till åttondelsfinal i VM"
+    },
+    {
+     "d": "I natt",
+     "t": "Första segern någonsin mot USA"
+    }
+   ],
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02021444/GettyImages-2307771493-scaled.jpg",
+   "sources": [
+    {
+     "name": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7830232/2026/12/02/jamaica-uswnt-concacaf/"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/50660043/usa-women-historic-first-loss-jamaica-concacaf-w-championship"
+    }
+   ]
+  },
+  {
+   "theme": "Samhälle",
+   "title": "Londons gröna parakiter: hot mot naturen eller syndabock?",
+   "what": "Halsbandsparakiter från Asien har levt vilt i brittiska städer i årtionden. Nu pekas de ut som ett hot mot den inhemska naturen.",
+   "means": "Guardians Long Read frågar om idén om invasiva arter håller. Fåglarna älskas av många för sina gröna fjädrar, och en seglivad myt säger att Jimi Hendrix släppte ut de första. Andra ser dem som inkräktare som konkurrerar med inhemska fåglar. Debatten låter ofta som den om människor som flyttar.",
+   "img": "https://i.guim.co.uk/img/media/55c9a3fdc870a8cf846bfc0c8662b40c47ee154c/0_1704_3478_2782/master/3478.jpg?width=140&quality=85&auto=format&fit=max&s=21feb2da446438e389fae96d2f329f70",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/news/2026/nov/10/alien-menace-or-victim-of-xenophobia-the-battle-over-britains-parakeets"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Vad visar tänderna hos Rødhalsmannen?",
+   "a": [
+    "Att han var bonde hela livet",
+    "Att kosten ändrades när bönder kom",
+    "Att han flyttade från Sverige"
+   ],
+   "r": 1
+  },
+  {
+   "q": "Varför är årets Nordiska rådets litteraturpris ovanligt?",
+   "a": [
+    "Första samiska vinnaren på 35 år",
+    "Vinnaren är svensk",
+    "Priset delades av två författare"
+   ],
+   "r": 0
+  },
+  {
+   "q": "Varför oroar ett AfD-styre i Sachsen-Anhalt säkerhetstjänsten?",
+   "a": [
+    "AfD vill lämna EU",
+    "Delstaten har Tysklands kärnvapen",
+    "Partiet granskas av myndigheten det styr"
+   ],
+   "r": 2
+  }
+ ]
 }
