@@ -1,402 +1,415 @@
 {
- "date": "2026-12-01",
- "slot": "kvall",
- "items": [
-  {
-   "theme": "Världen",
-   "title": "Eisenkot har stöd nog att ta över efter Netanyahu",
-   "what": "Gadi Eisenkot har slutit koalitionsavtal med Naftali Bennett och Yair Lapid. En omröstning i Knesset och ett maktskifte kan komma inom några dagar.",
-   "means": "Det blir i så fall en minoritetsregering, beroende av partier som inte sitter i den. Netanyahu har lett Israel sedan slutet av 2022 och under större delen av tiden sedan 2009. Hans försök att locka Eisenkot till en samlingsregering föll i helgen. Ett skifte kan påverka både Gaza och frågan om nya angrepp mot Iran.",
-   "timeline": [
+  "date": "2026-12-02",
+  "slot": "morgon",
+  "items": [
     {
-     "d": "Nov 2026",
-     "t": "Herzog ger Eisenkot uppdraget att bilda regering"
+      "theme": "Ekonomi",
+      "title": "Warren Buffett är död, 96 år gammal",
+      "what": "Investeraren Warren Buffett har dött. Han byggde Berkshire Hathaway till ett av världens största bolag och var länge en av världens rikaste.",
+      "means": "Buffett var känd för att köpa bra bolag och sedan vänta, ofta i årtionden. Ändå rådde han de flesta att inte försöka slå marknaden, utan spara i billiga indexfonder. Han lovade bort större delen av sin förmögenhet. I januari lämnade han vd-posten till Greg Abel och i september även ordförandeposten.",
+      "timeline": [
+        {
+          "d": "1965",
+          "t": "Tar över textilbolaget Berkshire Hathaway"
+        },
+        {
+          "d": "Jan 2026",
+          "t": "Lämnar vd-posten till Greg Abel"
+        },
+        {
+          "d": "I går",
+          "t": "Dör, 96 år gammal"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01obit_buffett_warren-FINAL-fztw/01obit_buffett_warren-FINAL-fztw-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html"
+        },
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/ekonomi/hans-strandberg-warren-buffett-visade-att-talamod-lonar-sig/"
+        },
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/your-money/warren-buffett-investing-index-funds.html"
+        }
+      ]
     },
     {
-     "d": "Helgen",
-     "t": "Samtal om samlingsregering med Netanyahu faller"
+      "theme": "Teknik",
+      "title": "Nvidia-chefen förhördes i tolv timmar om sin affär",
+      "what": "Jensen Huang sa till kongressen att han inte tror att han avslöjat hemligheter för Alice Huang. Ledamöterna säger att han inte svarade på viktiga frågor.",
+      "means": "Frågan är om Nvidias mest avancerade AI-chip, som inte får säljas till Kina, ändå hamnat där. Enligt NYT visar bolagshandlingar att nästan 400 servrar med sådana chip finns hos företag med band till Alice Huang och hennes familj. Huang sa att han inte trodde att hon var en kinesisk spion. Handelsministern Lutnick ska nu vittna i senaten.",
+      "timeline": [
+        {
+          "d": "Nov 2026",
+          "t": "Huangs affär med Alice Huang blir känd"
+        },
+        {
+          "d": "I går",
+          "t": "Tolv timmars förhör i representanthuset"
+        },
+        {
+          "d": "Snart",
+          "t": "Handelsminister Lutnick vittnar i senaten"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/01/multimedia/dc-huang-new-1-lpgf/dc-huang-new-1-lpgf-mediumSquareAt3X-v3.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html"
+        },
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
+        }
+      ]
     },
     {
-     "d": "I dag",
-     "t": "Avtal med Bennett och Lapid"
+      "theme": "Film",
+      "title": "Michael Caine är död, 93 år gammal",
+      "what": "Den brittiske skådespelaren Michael Caine har dött. Han gjorde över hundra filmer och vann två Oscar.",
+      "means": "Caine växte upp fattig i London och behöll sin cockney-dialekt när andra brittiska stjärnor talade överklassengelska. Det gjorde honom till en ny sorts filmstjärna på 1960-talet. Han vann Oscar för Hannah och hennes systrar och Ciderhusreglerna. Yngre publik känner honom som butlern Alfred i Batmanfilmerna.",
+      "timeline": [
+        {
+          "d": "1966",
+          "t": "Slår igenom som kvinnokarlen i Alfie"
+        },
+        {
+          "d": "1987",
+          "t": "Första Oscar, för Hannah och hennes systrar"
+        },
+        {
+          "d": "2023",
+          "t": "Slutar spela film, 90 år gammal"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/3f19eef3-f291-482e-a1c5-4e2450af407c.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/kultur/marten-blomkvist-michael-caine-fick-det-konstlosa-att-glittra/"
+        },
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html"
+        }
+      ]
+    },
+    {
+      "theme": "Klimat",
+      "title": "Jorden har varit över två graders uppvärmning i två veckor",
+      "what": "Jordens medeltemperatur har legat mer än två grader över förindustriell nivå i nästan två veckor. Något liknande har inte hänt i modern tid.",
+      "means": "Det betyder inte att Parisavtalets mål redan är passerat. Målen gäller medelvärden över många år, inte enskilda dagar. Men dagarna visar vart det går. En kraftig El Niño, som värmer upp Stilla havet, lägger sig ovanpå den långsiktiga uppvärmningen. Oktober var den varmaste som uppmätts, och 2027 väntas bli ännu varmare.",
+      "timeline": [
+        {
+          "d": "2015",
+          "t": "Parisavtalet: helst under 1,5 grader"
+        },
+        {
+          "d": "Okt 2026",
+          "t": "Varmaste oktober som uppmätts"
+        },
+        {
+          "d": "Nov 2026",
+          "t": "Över två grader dag efter dag"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/01/multimedia/2026-el-nino-tracker-globalairanom-dec2026/2026-el-nino-tracker-globalairanom-dec2026-mediumSquareAt3X.png",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html"
+        },
+        {
+          "name": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/earth-just-saw-the-most-anomalously-hot-day-ever-on-record/"
+        }
+      ]
+    },
+    {
+      "theme": "Sverige",
+      "title": "Utrikesminister Malmer Stenergard lämnar politiken",
+      "what": "Maria Malmer Stenergard (M) slutar som utrikesminister och lämnar politiken. Hon avfärdar uppgifter om att hon skulle ha blivit petad.",
+      "means": "Beskedet kommer dagarna innan Kristersson presenterar sin nya regering på fredag. Med Centerpartiet i regeringen väntas flera ministrar bytas ut, och fler kan försvinna. Malmer Stenergard blev migrationsminister 2022 och tog över UD 2024. Vem som blir ny utrikesminister är ännu inte klart.",
+      "timeline": [
+        {
+          "d": "Okt 2022",
+          "t": "Blir migrationsminister"
+        },
+        {
+          "d": "Sep 2024",
+          "t": "Blir utrikesminister efter Billström"
+        },
+        {
+          "d": "I går",
+          "t": "Säger att hon lämnar politiken"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/0a65fe54-0c60-4ffb-bad7-5a0bab5e796d.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sverige/maria-malmer-stenergard-lamnar-politiken-vemodigt/"
+        },
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sverige/de-tippas-bli-nya-ministrar-och-de-vantas-lamna/"
+        },
+        {
+          "name": "Altinget",
+          "url": "https://www.altinget.se/artikel/malmer-stenergard-lamnar-politiken-lite-vemodigt"
+        }
+      ]
+    },
+    {
+      "theme": "Världen",
+      "title": "Över 200 döda när migrantbåt kantrade utanför Mauretanien",
+      "what": "En båt med hundratals migranter från Senegal kapsejsade utanför Mauretanien. Enligt BBC dog minst 224 personer.",
+      "means": "Båten var på väg mot Spanien via Atlanten, en av världens farligaste migrationsvägar. Färderna i stora fiskebåtar mot Kanarieöarna kan ta över en vecka på öppet hav. Många båtar startar från Senegal och Mauretanien. Bara i november har flera båtar förlist utanför Senegal och Mauretanien.",
+      "timeline": [
+        {
+          "d": "2006",
+          "t": "Tiotusentals tar sig båtvägen till Kanarieöarna"
+        },
+        {
+          "d": "Nov 2026",
+          "t": "Flera dödliga förlisningar vid Senegal"
+        },
+        {
+          "d": "I går",
+          "t": "Minst 224 döda utanför Mauretanien"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-mauritania-boat-bmjq/01int-mauritania-boat-bmjq-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html"
+        },
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/varlden/over-2-000-migranter-doda-i-batolycka-utanfor-afrika/"
+        }
+      ]
+    },
+    {
+      "theme": "Vetenskap",
+      "title": "Anthropic hittade svaghet i ny kryptering, men bara i teorin",
+      "what": "Efter rykten om att internets kryptering knäckts publicerade AI-bolaget Anthropic sitt fynd. Det gäller en teoretisk attack, inte ett praktiskt intrång.",
+      "means": "En ännu inte släppt Claude-modell hittade en möjlig väg runt så kallad gitterbaserad kryptering. Den är tänkt att ersätta dagens RSA när kvantdatorer blir starka nog. Experter säger att attacken inte går att genomföra i praktiken och inte hotar RSA. Men det visar att AI börjar kunna hjälpa till med svår matematisk forskning.",
+      "timeline": [
+        {
+          "d": "1977",
+          "t": "RSA-krypteringen uppfinns"
+        },
+        {
+          "d": "2024",
+          "t": "USA fastställer kvantsäker kryptering"
+        },
+        {
+          "d": "I går",
+          "t": "Anthropic publicerar sina fynd"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01SCI-ENCRYPTION-QA-01-tfqw/01SCI-ENCRYPTION-QA-01-tfqw-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/"
+        }
+      ]
+    },
+    {
+      "theme": "USA",
+      "title": "Representanthuset kräver Epsteinakterna igen, mot ledningen",
+      "what": "Representanthuset röstade med stor majoritet för en ny lag om justitiedepartementets Epsteinutredning. Det är andra gången vanliga republikaner trotsar sin ledning i frågan.",
+      "means": "Den första lagen 2025 tvingade fram en publicering, men stora delar av materialet hölls inne eller maskades. Den nya lagen, driven av republikanen Thomas Massie, ska göra det svårare att undanhålla filer och öppna för stämningar mot departementet. Den behöver nu också gå igenom senaten.",
+      "timeline": [
+        {
+          "d": "2019",
+          "t": "Epstein dör i häktet i New York"
+        },
+        {
+          "d": "Nov 2025",
+          "t": "Första lagen om Epsteinakterna antas"
+        },
+        {
+          "d": "I går",
+          "t": "Representanthuset antar en andra lag"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-cong-epstein-bqct/01dc-cong-epstein-bqct-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/us/politics/epstein-files-bill-house.html"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/politics/congress/house-vote-second-epstein-files-bill-thomas-massie-justice-department-rcna612197"
+        }
+      ]
+    },
+    {
+      "theme": "Sport",
+      "title": "Damlandslaget vann med 2–0 i Skottland och är nära VM",
+      "what": "Sverige slog Skottland med 2–0 i Paisley i första playoffmötet om en plats i VM. Returen avgör vem som går till VM.",
+      "means": "Sverige hade knappt bollen de första 42 minuterna men höll nollan. Med två mål till godo räcker det långt i returen, som spelas inomhus på konstgräs. VM spelas i Brasilien i sommar, det första i Sydamerika. Sverige har tagit medalj i de senaste VM-turneringarna, senast brons 2023.",
+      "timeline": [
+        {
+          "d": "2023",
+          "t": "Brons i VM i Australien och Nya Zeeland"
+        },
+        {
+          "d": "I går",
+          "t": "2–0 mot Skottland i Paisley"
+        },
+        {
+          "d": "Sommaren",
+          "t": "VM i Brasilien"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/80f6bc8c-e4a4-44ef-a0fd-d036ac251108.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sport/folj-direkt-fotbollsdamerna-jagar-vm-plats/"
+        },
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sport/johan-esk-plast-och-stangt-tak-oppnar-for-en-svensk-vm-sommar/"
+        }
+      ]
+    },
+    {
+      "theme": "Samhälle",
+      "title": "John Waynes namn tas bort från flygplatsen i Orange County",
+      "what": "Politikerna i Orange County i Kalifornien har röstat för att ta bort westernstjärnans namn från flygplatsen. Skälet är rasistiska uttalanden han gjorde 1971.",
+      "means": "I en intervju 1971 sa Wayne att han trodde på vit överhöghet. Flygplatsen fick hans namn när han dog 1979 och har haft en staty av honom. Beslutet fattades längs partilinjerna och den ska åter heta Orange County Airport. Namn på flygplatser har blivit en politisk stridsfråga i flera delar av USA.",
+      "timeline": [
+        {
+          "d": "1979",
+          "t": "Flygplatsen får John Waynes namn"
+        },
+        {
+          "d": "2020",
+          "t": "Lokala politiker kräver ett namnbyte"
+        },
+        {
+          "d": "I går",
+          "t": "Beslut att ta bort namnet"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01nat-john-wayne-airport-pjcm/01nat-john-wayne-airport-pjcm-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/us/john-wayne-airport-name.html"
+        },
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/us/airport-name-changes-john-wayne-california.html"
+        }
+      ]
+    },
+    {
+      "theme": "Fotboll",
+      "title": "Arsenal möter formstarka Brentford i kväll, Rice osäker",
+      "what": "Arsenal spelar borta mot Brentford i kväll. Declan Rice är osäker, och Arteta säger att laget fortfarande har många domslut till godo.",
+      "means": "Brentford under Keith Andrews är i bra form och möter både Arsenal och Manchester City den här veckan. Få bortalag trivs på deras hemmaplan. Efter oavgjort mot City i helgen klagade Arteta på domsluten. Bukayo Saka är också skadad. Saknas Rice blir mittfältet tunt i en tät vintermånad.",
+      "timeline": [
+        {
+          "d": "I helgen",
+          "t": "Oavgjort mot Manchester City"
+        },
+        {
+          "d": "I går",
+          "t": "Arteta: vi har domslut till godo"
+        },
+        {
+          "d": "I kväll",
+          "t": "Brentford–Arsenal"
+        }
+      ],
+      "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01124535/GettyImages-2307284397-scaled.jpg",
+      "sources": [
+        {
+          "name": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7827358/2026/12/02/brentford-top-six-tactics-arsenal-manchester-city/"
+        },
+        {
+          "name": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7827755/2026/12/01/arsenal-man-city-var-penalty-referee/"
+        }
+      ]
+    },
+    {
+      "theme": "Vetenskap",
+      "title": "Jakten på mörk materia letar nu efter något extremt lätt",
+      "what": "Fysiker hittar på nya experiment för att leta efter mörk materia. De letar efter partiklar så lätta att de beter sig mer som vågor än som kulor.",
+      "means": "Universum innehåller ungefär fem gånger mer mörk materia än vanlig materia, men ingen vet vad den är. I årtionden letade man efter tunga partiklar, utan att hitta något. Nu prövas idén om ultralätta partiklar. De skulle fylla rummet som en svag svängning, som kanske kan märkas i atomur och känsliga mätare.",
+      "timeline": [
+        {
+          "d": "1933",
+          "t": "Zwicky ser att galaxhopar saknar massa"
+        },
+        {
+          "d": "1970-tal",
+          "t": "Vera Rubin mäter hur galaxer roterar"
+        },
+        {
+          "d": "2020-tal",
+          "t": "Sökandet efter tunga partiklar ger inget"
+        }
+      ],
+      "img": "https://www.quantamagazine.org/wp-content/uploads/2026/11/UltralightDarkMatter-crCelsiusPictor-Default.webp",
+      "sources": [
+        {
+          "name": "Quanta",
+          "url": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/"
+        }
+      ]
     }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-israel-government-0001-bwhc/01int-israel-government-0001-bwhc-mediumSquareAt3X.jpg",
-   "sources": [
+  ],
+  "quiz": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html"
+      "q": "Vad rådde Warren Buffett de flesta vanliga sparare att göra?",
+      "a": [
+        "Välja enskilda aktier",
+        "Spara i billiga indexfonder",
+        "Köpa guld"
+      ],
+      "r": 1
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now"
+      "q": "Varför betyder två veckor över två grader inte att Parisavtalet brutits?",
+      "a": [
+        "Målet gäller medel över många år",
+        "Mätningarna är osäkra",
+        "Avtalet gäller bara 2030"
+      ],
+      "r": 0
+    },
+    {
+      "q": "Vad gällde Anthropics krypteringsfynd?",
+      "a": [
+        "Ett praktiskt intrång i RSA",
+        "Ett läckt lösenord",
+        "En teoretisk attack på ny kryptering"
+      ],
+      "r": 2
     }
-   ]
-  },
-  {
-   "theme": "Sverige",
-   "title": "Skolverket vill vänta tre år med gymnasiets nya betyg",
-   "what": "Skolverket föreslår att hela betygsreformen i gymnasieskolan skjuts fram tre år. Myndigheten behöver mer tid att testa rättningen av de nationella slutproven.",
-   "means": "Reformen ska göra betygen mer likvärdiga mellan skolor, bland annat genom att nationella slutprov väger tyngre. Om rättningen inte fungerar kan elever få fel meritvärde, och det avgör antagning till högskolan. Det är den nya regeringen som får ta ställning till förslaget.",
-   "timeline": [
-    {
-     "d": "2025",
-     "t": "Utredning föreslår ett mer likvärdigt betygssystem"
-    },
-    {
-     "d": "2026",
-     "t": "Skolverket förbereder nationella slutprov"
-    },
-    {
-     "d": "I dag",
-     "t": "Skolverket vill skjuta på reformen"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/b2479954-a259-490c-a83a-e76f4c4dbddd.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/skolverket-vill-skjuta-pa-nya-betyg-i-tre-ar/"
-    },
-    {
-     "name": "Skolledaren",
-     "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/skolverket-vill-skjuta-pa-betygsreform"
-    }
-   ]
-  },
-  {
-   "theme": "USA",
-   "title": "Schumer leder senaten igen efter utmaning från vänster",
-   "what": "Chuck Schumer valdes till majoritetsledare för Demokraterna i senaten. Han slog Chris Van Hollen, som hade stöd av partiets progressiva flygel.",
-   "means": "Demokraterna vann majoriteten i senaten i novembers mellanårsval, och majoritetsledaren styr vad senaten röstar om. Att Schumer alls utmanades visar en spricka i partiet om hur hårt man ska gå emot Trump. Med senaten kan Demokraterna stoppa lagar och utnämningar de två sista åren av hans mandat.",
-   "timeline": [
-    {
-     "d": "2017",
-     "t": "Schumer blir Demokraternas ledare i senaten"
-    },
-    {
-     "d": "Nov 2026",
-     "t": "Demokraterna vinner senaten i mellanårsvalet"
-    },
-    {
-     "d": "I dag",
-     "t": "Schumer vinner mot Van Hollen"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-senate-promo-lfqp/01dc-senate-promo-lfqp-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/politics/congress/schumer-van-hollen-democrats-get-ready-pick-senate-majority-leader-rcna610891"
-    }
-   ]
-  },
-  {
-   "theme": "Vetenskap",
-   "title": "Ny tråd leder ström bättre ju tunnare den blir",
-   "what": "Forskare vid Stanford har gjort band av niobfosfid, bara några nanometer breda. Till skillnad från koppar leder de ström bättre när de krymper.",
-   "means": "Chippen blir mindre, men kopparledningarna mellan transistorerna klarar det dåligt: tunn koppar gör motstånd och blir varm. Niobfosfid är ett så kallat topologiskt material, där strömmen färdas längs ytan. Ju tunnare tråden är, desto större del är yta. Det kan ge snabbare chip som drar mindre ström.",
-   "timeline": [
-    {
-     "d": "1997",
-     "t": "Koppar ersätter aluminium i chipens ledningar"
-    },
-    {
-     "d": "Jan 2025",
-     "t": "Stanford visar ultratunna filmer av niobfosfid"
-    },
-    {
-     "d": "Nov 2026",
-     "t": "Nanoband som leder bättre när de krymper"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/11/25/science/25SCI-NEW-WIRES2/25SCI-NEW-WIRES2-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/25/science/chips-wires-copper-niobium.html"
-    },
-    {
-     "name": "Science",
-     "url": "https://www.science.org/content/article/strange-topological-wires-conduct-electricity-better-thinner-they-get"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "FN: skäl att tro att Israel begått krigsbrott i Libanon",
-   "what": "FN:s människorättskontor säger att det finns rimliga skäl att tro att Israel begått krigsbrott och brott mot mänskligheten i Libanon. Även Hizbollah kan ha brutit mot lagen.",
-   "means": "Rapporten gäller kriget som blossade upp i mars i år och förstörelsen av södra Libanon. Den är ingen dom, men kan användas av domstolar och stater som vill utkräva ansvar. Israel avvisar anklagelserna.",
-   "timeline": [
-    {
-     "d": "Nov 2024",
-     "t": "Vapenvila efter förra kriget med Hizbollah"
-    },
-    {
-     "d": "Mars 2026",
-     "t": "Nytt krig mellan Israel och Hizbollah"
-    },
-    {
-     "d": "I dag",
-     "t": "FN-rapport om krigsbrott"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-un-lebanon-01-phvm/01int-un-lebanon-01-phvm-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html"
-    },
-    {
-     "name": "OHCHR",
-     "url": "https://www.ohchr.org/en/press-releases/2026/12/lebanon-un-human-rights-report-charges-war-crimes-and-crimes-against"
-    }
-   ]
-  },
-  {
-   "theme": "Teknik",
-   "title": "Statens e-legitimation lanseras, men kan inte skriva under",
-   "what": "I dag lanserades Sverige-id, statens egen e-legitimation. Den går bara att använda för att logga in, inte för att signera avtal eller köp.",
-   "means": "Sverige-id tas fram av Polisen och kopplas till det nationella id-kortet. Tanken är att alla ska kunna legitimera sig digitalt, även de som inte får Bank-id. Utan underskrift kan den inte ersätta Bank-id för lån, hyresavtal eller köp, och Polisen planerar ingen sådan funktion.",
-   "timeline": [
-    {
-     "d": "2003",
-     "t": "Bankerna lanserar Bank-id"
-    },
-    {
-     "d": "Mars 2026",
-     "t": "Polisen utvecklar en statlig e-legitimation"
-    },
-    {
-     "d": "I dag",
-     "t": "Sverige-id lanseras"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/649df5f5-7230-4305-9daf-55293b4bfd2f.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/ekonomi/det-gar-inte-att-signera-avtal-med-nya-sverige-id/"
-    },
-    {
-     "name": "Polisen",
-     "url": "https://polisen.se/aktuellt/nyheter/nationell/2026/december/idag-lanserar-polismyndigheten-den-statliga-e-legitimationen-sverigeid/"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Indiens underhus röstar för ett parlament med 850 platser",
-   "what": "Lok Sabha har röstat igenom en grundlagsändring som ska utöka underhuset från 543 till 850 platser. En tredjedel ska reserveras för kvinnor.",
-   "means": "Antalet platser per delstat har i stort sett varit fryst sedan 1970-talet. Nu ska de räknas om efter folkmängd. Det gynnar de folkrika nordliga delstaterna, där Modis parti är starkt, och sydstaterna fruktar att förlora inflytande. Överhuset måste också säga ja med två tredjedelar.",
-   "timeline": [
-    {
-     "d": "1976",
-     "t": "Platserna fryses efter 1971 års folkräkning"
-    },
-    {
-     "d": "2023",
-     "t": "Lag om kvotering av kvinnor, utan startdatum"
-    },
-    {
-     "d": "Nu",
-     "t": "Underhuset röstar ja, 363 mot 166"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-india-parliament-kmfv/30int-india-parliament-kmfv-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html"
-    },
-    {
-     "name": "LiveLaw",
-     "url": "https://www.livelaw.in/top-stories/delimitation-lok-sabha-passes-constitution-132nd-amendment-bill-by-363-166-560828"
-    }
-   ]
-  },
-  {
-   "theme": "Hälsa",
-   "title": "Vaccinskeptisk läkare ska leda amerikanska FDA",
-   "what": "Robert F. Kennedy Jr. har utsett Sara Brenner till tillförordnad chef för läkemedelsmyndigheten FDA. Hon har uttryckt skepsis mot vissa vacciner.",
-   "means": "FDA godkänner läkemedel och vacciner och har stort inflytande även utanför USA. Brenner har lett myndigheten tillfälligt förut och var med och genomförde de stora nedskärningarna förra året, som sänkte moralen bland de anställda. Hon ersätter Kyle Diamantas, som lämnar.",
-   "timeline": [
-    {
-     "d": "2025",
-     "t": "Brenner tillförordnad FDA-chef första gången"
-    },
-    {
-     "d": "2025",
-     "t": "Tusentals anställda vid FDA sägs upp"
-    },
-    {
-     "d": "I dag",
-     "t": "Brenner tar över igen"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-fda-brenner-qwlh/01dc-fda-brenner-qwlh-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/01/health/fda-sara-brenner-rfk-jr.html"
-    },
-    {
-     "name": "BioSpace",
-     "url": "https://www.biospace.com/fda/sara-brenner-to-lead-fda-again-as-diamantas-prepares-to-step-down"
-    }
-   ]
-  },
-  {
-   "theme": "Kultur",
-   "title": "Domare stoppar Trumps tillsyn mot ABC efter Kimmel-bråk",
-   "what": "En federal domare har stoppat telemyndigheten FCC från att i förtid granska licenserna för ABC:s lokala tv-stationer. Jimmy Kimmel firade i sin show.",
-   "means": "FCC:s chef Brendan Carr har länge pressat ABC, som ägs av Disney, bland annat efter uttalanden av Kimmel. Att hota sändningslicenser är ett sätt att påverka vad tv-bolag sänder utan att förbjuda något. Domslutet sätter en gräns för hur långt myndigheten kan gå. Striden lär fortsätta.",
-   "timeline": [
-    {
-     "d": "Sept 2025",
-     "t": "ABC stänger av Kimmel efter påtryckningar"
-    },
-    {
-     "d": "2026",
-     "t": "FCC granskar ABC-stationernas licenser i förtid"
-    },
-    {
-     "d": "I går",
-     "t": "Domare stoppar granskningen"
-    }
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/01/arts/television/late-night-jimmy-kimmel-fcc-trump.html"
-    },
-    {
-     "name": "Forbes",
-     "url": "https://www.forbes.com/sites/siladityaray/2026/12/01/kimmel-mocks-trumps-fcc-after-judge-blocks-its-efforts-to-target-abc/"
-    }
-   ]
-  },
-  {
-   "theme": "Sport",
-   "title": "Maratonlöparen Andreas Almgren får Bragdguldet",
-   "what": "Andreas Almgren tilldelas Svenska Dagbladets bragdguld för 2026. Segern i New York Marathon i november var årets största prestation.",
-   "means": "Bragdguldet delas ut för årets främsta svenska idrottsprestation. Beslutet var inte enhälligt: jurymedlemmen Carolina Klüft påpekade att ett dubbelt OS-guld inte räckte. Almgren har tidigare främst sprungit 5 000 och 10 000 meter på bana.",
-   "timeline": [
-    {
-     "d": "1925",
-     "t": "Svenska Dagbladet delar ut första bragdguldet"
-    },
-    {
-     "d": "Nov 2026",
-     "t": "Almgren vinner New York Marathon"
-    },
-    {
-     "d": "I dag",
-     "t": "Almgren får Bragdguldet"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/e56a6cdc-7068-4294-886f-bf74a8183e68.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sport/bragdguldet-2026-till-loparesset-andreas-almgren/"
-    },
-    {
-     "name": "TV4",
-     "url": "https://www.tv4.se/artikel/tt-261201-bragd1-2e6883b6/bragdguldet-till-almgren-gashud-och-darrar"
-    }
-   ]
-  },
-  {
-   "theme": "Fotboll",
-   "title": "Manchester United gör sig av med fotbollschefen Wilcox",
-   "what": "Jason Wilcox lämnar jobbet som fotbollsdirektör i Manchester United. Klubben ligger i nedflyttningsstrid i Premier League.",
-   "means": "Wilcox kom från Southampton 2024 som en del av Jim Ratcliffes omdaning av klubben. Han ansvarade för värvningarna, och sommarens köp har inte fungerat. United har redan bytt tränare i höst och har nu Mauricio Pochettino. Nu går ytterligare en av Ratcliffes nyckelpersoner.",
-   "timeline": [
-    {
-     "d": "2024",
-     "t": "Wilcox anställs av Ratcliffes nya ledning"
-    },
-    {
-     "d": "Hösten",
-     "t": "Dåliga resultat och tränarbyte"
-    },
-    {
-     "d": "I dag",
-     "t": "Wilcox lämnar klubben"
-    }
-   ],
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/01/04173253/GettyImages-2231833183-1-scaled-e1790161993507.jpg",
-   "sources": [
-    {
-     "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7622694/2026/12/01/jason-wilcox-manchester-united-leaves/"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone"
-    }
-   ]
-  },
-  {
-   "theme": "Samhälle",
-   "title": "Suveräna medborgare: rörelsen som tror att lagen inte gäller dem",
-   "what": "The Guardian följer de så kallade suveräna medborgarna i Storbritannien. De tror att staten saknar makt över dem om de bara formulerar sig rätt.",
-   "means": "Idén kommer från USA och bygger på att lagar är ett slags avtal man kan säga nej till, med särskilda formuleringar och egna dokument. Den har spridits över världen och lockar ofta människor i kris, med skulder eller tvister. Det slutar sällan väl: domstolar avvisar argumenten och anhängarna kan förlora hem och pengar.",
-   "timeline": [
-    {
-     "d": "1970-talet",
-     "t": "Idéerna växer fram i USA:s antistatliga höger"
-    },
-    {
-     "d": "Juni 2023",
-     "t": "Polisen slår till mot en anhängare i Hampshire"
-    },
-    {
-     "d": "Nov 2026",
-     "t": "The Guardian granskar rörelsen"
-    }
-   ],
-   "img": "https://i.guim.co.uk/img/media/6f8505c73743061c04a1c5798175459f446e43a1/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=dae807eb4eb44717b13b5daa84e8e4cf",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/news/2026/nov/17/nothing-they-said-made-sense-down-the-rabbit-hole-with-britains-sovereign-citizens"
-    }
-   ]
-  }
- ],
- "quiz": [
-  {
-   "q": "Varför leder niobfosfid ström bättre ju tunnare tråden blir?",
-   "a": [
-    "Strömmen går mest längs ytan",
-    "Den kyls av luften runt chippet",
-    "Den innehåller mer koppar"
-   ],
-   "r": 0
-  },
-  {
-   "q": "Vad kan inte nya Sverige-id användas till?",
-   "a": [
-    "Att logga in hos myndigheter",
-    "Att skriva under avtal och köp",
-    "Att legitimera sig digitalt"
-   ],
-   "r": 1
-  },
-  {
-   "q": "Varför oroas Indiens sydstater av det större parlamentet?",
-   "a": [
-    "Kvinnor får färre platser",
-    "Överhuset avskaffas",
-    "Platserna fördelas efter folkmängd"
-   ],
-   "r": 2
-  }
- ]
+  ]
 }
