@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-03T11:13:52Z",
+ "fetched": "2026-12-03T12:28:03Z",
  "report": {
-  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 20,
+  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 22,
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 53,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 20,
-  "https://www.dn.se/rss/": 118,
-  "https://www.nytimes.com/athletic/rss/news/": 27,
+  "https://www.dn.se/rss/": 117,
+  "https://www.nytimes.com/athletic/rss/news/": 23,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
@@ -47,7 +47,7 @@
    "link": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
    "desc": "Mr. Huang, the company’s chief executive, and Tim Teter, its general counsel, were grilled by two House committees for hours this week.",
    "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-nvidia-sub-pczk/02biz-nvidia-sub-pczk-mediumSquareAt3X.jpg",
-   "t": 1796265377000,
+   "t": 1796298686000,
    "theme": "Teknik"
   },
   {
@@ -73,31 +73,11 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Could a Supreme Court Case Revive Gun Control as a Political Issue?",
-   "link": "https://www.nytimes.com/2026/12/03/us/politics/ar15-assault-rifle-ban-supreme-court.html",
-   "desc": "Democrats are not rushing to pass bans of military-style rifles in states where they will assume control next year. How would a prohibition on such bans change the debate?",
-   "img": "https://static01.nyt.com/images/2026/12/03/multimedia/03pol-ar15-politics-hlzb/03pol-ar15-politics-hlzb-mediumSquareAt3X.jpg",
-   "t": 1796292265000,
-   "theme": "Politik"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
-   "link": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html",
-   "desc": "The justices struggled to find a suitable legal test for determining whether state and local bans of the weapons violate the Second Amendment.",
-   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-scotus-takeaways-jzwh/02dc-scotus-takeaways-jzwh-mediumSquareAt3X.jpg",
-   "t": 1796288407000,
-   "theme": "Politik"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "U.S. Manufacturing Show Signs of a Rebound Thanks to the A.I. Build-Out",
+   "title": "U.S. Manufacturing Shows Signs of a Rebound Thanks to the A.I. Build-Out",
    "link": "https://www.nytimes.com/2026/12/03/us/us-manufacturing-rebound.html",
    "desc": "The growth is concentrated in capital-intensive, high-tech sectors like semiconductors, aerospace and defense.",
    "img": "https://static01.nyt.com/images/2026/11/24/multimedia/24biz-manufacturing-economy-jhtc/24biz-manufacturing-economy-jhtc-mediumSquareAt3X.jpg",
-   "t": 1796292185000,
+   "t": 1796297273000,
    "theme": "USA"
   },
   {
@@ -143,6 +123,16 @@
   {
    "feed": "nyt",
    "source": "New York Times",
+   "title": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
+   "link": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
+   "desc": "Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track.",
+   "img": "https://static01.nyt.com/images/2026/12/03/world/03int-israel-goverment-0001/03int-israel-goverment-0001-mediumSquareAt3X.jpg",
+   "t": 1796299764000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
    "title": "The World Has a Fertilizer Crisis. These Farmers Have a Solution.",
    "link": "https://www.nytimes.com/2026/12/02/business/iran-war-fertilizer-india-farming.html",
    "desc": "A large-scale program in southern India has spared farmers from shortages of fertilizer by using locally available, natural ingredients.",
@@ -153,11 +143,31 @@
   {
    "feed": "nyt",
    "source": "New York Times",
+   "title": "Could a Supreme Court Case Revive Gun Control as a Political Issue?",
+   "link": "https://www.nytimes.com/2026/12/03/us/politics/ar15-assault-rifle-ban-supreme-court.html",
+   "desc": "Democrats are not rushing to pass bans of military-style rifles in states where they will assume control next year. How would a prohibition on such bans change the debate?",
+   "img": "https://static01.nyt.com/images/2026/12/03/multimedia/03pol-ar15-politics-hlzb/03pol-ar15-politics-hlzb-mediumSquareAt3X.jpg",
+   "t": 1796292265000,
+   "theme": "Politik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
+   "link": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html",
+   "desc": "The justices struggled to find a suitable legal test for determining whether state and local bans of the weapons violate the Second Amendment.",
+   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-scotus-takeaways-jzwh/02dc-scotus-takeaways-jzwh-mediumSquareAt3X.jpg",
+   "t": 1796288407000,
+   "theme": "Politik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
    "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
    "link": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
    "desc": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.",
    "img": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-ukraine-tactics-filatov-jkmp/03int-ukraine-tactics-filatov-jkmp-mediumSquareAt3X.jpg",
-   "t": 1796292874000,
+   "t": 1796299833000,
    "theme": "Världen"
   },
   {
@@ -173,11 +183,11 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Jensen Huang Just Proved Exactly Why He’s the Wrong Man for the Job",
+   "title": "To Know Why Jensen Huang Shouldn’t Run Nvidia, Just Listen to Him",
    "link": "https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.html",
    "desc": "The industry has learned exactly the wrong lesson.",
    "img": "https://static01.nyt.com/images/2026/12/03/opinion/03cass/03cass-mediumSquareAt3X.jpg",
-   "t": 1796292271000,
+   "t": 1796299351000,
    "theme": ""
   },
   {
@@ -188,6 +198,16 @@
    "desc": "My dad played by the rules. He knew they were rigged.",
    "img": "",
    "t": 1796292272000,
+   "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Hot War",
+   "link": "https://www.nytimes.com/2026/12/03/briefing/strait-of-hormuz.html",
+   "desc": "We look at what’s going on in the Strait of Hormuz.",
+   "img": "https://static01.nyt.com/images/2026/12/03/multimedia/03themorning-nl-Lead-kgfb/03themorning-nl-Lead-kgfb-mediumSquareAt3X-v2.jpg",
+   "t": 1796298227000,
    "theme": ""
   },
   {
@@ -207,7 +227,7 @@
    "link": "https://www.nytimes.com/2026/12/03/nyregion/nyc-e-bikes-safety-streets-regulations.html",
    "desc": "The New York City Council, which has introduced nearly two dozen bills targeting electric bikes and scooters, will vote on six of them.",
    "img": "https://static01.nyt.com/images/2026/12/03/multimedia/03met-ebike-bills-gcvt/03met-ebike-bills-gcvt-mediumSquareAt3X.jpg",
-   "t": 1796284805000,
+   "t": 1796299420000,
    "theme": ""
   },
   {
@@ -318,16 +338,6 @@
    "desc": "Three died when a fishing boat sank in churning North Atlantic waves last week, the country’s deadliest maritime disaster in nearly 15 years.",
    "img": "",
    "t": 1796237794000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
-   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
-   "desc": "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-israel-government-0001-bwhc/01int-israel-government-0001-bwhc-mediumSquareAt3X.jpg",
-   "t": 1796188284000,
    "theme": "Världen"
   },
   {
@@ -533,6 +543,16 @@
   {
    "feed": "nyt",
    "source": "New York Times",
+   "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+   "desc": "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.",
+   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-israel-government-0001-bwhc/01int-israel-government-0001-bwhc-mediumSquareAt3X.jpg",
+   "t": 1796188284000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
    "title": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
    "link": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
    "desc": "A United Nations report suggests that in Israel’s conflict with the militant group Hezbollah, both sides may have acted unlawfully. Israel denounced the claims against it.",
@@ -708,16 +728,6 @@
    "desc": "Rima Hassan, a far-left member of the European Parliament and a staunch advocate of Palestinian rights, posted a message that quoted a perpetrator of a 1972 massacre in Israel.",
    "img": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-France-Hassan-01-wbqv/30int-France-Hassan-01-wbqv-mediumSquareAt3X.jpg",
    "t": 1796055795000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Held Back on Gaza Deal, Trump Convenes Board of Peace",
-   "link": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
-   "desc": "President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.",
-   "img": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-gaza-bop-photo1-clbh/29int-gaza-bop-photo1-clbh-mediumSquareAt3X.jpg",
-   "t": 1796081296000,
    "theme": "Världen"
   },
   {
@@ -899,6 +909,76 @@
    "img": "",
    "t": 1795712154000,
    "theme": "Vetenskap"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Unrwa-chefens vädjan till Sverige: ”Återuppta stödet”",
+   "link": "https://www.dn.se/varlden/unrwa-chefens-vadjan-till-sverige-ateruppta-stodet/",
+   "desc": "Höstens kraftiga regn har förvärrat läget för civilbefolkningen i Gaza. Samtidigt befinner sig FN-organet Unrwa i ekonomisk kris. Nu vädjar organisationens nytillträdde chef Christian Saunders till den kommande svenska regeringen: – Vänligen, återuppta stödet.",
+   "img": "https://static.bonniernews.se/ba/d4016a8d-2c69-4806-9ea2-475223163991.jpeg?io=1&width=1000",
+   "t": 1796299585000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Techjättar och myndigheter varnar för AI-hot mot kryptering",
+   "link": "https://www.dn.se/ekonomi/techjattar-och-myndigheter-varnar-for-ai-hot-mot-kryptering/",
+   "desc": "Amerikansk underrättelsetjänst och några av världens största techbolag har gemensamt gått ut och uppmanat organisationer världen över att införa nya, säkrare krypteringsmetoder.",
+   "img": "https://static.bonniernews.se/ba/87638f67-cf5e-491e-b873-43780cc59341.jpeg?io=1&width=1000",
+   "t": 1796299293000,
+   "theme": "Ekonomi"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Nu avgör slumpen var ryska drönare slår ner",
+   "link": "https://www.dn.se/varlden/nu-avgor-slumpen-var-ryska-dronare-slar-ner/",
+   "desc": "KIEV. Ukrainas nya störningskupol förvirrar Rysslands jetdrivna drönare så att de tappar sina mål, men när signalen bryts slår de ner på måfå. Nu har över 100 personer skadats på två dygn i huvudstaden.",
+   "img": "https://static.bonniernews.se/cfcdn-screen9/img/6/s/6sYZ9etei4jE1lTOszeZRw_image/image.jpg?io=1&width=1000",
+   "t": 1796298333000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Denis Villeneuve om ”Dune 3”: ”Vi vill varna för messiansk ledarkult”",
+   "link": "https://www.dn.se/kultur/denis-villeneuve-om-dune-3-vi-vill-varna-for-messiansk-ledarkult/",
+   "desc": "Efter nära tio år är Denis Villeneuves kryddoftande ökentripp över. Den 16 december får finalen i den episka ”Dune”-trilogin svensk biopremiär. Nicholas Wennö har varit på en virtuell träff med stjärnorna Timothée Chalamet och Zendaya samt den kanadensiske regissören som kallar filmen för ”ett sexigt litet djur med mycket eldkraft”.",
+   "img": "https://static.bonniernews.se/ba/363122d7-c59c-408f-a82b-77e5a53a7450.jpeg?io=1&width=1000",
+   "t": 1796297549000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Emma Bouvin: ”Är hon galen eller är hon jagad?”",
+   "link": "https://www.dn.se/varlden/emma-bouvin-ar-hon-galen-eller-ar-hon-jagad/",
+   "desc": "JERUSALEM. Jag har kommit in i en bra träningsrutin och är fast besluten att hålla fast vid den. Den här gången ska inga jobbresor eller intensiva nyhetslägen få komma i vägen – hälsan måste komma först!",
+   "img": "https://static.bonniernews.se/ba/63275c5c-5180-4fc1-b408-c3f746812f06.jpeg?io=1&width=1000",
+   "t": 1796297328000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Malin Fransson: Kalla inte nätmobbning för omsorg om hästen",
+   "link": "https://www.dn.se/sport/malin-fransson-kalla-inte-natmobbning-for-omsorg-om-hasten/",
+   "desc": "En 32-årig dansk dressyrryttare utsattes under en lång tid för nätmobbning. I förra veckan avslutade hon sitt liv. Hennes självmord har skakat om ridsportvärlden. Men fortsatt finns det alldeles för många som tycker att man i hästvälfärdens namn har rätt att ta heder och ära av människor.",
+   "img": "https://static.bonniernews.se/ba/822e5f50-6c9f-46df-89fe-29858127267f.jpeg?io=1&width=1000",
+   "t": 1796297321000,
+   "theme": "Sport"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Insändare. Svar: Låt julskinkan vara och gör köttfrågan politisk",
+   "link": "https://www.dn.se/insandare/svar-lat-julskinkan-vara-och-gor-kottfragan-politisk/",
+   "desc": "SVAR PÅ INSÄNDARE. Jag känner faktiskt sympati för Edward Bloms önskan att veganer ska äta animalisk mat en dag om året. Kopplingen mellan minskad köttkonsumtion och personlig moral är olycklig och bör brytas, skriver Jonas Paulsson, partiledare för Växtbaserat Täby.",
+   "img": "https://static.bonniernews.se/ba/58583314-8194-4f2b-92f5-e8918e2c0c1c.jpeg?io=1&width=1000",
+   "t": 1796297002000,
+   "theme": ""
   },
   {
    "feed": "dn",
@@ -1653,16 +1733,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Max Hjelm: Dadgostar sa en sak i 78 dagar – nu vill hon att vi ska glömma den",
-   "link": "https://www.dn.se/ledare/max-hjelm-dadgostar-sa-en-sak-i-78-dagar-nu-vill-hon-att-vi-ska-glomma-den/",
-   "desc": "Nu, när regeringsbildningen är över och de rödgröna förlorat, påstår Vänsterpartiet att de varit kompromissvilliga. Sanningen är en helt annan.",
-   "img": "https://static.bonniernews.se/ba/a1d61568-ba62-4a08-892e-359f82417d4a.jpeg?io=1&width=1000",
-   "t": 1796191451000,
-   "theme": "Analys"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Ny rapport: Framtidssynen mörkare bland unga",
    "link": "https://www.dn.se/sverige/ny-rapport-framtidssynen-morkare-bland-unga/",
    "desc": "Fler förstagångsväljare vill förstå hur Sverige styrs och rekordmånga röstade i årets skolval. Samtidigt är synen på framtiden mörkare – och bland tjejer sjunker tilliten till andra människor. – Att tilliten sjunker så kraftigt bland unga tjejer är oroande, säger Magnus Jägerskog, generaldirektör på Myndigheten för ungdoms- och civilsamhällesfrågor (MUCF).",
@@ -1933,72 +2003,12 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Två svenskar häktade för människohandel i Spanien",
-   "link": "https://www.dn.se/sverige/tva-man-haktade-for-manniskohandel-i-spanien/",
-   "desc": "Två svenska män har gripits i Spanien och häktats i sin utevaro, på sannolika skäl misstänkta för människohandel och grov misshandel. Sex kvinnor ska ha utsatts för digital sexuell exploatering. – Det är exploatering på olika plattformar på nätet, säger åklagaren Eva Wintzell.",
-   "img": "",
-   "t": 1796140317000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Insändare. Låt årets julbord bli växtbaserat för kärlekens skull",
    "link": "https://www.dn.se/insandare/lat-arets-julbord-bli-vaxtbaserat-for-karlekens-skull/",
    "desc": "INSÄNDARE. Kulturhistorikern Edward Blom önskar alla ett animaliskt julbord – tänk om vi i stället gjorde som hans egna syskonbarn. Då kunde vi dela en tradition där inget djur behöver sätta livet till, skriver Linda Lindström och Jonas Norberg, Hållbart Matsystem.",
    "img": "https://static.bonniernews.se/ba/3e57f007-a0f5-4155-a345-19423812528e.jpeg?io=1&width=1000",
    "t": 1796137144000,
    "theme": ""
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "På Dramaten får publiken huvudrollen: ”Drömmen är att det ska kännas lustfyllt”",
-   "link": "https://www.dn.se/kultur/pa-dramaten-far-publiken-huvudrollen-drommen-ar-att-det-ska-kannas-lustfyllt/",
-   "desc": "Två besökare får spela Pär och Annika när Roy Anderssons film ”En kärlekshistoria” blir interaktiv teater. – När vi pratade med Dramaten sa de: ”Åh, nej, nej, nej, ingen i Stockholm kommer att gå upp på scenen”, säger regissören Ben Kidd.",
-   "img": "https://static.bonniernews.se/ba/e0df5faf-70f1-4be9-a939-2474e71c5052.jpeg?io=1&width=1000",
-   "t": 1796136222000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "De tippas bli nya ministrar – och de väntas lämna",
-   "link": "https://www.dn.se/sverige/de-tippas-bli-nya-ministrar-och-de-vantas-lamna/",
-   "desc": "Centerledaren Elisabeth Thand Ringqvist väntas ersätta Ebba Busch (KD) och bli näringsminister när den nya regeringen presenteras på fredag. Flera ministrar kan behöva lämna sina poster. Två moderater pekas särskilt ut.",
-   "img": "https://static.bonniernews.se/ba/4a7be1ac-5baa-485e-8e01-dcbe6b041814.jpeg?io=1&width=1000",
-   "t": 1796135173000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Frisimslaget raderade ut ett av de äldsta rekorden",
-   "link": "https://www.dn.se/sport/frisimslaget-raderade-ut-ett-av-de-aldsta-rekorden/",
-   "desc": "Ett nytt svenskt lagkappslag har presenterat sig. De svenska frisimsherrarna svarade för en riktigt stark insats när kortbane-VM inleddes i Peking. I försöken på 4x100 meter frisim raderade de ut ett av de äldsta svenska rekorden och i finalen simmade de i mål på en stark sjätteplats.",
-   "img": "https://static.bonniernews.se/ba/952e1f27-fd98-494d-909d-f19089b2b85a.jpeg?io=1&width=1000",
-   "t": 1796134822000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Nato till Ryssland: Vi är starkare än er",
-   "link": "https://www.dn.se/varlden/nato-till-ryssland-vi-ar-starkare-an-er/",
-   "desc": "Vi är starkare än vad ni är, säger Natos generalsekreterare Mark Rutte till Ryssland. Besked dröjer dock om hur stor styrka USA framöver tänker hålla i Europa.",
-   "img": "https://static.bonniernews.se/ba/8edf5e9d-ea8f-46b3-aa94-7b43b656442f.jpeg?io=1&width=1000",
-   "t": 1796133596000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Varningen: Falska p-böter till bilister i Stockholm",
-   "link": "https://www.dn.se/ekonomi/varningen-falska-p-boter-till-bilister-i-stockholm/",
-   "desc": "Äkta p-vakter varnar för falska p-böter runt om i södra Stockholm – och bilister uppmanas att vara vaksamma. – Problemet upptäcktes förra veckan, säger Malinda Flodman vid Trafikkontoret.",
-   "img": "https://static.bonniernews.se/ba/b5133b16-1233-4689-891b-ea505409189f.jpeg?io=1&width=1000",
-   "t": 1796132921000,
-   "theme": "Ekonomi"
   },
   {
    "feed": "dn",
@@ -2053,16 +2063,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Insändare. Svar: Riksdagen behöver en ny socialliberal röst",
-   "link": "https://www.dn.se/insandare/svar-riksdagen-behover-en-ny-socialliberal-rost/",
-   "desc": "SVAR PÅ INSÄNDARE. I Tyskland har partiet Volt klivit fram som en socialliberal röst sedan liberalerna i FDP svängde åt höger. Nu vill vi samarbeta med besvikna centerpartister, liberaler och andra socialliberala krafter runt om i Sverige, säger Victor Bohman Lind, partistyrelseledamot i Volt Sverige.",
-   "img": "https://static.bonniernews.se/ba/ad2d7008-fc58-4a79-9382-c2a1a503a903.jpeg?io=1&width=1000",
-   "t": 1796071800000,
-   "theme": ""
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Elise Karlsson skriver arbetarlitteratur om när 1990-talet kom till Rinkeby",
    "link": "https://www.dn.se/kultur/elise-karlsson-skriver-arbetarlitteratur-om-nar-1990-talet-kom-till-rinkeby/",
    "desc": "Stockholmsförorten är den egentliga huvudpersonen i Elise Karlssons romansvit. Den tredje delen handlar om 1990-talet – och i Rinkeby försöker människorna hitta sin plats på jorden, skriver Gabriel Zetterström.",
@@ -2079,6 +2079,36 @@
    "img": "https://static.bonniernews.se/ba/5cf6a800-0147-4ae4-904c-5953929d2f4e.jpeg?io=1&width=1000",
    "t": 1796014959000,
    "theme": "Ekonomi"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Gary Lineker, Mesut Ozil and Ada Hegerberg among 42 footballers calling on FIFA for voting rights",
+   "link": "https://www.nytimes.com/athletic/7833627/2026/12/03/fifa-players-council-letter-gianni-infantino/",
+   "desc": "The Players' Council is fronted by Mathieu Flamini, and wants Gianni Infantino to grant it two permanent votes on the FIFA Council.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/10/15132555/GettyImages-2293665148-scaled.jpg",
+   "t": 1796300349000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "How Arsenal survived late Gyokeres handball shout to draw with Manchester City in chaotic Premier League match",
+   "link": "https://www.nytimes.com/athletic/live-blogs/arsenal-vs-manchester-city-live-updates-premier-league-score-result/Uq3Kqk9Hsq0S/",
+   "desc": "Recap as Arsenal and Manchester City played out a dramatic 2-2 draw in the Premier League.",
+   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/Uq3Kqk9Hsq0S_cLkGWYxZfVPR_1440x944.jpg",
+   "t": 1796298675000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Bradley Barcola, we owe you an apology. Plus: Estevao's late winner saves Xabi Alonso",
+   "link": "https://www.nytimes.com/athletic/7833615/2026/12/03/barcola-estevao-alonso-tafc/",
+   "desc": "The forward's first Premier League goal earned Liverpool a dramatic win",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03062917/GettyImages-2307373067-scaled.jpg",
+   "t": 1796298334000,
+   "theme": "Fotboll"
   },
   {
    "feed": "athletic",
@@ -2108,66 +2138,6 @@
    "desc": "Footballers who filmed Escape To Victory with the great British actor, and Chelsea fan, recall their time with him",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02112231/GettyImages-2307290084-scaled.jpg",
    "t": 1796295628000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "How much do college football recruits earn in the NIL and revenue-sharing era?",
-   "link": "https://www.nytimes.com/athletic/7831411/2026/12/03/how-much-do-college-football-recruits-earn-in-the-nil-and-revenue-sharing-era/",
-   "desc": "We spoke with 10 people in the recruiting space to get a feel for what prospects at each position are earning.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02163355/2026-10-31T002459Z_277231174_MT1USATODAY30228802_RTRMADP_3_BAYLOR-S-DAVID-GABRIEL-GEORGES-0-CARRIES-THE-BALL-DURING-A-scaled.jpg",
-   "t": 1796295619000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "From the Week 13 fantasy football fringe: Start your Seahawks, fade Chris Rodriguez",
-   "link": "https://www.nytimes.com/athletic/7831896/2026/12/03/fantasy-football-fringe-starts-sits-week-13-darnold-charbonnet-rodriguez/",
-   "desc": "Among his Week 13 start/sit advice, Dalton Del Don loves the blow-up potential for Seahawks Sam Darnold and Zach Charbonnet.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02174742/2026-01-04T020239Z_1136096239_MT1USATODAY27927099_RTRMADP_3_NFL-SEATTLE-SEAHAWKS-AT-SAN-FRANCISCO-49ERS-scaled.jpg",
-   "t": 1796295619000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Georgia rolls, secures No. 1 seed in CFP: Oddly specific championship game predictions",
-   "link": "https://www.nytimes.com/athletic/7831483/2026/12/03/college-football-championship-game-predictions/",
-   "desc": "This is the final year for championship games in the major conferences. Manny tells us what will happen in each one.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02145438/2026-11-28T214330Z_1385272283_MT1USATODAY30466069_RTRMADP_3_NCAA-FOOTBALL-GEORGIA-TECH-AT-GEORGIA-scaled.jpg",
-   "t": 1796295611000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Three trade targets, 5 sleepers and a whole lotta fantasy football moxie",
-   "link": "https://www.nytimes.com/athletic/7831176/2026/12/03/fantasy-football-three-trade-targets-five-sleepers/",
-   "desc": "Brad Evans discusses players to target in trades and five players who could help you win Week 13.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02114347/GettyImages-2306953721-scaled.jpg",
-   "t": 1796295340000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "College football cult heroes 'never have to buy a drink in town again.' But is it true?",
-   "link": "https://www.nytimes.com/athletic/7822471/2026/12/03/college-football-players-never-have-to-buy-a-drink/",
-   "desc": "Do figures who have carved out space in the memories of fanbases actually return to their alma maters knowing there’s a free beer or two?",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/29154954/AP070101027814.jpg",
-   "t": 1796294116000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "If Troy Aikman leaves TV, could an NFL front office be next?",
-   "link": "https://www.nytimes.com/athletic/7832157/2026/12/03/troy-aikman-whats-next-tv-front-office/",
-   "desc": "As Aikman’s ESPN tenure apparently winds down, his football future has become a tantalizing question.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02180504/1202_Aikman.jpg",
-   "t": 1796293811000,
    "theme": "Fotboll"
   },
   {
@@ -2338,16 +2308,6 @@
    "desc": "Carolina (6-5) won NFC South matchup 38-20 to strengthen grip on division and wrap Week 12.",
    "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/7mso18HdVebH_jdLmtkEyyDkn_1440x976.jpg",
    "t": 1796103609000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "College football coaching carousel live updates: Latest on firings, hirings entering championship weekend",
-   "link": "https://www.nytimes.com/athletic/live-blogs/college-football-coaches-fired-live-updates-news-hiring-candidates/HPg2QIdg9ujl/",
-   "desc": "Follow our live coverage of the latest college football coaching news leading into championship weekend.",
-   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/HPg2QIdg9ujl_og2BKlOOO1My_1440x960.jpg",
-   "t": 1796090314000,
    "theme": "Fotboll"
   },
   {
