@@ -1,381 +1,403 @@
 {
  "date": "2026-12-03",
- "slot": "lunch",
+ "slot": "kvall",
  "items": [
   {
    "theme": "Teknik",
-   "title": "Huang förhörs öppet i senaten, chefsjurist gav annan bild",
-   "what": "Nvidias vd Jensen Huang frågas i dag ut av två dussin senatorer. Enligt en kongressledamot motsade bolagets chefsjurist delar av det Huang sagt tidigare i veckan.",
-   "means": "Det är Huangs första offentliga förhör. Frågan är om hans affär med en kinesisk chef, som anklagas för spionage, blev en säkerhetsrisk. Chefsjuristen Tim Teter ska ha sagt att Huang frågade om hon kunde få ett jobb i Kina. Nvidia gör de chip som driver AI-utvecklingen, och USA vill hålla de bästa borta från Kina.",
+   "title": "USA och techjättar: byt kryptering nu, AI hittar svagheter",
+   "what": "NSA och andra myndigheter varnar för att AI kan hota krypteringen som skyddar nätet. Anthropic, Google, Amazon med flera står bakom. Bitcoin föll över tio procent.",
+   "means": "Nästan allt på nätet, från bankappar till kryptovalutor, vilar på kryptering som antas vara omöjlig att knäcka i praktiken. Nu säger både myndigheter och AI-bolag att AI gjort nya upptäckter om den. Rådet är att snabbare gå över till nya metoder som tagits fram mot framtida kvantdatorer. Bitcoin är nere på sin lägsta nivå på över två år.",
    "timeline": [
     {
-     "d": "1 dec",
-     "t": "Huang frågas ut i tolv timmar i kongressen"
+     "d": "2024",
+     "t": "USA fastställer nya kvantsäkra standarder"
     },
     {
-     "d": "2 dec",
-     "t": "Chefsjuristen Tim Teter förhörs"
+     "d": "1 dec",
+     "t": "Anthropic: svaghet i kryptering, i teorin"
     },
     {
      "d": "I dag",
-     "t": "Första offentliga förhöret, i senaten"
+     "t": "Gemensam varning, bitcoin rasar"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/03/multimedia/NVIDIA-HEARING-01-lzqm/NVIDIA-HEARING-01-lzqm-mediumSquareAt3X.jpg",
+   "img": "https://static01.nyt.com/images/2026/12/03/multimedia/03xp-encryption-02-lgtq/03xp-encryption-02-lgtq-mediumSquareAt3X.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-testimony.html"
+     "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html"
     },
     {
      "name": "DN",
-     "url": "https://www.dn.se/varlden/juristen-huang-fragade-om-jobb-till-alskarinnan/"
+     "url": "https://www.dn.se/ekonomi/techjattar-och-myndigheter-varnar-for-ai-hot-mot-kryptering/"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html"
+     "url": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html"
     }
    ]
   },
   {
    "theme": "Sverige",
-   "title": "SD röstar nej till budgeten från M, KD och L",
-   "what": "Sverigedemokraterna kommer inte att rösta för budgeten från M, KD och L. Partiet stöder i stället den så kallade övergångsbudgeten.",
-   "means": "Regeringen har ingen egen majoritet i riksdagen. I budgetomröstningen ställs förslagen mot varandra, och om SD går emot riskerar regeringen att få styra med en annan budget än sin egen. SD:s Henrik Vinge säger att förslaget helt enkelt är för dåligt. Det sätter press på regeringen redan innan den har presenterats.",
+   "title": "Tusentals svenskar fast i Thailand efter Norses konkurs",
+   "what": "Flygbolaget Norse har gått i konkurs och ställt in alla flyg. Tusentals svenskar i Thailand måste ordna egen hemresa.",
+   "means": "Många betalade biljetten med banköverföring och har därför svårt att få tillbaka pengarna. Kortbetalning ger ofta ett skydd via kortföretaget, men det gäller inte en överföring. Konsumentverket tipsar om att se om andra flygbolag erbjuder rabatterade hemresor. Norse flög långdistans med Boeing 787 från Norden.",
    "timeline": [
     {
-     "d": "Dec 2014",
-     "t": "SD fäller Löfvens budget, regeringskris"
-    },
-    {
-     "d": "30 nov",
-     "t": "Kristersson vald till statsminister igen"
-    },
-    {
-     "d": "I dag",
-     "t": "SD säger nej till regeringspartiernas budget"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/4cdf8331-7908-41b1-83b8-c4f3adcea481.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/sverigedemokraterna-rostar-inte-pa-budgeten-fran-m-kd-och-l/"
-    },
-    {
-     "name": "TV4",
-     "url": "https://www.tv4.se/artikel/2ZYYqgmRXucC7iRI4iE0i1/budgetbrak-sd-nobbar-m-kd-och-l-s-foerslag"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "EU bordar fartyg i Indiska oceanen för första gången",
-   "what": "EU har bordat ett fartyg i Indiska oceanen, långt utanför Europas gränser. Det är en upptrappning av jakten på Rysslands skuggflotta.",
-   "means": "Skuggflottan är gamla tankfartyg som fraktar rysk olja förbi sanktionerna, ofta med falsk flagg eller oklara ägare. Oljeintäkterna finansierar Rysslands krig mot Ukraina. EU har tidigare bordat sådana fartyg i Medelhavet. Att gå så långt bort visar att unionen nu vill stoppa trafiken längs hela rutten.",
-   "timeline": [
-    {
-     "d": "Jul 2026",
-     "t": "EU:s marininsats får verka i Indiska oceanen"
+     "d": "2022",
+     "t": "Norse börjar flyga över Atlanten"
     },
     {
      "d": "Nov 2026",
-     "t": "EU bordar misstänkt tankfartyg i Medelhavet"
-    },
-    {
-     "d": "I går",
-     "t": "Första bordningen i Indiska oceanen"
-    }
-   ],
-   "img": "https://static.bonniernews.se/cfcdn-screen9/img/s/6/s6ehfcwB3VQWIhZD1hArHg_image/image.jpg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/eu-bordar-fartyg-i-indiska-oceanen-trappar-upp-jakten-pa-ryska-skuggflottan/"
-    }
-   ]
-  },
-  {
-   "theme": "Ekonomi",
-   "title": "Amerikansk industri växer igen tack vare AI-bygget",
-   "what": "USA:s tillverkningsindustri visar tecken på att vända uppåt. Tillväxten finns främst i kapitaltunga högteknikbranscher som halvledare, flyg och försvar.",
-   "means": "Jakten på datorkraft till AI kräver chip, kraftverk och datacenter, och det driver beställningar till fabrikerna. Men uppgången är smal. Andra delar av industrin växer inte lika mycket. Det betyder att industrins återhämtning hänger mycket på att AI-investeringarna fortsätter.",
-   "timeline": [
-    {
-     "d": "Aug 2022",
-     "t": "Chipslagen ger stöd till fabriker i USA"
-    },
-    {
-     "d": "Apr 2025",
-     "t": "Trump inför breda tullar på import"
+     "t": "Norse ställer in alla flyg och går i konkurs"
     },
     {
      "d": "I dag",
-     "t": "Industrin växer, mest inom högteknik"
+     "t": "Resenärer känner sig lurade"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/11/24/multimedia/24biz-manufacturing-economy-jhtc/24biz-manufacturing-economy-jhtc-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/03/us/us-manufacturing-rebound.html"
-    }
-   ]
-  },
-  {
-   "theme": "Kultur",
-   "title": "Hovrätten dömer klimataktivisterna från Nationalmuseum",
-   "what": "Svea hovrätt dömer fem aktivister för skadegörelse efter en klimataktion på Nationalmuseum 2023. En sjätte döms för medhjälp.",
-   "means": "Tingsrätten friade alla sex förra året. Aktivisterna hade kastat röd färg och limmat fast sig vid en målning av Claude Monet. Hovrätten ser det annorlunda, och påföljden blir villkorlig dom och skadestånd. Domen kan påverka hur liknande aktioner mot konst bedöms i Sverige.",
-   "timeline": [
-    {
-     "d": "Jun 2023",
-     "t": "Röd färg och lim på Monet-målning"
-    },
-    {
-     "d": "2025",
-     "t": "Tingsrätten friar alla sex aktivister"
-    },
-    {
-     "d": "I dag",
-     "t": "Hovrätten dömer alla sex"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/b395dd71-9cde-4f15-aa13-bdaeccdb22b7.jpeg?io=1&width=1000",
+   "img": "https://static.bonniernews.se/ba/e780dafc-58b0-4b8b-9bab-b619dcf9e521.jpeg?io=1&width=1000",
    "sources": [
     {
      "name": "DN",
-     "url": "https://www.dn.se/kultur/hovratten-domer-aktivister-for-skadegorelse-pa-nationalmuseum/"
-    },
-    {
-     "name": "SVT",
-     "url": "https://www.svt.se/kultur/klimataktivister-frikanns-efter-aktion-pa-nationalmuseum"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Förenade Arabemiraten lämnar gruppen som ska stoppa Sudankriget",
-   "what": "Förenade Arabemiraten går ur den grupp länder som försöker få slut på kriget i Sudan. Beslutet kan stärka en emiratisk före detta toppdiplomats chans att bli FN:s generalsekreterare.",
-   "means": "Gruppen bestod av USA, Saudiarabien, Egypten och Emiraten. Emiraten har länge anklagats för att stödja RSF-milisen, vilket landet förnekar. Kriget mellan armén och RSF har pågått sedan 2023 och skapat en av världens värsta humanitära kriser. Gruppen har försökt få till en vapenvila utan att lyckas.",
-   "timeline": [
-    {
-     "d": "Apr 2023",
-     "t": "Kriget mellan armén och RSF bryter ut"
-    },
-    {
-     "d": "Sep 2025",
-     "t": "Fyra länder föreslår vapenvila i Sudan"
-    },
-    {
-     "d": "I går",
-     "t": "Emiraten lämnar gruppen"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-sudan-uae-quad-hkgv/02int-sudan-uae-quad-hkgv-mediumSquareAt3X-v2.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html"
+     "url": "https://www.dn.se/ekonomi/resenarer-till-thailand-kanner-sig-lurade-av-flygbolag/"
     }
    ]
   },
   {
    "theme": "USA",
-   "title": "Demokraternas seger kan öppna för direktval av presidenten",
-   "what": "Efter mellanårsvalet kan USA:s president i praktiken väljas av folket redan 2028. Det sker genom ett avtal mellan delstater, utan att ändra konstitutionen.",
-   "means": "Delstaterna i avtalet lovar att ge sina elektorsröster till den som får flest röster i hela landet. Det börjar gälla när delstaterna tillsammans har 270 elektorsröster, en majoritet. Efter Virginia var de uppe i 222. Demokraternas segrar i delstaterna kan räcka, men det finns juridiska frågetecken.",
+   "title": "Republikanska senatorer gick hårt åt Nvidia-chefen Huang",
+   "what": "Jensen Huang förhördes öppet i senaten om chip till Kina och sin affär med en kinesisk chef. Även republikaner krävde svar, också av handelsministern.",
+   "means": "Trump har stått nära Huang och låtit Nvidia sälja avancerade chip till Kina. Att republikaner nu kräver svar av Huang och handelsminister Howard Lutnick är ett avsteg från Trumps linje. Huang sa att han inte gett känslig information vidare. Enligt CNBC har Nvidiachip tränat en kinesisk AI i en satellit som Iran köpt.",
    "timeline": [
     {
-     "d": "1787",
-     "t": "Konstitutionen inför elektorskollegiet"
+     "d": "Dec 2025",
+     "t": "Trump tillåter försäljning av H200 till Kina"
     },
     {
-     "d": "Apr 2026",
-     "t": "Virginia ansluter, avtalet når 222 röster"
-    },
-    {
-     "d": "Nov 2026",
-     "t": "Demokraterna vinner i flera delstater"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/5102db10-0611-4140-a1be-36ed6b56a4d8.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/valsystemet-i-usa-kan-skrotas-efter-demokraternas-seger/"
-    },
-    {
-     "name": "OPB",
-     "url": "https://www.opb.org/article/2026/11/21/effort-to-circumvent-electoral-college-may-be-within-reach-but-hurdles-remain/"
-    }
-   ]
-  },
-  {
-   "theme": "Samhälle",
-   "title": "Singlar har inte råd med hälften av ettorna i Stockholm",
-   "what": "Mer än hälften av ettorna som säljs i Stockholm är för dyra för en ensamstående, enligt beräkningar som DN redovisar. Stockholm har kallats singlarnas huvudstad.",
-   "means": "För att få ett bolån måste man ha en kontantinsats och klara räntor och amorteringar med marginal. Med en lön blir det svårt i en stad där även små lägenheter kostar miljoner. Beräkningen gäller ettor, de minsta lägenheterna. En mäklare tror att folk kommer att dejta ännu mer.",
-   "timeline": [
-    {
-     "d": "2010",
-     "t": "Bolånetaket införs, 85 procent av värdet"
-    },
-    {
-     "d": "2016",
-     "t": "Amorteringskrav på nya bolån"
+     "d": "1 dec",
+     "t": "Huang förhörs i tolv timmar i kongressen"
     },
     {
      "d": "I dag",
-     "t": "Över hälften av ettorna för dyra för singlar"
+     "t": "Öppen utfrågning i senaten"
     }
    ],
-   "img": "https://static.bonniernews.se/ba/4171fce1-acda-43b9-816b-532c2529d6bd.jpeg?io=1&width=1000",
+   "img": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-gop-nvidia-01-ktgf/03dc-gop-nvidia-01-ktgf-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html"
+    },
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/nvidias-chip-tranade-kinesisk-ai-modell-anvandes-av-iran-i-satellit/"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Uppror i Bennetts parti räddar Eisenkots försök att peta Netanyahu",
+   "what": "Naftali Bennett hotade att stoppa Gadi Eisenkots nya regering. Då bröt sex av hans egna ledamöter med honom och ställde sig bakom Eisenkot.",
+   "means": "Eisenkot, tidigare arméchef, försöker samla en majoritet utan Netanyahu. Bennetts tvekan hotade hela bygget, men upproret i hans parti gör att det åter är på spåret. Ännu är inget klart. Eisenkot kan fortfarande behöva ett ultraortodoxt parti, vars beslut ligger hos två rabbiner.",
+   "timeline": [
+    {
+     "d": "2021",
+     "t": "Bennett och Lapid petar Netanyahu"
+    },
+    {
+     "d": "1 dec",
+     "t": "Eisenkot gör avtal med Bennett och Lapid"
+    },
+    {
+     "d": "I dag",
+     "t": "Sex Bennett-ledamöter går till Eisenkot"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/03/world/03int-israel-goverment-0001/03int-israel-goverment-0001-mediumSquareAt3X-v3.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html"
+    },
+    {
+     "name": "The Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/03/eisenkot-closer-forming-israeli-government-despite-bennett-curveball/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html"
+    }
+   ]
+  },
+  {
+   "theme": "Teknik",
+   "title": "EU: Meta bryter mot lagen genom att inte stoppa bluffannonser",
+   "what": "EU-kommissionen anser att Meta bryter mot förordningen om digitala tjänster. Bolaget stoppar inte bedrägliga annonser på Facebook och Instagram.",
+   "means": "Bluffannonserna har visats miljarder gånger. Förordningen om digitala tjänster kräver att stora plattformar minskar riskerna med det som sprids hos dem. Vid brott kan böterna bli upp till sex procent av den globala omsättningen. Det är inte första gången EU riktar kritik mot Meta.",
+   "timeline": [
+    {
+     "d": "2022",
+     "t": "EU antar förordningen om digitala tjänster"
+    },
+    {
+     "d": "Juli 2026",
+     "t": "EU: Metas appar är beroendeframkallande"
+    },
+    {
+     "d": "Nu",
+     "t": "Bluffannonserna bryter mot lagen"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/e1ebda3c-8485-4db7-9c09-280fd4f4fec4.jpeg?io=1&width=1000",
    "sources": [
     {
      "name": "DN",
-     "url": "https://www.dn.se/ekonomi/fa-singlar-har-rad-att-kopa-bostad-i-stockholm/"
+     "url": "https://www.dn.se/kultur/meta-bryter-mot-eu-forordning-nar-bluffannonser-inte-stoppas/"
     }
    ]
   },
   {
-   "theme": "Klimat",
-   "title": "Indiska bönder klarar gödselkrisen med naturliga medel",
-   "what": "Ett stort program i södra Indien har skyddat bönder från bristen på konstgödsel. De använder i stället naturliga ingredienser som finns lokalt.",
-   "means": "Kriget med Iran har stört handeln genom Hormuzsundet, en viktig väg för konstgödsel och dess råvaror. Indien är beroende av import och har haft brist. Programmet visar ett sätt att odla med mindre konstgödsel och bli mindre beroende av import. Ingredienserna finns redan i byarna.",
+   "theme": "Världen",
+   "title": "Rysk bensinproduktion föll med en fjärdedel i november",
+   "what": "Ukrainska drönare slår fortsatt mot ryska raffinaderier. Enligt Reuters föll bensinproduktionen med 24 procent i november och Moskva varnar för bränslebrist.",
+   "means": "Raffinaderierna är svåra att skydda över Rysslands stora yta och tar tid att laga. Ukraina vill både pressa den ryska ekonomin och göra det svårare att försörja armén. Bensinbrist märks direkt för vanliga ryssar. Samtidigt minskar exportintäkterna som finansierar kriget.",
    "timeline": [
     {
-     "d": "1960-tal",
-     "t": "Gröna revolutionen ökar bruket av konstgödsel"
+     "d": "2024",
+     "t": "Ukraina börjar slå mot ryska raffinaderier"
     },
     {
-     "d": "Vår 2026",
-     "t": "Irankriget ger gödselbrist i Indien"
+     "d": "2025",
+     "t": "Bensinbrist i flera ryska regioner"
     },
     {
-     "d": "I går",
-     "t": "NYT: bönder i söder klarar sig utan"
+     "d": "November",
+     "t": "Produktionen faller med 24 procent"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/11/27/multimedia/Biz-India-Farming-videp-still-zktj/Biz-India-Farming-videp-still-zktj-mediumSquareAt3X.jpg",
+   "img": "https://static.bonniernews.se/ba/b50b0f62-b4b2-4dd8-9ad4-0b04a7a6a426.jpeg?io=1&width=1000",
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/02/business/iran-war-fertilizer-india-farming.html"
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/ryssland-varnar-for-branslebrist-efter-ukrainska-attacker/"
     },
     {
-     "name": "PBS",
-     "url": "https://pbs.org/newshour/world/farmers-seek-fertilizer-alternatives-as-iran-war-drives-up-prices"
+     "name": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/02/russia-s-gasoline-output-fell-by-a-quarter-in-november-as-ukrainian-drone-attacks-bring-back-fuel-shortages-reuters-reports"
     }
    ]
   },
   {
-   "theme": "Design",
-   "title": "Silverterrin från 1730-talet såld för rekordsumma",
-   "what": "En terrin i silver har sålts för nästan 16 miljoner dollar, ett rekord enligt Christie's. Priset var mer än dubbelt så högt som auktionshuset hade väntat sig.",
-   "means": "Terrinen gjordes på 1730-talet och väger omkring 20 kilo. Den är en serveringsskål och var ett sätt att visa rikedom vid bordet. Mycket gammalt silver har smälts ned genom åren för metallens skull, så få sådana föremål finns kvar. Det gör de som överlevt mycket eftertraktade.",
+   "theme": "Hälsa",
+   "title": "Edward Taub är död, hjälpte strokesjuka och väckte djurrättsrörelsen",
+   "what": "Forskaren Edward Taub har dött, 95 år gammal. Hans apförsök blev en nationell skandal i USA, men ledde till en behandling för strokesjuka.",
+   "means": "På 1980-talet avslöjades förhållandena för apor i hans labb i Silver Spring. Fallet gjorde den nya organisationen Peta känd. Taub fortsatte och visade att hjärnan kan lära om. Hans metod går ut på att binda upp den friska armen så att patienten tvingas använda den skadade. Den används i dag på kliniker världen över.",
    "timeline": [
     {
-     "d": "1730-tal",
-     "t": "Terrinen tillverkas"
+     "d": "1981",
+     "t": "Polisen tar aporna från Taubs labb"
     },
     {
-     "d": "1996",
-     "t": "En silverterrin säljs för 10,2 miljoner dollar"
+     "d": "1990-tal",
+     "t": "Hans metod hjälper strokesjuka"
     },
     {
-     "d": "Dec 2026",
-     "t": "Ny rekordnivå, nära 16 miljoner dollar"
+     "d": "I dag",
+     "t": "Taub död, 95 år"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02xp-tureen-mvth/02xp-tureen-mvth-mediumSquareAt3X.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/02/world/europe/silver-tureen-christies-record-sale.html"
+     "url": "https://www.nytimes.com/2026/12/03/us/politics/edward-taub-death-peta-monkeys.html"
+    }
+   ]
+  },
+  {
+   "theme": "Sverige",
+   "title": "JO kritiserar Skatteverket efter att fel man utvisades",
+   "what": "Serhii Baranovskyi utvisades från Sverige efter anklagelser om brott. Men beslutet byggde på att Skatteverket förväxlat två identiteter, och nu får verket skarp kritik av JO.",
+   "means": "DN avslöjade förväxlingen. Skatteverket för folkbokföringen, och andra myndigheter litar på uppgifterna därifrån. Blir en identitet fel kan det få följder långt bortom Skatteverket, som här. Skatteverket har beklagat misstaget. JO kan inte ändra beslut, men kritiken väger tungt.",
+   "timeline": [
+    {
+     "d": "Tidigare",
+     "t": "Skatteverket förväxlar två personer"
+    },
+    {
+     "d": "Sedan",
+     "t": "Serhii utvisas, DN avslöjar misstaget"
+    },
+    {
+     "d": "I dag",
+     "t": "Skarp kritik från JO"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/19d1114c-6516-4264-a19e-5fa1bb195b19.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sverige/serhii-utvisades-nu-far-skatteverket-kritik-av-jo/"
+    },
+    {
+     "name": "Sveriges Radio",
+     "url": "https://www.sverigesradio.se/artikel/skatteverket-beklagar-forvaxling-da-fel-person-utvisades"
+    }
+   ]
+  },
+  {
+   "theme": "Film",
+   "title": "Filmfotografen Jörgen Persson är död, 90 år gammal",
+   "what": "Jörgen Persson fotograferade svenska klassiker som Elvira Madigan, Sällskapsresan och Mitt liv som hund. Han har dött, 90 år gammal.",
+   "means": "Persson arbetade länge med Bo Widerberg, och Elvira Madigan blev känd för sitt mjuka, naturliga ljus. Han fotograferade också Roy Anderssons En kärlekshistoria. Med Bille August gjorde han Pelle Erövraren, som vann Guldpalmen i Cannes. Han står bakom bilden av en stor del av svensk film.",
+   "timeline": [
+    {
+     "d": "1967",
+     "t": "Elvira Madigan med Bo Widerberg"
+    },
+    {
+     "d": "1985",
+     "t": "Mitt liv som hund"
+    },
+    {
+     "d": "1988",
+     "t": "Pelle Erövraren vinner Guldpalmen"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/3aeb29f4-baf3-47e8-91fa-4139da3e9cb4.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/kultur/filmfotografen-jorgen-persson-ar-dod/"
+    }
+   ]
+  },
+  {
+   "theme": "Historia",
+   "title": "Mumifierad man hittad i smältande glaciär i Schweiz",
+   "what": "En klättrare hittade en mumifierad man på Hüfiglaciären i kantonen Uri. Mynt tyder på att han dog mellan 1925 och mitten av 1950-talet.",
+   "means": "Polisen vet inte vem han är och ber allmänheten om hjälp. Han bar en guldring som kan ge ledtrådar. Alpernas glaciärer krymper snabbt, och allt oftare kommer kroppar och flygplansvrak fram ur isen. Flera sådana fynd har gett svar till familjer som väntat i årtionden.",
+   "timeline": [
+    {
+     "d": "1925–1955",
+     "t": "Mannen dör på glaciären"
+    },
+    {
+     "d": "Nov 2026",
+     "t": "Klättrare hittar kroppen"
+    },
+    {
+     "d": "Nu",
+     "t": "Polisen vädjar om tips"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/790df616-be16-421b-a7c8-f5e627e6bf64.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/dog-for-over-70-ar-sedan-nu-jagar-polisen-svar-om-isfyndet/"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/03/melting-swiss-glacier-reveals-mummified-body-of-man-who-died-decades-ago"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/body-gold-ring-found-glacier-70-years-switzerland/"
     }
    ]
   },
   {
    "theme": "Fotboll",
-   "title": "Domarna medger: Gyökeres hands borde ha granskats",
-   "what": "Domarorganisationen Pro Ref har skrivit till Manchester City om Viktor Gyökeres hands mot Arsenal. VAR-domaren borde ha bett domaren titta på bilderna själv.",
-   "means": "City nekades en sen straff när Gyökeres tog bollen med handen i matchen som slutade 2–2. Enligt Pro Ref borde VAR-domaren Darren England ha skickat John Brooks till skärmen. Resultatet står fast. Arsenal leder fortfarande Premier League, men har spelat oavgjort fyra matcher i rad och ledningen har krympt till fyra poäng.",
+   "title": "Spelarfacket: matchkalendern håller på att knäcka spelarna",
+   "what": "Fifpro anklagar Fifa för att bryta mot arbetsrätten med för många matcher. Samtidigt kräver 42 spelare, bland dem Gary Lineker och Ada Hegerberg, rösträtt i Fifa.",
+   "means": "Fifpro vill bland annat ha minst 14 dagars helt ledigt efter säsongen och förbereder rättsliga steg mot Fifa. Toppspelare har två arbetsgivare, klubb och landslag, men ingen tar ansvar för helheten. Fifa har samtidigt gjort både klubb-VM och VM större. Spelarrådet vill ha två fasta platser med rösträtt i Fifas styrelse.",
    "timeline": [
     {
-     "d": "29 nov",
-     "t": "Arsenal–City 2–2, City nekas sen straff"
+     "d": "2024",
+     "t": "Fifpro anmäler Fifa till EU för kalendern"
     },
     {
-     "d": "1 dec",
-     "t": "Citytränaren Maresca kräver en ursäkt"
+     "d": "2025",
+     "t": "Första klubb-VM med 32 lag"
     },
     {
      "d": "I dag",
-     "t": "Pro Ref: händelsen borde ha granskats"
+     "t": "Ny rapport och krav på rösträtt"
     }
    ],
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03041219/GettyImages-2307401725-scaled-e1796289162924.jpg",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03030317/GettyImages-2305948832-scaled-e1796285020195.jpg",
    "sources": [
     {
      "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7833481/2026/12/03/arsenal-man-city-referee-viktor-gyokeres/"
+     "url": "https://www.nytimes.com/athletic/7833383/2026/12/03/fifpro-fifa-football-workload-injury/"
+    },
+    {
+     "name": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7833627/2026/12/03/fifa-players-council-letter-gianni-infantino/"
+    },
+    {
+     "name": "FIFPRO",
+     "url": "https://www.fifpro.org/en/articles/2026/12/new-fifpro-report-shows-how-football-is-breaking-its-own-workers"
     }
    ]
   },
   {
-   "theme": "Vetenskap",
-   "title": "Därför fastnar meddelanden i loopar när nätverk går sönder",
-   "what": "När länkar i ett nätverk slutar fungera kan meddelanden skickas runt i cirklar. Forskare har nu visat att fyra enkla nätverksstrukturer är orsaken.",
-   "means": "Routrar i internet måste välja ny väg direkt när en länk går ned, utan att veta hur resten av nätet ser ut. Målet kallas perfekt motståndskraft: meddelandet kommer fram så länge det finns någon väg. Nu vet forskarna exakt vilka nät där det går och vilka där det inte går. Det kan hjälpa till att bygga stabilare nätverk.",
+   "theme": "Samhälle",
+   "title": "Rasbiologin är tillbaka, nu som tjänst man köper",
+   "what": "I Guardian Long Read skriver norske Jan Grue om hur idén om att förbättra människan kommer tillbaka. Nu säljs den som ett val för föräldrar.",
+   "means": "Förr styrde staten: i Sverige steriliserades omkring 63 000 personer mellan 1934 och 1975. I dag erbjuder företag att rangordna embryon efter sjukdomsrisk och till och med längd och intelligens. Forskare påpekar att sådana gentester förutsäger mycket lite. Grue frågar vad det säger om synen på dem som inte räknas som bäst.",
    "timeline": [
     {
-     "d": "1969",
-     "t": "Arpanet, internets föregångare, startar"
+     "d": "1883",
+     "t": "Francis Galton myntar ordet eugenik"
     },
     {
-     "d": "2020",
-     "t": "Studie: perfekt motståndskraft går inte alltid"
+     "d": "1934–1975",
+     "t": "Tvångssteriliseringar i Sverige"
     },
     {
-     "d": "Nov 2026",
-     "t": "Fyra strukturer pekas ut som orsaken"
+     "d": "2020-tal",
+     "t": "Företag rangordnar embryon"
     }
    ],
-   "img": "https://www.quantamagazine.org/wp-content/uploads/2026/11/net-resilience-cr.DVDP-Default.webp",
    "sources": [
     {
-     "name": "Quanta Magazine",
-     "url": "https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/"
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/news/audio/2026/nov/23/would-you-pay-to-have-the-best-baby-liberal-eugenics-and-the-troubling-quest-for-human-perfection-podcast"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/05/06/nx-s1-5704317/genetic-embryo-screening"
     }
    ]
   }
  ],
  "quiz": [
   {
-   "q": "Vilken påföljd fick aktivisterna från Nationalmuseum i hovrätten?",
+   "q": "Vad rådde myndigheterna och AI-bolagen organisationer att göra?",
    "a": [
-    "Villkorlig dom och skadestånd",
-    "Fängelse i ett år",
-    "De friades igen"
-   ],
-   "r": 0
-  },
-  {
-   "q": "När börjar avtalet om att folket i praktiken väljer USA:s president gälla?",
-   "a": [
-    "När 30 delstater har anslutit sig",
-    "När delstaterna har 270 elektorsröster",
-    "När kongressen har röstat ja"
+    "Sälja sina kryptovalutor",
+    "Gå över till kvantsäker kryptering",
+    "Sluta använda AI-verktyg"
    ],
    "r": 1
   },
   {
-   "q": "Vad ska SD rösta för i stället för M, KD och L:s budget?",
+   "q": "Varför får många Norse-resenärer svårt att få tillbaka pengarna?",
    "a": [
-    "Socialdemokraternas budget",
-    "Sin egen budget",
-    "Övergångsbudgeten"
+    "De betalade med banköverföring",
+    "Biljetterna var för billiga",
+    "De bokade via en resebyrå"
+   ],
+   "r": 0
+  },
+  {
+   "q": "Vad gick Edward Taubs behandling för strokesjuka ut på?",
+   "a": [
+    "Elektriska stötar i hjärnan",
+    "Nya läkemedel efter slaget",
+    "Att binda upp den friska armen"
    ],
    "r": 2
   }
