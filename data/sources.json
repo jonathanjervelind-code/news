@@ -1,10 +1,10 @@
 {
- "fetched": "2026-12-03T16:43:38Z",
+ "fetched": "2026-12-03T18:05:07Z",
  "report": {
-  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 16,
-  "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 55,
+  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 15,
+  "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 54,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 20,
-  "https://www.dn.se/rss/": 115,
+  "https://www.dn.se/rss/": 114,
   "https://www.nytimes.com/athletic/rss/news/": 27,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
@@ -17,7 +17,7 @@
    "link": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html",
    "desc": "The harsh questioning of Jensen Huang, the Nvidia chief, and demand for answers from Howard Lutnick, the commerce secretary, were a sharp break with the president.",
    "img": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-gop-nvidia-01-ktgf/03dc-gop-nvidia-01-ktgf-mediumSquareAt3X.jpg",
-   "t": 1796315270000,
+   "t": 1796316111000,
    "theme": "Ekonomi"
   },
   {
@@ -27,18 +27,28 @@
    "link": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
    "desc": "Leading A.I. companies echoed government warnings about encryption systems. The price of Bitcoin plunged on fears about vulnerabilities in the security underpinning cryptocurrencies.",
    "img": "https://static01.nyt.com/images/2026/12/03/multimedia/03xp-encryption-02-lgtq/03xp-encryption-02-lgtq-mediumSquareAt3X.jpg",
-   "t": 1796314547000,
+   "t": 1796320686000,
    "theme": "USA"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Crypto Prices Plunge on Fears of A.I. Attacking Encryption Systems",
+   "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
    "link": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
-   "desc": "Bitcoin fell to its lowest level in more than two years, as federal agencies warned that A.I. could threaten the systems that crypto currencies rely on.",
-   "img": "",
-   "t": 1796307374000,
+   "desc": "The cryptocurrency fell at one point on Thursday to its lowest level in more than two years after federal agencies warned that A.I. could threaten the systems that digital assets rely on.",
+   "img": "https://static01.nyt.com/images/2026/12/03/multimedia/crypto-markets-promo-vqgl/crypto-markets-promo-vqgl-mediumSquareAt3X.jpg",
+   "t": 1796318612000,
    "theme": "Ekonomi"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "A Bar Exam Tampering Scandal Upends Arkansas’s Legal Profession",
+   "link": "https://www.nytimes.com/2026/12/03/us/arkansas-lawyers-bar-exam-tampering.html",
+   "desc": "An alleged scheme to manipulate bar exam scores over five years has led to 65 felony counts and upended the legal profession in the state.",
+   "img": "https://static01.nyt.com/images/2026/12/03/multimedia/03nat-arkansas-lawyers-vjzq/03nat-arkansas-lawyers-vjzq-mediumSquareAt3X.jpg",
+   "t": 1796318466000,
+   "theme": "USA"
   },
   {
    "feed": "nyt",
@@ -53,32 +63,22 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Warren Buffett’s Unconventional Approach to Marriage, Before Open Relationships Hit the Mainstream",
-   "link": "https://www.nytimes.com/2026/12/02/style/warren-buffett-astrid-menks-susie-buffett-marriage.html",
-   "desc": "The “Oracle of Omaha” seemed to be ahead of his time in unconventional matters of the heart.",
-   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/ST-BUFFETT-OPEN-MARRIAGE-fbpm/ST-BUFFETT-OPEN-MARRIAGE-fbpm-mediumSquareAt3X.jpg",
-   "t": 1796306464000,
-   "theme": ""
+   "title": "This Art Scammer’s Latest Con Was for the F.B.I.",
+   "link": "https://www.nytimes.com/2026/12/03/arts/design/leslie-roberts-warhol-art-fraud.html",
+   "desc": "Leslie Roberts has left his customers, an ex-wife and his children feeling betrayed. Could he find redemption as a government informant?",
+   "img": "https://static01.nyt.com/images/2026/11/12/arts/00cul-art-fraud-promo/00cul-art-fraud-promo-mediumSquareAt3X.jpg",
+   "t": 1796317594000,
+   "theme": "Kultur"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Could a Supreme Court Case Revive Gun Control as a Political Issue?",
-   "link": "https://www.nytimes.com/2026/12/03/us/politics/ar15-assault-rifle-ban-supreme-court.html",
-   "desc": "Democrats are not rushing to pass bans of military-style rifles in states where they will assume control next year. How would a prohibition on such bans change the debate?",
-   "img": "https://static01.nyt.com/images/2026/12/03/multimedia/03pol-ar15-politics-hlzb/03pol-ar15-politics-hlzb-mediumSquareAt3X.jpg",
-   "t": 1796292265000,
-   "theme": "Politik"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
-   "link": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html",
-   "desc": "The justices struggled to find a suitable legal test for determining whether state and local bans of the weapons violate the Second Amendment.",
-   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-scotus-takeaways-jzwh/02dc-scotus-takeaways-jzwh-mediumSquareAt3X.jpg",
-   "t": 1796288407000,
-   "theme": "Politik"
+   "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+   "link": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+   "desc": "The kingdom started the year optimistic for bumper growth and gains in diversifying beyond energy. Two wars have instead brought economic contraction and uncertainty.",
+   "img": "https://static01.nyt.com/images/2026/11/29/multimedia/Biz-Saudi-Attacks-01-zpmq/Biz-Saudi-Attacks-01-zpmq-mediumSquareAt3X.jpg",
+   "t": 1796317223000,
+   "theme": "Ekonomi"
   },
   {
    "feed": "nyt",
@@ -107,18 +107,18 @@
    "link": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
    "desc": "Firefighters were almost done at the opera house in Kyiv when a building nearby was gutted. A day of relentless attacks on the Ukrainian capital was not over.",
    "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-ukraine-attack-new-zlgv/02int-ukraine-attack-new-zlgv-mediumSquareAt3X.jpg",
-   "t": 1796309034000,
+   "t": 1796319259000,
    "theme": "Världen"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Fort Hood Shooter Nidal Hasan Set to Be Executed Saturday by Firing Squad",
-   "link": "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html",
-   "desc": "An appeals court overturned a lower court’s ruling to delay the execution of former Maj. Nidal Malik Hasan. His lawyers appealed the latest decision to the Supreme Court.",
-   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/00dc-hasan-HFO-lqzc/00dc-hasan-HFO-lqzc-mediumSquareAt3X.jpg",
-   "t": 1796309013000,
-   "theme": "Politik"
+   "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
+   "link": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
+   "desc": "Unusual mass orders are a windfall for sellers. But some suspect their books are being used to train artificial intelligence models they see as a threat to their livelihoods.",
+   "img": "https://static01.nyt.com/images/2026/11/30/pageoneplus/00xp-aibooks/00xp-aibooks-mediumSquareAt3X.png",
+   "t": 1796305181000,
+   "theme": "Böcker"
   },
   {
    "feed": "nyt",
@@ -153,12 +153,12 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Josh Johnson Riffs on Jensen Huang’s ‘Foreign Affairs’",
-   "link": "https://www.nytimes.com/2026/12/03/arts/television/josh-johnson-jensen-huang-foreign-affairs.html",
-   "desc": "“The Daily Show” host called Nvidia’s C.E.O. an “A.I. visionary and H.R. nightmare” after his appearance before the House Foreign Affairs Committee.",
-   "img": "",
-   "t": 1796280437000,
-   "theme": "Kultur"
+   "title": "In AR-15 Case, Justice Amy Coney Barrett Emerges as Pivotal Figure",
+   "link": "https://www.nytimes.com/2026/12/03/us/politics/the-docket-barrett-guns.html",
+   "desc": "At Supreme Court arguments over banning the weapons, she appeared to sketch out a plan to address gun violence.",
+   "img": "https://static01.nyt.com/images/2026/12/03/multimedia/03thedocket-nl-coney-cvbg/03thedocket-nl-coney-cvbg-mediumSquareAt3X.jpg",
+   "t": 1796317313000,
+   "theme": "Politik"
   },
   {
    "feed": "nyt",
@@ -168,6 +168,16 @@
    "desc": "Prime Minister Narendra Modi of India has the path to a bigger Parliament he wanted, conquering an opposition that had gained momentum from widespread youth protests.",
    "img": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-india-modi-sub-qzvb/03int-india-modi-sub-qzvb-mediumSquareAt3X.jpg",
    "t": 1796312260000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
+   "link": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+   "desc": "The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.",
+   "img": "",
+   "t": 1796317752000,
    "theme": "Världen"
   },
   {
@@ -187,7 +197,7 @@
    "link": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
    "desc": "The attack on Haruka Yanase, 19, has shocked Japan and prompted some calls for stricter immigration controls.",
    "img": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-Japan-subway-kjtl/03int-Japan-subway-kjtl-mediumSquareAt3X.jpg",
-   "t": 1796311790000,
+   "t": 1796320538000,
    "theme": "Världen"
   },
   {
@@ -263,16 +273,6 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee",
-   "link": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
-   "desc": "The rare upheaval threatens to embroil the normally staid committee in politics and tarnish its reputation.",
-   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-norway-nobels-01-qmcj/02int-norway-nobels-01-qmcj-mediumSquareAt3X.jpg",
-   "t": 1796238736000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
    "title": "Leo Reich Says Gen Z Has No Real Problems (and That’s Hilarious)",
    "link": "https://www.nytimes.com/2026/12/03/arts/television/leo-reich-it-gets-worse.html",
    "desc": "“It Gets Worse,” the British comedian’s six-episode series on Paramount+, is about three 20-somethings who — despite what they feel — are totally fine.",
@@ -328,6 +328,16 @@
    "desc": "A film interviewing the former BBC News anchor Huw Edwards, two years after his conviction for viewing child abuse imagery, has provoked intense criticism and debate in Britain.",
    "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-UK-DOCUMENTARY-01-gfjc/02int-UK-DOCUMENTARY-01-gfjc-mediumSquareAt3X.jpg",
    "t": 1796238937000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee",
+   "link": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
+   "desc": "The rare upheaval threatens to embroil the normally staid committee in politics and tarnish its reputation.",
+   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-norway-nobels-01-qmcj/02int-norway-nobels-01-qmcj-mediumSquareAt3X.jpg",
+   "t": 1796238736000,
    "theme": "Världen"
   },
   {
@@ -661,26 +671,6 @@
    "theme": "Världen"
   },
   {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Xi Signals Closer Ties With Kim Amid North Korea’s Tilt Toward Russia",
-   "link": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
-   "desc": "The leaders of North Korea and China held a meeting in Beijing on Tuesday, with Xi Jinping calling for the friendship between the long-term partners to reach new heights.",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-nkorea-china-top-sub-fqvk/01int-nkorea-china-top-sub-fqvk-mediumSquareAt3X.jpg",
-   "t": 1796144733000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Former President of France Loses Appeal in Graft Case",
-   "link": "https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html",
-   "desc": "Lawyers for Nicolas Sarkozy, who was found guilty of conspiring to seek campaign funding from the Libyan government of Col. Muammar el-Qaddafi, said he would lodge a further appeal.",
-   "img": "https://static01.nyt.com/images/2026/11/30/world/europe/30vid-france-sarkozy-cover-image/30vid-france-sarkozy-cover-image-mediumSquareAt3X.jpg",
-   "t": 1796073196000,
-   "theme": "Världen"
-  },
-  {
    "feed": "nyt-sci",
    "source": "New York Times",
    "title": "The World’s Largest Wildlife Crossing Opens Near Los Angeles",
@@ -773,6 +763,16 @@
   {
    "feed": "nyt-sci",
    "source": "New York Times",
+   "title": "Trump to Sign BAAJA Permitting Bill That Could Curb Attacks on Wind and Solar",
+   "link": "https://www.nytimes.com/2026/12/03/climate/trump-sign-baaja-clean-energy.html",
+   "desc": "The legislation was designed to speed construction of all sorts of big energy projects. But a big question is whether the president will still try to thwart renewable energy.",
+   "img": "https://static01.nyt.com/images/2026/12/03/multimedia/03cli-permitting-trump-wind-01-fqkz/03cli-permitting-trump-wind-01-fqkz-mediumSquareAt3X.jpg",
+   "t": 1796320639000,
+   "theme": "Klimat"
+  },
+  {
+   "feed": "nyt-sci",
+   "source": "New York Times",
    "title": "The Filmmakers Training Their Lens on Polar Bears and People",
    "link": "https://www.nytimes.com/2026/12/03/science/documentary-polar-bears.html",
    "desc": "In their new documentary, Gabriela Osio Vanden and Jack Weisman explore the “messy” reality of coexisting with a species that has become a symbol of climate change.",
@@ -851,14 +851,84 @@
    "theme": "Klimat"
   },
   {
-   "feed": "nyt-sci",
-   "source": "New York Times",
-   "title": "Andrew Ramage Has Died. He Found Receipts for the ‘World’s First Millionaire.’",
-   "link": "https://www.nytimes.com/2026/11/26/science/andrew-ramage-dead.html",
-   "desc": "An archaeologist, he unearthed evidence that the saying “as rich as Croesus” is apt: King Croesus was very, very wealthy. Mr. Ramage died at 87.",
-   "img": "",
-   "t": 1795712154000,
-   "theme": "Vetenskap"
+   "feed": "dn",
+   "source": "DN",
+   "title": "Åtta av tio lågstadieskolor i Stockholm har för stora klasser",
+   "link": "https://www.dn.se/sverige/atta-av-tio-lagstadieskolor-i-stockholm-har-for-stora-klasser/",
+   "desc": "Åtta av tio kommunala skolor i Stockholm har fler än 25 barn i en lågstadieklass. Skolpersonal oroar sig för att mindre klasser kan leda till lägre personaltäthet. Skolborgarrådet Arvid Vikman Rindevall (S) säger att kostnaderna för undervisning med färre elever ska täckas av kommunen, men han vet inte hur många skolor det handlade om: – Inte på detaljnivå, säger han.",
+   "img": "https://static.bonniernews.se/ba/f936cd14-9873-4ab2-87eb-afef11c30d80.jpeg?io=1&width=1000",
+   "t": 1796320955000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Hedin mixar reality-tv med dubbla ryttarkarriärer",
+   "link": "https://www.dn.se/sport/hedin-mixar-reality-tv-med-dubbla-ryttarkarriarer/",
+   "desc": "Carl Hedin är en man med många strängar på sin lyra. Många lärde först känna honom som influerare med ett stort Instagramkonto. De senaste åren har hans medverkan i olika tv-program gjort att han nått ut till en ännu större publik. Men mest av allt är han ryttaren som satsar på en ovanlig dubbel.",
+   "img": "https://static.bonniernews.se/ba/4f2564c9-311a-4347-895c-0eab38551eab.jpeg?io=1&width=1000",
+   "t": 1796319555000,
+   "theme": "Sport"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Högsta elpriset på flera år – företag släcker ner",
+   "link": "https://www.dn.se/sverige/hogsta-elpriset-pa-flera-ar-foretag-slacker-ner/",
+   "desc": "På fredagen rusar elpriserna i sydligaste Sverige till i snitt 5,40 kronor/kWh, med toppar på över 8 kronor. Det är den dyraste dagsnivån sedan augusti 2022. Företag i södra Sverige sätter sin verksamhet på paus.",
+   "img": "https://static.bonniernews.se/ba/41ee86c1-ec42-4155-89d4-99a6d231d165.jpeg?io=1&width=1000",
+   "t": 1796318204000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "DN Debatt. ”För 'Nooshida' handlade allt om posering”",
+   "link": "https://www.dn.se/debatt/for-nooshida-handlade-allt-om-posering/",
+   "desc": "DN DEBATT. V-ledaren Nooshi Dadgostar och vice V-ledaren Ida Gabrielsson var under regeringsförhandlingarna ointresserade av att företräda sina väljare. Posering och renlärighet är säkert en utmärkt grund att stå på när man ska raljera mot alla andra, men fungerar inte i ett regeringssamarbete, skriver Niels Paarup-Petersen, en av 16 C-ledamöter som röstade ja till den nya alliansregeringen.",
+   "img": "https://static.bonniernews.se/ba/bd0398c8-06c5-427e-a9e6-51e60af38e78.jpeg?io=1&width=1000",
+   "t": 1796318016000,
+   "theme": "Analys"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Sverige betalar – tar inte emot asylsökande",
+   "link": "https://www.dn.se/varlden/sverige-betalar-tar-inte-emot-asylsokande/",
+   "desc": "BRYSSEL. Sverige skickar 190 miljoner kronor till Italien, Spanien, Grekland och Cypern – i stället för att ta emot drygt 800 asylsökande. Samtidigt som EU-länderna är enade om en stram migrationspolitik tvistar de fortfarande om vilket land som ska ta ansvar för flyktingar och migranter som kommer hit.",
+   "img": "https://static.bonniernews.se/ba/72d73ac1-72a1-46ee-8250-247d36221218.jpeg?io=1&width=1000",
+   "t": 1796317772000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Här är energislukarna i jul – få koll med DN:s elgrafik",
+   "link": "https://www.dn.se/ekonomi/har-ar-energislukarna-i-jul-fa-koll-med-dns-elgrafik/",
+   "desc": "Många oroar sig för hur mycket julbelysning man törs ha när elpriset rusar – men det är helt andra saker du behöver tänka på om du vill få koll på elräkningen. – Uppvärmning av huset, varmvatten och elbil är de stora elslukarna, om vi bortser från bastu, jacuzzi och sådant, säger energiexperten Magnus Thorstensson. I DN:s grafik kan du själv se vad olika hushållsapparater kostar att använda.",
+   "img": "https://static.bonniernews.se/ba/006b99fa-a773-40be-835c-7f28fddadc05.jpeg?io=1&width=1000",
+   "t": 1796317463000,
+   "theme": "Ekonomi"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Stegras moderbolag har flera fall hos Kronofogden",
+   "link": "https://www.dn.se/ekonomi/stegras-moderbolag-har-flera-fall-hos-kronofogden/",
+   "desc": "Samtidigt som Stegra jagar nytt kapital för att rädda satsningen i Boden har moderbolaget flera ärenden hos Kronofogden. Företaget har också fått nya betalningsanmärkningar, visar DN:s genomgång. Enligt stålbolaget kan problemen bero på en ändring av ett organisationsnummer.",
+   "img": "https://static.bonniernews.se/ba/ed6ae97a-e6a6-4953-b410-96e549aceb2b.jpeg?io=1&width=1000",
+   "t": 1796317136000,
+   "theme": "Ekonomi"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Pappa Ponsiluoma laddar om: ”Fantastisk vecka”",
+   "link": "https://www.dn.se/sport/pappa-ponsiluoma-laddar-om-fantastisk-vecka/",
+   "desc": "Martin Ponsiluoma förbereder sig för säsongsdebut i världscupen. Skidskytten gör det som pappa. – Han ska heta Oliver, det har varit en fantastisk vecka, säger 31-åringen.",
+   "img": "https://static.bonniernews.se/ba/54570be4-757d-4e60-bbc7-0099d3c407c4.jpeg?io=1&width=1000",
+   "t": 1796316508000,
+   "theme": "Sport"
   },
   {
    "feed": "dn",
@@ -895,7 +965,7 @@
    "source": "DN",
    "title": "Nicholas Wennö: Här är veckans bästa strömningstips",
    "link": "https://www.dn.se/kultur/nicholas-wenno-har-ar-veckans-basta-stromningstips-2026-12-03/",
-   "desc": "Älskad Austen-klassiker i kvick nytappning, tidernas vassaste Florida-deckare, rafflande blåljusdrama från Belfast och julmys med britternas favoritveterinär. Dessutom Kristen Stewarts regidebut, Spielbergs matinémästerverk, en underbar dokumentär om betong (!) och en ljuvlig nostalgitripp till 60-talets Swinging London med Michael Caine.",
+   "desc": "Älskad Austen-klassiker i kvick nytappning, tidernas vassaste Florida-deckare, rafflande blåljusdrama från Belfast och julmys med britternas favoritveterinär. Dessutom Kristen Stewarts regidebut, Spielbergs matinésuccé, en underbar dokumentär om betong (!) och en ljuvlig nostalgitripp till 60-talets Swinging London med Michael Caine.",
    "img": "https://static.bonniernews.se/ba/3cbf4344-773d-4c6a-83bc-3a890e8a1549.jpeg?io=1&width=1000",
    "t": 1796315102000,
    "theme": "Kultur"
@@ -1329,16 +1399,6 @@
    "img": "https://static.bonniernews.se/ba/be3740fd-e7d2-4ff4-aba8-58fd8ee8de76.jpeg?io=1&width=1000",
    "t": 1796272487000,
    "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Lisa Magnusson: Radhuset i Enskede är perfekt – men hur kul är det?",
-   "link": "https://www.dn.se/ledare/lisa-magnusson-radhuset-i-enskede-ar-perfekt-men-hur-kul-ar-det/",
-   "desc": "Nu ligger ”dockhuset” i Enskede-idyllen ute för försäljning. Jag anar slutet på en era.",
-   "img": "https://static.bonniernews.se/ba/87662236-f6fd-4cd4-a243-9b2ca9b30786.jpeg?io=1&width=1000",
-   "t": 1796272244000,
-   "theme": "Analys"
   },
   {
    "feed": "dn",
@@ -1873,86 +1933,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Hotet mot försvarsindustrins miljardaffärer: ”Brist på arbetskraft”",
-   "link": "https://www.dn.se/sverige/hotet-mot-forsvarsindustrins-miljardaffarer-brist-pa-arbetskraft/",
-   "desc": "ÖRNSKÖLDSVIK. Krigshotet driver Europas upprustning. På fem år har omsättningen i Sveriges försvarsindustri femdubblats. I förra veckan fick BAE System Hägglunds en beställning värd 60 miljarder kronor – en av de största i svensk historia. Men någon ska bemanna industrin – och i Örnsköldsvik håller arbetskraften på att ta slut.",
-   "img": "https://static.bonniernews.se/ba/93685d61-8f10-46a1-be0d-c1055c949fdd.jpeg?io=1&width=1000",
-   "t": 1796189065000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "”Hur ser vi till att barnen inte bråkar om stugan?”",
-   "link": "https://www.dn.se/ekonomi/hur-ser-vi-till-att-barnen-inte-brakar-om-stugan/",
-   "desc": "Fyra syskon ska få dela på sommarhuset. Men hur kan föräldrarna minimera risken för konflikter redan nu, medan de fortfarande lever? Kan det vara ett alternativ att anlita ett företag som tar hand om skötseln av huset? Och vad händer om ett syskon vill tvinga fram en försäljning? Advokat och famljerättsexpert Mia Edwall Insulander ger råd om samägandeavtal.",
-   "img": "https://static.bonniernews.se/ba/8851469a-6bd5-48ca-be8f-c6607460fb9b.jpeg?io=1&width=1000",
-   "t": 1796188762000,
-   "theme": "Ekonomi"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Schröder nära krasch – parerade med jättehopp: ”Jag höll andan”",
-   "link": "https://www.dn.se/sport/schroder-nara-krasch-parerade-med-jattehopp-jag-holl-andan/",
-   "desc": "PAISLEY. Lagkamraten Anna Anvegård höll andan. Sedan såg hon Felicia Schröder reagera blixtsnabbt. 19-åringen var nära, nära att krascha in en reklamskylt i VM-playoffet i Skottland. – Den stod lite för nära, men jag hann hoppa, säger jättetalangen.",
-   "img": "https://static.bonniernews.se/ba/92750eb8-d6e1-464e-9ce1-a8620bea9e61.jpeg?io=1&width=1000",
-   "t": 1796187569000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Julhaverikommissionen: NK julskyltar med Bergman 2017",
-   "link": "https://www.dn.se/kultur/julhaverikommissionen-nk-julskyltar-med-bergman-2017/",
-   "desc": "I DN Kulturs adventskalender blickar vi tillbaka på olycklig eller misslyckad julstämning. I dag skriver Kristofer Ahlström om när NK skyltade med ”Fanny och Alexander”.",
-   "img": "https://static.bonniernews.se/ba/058cba6e-f1bb-4290-93a3-bf26adfde218.jpeg?io=1&width=1000",
-   "t": 1796186055000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Hans Strandberg: ”Oraklet från Omaha” byggde framgång på tålamod",
-   "link": "https://www.dn.se/ekonomi/hans-strandberg-warren-buffett-visade-att-talamod-lonar-sig/",
-   "desc": "Warren Buffett har kallats tidernas bästa investerare. Hans knep verkar självklara, men har gjort att han flera gånger varit världens rikaste man.",
-   "img": "https://static.bonniernews.se/ba/c1d469dd-7d3e-4306-b6b0-7884334692de.jpeg?io=1&width=1000",
-   "t": 1796170324000,
-   "theme": "Ekonomi"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Warren Buffett är död – blev 96 år",
-   "link": "https://www.dn.se/ekonomi/warren-buffett-ar-dod-blev-96-ar/",
-   "desc": "Den världsberömda finansmannen och filantropen Warren Buffett har dött. Han var en av världens rikaste personer och avgick som vd från sitt investmentbolag i januari i år. Warren Buffett blev 96 år gammal.",
-   "img": "https://static.bonniernews.se/ba/8ef31d5e-0173-4676-86a0-941017fba0cc.jpeg?io=1&width=1000",
-   "t": 1796167796000,
-   "theme": "Ekonomi"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Namn och Nytt: Fiskbullar och Tiger Woods",
-   "link": "https://www.dn.se/kultur/namn-och-nytt-fiskbullar-och-tiger-woods/",
-   "desc": "Här är dagens Namn och Nytt. En klassisk avdelning i DN – varje dag sedan 1909. Nuförtiden med kåserier, serier och läsarnas bidrag.",
-   "img": "https://static.bonniernews.se/ba/e530482a-9e73-43dc-a5f0-fcbe0f586050.jpeg?io=1&width=1000",
-   "t": 1796166000000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Johan Esk: Plast och stängt tak öppnar för en svensk VM-sommar",
-   "link": "https://www.dn.se/sport/johan-esk-plast-och-stangt-tak-oppnar-for-en-svensk-vm-sommar/",
-   "desc": "Sverige var skakat mot Skottland men efter 2–0 talar allt för en VM-sommar i Brasilien. Inte minst för att vägen nu går via en match på plast.",
-   "img": "https://static.bonniernews.se/ba/648360c8-8d29-437d-80b2-921ded894a7a.jpeg?io=1&width=1000",
-   "t": 1796161218000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Det Pål Hollender skriver om är svårt att publicera i DN",
    "link": "https://www.dn.se/kultur/det-pal-hollender-skriver-om-ar-svart-att-publicera-i-dn/",
    "desc": "Pål Hollenders ”Såld” är underhållande läsning om konst och kontroverser. Men det blir tröttsamt i längden med kvinnoaffärer, fylleslag och knarkpartyn utan minsta självinsikt, skriver Valerie Kyeyune Backström.",
@@ -2009,6 +1989,26 @@
    "img": "https://static.bonniernews.se/ba/3f475439-df3e-4240-938e-9eba517954e7.jpeg?io=1&width=1000",
    "t": 1796119200000,
    "theme": "Kultur"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Tottenham vs Fulham live updates: Premier League team news, predictions and more",
+   "link": "https://www.nytimes.com/athletic/live-blogs/tottenham-vs-fulham-live-updates-premier-league-score-result/gSxf5Fm1vPrr/",
+   "desc": "Follow live as Spurs take on Fulham looking for a sixth win in seven games.",
+   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/gSxf5Fm1vPrr_4cGmKprU6Bb1_1440x958.jpg",
+   "t": 1796320984000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "German clubs vote to keep 50+1 ownership model: What does it mean for the Bundesliga's future?",
+   "link": "https://www.nytimes.com/athletic/7834291/2026/12/03/germany-bundesliga-ownership-50-plus-one/",
+   "desc": "There were 30 clubs votes in its favour, three others abstained while Wolfsburg and Bayer Leverkusen voted against the model.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03115955/GettyImages-1413309075-scaled.jpg",
+   "t": 1796320475000,
+   "theme": "Fotboll"
   },
   {
    "feed": "athletic",
@@ -2128,16 +2128,6 @@
    "desc": "Recap as Arsenal and Manchester City played out a dramatic 2-2 draw in the Premier League.",
    "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/Uq3Kqk9Hsq0S_cLkGWYxZfVPR_1440x944.jpg",
    "t": 1796298675000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Bradley Barcola, we owe you an apology. Plus: Estevao's late winner saves Xabi Alonso",
-   "link": "https://www.nytimes.com/athletic/7833615/2026/12/03/barcola-estevao-alonso-tafc/",
-   "desc": "The forward's first Premier League goal earned Liverpool a dramatic win",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03062917/GettyImages-2307373067-scaled.jpg",
-   "t": 1796298334000,
    "theme": "Fotboll"
   },
   {
@@ -2268,16 +2258,6 @@
    "desc": "Georgia, Utah and Texas lead the College Football Playoff rankings entering championship week.",
    "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/mHj4JDm8IFy6_HsXCTqK2TRDB_1440x960.jpg",
    "t": 1796179089000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "How Chuba Hubbard, Panthers claimed key win over Buccaneers on ‘Monday Night Football’",
-   "link": "https://www.nytimes.com/athletic/live-blogs/panthers-vs-buccaneers-live-score-updates-nfl-mnf-result/7mso18HdVebH/",
-   "desc": "Carolina (6-5) won NFC South matchup 38-20 to strengthen grip on division and wrap Week 12.",
-   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/7mso18HdVebH_jdLmtkEyyDkn_1440x976.jpg",
-   "t": 1796103609000,
    "theme": "Fotboll"
   },
   {
