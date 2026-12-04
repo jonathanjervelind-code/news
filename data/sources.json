@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-04T05:13:28Z",
+ "fetched": "2026-12-04T05:21:20Z",
  "report": {
   "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 24,
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 57,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 20,
   "https://www.dn.se/rss/": 117,
-  "https://www.nytimes.com/athletic/rss/news/": 26,
+  "https://www.nytimes.com/athletic/rss/news/": 27,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
@@ -2143,21 +2143,61 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "The Tyne-Wear derby is a derby with a difference. It's time for Newcastle to turn up",
-   "link": "https://www.nytimes.com/athletic/7833934/2026/12/04/newcastle-sunderland-tyne-wear-derby-2/",
-   "desc": "It is 16 years since the most recent home win against Sunderland - and it is a fixture that has left the St James' Park club with some scars",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03104754/GettyImages-2267826887-scaled-e1796312904955.jpg",
-   "t": 1796361081000,
+   "title": "Patrick Mahomes, Chiefs earn a gritty 17-10 win over Rams on NFL ‘Thursday Night Football’: Live updates and reaction",
+   "link": "https://www.nytimes.com/athletic/live-blogs/chiefs-vs-rams-live-score-updates-nfl-tnf-result/1TGEhuARacpA/",
+   "desc": "Kansas City improves to 9-3 on the season, complicating Los Angeles’ playoff hopes",
+   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/1TGEhuARacpA_5lYX7ktYaYRf_1440x960.jpg",
+   "t": 1796361611000,
    "theme": "Fotboll"
   },
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Patrick Mahomes, Chiefs earn a gritty 17-10 win over Rams on NFL ‘Thursday Night Football’: Live updates and reaction",
-   "link": "https://www.nytimes.com/athletic/live-blogs/chiefs-vs-rams-live-score-updates-nfl-tnf-result/1TGEhuARacpA/",
-   "desc": "Kansas City improves to 9-3 on the season, complicating Los Angeles’ playoff hopes",
-   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/1TGEhuARacpA_5lYX7ktYaYRf_1440x960.jpg",
-   "t": 1796361010000,
+   "title": "Why Xabi Alonso's Chelsea predicament is very different to his messy Real Madrid exit",
+   "link": "https://www.nytimes.com/athletic/7833567/2026/12/04/xabi-alonso-real-madrid-chelsea-column/",
+   "desc": "A year ago, Alonso's brief but tumultuous spell at the Bernabeu was coming to an end. What lessons will he have learnt from that experience?",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03101159/GettyImages-2308035932-scaled-e1796310746612.jpg",
+   "t": 1796361403000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "London calling Arsenal: 11 games, 43 days, 70 miles and a homely Christmas",
+   "link": "https://www.nytimes.com/athletic/7830616/2026/12/04/arsenal-london-calling-travel-sleep/",
+   "desc": "The champions meet four of their five city rivals in the space of 29 December days, and all four of those derbies are away",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03104915/arsenal.jpg",
+   "t": 1796361273000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Premier League predictions: Arsenal vs Tottenham, Chelsea vs Liverpool and the rest of GW14",
+   "link": "https://www.nytimes.com/athletic/7833814/2026/12/04/premier-league-predictions-gw14/",
+   "desc": "Who do our writers back this week? Are they, the algorithm, a child or the subscribers top of the leaderboard? Here is The Athletic's guide",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03171603/gameweek-14-promo-1.png",
+   "t": 1796361190000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Xabi Alonso made considered choices as a player. As a coach, he is misstepping",
+   "link": "https://www.nytimes.com/athletic/7830432/2026/12/04/xabi-alonso-chelsea-coach-career/",
+   "desc": "The Spaniard is under scrutiny at Chelsea and his Liverpool past may not help him when the clubs meet on Saturday",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03093012/GettyImages-2307349396-1-scaled-e1796308227304.jpg",
+   "t": 1796361136000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "The Tyne-Wear derby is a derby with a difference. It's time for Newcastle to turn up",
+   "link": "https://www.nytimes.com/athletic/7833934/2026/12/04/newcastle-sunderland-tyne-wear-derby-2/",
+   "desc": "It is 16 years since the most recent home win against Sunderland - and it is a fixture that has left the St James' Park club with some scars",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03104754/GettyImages-2267826887-scaled-e1796312904955.jpg",
+   "t": 1796361081000,
    "theme": "Fotboll"
   },
   {
@@ -2273,41 +2313,11 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Luke Chambers on his new contract, loan spells and a future at Liverpool: 'I'm just getting started'",
-   "link": "https://www.nytimes.com/athletic/7831081/2026/12/03/luke-chambers-liverpool-contract-interview/",
-   "desc": "The young left-back has signed a new three-year deal at Anfield as he seeks to make an impact for Andoni Iraola's side in the Premier League",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03102438/GettyImages-2296766512-scaled-e1796311509335.jpg",
-   "t": 1796314225000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
    "title": "DeSean Jackson named Bethune-Cookman head football coach",
    "link": "https://www.nytimes.com/athletic/7834020/2026/12/03/desean-jackson-bethune-cookman-college-football-head-coach/",
    "desc": "Jackson coached the past two seasons at Delaware State, where in 2025, he led the Hornets to their best record in almost two decades.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03101435/GettyImages-2295588748-scaled.jpg",
    "t": 1796313004000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Fantasy football Week 13 injury report: Backup plans and pivots to help you win",
-   "link": "https://www.nytimes.com/athletic/7832128/2026/12/03/fantasy-football-week-13-injury-report-backup-plans-pivots/",
-   "desc": "The crucial injury situations to monitor and smart Plan Bs for your fantasy lineup.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03082153/GettyImages-2307411397-scaled.jpg",
-   "t": 1796312258000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Campbell Wright just made U.S. history in biathlon, thanks to 'delusional confidence'",
-   "link": "https://www.nytimes.com/athletic/7831877/2026/12/03/campbell-wright-us-biathlon-world-cup-win-olympics/",
-   "desc": "Wright, the first U.S. biathlete to win a standalone World Cup race, said the breakthrough came thanks to a simple mindset — belief.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03093354/GettyImages-2307369980-scaled.jpg",
-   "t": 1796310095000,
    "theme": "Fotboll"
   },
   {
