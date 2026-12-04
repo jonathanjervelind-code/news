@@ -1,387 +1,406 @@
 {
- "date": "2026-12-04",
- "slot": "lunch",
- "items": [
-  {
-   "theme": "Sverige",
-   "title": "Nya regeringen klar: Busch blir utrikesminister",
-   "what": "Ulf Kristersson presenterade i dag sin regering med M, KD, L och C. Åtta ministrar är nya, och Ebba Busch blir utrikesminister.",
-   "means": "M får 11 statsråd, KD och L fem var och C fyra. Regeringen har inte egen majoritet och måste förhandla för varje beslut. Kristersson säger att han ska förhandla med alla partier som vill. Flera nya C-ministrar har tidigare kritiserat honom hårt, bland annat för samarbetet med SD.",
-   "timeline": [
+  "date": "2026-12-04",
+  "slot": "kvall",
+  "items": [
     {
-     "d": "Sep 2026",
-     "t": "Valet ger inget tydligt regeringsunderlag"
+      "theme": "Världen",
+      "title": "Explosion i Rysslands främsta kärnvapencenter dödade fem",
+      "what": "Fem anställda dog i en explosion vid det ryska kärnvapencentret i Sarov på torsdagen. Myndigheterna säger att ingen radioaktivitet har läckt ut.",
+      "means": "Sarov är en stängd stad där Sovjetunionens första atombomb togs fram, och centret utvecklar fortfarande Rysslands kärnvapen. Enligt centret löste en krutladdning ut av sig själv i en verkstad. Uppgifterna går inte att kontrollera. Ryssland brukar ge lite information om olyckor vid hemliga anläggningar.",
+      "timeline": [
+        {
+          "d": "1946",
+          "t": "Hemligt kärnvapenlabb grundas i Sarov"
+        },
+        {
+          "d": "1949",
+          "t": "Sovjets första atombomb provsprängs"
+        },
+        {
+          "d": "Aug 2019",
+          "t": "Fem dör i explosion vid ryskt robottest"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/b3335e20-a774-4692-81e1-e1770f07817b.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/varlden/fem-doda-efter-explosion-med-allvarliga-konsekvenser-pa-rysk-karnanlaggning/"
+        },
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771"
+        }
+      ]
     },
     {
-     "d": "30 nov",
-     "t": "Riksdagen väljer Kristersson igen"
+      "theme": "Sverige",
+      "title": "SD och tre regeringspartier enade om budget, utan Centern",
+      "what": "M, KD, L och SD är överens om en budget. Enligt DN:s källor drog Centerpartiet, som sitter i regeringen, tillbaka sitt förhandlingsmandat i sista stund.",
+      "means": "I går sa SD att partiet skulle rösta nej till budgeten från M, KD och L. Nu har de fyra gamla Tidöpartierna ändå enats. Det betyder att ett av de fyra regeringspartierna står utanför budgetuppgörelsen. Enligt DN förbereder sig C-ledamöterna på ett extramöte om budgeten i helgen.",
+      "timeline": [
+        {
+          "d": "30 nov",
+          "t": "Kristersson väljs till statsminister igen"
+        },
+        {
+          "d": "I går",
+          "t": "SD säger nej till budgeten från M, KD och L"
+        },
+        {
+          "d": "I dag",
+          "t": "Ny regering, och budgetuppgörelse utan C"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/f50a9a4e-2d38-426b-bf97-2701c77c5d8b.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sverige/tidopartierna-overens-om-budget/"
+        },
+        {
+          "name": "GP",
+          "url": "https://www.gp.se/nyheter/sverige/tidopartierna-overens-om-budget.c10a32fb-d46a-5075-9294-b7446f969470"
+        }
+      ]
     },
     {
-     "d": "I dag",
-     "t": "Den nya regeringen presenteras"
+      "theme": "Vetenskap",
+      "title": "Nasa-konsult stal hjul från månbil och sålde det på Facebook",
+      "what": "En tidigare konsult hos Nasa har erkänt att ha stulit ett hjul från månbilen Viper. Hjulet är värt över 40 000 dollar men lades ut för 2 000 dollar.",
+      "means": "Viper är en robotbil som ska leta efter is vid månens sydpol. Is där kan ge vatten, syre och raketbränsle till framtida baser. Nasa ställde in uppdraget 2024 av kostnadsskäl men tog senare upp det igen, och bilen kan snart skjutas upp. Hjulet lades ut på Facebook Marketplace.",
+      "timeline": [
+        {
+          "d": "Juli 2024",
+          "t": "Nasa ställer in Viper av kostnadsskäl"
+        },
+        {
+          "d": "2025",
+          "t": "Nasa väcker liv i uppdraget igen"
+        },
+        {
+          "d": "3 dec",
+          "t": "Konsulten erkänner stölden"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/03/multimedia/03xp-nasa/03xp-nasa-mediumSquareAt3X-v2.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/03/science/space/nasa-contractor-stolen-lunar-rover-wheel.html"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/nasa-contractor-admits-stealing-lunar-rover-wheel-listing-facebook-marketplace/"
+        }
+      ]
+    },
+    {
+      "theme": "Världen",
+      "title": "Ryssland sprider falskt samtal mellan Macron och Burnham",
+      "what": "Ryssland kallade upp Frankrikes och Storbritanniens ambassadörer om ett påstått samtal mellan Macron och Burnham. Båda länderna säger att utskriften är förfalskad.",
+      "means": "I utskriften planerar ledarna att blockera Kaliningrad och Krim. Kreml säger att den visar att Europa vill förlänga kriget, och rysk statlig tv har hotat länderna med kärnvapen. Enligt NYT vill Moskva använda den för att hålla Europa utanför de USA-ledda fredssamtalen om Ukraina.",
+      "timeline": [
+        {
+          "d": "Feb 2022",
+          "t": "Ryssland invaderar Ukraina"
+        },
+        {
+          "d": "2025",
+          "t": "USA börjar leda samtal om fred"
+        },
+        {
+          "d": "3 dec",
+          "t": "Utskriften sprids, ambassadörer kallas upp"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/04/multimedia/04-int-UK-RUSSIA-DIPLO-1-cvfk/04-int-UK-RUSSIA-DIPLO-1-cvfk-mediumSquareAt3X-v2.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine"
+        },
+        {
+          "name": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/04/a-fake-transcript-had-macron-and-burnham-plotting-to-blockade-kaliningrad-and-crimea-now-russian-state-tv-is-threatening-france-and-britain-with-nuclear-annihilation"
+        }
+      ]
+    },
+    {
+      "theme": "Ekonomi",
+      "title": "USA förlorade 6 000 jobb i november, men arbetslösheten sjönk",
+      "what": "Amerikanska arbetsgivare minskade antalet jobb med 6 000 i november, när ekonomer väntade 90 000 nya. Ändå sjönk arbetslösheten till 4 procent.",
+      "means": "Förklaringen är enligt NYT att befolkningen växer långsammare, så det behövs färre nya jobb för att hålla arbetslösheten nere. Invandringen har minskat, och USA:s befolkning väntas krympa för första gången. Lönerna ökar nu långsammare än priserna. Siffrorna kommer inför centralbanken Feds nästa räntebesked.",
+      "timeline": [
+        {
+          "d": "2025",
+          "t": "Invandringen till USA minskar kraftigt"
+        },
+        {
+          "d": "3 dec",
+          "t": "Prognos: befolkningen kommer att krympa"
+        },
+        {
+          "d": "I dag",
+          "t": "Jobben minskar, arbetslösheten sjunker"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-labor-market-qlmc/04biz-jobs-report-labor-market-qlmc-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/"
+        }
+      ]
+    },
+    {
+      "theme": "Världen",
+      "title": "Andreas Malm gripen i Paris av poliser utklädda till matbud",
+      "what": "Den svenske forskaren Andreas Malm greps i Paris inför ett föredrag på Sorbonne. Franska inrikesministeriet har beslutat att han ska utvisas.",
+      "means": "Malm forskar i humanekologi vid Lunds universitet. Han är känd för boken ”How to Blow Up a Pipeline” från 2021, som försvarar sabotage mot fossil infrastruktur, och engagerar sig för palestiniernas sak. Hans brittiska förlag kallar gripandet ett angrepp på yttrandefriheten, och vänsterledaren Mélenchon har fördömt det.",
+      "timeline": [
+        {
+          "d": "2021",
+          "t": "Malm ger ut ”How to Blow Up a Pipeline”"
+        },
+        {
+          "d": "2023",
+          "t": "Hans idéer kopplas till protester i Frankrike"
+        },
+        {
+          "d": "I dag",
+          "t": "Gripen i Paris inför föredrag på Sorbonne"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/ad92b927-c467-48be-81f0-3c979675133e.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/varlden/poliser-utkladda-till-uber-eats-bud-grep-andreas-malm-angrepp-pa-yttrandefriheten/"
+        },
+        {
+          "name": "Arab News",
+          "url": "https://www.arabnews.com/world/france-expels-pro-palestinian-swedish-academic-3015245"
+        }
+      ]
+    },
+    {
+      "theme": "Teknik",
+      "title": "Apple och Amazon vill att AI ska minnas allt du säger",
+      "what": "Den senaste Apple Watch och ett nytt armband från Amazon kan lyssna på vardagssamtal och sammanfatta dem med AI. När NYT testade dem blev folk i närheten illa till mods.",
+      "means": "Tanken är ett yttre minne: prylen spelar in och påminner om vad som sades och lovades. Men den som pratar med användaren har inte alltid gått med på att bli inspelad. I Sverige är det lagligt att spela in ett samtal man själv är med i. Det väcker frågor om integritet och om hur samtal förändras när allt kan sparas.",
+      "timeline": [
+        {
+          "d": "April 2024",
+          "t": "AI-knappen Humane Ai Pin säljs och floppar"
+        },
+        {
+          "d": "Juli 2025",
+          "t": "Amazon köper Bee, ett armband som lyssnar"
+        },
+        {
+          "d": "I dag",
+          "t": "NYT testar prylarna på sin omgivning"
+        }
+      ],
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-bee-recorded-conversations.html"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2025/07/22/amazon-acquires-bee-the-ai-wearable-that-records-everything-you-say/"
+        }
+      ]
+    },
+    {
+      "theme": "USA",
+      "title": "Eric Trump startar fond som lovar särskild tillgång till affärer",
+      "what": "Presidentens son Eric Trump har startat riskkapitalfonden Perigon. Fonden lovar investerare särskild tillgång till affärer.",
+      "means": "Han följer sin bror Donald Trump Jr., som är delägare i fonden 1789 Capital. Kritiker menar att familjens affärer blandas ihop med presidentens makt, eftersom bolag kan vilja ha Trumps söner som ägare för att få gehör. Frågan kan växa när Demokraterna tar över kongressen och får makt att granska.",
+      "timeline": [
+        {
+          "d": "Nov 2024",
+          "t": "Trump Jr. går in i fonden 1789 Capital"
+        },
+        {
+          "d": "Mars 2026",
+          "t": "Sönerna bakom stor satsning på drönare"
+        },
+        {
+          "d": "I dag",
+          "t": "Eric Trump lanserar fonden Perigon"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/03/multimedia/dc-erictrump-fund-qlvz/dc-erictrump-fund-qlvz-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html"
+        }
+      ]
+    },
+    {
+      "theme": "Världen",
+      "title": "Därför strider Frankrike och Vanuatu om två obebodda öar",
+      "what": "Vanuatu vill att Frankrike lämnar ifrån sig öarna Matthew och Hunter i Stilla havet. Öarna ger Frankrike kontroll över ett stort fiskevatten.",
+      "means": "Öarna ligger mellan Vanuatu och Nya Kaledonien, som Frankrike styr. Vanuatu var en fransk-brittisk koloni fram till 1980 och har gjort anspråk på öarna sedan dess. Den som äger en ö får också havet runt den, upp till 200 sjömil ut. I september vände sig Vanuatu till FN:s domstol i Haag.",
+      "timeline": [
+        {
+          "d": "1980",
+          "t": "Vanuatu blir självständigt"
+        },
+        {
+          "d": "Mars 2026",
+          "t": "Länderna förhandlar om öarna"
+        },
+        {
+          "d": "Sep 2026",
+          "t": "Vanuatu tar tvisten till domstolen i Haag"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/b77793f7-a378-475a-8879-212f3db166ea.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/varlden/darfor-slass-frankrike-om-tva-obebodda-oar-i-stilla-havet/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/9/1/vanuatu-pushes-france-to-accept-icj-jurisdiction-in-pacific-islands-dispute"
+        }
+      ]
+    },
+    {
+      "theme": "Film",
+      "title": "Villeneuve: sista Dune-filmen varnar för ledare som ses som frälsare",
+      "what": "Den 16 december har ”Dune: Part Three” svensk premiär. Regissören Denis Villeneuve säger till DN att filmen vill varna för messiansk ledarkult.",
+      "means": "Filmen bygger på ”Dune Messiah”, Frank Herberts uppföljare från 1969. Där blir hjälten Paul Atreides en härskare som dyrkas och i vars namn ett heligt krig förs. Herbert ville visa faran med karismatiska ledare, något han tyckte att många läsare missade i den första boken.",
+      "timeline": [
+        {
+          "d": "1965",
+          "t": "Frank Herbert ger ut ”Dune”"
+        },
+        {
+          "d": "2021",
+          "t": "Villeneuves första Dune-film"
+        },
+        {
+          "d": "2024",
+          "t": "”Dune: Part Two” blir en stor succé"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/363122d7-c59c-408f-a82b-77e5a53a7450.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/kultur/denis-villeneuve-om-dune-3-vi-vill-varna-for-messiansk-ledarkult/"
+        }
+      ]
+    },
+    {
+      "theme": "Fotboll",
+      "title": "Arteta behåller Dowman, Tottenham hoppas på Maddison i derbyt",
+      "what": "Arsenal har inga planer på att låna ut Max Dowman i januari, säger Mikel Arteta. Dowman fyller 17 den 31 december och kan då lånas ut.",
+      "means": "Dowman blev i fjol Arsenals yngsta spelare i Premier League, 15 år gammal. Nästa motstånd i ligan är Tottenham, och Spurs tränare Roberto De Zerbi tror att James Maddison är tillbaka. Han gjorde båda målen mot Sunderland. Arsenal har spelat oavgjort i de två senaste ligamatcherna.",
+      "timeline": [
+        {
+          "d": "Aug 2025",
+          "t": "Dowman debuterar som 15-åring"
+        },
+        {
+          "d": "Förra helg",
+          "t": "2–2 mot City efter sen handsdebatt"
+        },
+        {
+          "d": "I onsdags",
+          "t": "1–1 mot Brentford efter sen kvittering"
+        }
+      ],
+      "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/06074930/GettyImages-2302373320-scaled-e1793969394814.jpg",
+      "sources": [
+        {
+          "name": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7836361/2026/12/04/no-plan-for-arsenal-to-loan-out-max-dowman-in-january-mikel-arteta/"
+        },
+        {
+          "name": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7836160/2026/12/04/james-maddison-tottenham-fitness-arsenal-de-zerbi/"
+        }
+      ]
+    },
+    {
+      "theme": "Vetenskap",
+      "title": "Snöflugan överlever kyla som borde döda den",
+      "what": "Snöflugor är vinglösa harkrankar som vandrar omkring på snön mitt i vintern. Quanta berättar hur de klarar temperaturer som dödar nästan allt annat liv.",
+      "means": "Insekter är växelvarma och stelnar i kyla. Snöflugan har samlat knep från hela djurriket: frostskyddsämnen i kroppen, egen värme från musklerna och förmågan att släppa ett ben som börjar frysa, så att isen inte sprider sig in i kroppen. Därför kan den hålla sig rörlig när andra insekter står still.",
+      "timeline": [
+        {
+          "d": "2023",
+          "t": "Studie: flugan kapar ben som börjar frysa"
+        },
+        {
+          "d": "Mars 2026",
+          "t": "Forskare visar att flugan gör egen värme"
+        },
+        {
+          "d": "I dag",
+          "t": "Quanta samlar forskningen om snöflugor"
+        }
+      ],
+      "img": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Default.webp",
+      "sources": [
+        {
+          "name": "Quanta Magazine",
+          "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/"
+        },
+        {
+          "name": "Northwestern Now",
+          "url": "https://news.northwestern.edu/stories/2026/03/some-like-it-cold-snow-flies-create-their-own-heat-to-avoid-freezing"
+        }
+      ]
     }
-   ],
-   "img": "https://static.bonniernews.se/ba/457a1d98-ee40-44bc-9b65-66bb04dcabc7.jpeg?io=1&width=1000",
-   "sources": [
+  ],
+  "quiz": [
     {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/sverige-har-fatt-en-ny-regering/"
+      "q": "Varför kunde arbetslösheten i USA sjunka trots att antalet jobb minskade?",
+      "a": [
+        "Staten anställde fler",
+        "Befolkningen växer långsammare",
+        "Lönerna sjönk kraftigt"
+      ],
+      "r": 1
     },
     {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/de-nya-c-ministrarnas-harda-ord-om-sd-och-kristersson/"
+      "q": "Vad ger öarna Matthew och Hunter den som äger dem?",
+      "a": [
+        "Kontroll över ett stort fiskevatten",
+        "Stora fyndigheter av guld",
+        "En egen plats i FN:s säkerhetsråd"
+      ],
+      "r": 0
     },
     {
-     "name": "DN",
-     "url": "https://www.dn.se/kultur/detta-ar-nya-kulturministern-niels-paarup-petersen/"
+      "q": "Vilket parti sitter i regeringen men står utanför budgetuppgörelsen?",
+      "a": [
+        "Liberalerna",
+        "Kristdemokraterna",
+        "Centerpartiet"
+      ],
+      "r": 2
     }
-   ]
-  },
-  {
-   "theme": "USA",
-   "title": "Trumps supergrupp gjorde av med 471 miljoner dollar och förlorade",
-   "what": "MAGA Inc., Trumps egen valkampanjgrupp, spenderade nästan alla sina pengar inför mellanårsvalet. I slutet av november fanns 3,5 miljoner dollar kvar.",
-   "means": "Gruppen var Trumps främsta verktyg för att påverka republikanernas kandidater. Nu har Demokraterna tagit över representanthuset med bred marginal. Med tomma kassor och två år kvar på sin sista mandatperiod får Trump svårare att styra partiet inför nästa presidentval.",
-   "timeline": [
-    {
-     "d": "Mars 2026",
-     "t": "Gruppen sitter på runt 300 miljoner dollar"
-    },
-    {
-     "d": "Okt 2026",
-     "t": "277 miljoner läggs i en sen valkampanj"
-    },
-    {
-     "d": "Nov 2026",
-     "t": "Demokraterna vinner representanthuset"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/04/multimedia/04pol-trump-cash-fwgp/04pol-trump-cash-fwgp-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Ukrainas störning får ryska drönare att slå ner på måfå",
-   "what": "Ukraina har byggt en störningskupol över Kyiv som får Rysslands jetdrivna drönare att tappa sina mål. När styrsignalen bryts faller de i stället var som helst.",
-   "means": "Störningen räddar många av de mål Ryssland siktar på, men drönarna exploderar ändå någonstans. Enligt DN har över 100 personer skadats i Kyiv på två dygn. Den 3 december dödades fem personer när drönare träffade bland annat köpcentrum i staden.",
-   "timeline": [
-    {
-     "d": "Sep 2022",
-     "t": "Ryssland börjar använda iranska drönare"
-    },
-    {
-     "d": "2 dec",
-     "t": "Ryska anfall träffar operan i Kyiv"
-    },
-    {
-     "d": "3 dec",
-     "t": "Fem döda när drönare träffar köpcentrum"
-    }
-   ],
-   "img": "https://static.bonniernews.se/cfcdn-screen9/img/6/s/6sYZ9etei4jE1lTOszeZRw_image/image.jpg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/nu-avgor-slumpen-var-ryska-dronare-slar-ner/"
-    },
-    {
-     "name": "Ukrainska Pravda",
-     "url": "https://www.pravda.com.ua/eng/news/2026/12/03/8065785/"
-    }
-   ]
-  },
-  {
-   "theme": "Hälsa",
-   "title": "Barns död väcker frågor om genterapi mot hjärnsjukdomar",
-   "what": "Ett barn har dött i en studie av genterapi mot en hjärnsjukdom. Läkarna vet inte säkert varför, och inte heller vad de ska pröva härnäst.",
-   "means": "Hjärnan skyddas av blod-hjärnbarriären, som stoppar det mesta i blodet från att nå nervcellerna. Det skyddar oss, men gör det svårt att få dit nya gener. Forskare försöker bygga virus som tar sig igenom barriären. Dödsfallet visar hur lite man ännu vet om vad som händer när det lyckas.",
-   "timeline": [
-    {
-     "d": "1999",
-     "t": "Jesse Gelsinger dör i en genterapistudie"
-    },
-    {
-     "d": "2025",
-     "t": "Capsida pausar studie efter att barn dött"
-    },
-    {
-     "d": "Nov 2026",
-     "t": "Orsaken till dödsfallet är fortfarande oklar"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/04/science/04SCI-gene-therapy/04SCI-gene-therapy-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/04/science/brain-gene-therapy-death.html"
-    },
-    {
-     "name": "STAT",
-     "url": "https://www.statnews.com/2026/11/17/capsida-gene-therapy-trial-death-follow-up-investigation/"
-    }
-   ]
-  },
-  {
-   "theme": "Ekonomi",
-   "title": "Inflationen steg till 1,9 procent i november",
-   "what": "Priserna i Sverige steg något mer i november än månaden innan, främst på grund av dyrare energi. Ökningen blev ändå lite mindre än väntat.",
-   "means": "Måttet KPIF ligger nu nära Riksbankens mål på två procent. Nordeas chefsekonom Annika Winsth kallar nivån neutral och säger att den talar för fler höjningar av styrräntan. Samtidigt är elpriset i södra Sverige det högsta på flera år.",
-   "timeline": [
-    {
-     "d": "Okt 2026",
-     "t": "Maten billigare, drivmedel dyrare"
-    },
-    {
-     "d": "I går",
-     "t": "Elpriset i södra Sverige rusar"
-    },
-    {
-     "d": "I dag",
-     "t": "KPIF stiger till 1,9 procent"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/f66f9601-5be7-4eca-b363-520781c576b9.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/ekonomi/inflationen-stiger-ingen-dramatik/"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Nepal förklarar nästan 4 000 saknade döda efter översvämningen",
-   "what": "Nepal har förklarat 3 915 personer som försvann i augusti döda. Den officiella dödssiffran efter katastrofen är nu över 5 300.",
-   "means": "Ett glaciärras och ett jordskred i Himalaya orsakade en flodvåg som drog genom dalar i Nepal och Tibet. Många av de saknade hittades aldrig. Beslutet gör det möjligt för anhöriga att få ersättning och ordna arv. Vintern gör nu livet svårt för de överlevande.",
-   "timeline": [
-    {
-     "d": "Aug 2026",
-     "t": "Glaciärras utlöser flodvåg i Himalaya"
-    },
-    {
-     "d": "Sep 2026",
-     "t": "Över 5 000 saknas i Nepal och Tibet"
-    },
-    {
-     "d": "Dec 2026",
-     "t": "De saknade förklaras döda"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/04/multimedia/04xp-nepal-deaths-ktwv/04xp-nepal-deaths-ktwv-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods"
-    }
-   ]
-  },
-  {
-   "theme": "Kultur",
-   "title": "Turkiet jagar stulna fornfynd på stora museer",
-   "what": "Zeynep Boz leder Turkiets arbete med att få tillbaka plundrade antikviteter. Det har satt henne i konflikt med kända museer och rika samlare.",
-   "means": "Turkiet är ett av världens fornfyndsrikaste länder, och mycket har smugglats ut under 1900-talet. Landet kräver nu tillbaka föremål och använder både rättegångar och diplomati. Frågan om vem som äger det gamla kulturarvet gäller många museer i Europa och USA.",
-   "timeline": [
-    {
-     "d": "1970",
-     "t": "Unesco-konvention mot olaglig handel"
-    },
-    {
-     "d": "2025",
-     "t": "Staty av Marcus Aurelius återlämnas från USA"
-    },
-    {
-     "d": "Mars 2026",
-     "t": "Turkiet trappar upp kulturdiplomatin"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02Turkey-antiquities-01-jzgh/02Turkey-antiquities-01-jzgh-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html"
-    }
-   ]
-  },
-  {
-   "theme": "Klimat",
-   "title": "El Niño driver bort Perus ansjovis från fiskarna",
-   "what": "Varmt vatten från El Niño har drivit ansjovisen utanför Peru bort från fiskebåtarna. Peru ställde in årets andra fiskesäsong.",
-   "means": "Perus ansjovis är världens största fiske räknat i vikt. Det mesta mals till fiskmjöl och fiskolja, som blir foder till odlad lax och räkor. När fisket uteblir blir fodret dyrare för fiskodlingar över hela världen, och fiskeindustrin i Peru riskerar stora förluster.",
-   "timeline": [
-    {
-     "d": "April 2026",
-     "t": "Lägsta fiskekvoten på tio år"
-    },
-    {
-     "d": "Okt 2026",
-     "t": "Andra fiskesäsongen ställs in"
-    },
-    {
-     "d": "I dag",
-     "t": "Bristen sprids till fiskodlingar"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/00CLI-ANCHOVIES-GONE-01-hckf/00CLI-ANCHOVIES-GONE-01-hckf-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html"
-    },
-    {
-     "name": "SeafoodSource",
-     "url": "https://www.seafoodsource.com/news/peru-officially-cancels-the-second-anchovy-season-of-2026"
-    }
-   ]
-  },
-  {
-   "theme": "Samhälle",
-   "title": "En miljon migranter sökte uppehållstillstånd i Spanien",
-   "what": "Spaniens avgående regering lät papperslösa migranter ansöka om laglig status. Omkring en miljon ansökte.",
-   "means": "Sánchez-regeringen ville ge människor som redan bor och arbetar i landet rätt att göra det lagligt. Det går emot trenden i Europa, där de flesta länder skärper reglerna. Efter valet tar högern över, och det är oklart hur den nya regeringen kommer att hantera ansökningarna.",
-   "timeline": [
-    {
-     "d": "2026",
-     "t": "Regeringen beslutar om stor regularisering"
-    },
-    {
-     "d": "Nov 2026",
-     "t": "Högern vinner valet i Spanien"
-    },
-    {
-     "d": "I dag",
-     "t": "Omkring en miljon har ansökt"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/04/multimedia/04spain-immigrant-01-zhpf/04spain-immigrant-01-zhpf-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html"
-    },
-    {
-     "name": "InfoMigrants",
-     "url": "https://www.infomigrants.net/en/post/71024/how-spains-2026-regularization-works"
-    }
-   ]
-  },
-  {
-   "theme": "Vetenskap",
-   "title": "Förlorat glasrecept från Förbjudna staden återskapat",
-   "what": "Forskare har lyckats göra om ett eldfärgat glas från kejsarens verkstad i Peking. Receptet hade gått förlorat.",
-   "means": "Glaset gjordes i Qingdynastins kejserliga glasverkstad och fick sin orangeröda färg av arsenikmineralet realgar. Ingen visste längre exakt hur det gick till. Genom att analysera gamla föremål och pröva i glasugnen har forskarna hittat tillbaka till metoden. Glaset ska visas på Corning Museum of Glass i USA.",
-   "timeline": [
-    {
-     "d": "1696",
-     "t": "Kejsaren grundar glasverkstad i Peking"
-    },
-    {
-     "d": "1912",
-     "t": "Qingdynastin faller"
-    },
-    {
-     "d": "I dag",
-     "t": "Receptet återskapat"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/10/23/multimedia/03SCI-GLASS-stillpromo/03SCI-GLASS-stillpromo-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/04/science/lost-glass-recipe-ancient-china.html"
-    }
-   ]
-  },
-  {
-   "theme": "Fotboll",
-   "title": "Tyska klubbar röstade för att behålla 50+1-regeln",
-   "what": "30 klubbar i Tysklands två högsta ligor röstade för regeln som ger medlemmarna makten. Wolfsburg och Leverkusen röstade emot.",
-   "means": "Regeln säger att klubbens medlemmar ska ha över hälften av rösterna, så att investerare inte kan ta över. Wolfsburg och Leverkusen har undantag eftersom de länge ägts av Volkswagen och Bayer. Konkurrensmyndigheten kräver att regeln gäller lika för alla, och förslag på hur ska vara klara i maj.",
-   "timeline": [
-    {
-     "d": "1998",
-     "t": "Klubbar får bli bolag, men med 50+1"
-    },
-    {
-     "d": "Feb 2024",
-     "t": "Fanprotester stoppar avtal med investerare"
-    },
-    {
-     "d": "I går",
-     "t": "Klubbarna röstar för att behålla regeln"
-    }
-   ],
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03115955/GettyImages-1413309075-scaled.jpg",
-   "sources": [
-    {
-     "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7834291/2026/12/03/germany-bundesliga-ownership-50-plus-one/"
-    }
-   ]
-  },
-  {
-   "theme": "Sport",
-   "title": "Örfilar som sport: så byggdes Power Slap för korta klipp",
-   "what": "Power Slap är världens nyaste kampsport. Två personer turas om att ge varandra en örfil, och tävlingarna är gjorda för virala klipp.",
-   "means": "Ligan startades av UFC-chefen Dana White och växer snabbt på sociala medier. Varje match är några sekunder lång och passar formatet där vi ser korta klipp. Deltagarna får inte rygga undan eller skydda sig. Guardians Long Read frågar vad sporten säger om hur vi tittar på underhållning i dag.",
-   "timeline": [
-    {
-     "d": "Okt 2022",
-     "t": "Nevada godkänner örfilstävlingar"
-    },
-    {
-     "d": "Jan 2023",
-     "t": "Power Slap visas på tv första gången"
-    },
-    {
-     "d": "Juli 2026",
-     "t": "Gala i Belgrad i Serbien"
-    }
-   ],
-   "img": "https://i.guim.co.uk/img/media/ec4208518e27dc780bea01ed1761448b22025b9d/1162_0_2500_2001/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=9b1852fe01ef15f6f6e20d9071411940",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/news/2026/nov/19/nothing-but-highlights-is-power-slap-the-sport-we-deserve"
-    }
-   ]
-  }
- ],
- "quiz": [
-  {
-   "q": "Varför slår ryska drönare ner på måfå i Kyiv?",
-   "a": [
-    "De har för lite bränsle",
-    "Ukrainas störning får dem att tappa målet",
-    "Ryssland siktar på köpcentrum"
-   ],
-   "r": 1
-  },
-  {
-   "q": "Vad används det mesta av Perus ansjovis till?",
-   "a": [
-    "Konserver till Europa",
-    "Gödsel till jordbruket",
-    "Foder till odlad fisk"
-   ],
-   "r": 2
-  },
-  {
-   "q": "Varför har Wolfsburg och Leverkusen undantag från 50+1?",
-   "a": [
-    "De har länge ägts av storföretag",
-    "De ligger i östra Tyskland",
-    "De röstade emot regeln"
-   ],
-   "r": 0
-  }
- ]
+  ]
 }
