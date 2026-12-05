@@ -1,404 +1,409 @@
 {
-  "date": "2026-12-04",
-  "slot": "kvall",
+  "date": "2026-12-05",
+  "slot": "morgon",
   "items": [
     {
-      "theme": "Världen",
-      "title": "Explosion i Rysslands främsta kärnvapencenter dödade fem",
-      "what": "Fem anställda dog i en explosion vid det ryska kärnvapencentret i Sarov på torsdagen. Myndigheterna säger att ingen radioaktivitet har läckt ut.",
-      "means": "Sarov är en stängd stad där Sovjetunionens första atombomb togs fram, och centret utvecklar fortfarande Rysslands kärnvapen. Enligt centret löste en krutladdning ut av sig själv i en verkstad. Uppgifterna går inte att kontrollera. Ryssland brukar ge lite information om olyckor vid hemliga anläggningar.",
+      "theme": "USA",
+      "title": "John Bolton döms till sex månaders fängelse",
+      "what": "Trumps tidigare säkerhetsrådgivare John Bolton dömdes på fredagen till sex månaders fängelse. Han har erkänt att han olagligt behöll hemligstämplad information.",
+      "means": "Bolton var en av Trumps mest kända kritiker efter att han fick lämna Vita huset 2019. Han har sagt att materialet skulle bli underlag för hans memoarer. Fallet ses av många som en del av Trumps uppgörelser med motståndare, men DN:s korrespondent menar att domen främst beror på Boltons egen slarvighet.",
       "timeline": [
         {
-          "d": "1946",
-          "t": "Hemligt kärnvapenlabb grundas i Sarov"
+          "d": "2018",
+          "t": "Bolton blir Trumps säkerhetsrådgivare"
         },
         {
-          "d": "1949",
-          "t": "Sovjets första atombomb provsprängs"
+          "d": "Okt 2025",
+          "t": "Åtalas för hantering av hemlig information"
         },
         {
-          "d": "Aug 2019",
-          "t": "Fem dör i explosion vid ryskt robottest"
+          "d": "Juni 2026",
+          "t": "Erkänner brott enligt spionagelagen"
         }
       ],
-      "img": "https://static.bonniernews.se/ba/b3335e20-a774-4692-81e1-e1770f07817b.jpeg?io=1&width=1000",
+      "img": "https://static01.nyt.com/images/2026/12/03/multimedia/dc-bolton-mjhp/dc-bolton-mjhp-mediumSquareAt3X.jpg",
       "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html"
+        },
         {
           "name": "DN",
-          "url": "https://www.dn.se/varlden/fem-doda-efter-explosion-med-allvarliga-konsekvenser-pa-rysk-karnanlaggning/"
+          "url": "https://www.dn.se/varlden/karl-dalen-straffet-mot-bolton-ar-hart-men-begripligt/"
         },
         {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html"
-        },
-        {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771"
-        }
-      ]
-    },
-    {
-      "theme": "Sverige",
-      "title": "SD och tre regeringspartier enade om budget, utan Centern",
-      "what": "M, KD, L och SD är överens om en budget. Enligt DN:s källor drog Centerpartiet, som sitter i regeringen, tillbaka sitt förhandlingsmandat i sista stund.",
-      "means": "I går sa SD att partiet skulle rösta nej till budgeten från M, KD och L. Nu har de fyra gamla Tidöpartierna ändå enats. Det betyder att ett av de fyra regeringspartierna står utanför budgetuppgörelsen. Enligt DN förbereder sig C-ledamöterna på ett extramöte om budgeten i helgen.",
-      "timeline": [
-        {
-          "d": "30 nov",
-          "t": "Kristersson väljs till statsminister igen"
-        },
-        {
-          "d": "I går",
-          "t": "SD säger nej till budgeten från M, KD och L"
-        },
-        {
-          "d": "I dag",
-          "t": "Ny regering, och budgetuppgörelse utan C"
-        }
-      ],
-      "img": "https://static.bonniernews.se/ba/f50a9a4e-2d38-426b-bf97-2701c77c5d8b.jpeg?io=1&width=1000",
-      "sources": [
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/sverige/tidopartierna-overens-om-budget/"
-        },
-        {
-          "name": "GP",
-          "url": "https://www.gp.se/nyheter/sverige/tidopartierna-overens-om-budget.c10a32fb-d46a-5075-9294-b7446f969470"
-        }
-      ]
-    },
-    {
-      "theme": "Vetenskap",
-      "title": "Nasa-konsult stal hjul från månbil och sålde det på Facebook",
-      "what": "En tidigare konsult hos Nasa har erkänt att ha stulit ett hjul från månbilen Viper. Hjulet är värt över 40 000 dollar men lades ut för 2 000 dollar.",
-      "means": "Viper är en robotbil som ska leta efter is vid månens sydpol. Is där kan ge vatten, syre och raketbränsle till framtida baser. Nasa ställde in uppdraget 2024 av kostnadsskäl men tog senare upp det igen, och bilen kan snart skjutas upp. Hjulet lades ut på Facebook Marketplace.",
-      "timeline": [
-        {
-          "d": "Juli 2024",
-          "t": "Nasa ställer in Viper av kostnadsskäl"
-        },
-        {
-          "d": "2025",
-          "t": "Nasa väcker liv i uppdraget igen"
-        },
-        {
-          "d": "3 dec",
-          "t": "Konsulten erkänner stölden"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/03/multimedia/03xp-nasa/03xp-nasa-mediumSquareAt3X-v2.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/03/science/space/nasa-contractor-stolen-lunar-rover-wheel.html"
-        },
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/nasa-contractor-admits-stealing-lunar-rover-wheel-listing-facebook-marketplace/"
-        }
-      ]
-    },
-    {
-      "theme": "Världen",
-      "title": "Ryssland sprider falskt samtal mellan Macron och Burnham",
-      "what": "Ryssland kallade upp Frankrikes och Storbritanniens ambassadörer om ett påstått samtal mellan Macron och Burnham. Båda länderna säger att utskriften är förfalskad.",
-      "means": "I utskriften planerar ledarna att blockera Kaliningrad och Krim. Kreml säger att den visar att Europa vill förlänga kriget, och rysk statlig tv har hotat länderna med kärnvapen. Enligt NYT vill Moskva använda den för att hålla Europa utanför de USA-ledda fredssamtalen om Ukraina.",
-      "timeline": [
-        {
-          "d": "Feb 2022",
-          "t": "Ryssland invaderar Ukraina"
-        },
-        {
-          "d": "2025",
-          "t": "USA börjar leda samtal om fred"
-        },
-        {
-          "d": "3 dec",
-          "t": "Utskriften sprids, ambassadörer kallas upp"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/04/multimedia/04-int-UK-RUSSIA-DIPLO-1-cvfk/04-int-UK-RUSSIA-DIPLO-1-cvfk-mediumSquareAt3X-v2.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html"
-        },
-        {
-          "name": "France 24",
-          "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine"
-        },
-        {
-          "name": "Meduza",
-          "url": "https://meduza.io/en/feature/2026/12/04/a-fake-transcript-had-macron-and-burnham-plotting-to-blockade-kaliningrad-and-crimea-now-russian-state-tv-is-threatening-france-and-britain-with-nuclear-annihilation"
-        }
-      ]
-    },
-    {
-      "theme": "Ekonomi",
-      "title": "USA förlorade 6 000 jobb i november, men arbetslösheten sjönk",
-      "what": "Amerikanska arbetsgivare minskade antalet jobb med 6 000 i november, när ekonomer väntade 90 000 nya. Ändå sjönk arbetslösheten till 4 procent.",
-      "means": "Förklaringen är enligt NYT att befolkningen växer långsammare, så det behövs färre nya jobb för att hålla arbetslösheten nere. Invandringen har minskat, och USA:s befolkning väntas krympa för första gången. Lönerna ökar nu långsammare än priserna. Siffrorna kommer inför centralbanken Feds nästa räntebesked.",
-      "timeline": [
-        {
-          "d": "2025",
-          "t": "Invandringen till USA minskar kraftigt"
-        },
-        {
-          "d": "3 dec",
-          "t": "Prognos: befolkningen kommer att krympa"
-        },
-        {
-          "d": "I dag",
-          "t": "Jobben minskar, arbetslösheten sjunker"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-labor-market-qlmc/04biz-jobs-report-labor-market-qlmc-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html"
-        },
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/"
-        }
-      ]
-    },
-    {
-      "theme": "Världen",
-      "title": "Andreas Malm gripen i Paris av poliser utklädda till matbud",
-      "what": "Den svenske forskaren Andreas Malm greps i Paris inför ett föredrag på Sorbonne. Franska inrikesministeriet har beslutat att han ska utvisas.",
-      "means": "Malm forskar i humanekologi vid Lunds universitet. Han är känd för boken ”How to Blow Up a Pipeline” från 2021, som försvarar sabotage mot fossil infrastruktur, och engagerar sig för palestiniernas sak. Hans brittiska förlag kallar gripandet ett angrepp på yttrandefriheten, och vänsterledaren Mélenchon har fördömt det.",
-      "timeline": [
-        {
-          "d": "2021",
-          "t": "Malm ger ut ”How to Blow Up a Pipeline”"
-        },
-        {
-          "d": "2023",
-          "t": "Hans idéer kopplas till protester i Frankrike"
-        },
-        {
-          "d": "I dag",
-          "t": "Gripen i Paris inför föredrag på Sorbonne"
-        }
-      ],
-      "img": "https://static.bonniernews.se/ba/ad92b927-c467-48be-81f0-3c979675133e.jpeg?io=1&width=1000",
-      "sources": [
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/varlden/poliser-utkladda-till-uber-eats-bud-grep-andreas-malm-angrepp-pa-yttrandefriheten/"
-        },
-        {
-          "name": "Arab News",
-          "url": "https://www.arabnews.com/world/france-expels-pro-palestinian-swedish-academic-3015245"
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/06/26/nx-s1-5871292/john-bolton-national-security-classified-documents"
         }
       ]
     },
     {
       "theme": "Teknik",
-      "title": "Apple och Amazon vill att AI ska minnas allt du säger",
-      "what": "Den senaste Apple Watch och ett nytt armband från Amazon kan lyssna på vardagssamtal och sammanfatta dem med AI. När NYT testade dem blev folk i närheten illa till mods.",
-      "means": "Tanken är ett yttre minne: prylen spelar in och påminner om vad som sades och lovades. Men den som pratar med användaren har inte alltid gått med på att bli inspelad. I Sverige är det lagligt att spela in ett samtal man själv är med i. Det väcker frågor om integritet och om hur samtal förändras när allt kan sparas.",
+      "title": "Kinesiska hackare tros ha tagit sig in hos CIA och FBI med AI",
+      "what": "Intrång i system som används av CIA, FBI och jordbruksdepartementet är troligen gjorda av hackare med kopplingar till Kina, säger amerikanska tjänstemän. AI ska ha hjälpt till.",
+      "means": "Det är ett av de tydligaste exemplen hittills på att AI gör dataintrång snabbare och lättare. I november upptäcktes ett intrång i ett öppet underrättelsesystem hos CIA, kopplat till ett AI-verktyg kallat Artex. Samtidigt uppmanar USA företag att byta kryptering eftersom AI blir bättre på att hitta svagheter.",
       "timeline": [
-        {
-          "d": "April 2024",
-          "t": "AI-knappen Humane Ai Pin säljs och floppar"
-        },
-        {
-          "d": "Juli 2025",
-          "t": "Amazon köper Bee, ett armband som lyssnar"
-        },
-        {
-          "d": "I dag",
-          "t": "NYT testar prylarna på sin omgivning"
-        }
-      ],
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-bee-recorded-conversations.html"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2025/07/22/amazon-acquires-bee-the-ai-wearable-that-records-everything-you-say/"
-        }
-      ]
-    },
-    {
-      "theme": "USA",
-      "title": "Eric Trump startar fond som lovar särskild tillgång till affärer",
-      "what": "Presidentens son Eric Trump har startat riskkapitalfonden Perigon. Fonden lovar investerare särskild tillgång till affärer.",
-      "means": "Han följer sin bror Donald Trump Jr., som är delägare i fonden 1789 Capital. Kritiker menar att familjens affärer blandas ihop med presidentens makt, eftersom bolag kan vilja ha Trumps söner som ägare för att få gehör. Frågan kan växa när Demokraterna tar över kongressen och får makt att granska.",
-      "timeline": [
-        {
-          "d": "Nov 2024",
-          "t": "Trump Jr. går in i fonden 1789 Capital"
-        },
-        {
-          "d": "Mars 2026",
-          "t": "Sönerna bakom stor satsning på drönare"
-        },
-        {
-          "d": "I dag",
-          "t": "Eric Trump lanserar fonden Perigon"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/03/multimedia/dc-erictrump-fund-qlvz/dc-erictrump-fund-qlvz-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html"
-        }
-      ]
-    },
-    {
-      "theme": "Världen",
-      "title": "Därför strider Frankrike och Vanuatu om två obebodda öar",
-      "what": "Vanuatu vill att Frankrike lämnar ifrån sig öarna Matthew och Hunter i Stilla havet. Öarna ger Frankrike kontroll över ett stort fiskevatten.",
-      "means": "Öarna ligger mellan Vanuatu och Nya Kaledonien, som Frankrike styr. Vanuatu var en fransk-brittisk koloni fram till 1980 och har gjort anspråk på öarna sedan dess. Den som äger en ö får också havet runt den, upp till 200 sjömil ut. I september vände sig Vanuatu till FN:s domstol i Haag.",
-      "timeline": [
-        {
-          "d": "1980",
-          "t": "Vanuatu blir självständigt"
-        },
-        {
-          "d": "Mars 2026",
-          "t": "Länderna förhandlar om öarna"
-        },
-        {
-          "d": "Sep 2026",
-          "t": "Vanuatu tar tvisten till domstolen i Haag"
-        }
-      ],
-      "img": "https://static.bonniernews.se/ba/b77793f7-a378-475a-8879-212f3db166ea.jpeg?io=1&width=1000",
-      "sources": [
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/varlden/darfor-slass-frankrike-om-tva-obebodda-oar-i-stilla-havet/"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/9/1/vanuatu-pushes-france-to-accept-icj-jurisdiction-in-pacific-islands-dispute"
-        }
-      ]
-    },
-    {
-      "theme": "Film",
-      "title": "Villeneuve: sista Dune-filmen varnar för ledare som ses som frälsare",
-      "what": "Den 16 december har ”Dune: Part Three” svensk premiär. Regissören Denis Villeneuve säger till DN att filmen vill varna för messiansk ledarkult.",
-      "means": "Filmen bygger på ”Dune Messiah”, Frank Herberts uppföljare från 1969. Där blir hjälten Paul Atreides en härskare som dyrkas och i vars namn ett heligt krig förs. Herbert ville visa faran med karismatiska ledare, något han tyckte att många läsare missade i den första boken.",
-      "timeline": [
-        {
-          "d": "1965",
-          "t": "Frank Herbert ger ut ”Dune”"
-        },
-        {
-          "d": "2021",
-          "t": "Villeneuves första Dune-film"
-        },
         {
           "d": "2024",
-          "t": "”Dune: Part Two” blir en stor succé"
+          "t": "Kinesiska Salt Typhoon i amerikanska telenät"
+        },
+        {
+          "d": "Nov 2026",
+          "t": "Intrång i CIA-system med AI-verktyg"
+        },
+        {
+          "d": "I går",
+          "t": "Tjänstemän pekar ut hackare kopplade till Kina"
         }
       ],
-      "img": "https://static.bonniernews.se/ba/363122d7-c59c-408f-a82b-77e5a53a7450.jpeg?io=1&width=1000",
+      "img": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-china-cyber-kvzh/04dc-china-cyber-kvzh-mediumSquareAt3X.jpg",
       "sources": [
         {
-          "name": "DN",
-          "url": "https://www.dn.se/kultur/denis-villeneuve-om-dune-3-vi-vill-varna-for-messiansk-ledarkult/"
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html"
+        },
+        {
+          "name": "TechRadar",
+          "url": "https://techradar.com/pro/security/hackers-breach-cia-system-in-possible-artex-cyberattack-and-leak-unclassified-data"
         }
       ]
     },
     {
-      "theme": "Fotboll",
-      "title": "Arteta behåller Dowman, Tottenham hoppas på Maddison i derbyt",
-      "what": "Arsenal har inga planer på att låna ut Max Dowman i januari, säger Mikel Arteta. Dowman fyller 17 den 31 december och kan då lånas ut.",
-      "means": "Dowman blev i fjol Arsenals yngsta spelare i Premier League, 15 år gammal. Nästa motstånd i ligan är Tottenham, och Spurs tränare Roberto De Zerbi tror att James Maddison är tillbaka. Han gjorde båda målen mot Sunderland. Arsenal har spelat oavgjort i de två senaste ligamatcherna.",
+      "theme": "Sverige",
+      "title": "Domstol stoppar Södertäljes monument över folkmordet 1915",
+      "what": "Södertälje har i 19 år försökt resa ett monument över folkmordet på kristna i Osmanska riket 1915. Nu har domstol stoppat det och stenarna ligger kvar hos konstnären.",
+      "means": "Folkmordet kallas Seyfo, svärdet, av assyrier och syrianer. Södertälje har en av Europas största assyriska och syrianska befolkningar, och för många är minnet en del av identiteten. Riksdagen erkände folkmordet 2010, men Turkiet förnekar det. Striden handlar också om vem som får bestämma hur historien ska beskrivas.",
       "timeline": [
         {
-          "d": "Aug 2025",
-          "t": "Dowman debuterar som 15-åring"
+          "d": "1915",
+          "t": "Kristna folk dödas i Osmanska riket"
         },
         {
-          "d": "Förra helg",
-          "t": "2–2 mot City efter sen handsdebatt"
+          "d": "2010",
+          "t": "Riksdagen erkänner folkmordet"
         },
         {
-          "d": "I onsdags",
-          "t": "1–1 mot Brentford efter sen kvittering"
+          "d": "Juni 2026",
+          "t": "Förvaltningsrätten river upp kommunens beslut"
         }
       ],
-      "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/06074930/GettyImages-2302373320-scaled-e1793969394814.jpg",
+      "img": "https://static.bonniernews.se/cfcdn-screen9/img/U/e/Ue-GtpwuUUumqKvW2Vytxw_image/image.jpg?io=1&width=1000",
       "sources": [
         {
-          "name": "The Athletic",
-          "url": "https://www.nytimes.com/athletic/7836361/2026/12/04/no-plan-for-arsenal-to-loan-out-max-dowman-in-january-mikel-arteta/"
+          "name": "DN",
+          "url": "https://www.dn.se/sverige/striden-om-folkmordet-stoppar-sodertaljes-monument/"
         },
         {
-          "name": "The Athletic",
-          "url": "https://www.nytimes.com/athletic/7836160/2026/12/04/james-maddison-tottenham-fitness-arsenal-de-zerbi/"
+          "name": "SVT",
+          "url": "https://www.svt.se/nyheter/lokalt/sodertalje/planerade-seyfomonumentet-i-sodertalje-stoppas"
         }
       ]
     },
     {
       "theme": "Vetenskap",
-      "title": "Snöflugan överlever kyla som borde döda den",
-      "what": "Snöflugor är vinglösa harkrankar som vandrar omkring på snön mitt i vintern. Quanta berättar hur de klarar temperaturer som dödar nästan allt annat liv.",
-      "means": "Insekter är växelvarma och stelnar i kyla. Snöflugan har samlat knep från hela djurriket: frostskyddsämnen i kroppen, egen värme från musklerna och förmågan att släppa ett ben som börjar frysa, så att isen inte sprider sig in i kroppen. Därför kan den hålla sig rörlig när andra insekter står still.",
+      "title": "Gaia kan ha hittat omstridd planet hos vår närmaste stjärna",
+      "what": "I nya data från rymdteleskopet Gaia tror astronomer att de har hittat spår av planeten Proxima c. Den kretsar i så fall kring Proxima Centauri, drygt fyra ljusår bort.",
+      "means": "Proxima c föreslogs 2020 utifrån små rörelser i stjärnans ljus, men många forskare tvivlade. Gaia mätte i stället exakt var stjärnorna står på himlen, och en planet får stjärnan att vingla lite. Om fyndet håller är Proxima c en kall planet långt större än jorden, alltså inte en plats för liv som vi känner det.",
       "timeline": [
         {
-          "d": "2023",
-          "t": "Studie: flugan kapar ben som börjar frysa"
+          "d": "2016",
+          "t": "Proxima b, en planet nära oss, upptäcks"
         },
         {
-          "d": "Mars 2026",
-          "t": "Forskare visar att flugan gör egen värme"
+          "d": "2020",
+          "t": "Proxima c föreslås men ifrågasätts"
         },
         {
-          "d": "I dag",
-          "t": "Quanta samlar forskningen om snöflugor"
+          "d": "Mars 2025",
+          "t": "Gaia stängs av efter elva år"
         }
       ],
-      "img": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Default.webp",
+      "img": "https://static01.nyt.com/images/2026/12/04/science/04SCI-PROXIMA-C/04SCI-PROXIMA-C-mediumSquareAt3X.jpg",
       "sources": [
         {
-          "name": "Quanta Magazine",
-          "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/"
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/science/gaia-data-proxima-c.html"
         },
         {
-          "name": "Northwestern Now",
-          "url": "https://news.northwestern.edu/stories/2026/03/some-like-it-cold-snow-flies-create-their-own-heat-to-avoid-freezing"
+          "name": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/the-curious-case-of-proxima-c/"
+        }
+      ]
+    },
+    {
+      "theme": "Världen",
+      "title": "Trump antyder fullskaligt krig mot Iran efter jetkrasch",
+      "what": "Trump sa att Irankrigets politiska pris är litet och att USA kan göra slut på Iran när som helst. Samma dag störtade ett amerikanskt F-16-plan i Hormuzsundet.",
+      "means": "Talet kom en månad efter att republikanerna förlorade mellanårsvalet, där kriget var en fråga. Piloten räddades efter mindre än en timme i vattnet, men det är oklart om planet sköts ner av Iran. Striderna i Hormuzsundet har trappats upp i höst, och sundet är en av världens viktigaste vägar för olja.",
+      "timeline": [
+        {
+          "d": "April 2026",
+          "t": "Amerikanskt stridsplan skjuts ner över Iran"
+        },
+        {
+          "d": "Nov 2026",
+          "t": "Republikanerna förlorar mellanårsvalet"
+        },
+        {
+          "d": "I går",
+          "t": "F-16 störtar i Hormuzsundet"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-trump-hzpw/04dc-trump-hzpw-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html"
+        },
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html"
+        },
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/varlden/fler-spokskepp-nar-attackerna-trappas-upp-i-hormuzsundet/"
+        }
+      ]
+    },
+    {
+      "theme": "Kultur",
+      "title": "Nobelmiddagen till 125-årsjubileet hämtar idéer från den första",
+      "what": "Årets Nobelmeny är inspirerad av den första prisutdelningens meny och av Alfred Nobels vinkällare. Där finns krabbtaska, en liten fågel och ”Nordens bästa bär”.",
+      "means": "De första Nobelprisen delades ut den 10 december 1901, fem år efter Alfred Nobels död. I år är det 125 år sedan, och jubileet präglar hela Nobelveckan. Menyn hålls hemlig tills gästerna sätter sig i Stadshuset, men den här gången har stiftelsen alltså berättat om inspirationen i förväg.",
+      "timeline": [
+        {
+          "d": "1896",
+          "t": "Alfred Nobel dör och testamenterar förmögenheten"
+        },
+        {
+          "d": "1901",
+          "t": "De första Nobelprisen delas ut"
+        },
+        {
+          "d": "10 dec",
+          "t": "Prisutdelning och bankett i Stockholm"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/d36eb245-1c09-4c42-aba7-49085b05ffe8.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sverige/krabbtaska-och-alfred-nobels-favoritvin-pa-arets-meny/"
+        }
+      ]
+    },
+    {
+      "theme": "Ekonomi",
+      "title": "Nvidia missar tidsfrist för kvartalsrapport efter brister i kontroller",
+      "what": "Nvidia meddelar att bolaget inte hinner lämna sin kvartalsrapport i tid. Det har hittat flera allvarliga brister i sin interna kontroll och kommunikation.",
+      "means": "Nvidia är ett av världens mest värdefulla bolag och dess chip driver AI-utvecklingen. Krisen började med Jensen Huangs affär och frågor om chip till Kina, och Huang lämnade som vd i november. Att ett så stort bolag erkänner allvarliga brister i kontrollen kan leda till fler utredningar och oro bland investerare.",
+      "timeline": [
+        {
+          "d": "1993",
+          "t": "Jensen Huang är med och grundar Nvidia"
+        },
+        {
+          "d": "Nov 2026",
+          "t": "Huang avgår, Colette Kress tar över"
+        },
+        {
+          "d": "I går",
+          "t": "Nvidia skjuter upp kvartalsrapporten"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/04/multimedia/04jensen-huang-nvidia-live-missed-results1-gjpk/04jensen-huang-nvidia-live-missed-results1-gjpk-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html"
+        },
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html"
+        }
+      ]
+    },
+    {
+      "theme": "Världen",
+      "title": "Attacker på fartyg i Svarta havet stoppar spannmål från Ukraina",
+      "what": "Ryssland och Ukraina fick bra skördar i år, men maten kommer inte ut. Handelsfartyg undviker Svarta havet, som nu är världens farligaste vattenväg.",
+      "means": "Ukraina och Ryssland är två av världens största exportörer av vete och solrosolja. Båda länderna anfaller nu varandras hamnar och fartyg för att skada motståndarens ekonomi. Det drabbar länder i Mellanöstern och Afrika som är beroende av importen, och kan pressa upp matpriserna i världen.",
+      "timeline": [
+        {
+          "d": "Juli 2022",
+          "t": "FN och Turkiet får fram ett spannmålsavtal"
+        },
+        {
+          "d": "Juli 2023",
+          "t": "Ryssland lämnar avtalet"
+        },
+        {
+          "d": "Nov 2026",
+          "t": "Fler fartyg träffas nära Odessa"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-black-sea-food-01-jgfw/04int-black-sea-food-01-jgfw-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/3/disruptions-of-black-sea-grain-exports-spike-global-prices"
+        }
+      ]
+    },
+    {
+      "theme": "USA",
+      "title": "Högsta domstolen öppnar för avrättning av Fort Hood-skytten",
+      "what": "USA:s högsta domstol avslog en begäran om att skjuta upp avrättningen av Nidal Malik Hasan. Han sköt ihjäl 13 personer på militärbasen Fort Hood 2009.",
+      "means": "Det blir i så fall USA:s första militära avrättning sedan 1961. Trump godkände i oktober att Hasan ska avrättas av en exekutionspluton. En lägre domstol stoppade tillfälligt avrättningen tidigare i veckan så att Hasan skulle kunna överklaga. Fallet väcker smärtsamma minnen hos de överlevande och anhöriga.",
+      "timeline": [
+        {
+          "d": "Nov 2009",
+          "t": "Hasan dödar 13 på Fort Hood i Texas"
+        },
+        {
+          "d": "2013",
+          "t": "Döms till döden av militärdomstol"
+        },
+        {
+          "d": "Okt 2026",
+          "t": "Trump godkänner avrättningen"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/03/multimedia/00dc-scotus-hasan-tbmz/00dc-scotus-hasan-tbmz-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan"
+        }
+      ]
+    },
+    {
+      "theme": "Politik",
+      "title": "Storbritannien blockerar Emiratens kandidat till FN-chef",
+      "what": "Storbritannien stoppar den emiratiska diplomaten Lana Nusseibehs försök att bli FN:s generalsekreterare. Skälet är Förenade Arabemiratens roll i kriget i Sudan.",
+      "means": "Emiraten anklagas för att stödja RSF-milisen i Sudan, vilket landet förnekar. Nästa generalsekreterare tar över efter António Guterres vid årsskiftet, och de fem permanenta medlemmarna i säkerhetsrådet kan stoppa en kandidat. Beslutet sätter Storbritanniens relation till en viktig allierad i Gulfen på prov.",
+      "timeline": [
+        {
+          "d": "April 2023",
+          "t": "Kriget i Sudan bryter ut"
+        },
+        {
+          "d": "Okt 2026",
+          "t": "Nusseibeh ställer upp som FN-chef"
+        },
+        {
+          "d": "2 dec",
+          "t": "Emiraten lämnar fredsgruppen för Sudan"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-Sudan-UN-SWAP-mfwb/05int-Sudan-UN-SWAP-mfwb-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html"
+        },
+        {
+          "name": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/explainers/who-is-lana-nusseibeh-uae-diplomat-un-secretary-general"
+        }
+      ]
+    },
+    {
+      "theme": "Fotboll",
+      "title": "Bronze och Heaps kräver lika prispengar i VM för kvinnor",
+      "what": "Lucy Bronze och Lindsey Heaps uppmanar Fifa att ge samma prispengar till damernas VM som till herrarnas. Fortfarande skiljer det omkring 230 miljoner dollar.",
+      "means": "Fifa har lovat att närma sig lika prispengar och har höjt summorna kraftigt sedan 2019. Men herrarnas VM 2026 gav rekordbelopp, så klyftan är kvar. Nästa damVM spelas i Brasilien 2027. Bronze säger att Fifa måste gå före och visa vägen för resten av fotbollen.",
+      "timeline": [
+        {
+          "d": "2019",
+          "t": "Damernas VM-pott 30 miljoner dollar"
+        },
+        {
+          "d": "2023",
+          "t": "Fifa lovar väg mot lika prispengar"
+        },
+        {
+          "d": "2026",
+          "t": "Herr-VM ger rekordstora prispengar"
+        }
+      ],
+      "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04095821/GettyImages-2308224472-scaled-e1796396343793.jpg",
+      "sources": [
+        {
+          "name": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7836502/2026/12/04/lucy-bronze-world-cup-prize-money-fifa/"
+        },
+        {
+          "name": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7837578/2026/12/04/lindsey-heaps-uswnt-world-cup-equal-pay/"
+        }
+      ]
+    },
+    {
+      "theme": "Historia",
+      "title": "Mannen bakom första chattboten blev AI:s skarpaste kritiker",
+      "what": "Joseph Weizenbaum skapade chattboten Eliza på 1960-talet. Han blev chockad när människor började anförtro sig åt den, och ägnade resten av livet åt att varna för AI.",
+      "means": "Eliza låtsades vara en psykoterapeut och vände användarens meningar till frågor. Weizenbaums egen sekreterare bad honom lämna rummet så att hon fick prata med programmet i enrum. Han menade att datorer aldrig borde få fatta beslut som kräver omdöme och medkänsla. Frågan känns mer aktuell nu än då.",
+      "timeline": [
+        {
+          "d": "1966",
+          "t": "Weizenbaum presenterar Eliza vid MIT"
+        },
+        {
+          "d": "1976",
+          "t": "Ger ut boken ”Computer Power and Human Reason”"
+        },
+        {
+          "d": "2008",
+          "t": "Weizenbaum dör, 85 år gammal"
+        }
+      ],
+      "img": "https://i.guim.co.uk/img/media/dca031b14d57615a9150621514d3fe2c7539fd43/173_0_2878_2303/master/2878.jpg?width=140&quality=85&auto=format&fit=max&s=6689488734513871206d3312f7995099",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/news/audio/2026/nov/11/from-the-archive-weizenbaums-nightmares-how-the-inventor-of-the-first-chatbot-turned-against-ai-podcast"
+        },
+        {
+          "name": "Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/history/why-the-computer-scientist-behind-the-worlds-first-chatbot-dedicated-his-life-to-publicizing-the-threat-posed-by-ai-180987971/"
         }
       ]
     }
   ],
   "quiz": [
     {
-      "q": "Varför kunde arbetslösheten i USA sjunka trots att antalet jobb minskade?",
+      "q": "Varför har Gaia kunnat ge nya ledtrådar om planeten Proxima c?",
       "a": [
-        "Staten anställde fler",
-        "Befolkningen växer långsammare",
-        "Lönerna sjönk kraftigt"
+        "Den fotograferade planeten direkt",
+        "Den mätte hur stjärnan vinglar",
+        "Den landade nära stjärnan"
       ],
       "r": 1
     },
     {
-      "q": "Vad ger öarna Matthew och Hunter den som äger dem?",
+      "q": "Varför stoppar Storbritannien Emiratens kandidat till FN-chef?",
       "a": [
-        "Kontroll över ett stort fiskevatten",
-        "Stora fyndigheter av guld",
-        "En egen plats i FN:s säkerhetsråd"
+        "Emiratens roll i Sudankriget",
+        "Hon saknar erfarenhet av FN",
+        "Hon kritiserat brittisk politik"
       ],
       "r": 0
     },
     {
-      "q": "Vilket parti sitter i regeringen men står utanför budgetuppgörelsen?",
+      "q": "Vad gör Fort Hood-fallet ovanligt i USA:s historia?",
       "a": [
-        "Liberalerna",
-        "Kristdemokraterna",
-        "Centerpartiet"
+        "Första dödsdomen i en delstat",
+        "Första avrättningen med gift",
+        "Första militära avrättningen sedan 1961"
       ],
       "r": 2
     }
