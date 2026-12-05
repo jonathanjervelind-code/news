@@ -1,403 +1,378 @@
 {
-  "date": "2026-12-05",
-  "slot": "lunch",
-  "items": [
+ "date": "2026-12-05",
+ "slot": "kvall",
+ "items": [
+  {
+   "theme": "Världen",
+   "title": "MI6-chefen: världens konflikter flätas ihop och blir svårare att lösa",
+   "what": "Chefen för brittiska underrättelsetjänsten MI6 varnade i dag för svåra tider. Hon pekade ut Ryssland och Iran som de största hoten mot freden.",
+   "means": "Blaise Metreweli menar att krigen inte längre går att se ett och ett. Länder som Ryssland och Iran stöttar varandra, och konflikter i Europa och Mellanöstern påverkar varandra. Det gör dem svårare att avsluta med ett enskilt avtal. Att en spionchef talar öppet är ovanligt och brukar vara en signal till både allmänheten och motståndarna.",
+   "timeline": [
     {
-      "theme": "USA",
-      "title": "Huang träffade Alice Huang efter Kinaresan med Trump",
-      "what": "Representanthuset har släppt utskriften av Nvidia-chefens förhör bakom stängda dörrar. Där säger Huang att han träffade Alice Huang, kopplad till kinesisk underrättelsetjänst, efter Kinaresan i maj.",
-      "means": "Förhöret pågick i nästan elva timmar i tisdags. Huang har sagt att han inte trodde att hon var spion och att han inte gav henne känsliga uppgifter. Utskriften tar också upp raderade meddelanden och ett samtal från vicepresident Vance. Frågan är om Nvidias chip har hamnat i Kina trots USA:s exportregler.",
-      "timeline": [
-        {
-          "d": "Maj 2026",
-          "t": "Huang följer med Trump på resa till Kina"
-        },
-        {
-          "d": "1 dec",
-          "t": "Förhörs i elva timmar bakom stängda dörrar"
-        },
-        {
-          "d": "I går",
-          "t": "Utskriften av förhöret blir offentlig"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-jensen-transcript-cjqh/02biz-jensen-transcript-cjqh-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html"
-        },
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html"
-        },
-        {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897"
-        }
-      ]
+     "d": "Okt 2025",
+     "t": "Metreweli blir MI6:s första kvinnliga chef"
     },
     {
-      "theme": "Världen",
-      "title": "Beväpnade män tog gisslan vid stor gruva i Pakistan",
-      "what": "Upprorsmän anföll ett gruvläger i provinsen Balochistan. Fem människor dödades och ungefär två dussin hålls fortfarande som gisslan, bland dem utlänningar.",
-      "means": "Över 950 personer har förts i säkerhet. Gruvan bryter koppar och guld och drivs av kanadensiska Barrick. Balochistan är Pakistans fattigaste provins men rik på mineraler. Separatister menar att vinsten går till andra och har allt oftare angripit projekt med utländska pengar. Det hotar Pakistans planer på att bygga upp gruvnäringen.",
-      "timeline": [
-        {
-          "d": "Mars 2025",
-          "t": "Separatister kapar ett tåg i Balochistan"
-        },
-        {
-          "d": "April 2026",
-          "t": "Minst nio döda i attack mot en gruva"
-        },
-        {
-          "d": "I går",
-          "t": "Anfall mot gruvläger, gisslan tas"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
-        },
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/"
-        }
-      ]
+     "d": "Dec 2025",
+     "t": "Första talet: ”fronten är överallt”"
     },
     {
-      "theme": "Sverige",
-      "title": "Nya klimatministerns kalender låg öppen med lösenord",
-      "what": "Klimatminister Emma Ytterells (C) privata Google-kalender gick att läsa för alla på nätet. Där fanns lösenordet till ett möte med Centerpartiets partiledning.",
-      "means": "Det mesta i kalendern var privata bokningar, och ministern kallar själv missen klantig. Men den visar hur lätt uppgifter kan läcka. Ministrar är intressanta mål för främmande makt, och regeringen varnar själv för hybridattacker. Ytterell blev minister när Centerpartiet gick in i Kristerssons nya regering i går.",
-      "timeline": [
-        {
-          "d": "30 nov",
-          "t": "Riksdagen väljer Kristersson med C:s hjälp"
-        },
-        {
-          "d": "4 dec",
-          "t": "Ytterell blir klimatminister"
-        },
-        {
-          "d": "I går",
-          "t": "DN hittar hennes öppna kalender"
-        }
-      ],
-      "img": "https://static.bonniernews.se/ba/a291a1a4-c67e-4166-ba30-c76775f6489e.jpeg?io=1&width=1000",
-      "sources": [
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/sverige/klimatministerns-kalender-ligger-oppen-pa-natet-losenord-till-vu-mote-i-klartext/"
-        }
-      ]
-    },
-    {
-      "theme": "Teknik",
-      "title": "Kina sköt mot en robot från en satellit i rymden",
-      "what": "Kina testade i oktober ett vapen som avfyrades från en satellit mot en robot från marken, enligt källor till Reuters. Pentagon har bekräftat att ett test gjorts.",
-      "means": "Det är första gången ett sådant försök blir känt. Ett vapen i omloppsbana kan i teorin slå ut både robotar och andra satelliter, som krig och vardag är beroende av. USA bekräftade i september att landet själv har vapen i rymden. Det är ett tecken på att rymden blir en del av kapprustningen mellan stormakterna.",
-      "timeline": [
-        {
-          "d": "2007",
-          "t": "Kina skjuter ner egen satellit från marken"
-        },
-        {
-          "d": "Sept 2026",
-          "t": "USA bekräftar att landet har vapen i rymden"
-        },
-        {
-          "d": "Okt 2026",
-          "t": "Kina testar vapen från satellit"
-        }
-      ],
-      "img": "https://static.bonniernews.se/ba/88e11f31-6d84-4692-bd5a-61da60725828.jpeg?io=1&width=1000",
-      "sources": [
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/varlden/kinas-rymdvapen-forsokte-skjuta-ner-robot-fran-satellit/"
-        },
-        {
-          "name": "Space.com",
-          "url": "https://www.space.com/space-exploration/satellites/china-just-tested-a-mysterious-satellite-smashing-weapon-in-earth-orbit-report"
-        }
-      ]
-    },
-    {
-      "theme": "Världen",
-      "title": "Eisenkot avvisar Netanyahu och lovar regering nästa vecka",
-      "what": "Gadi Eisenkot sade nej till Netanyahus sista försök att bilda en samlingsregering. Han säger att en ny regering ska vara på plats inom en vecka.",
-      "means": "Eisenkots uppdrag att bilda regering går ut på söndag. Förhandlingarna har pausats över sabbaten. Det avgörande är om två ultraortodoxa rabbiner låter sitt parti stödja honom. Enligt Times of Israel kan han säga att han klarar sig utan dem. Lyckas han är Netanyahu inte längre premiärminister.",
-      "timeline": [
-        {
-          "d": "1 dec",
-          "t": "Eisenkot sägs ha stöd nog att ta över"
-        },
-        {
-          "d": "3 dec",
-          "t": "Uppror i Bennetts parti stoppas"
-        },
-        {
-          "d": "I går",
-          "t": "Nej till Netanyahus samlingsregering"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-israel-politics-01-gbpv/04int-israel-politics-01-gbpv-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html"
-        },
-        {
-          "name": "The Times of Israel",
-          "url": "https://www.timesofisrael.com/eisenkot-said-planning-to-declare-he-can-form-government-even-without-haredi-deal/"
-        }
-      ]
-    },
-    {
-      "theme": "Samhälle",
-      "title": "Vatikanen: munkar och nunnor utsätts för övergrepp av sina chefer",
-      "what": "Vatikanens kommission mot övergrepp varnar för att många i katolska ordnar utsätts av sina överordnade. Antalet fall har ökat kraftigt.",
-      "means": "Den som går in i en orden lovar lydnad och har ofta inga egna pengar. Det gör det svårt att säga ifrån eller lämna. Kyrkans arbete mot övergrepp har mest handlat om barn. Rapporten säger att vuxna i kyrkans egna led också behöver skydd. Det är ovanligt att Vatikanen själv säger det så tydligt.",
-      "timeline": [
-        {
-          "d": "2014",
-          "t": "Påve Franciskus inrättar kommissionen"
-        },
-        {
-          "d": "Okt 2025",
-          "t": "Första rapporten kräver ersättning till offer"
-        },
-        {
-          "d": "3 dec",
-          "t": "Rapport om övergrepp i ordnarna"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/03/world/03int-vatican-abuse-03/03int-vatican-abuse-03-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html"
-        },
-        {
-          "name": "OSV News",
-          "url": "https://www.osvnews.com/vaticans-safeguarding-commission-publishes-report-highlighting-risks-of-abuse-in-religious-life/"
-        }
-      ]
-    },
-    {
-      "theme": "Politik",
-      "title": "Mike Waltz blir Vita husets nya pressekreterare",
-      "what": "Trump har utsett FN-ambassadören Mike Waltz till pressekreterare. Det är han som förra våren råkade bjuda in en journalist i en gruppchatt om anfall i Jemen.",
-      "means": "Pressekreteraren är regeringens ansikte mot journalisterna och håller de dagliga presskonferenserna. Posten har varit tom sedan Karoline Leavitt slutade i augusti. Waltz fick lämna jobbet som säkerhetsrådgivare efter chattläckan men fick ändå FN-posten. Valet visar att Trump håller fast vid lojala medarbetare.",
-      "timeline": [
-        {
-          "d": "Mars 2025",
-          "t": "Journalist läggs till i chatt om Jemen"
-        },
-        {
-          "d": "Aug 2026",
-          "t": "Karoline Leavitt lämnar som pressekreterare"
-        },
-        {
-          "d": "I går",
-          "t": "Waltz utses till ny pressekreterare"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-waltz-asda/04dc-waltz-asda-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html"
-        },
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/varlden/vita-husets-nya-pressekreterare-skapade-militar-lacka/"
-        }
-      ]
-    },
-    {
-      "theme": "Ekonomi",
-      "title": "Drönarkriget och AI driver upp priset på fiberkabel",
-      "what": "Priset på fiberkabel har stigit med 650 procent på ett halvår. Både Ryssland och Ukraina använder allt fler drönare som styrs via tunna fiberkablar.",
-      "means": "En drönare som styrs genom en kabel går inte att störa med radiosignaler. Därför har den blivit ett av krigets viktigaste vapen. Samma glasfiber behövs i AI-bolagens datacenter, och mycket av den tillverkas i Kina. Ryssland köper nu mer än Ukraina, och de högre priserna kan begränsa hur många drönare Ukraina har råd med.",
-      "timeline": [
-        {
-          "d": "2024",
-          "t": "Fiberstyrda drönare dyker upp vid fronten"
-        },
-        {
-          "d": "Maj 2026",
-          "t": "AI-bygget gör fiberrullarna dyrare"
-        },
-        {
-          "d": "Nov 2026",
-          "t": "Ryssland köper upp kinesisk fiber"
-        }
-      ],
-      "img": "https://static.bonniernews.se/ba/10f2aac7-77b0-4615-b18c-0bcb2e07feab.jpeg?io=1&width=1000",
-      "sources": [
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/varlden/de-ryska-och-ukrainska-dronarna-slass-om-samma-kabel/"
-        },
-        {
-          "name": "404 Media",
-          "url": "https://404media.co/war-and-data-centers-are-driving-up-the-cost-of-fiber-optic-cable/"
-        }
-      ]
-    },
-    {
-      "theme": "Världen",
-      "title": "Kanadensisk pilot släppte flygblad över Havanna",
-      "what": "En kanadensisk pilot flög ett litet plan över Kubas huvudstad och släppte flygblad som uppmanade till fria val. Kuba lovar att det får följder.",
-      "means": "Piloten ville bidra till att regeringen faller. Den är redan hårt pressad av USA och av en ekonomi med återkommande strömavbrott. Han hade också med satellittelefoner och torkat kött som han tänkt släppa över ön. Flygningar som denna är känsliga. År 1996 sköt Kuba ner två plan från en exilgrupp som också släppt flygblad.",
-      "timeline": [
-        {
-          "d": "1996",
-          "t": "Kuba skjuter ner två exilkubanska plan"
-        },
-        {
-          "d": "Okt 2024",
-          "t": "Hela Kuba drabbas av strömavbrott"
-        },
-        {
-          "d": "I går",
-          "t": "Flygblad släpps över Havanna"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-cuba-leaflets-ctkb/04int-cuba-leaflets-ctkb-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html"
-        },
-        {
-          "name": "CTV News",
-          "url": "https://www.ctvnews.ca/world/article/canadian-pilot-flying-with-dog-drops-leaflets-over-havana-calling-for-free-elections/"
-        }
-      ]
-    },
-    {
-      "theme": "Böcker",
-      "title": "Med kallt blod fyller 60, boken som skapade true crime",
-      "what": "Det är 60 år sedan Truman Capotes Med kallt blod kom ut. Den räknas som tidernas mest sålda true crime-bok.",
-      "means": "Boken handlar om morden på familjen Clutter i Kansas 1959, fyra människor som dödades i sitt hem. Capote skrev om verkliga händelser med romanens teknik och kallade det en dokumentärroman. DN frågar om dagens brottspoddar har något gemensamt med den. Boken väckte också frågan om vad en författare får göra med andras tragedi.",
-      "timeline": [
-        {
-          "d": "1959",
-          "t": "Familjen Clutter mördas i Holcomb, Kansas"
-        },
-        {
-          "d": "1965",
-          "t": "De två mördarna avrättas"
-        },
-        {
-          "d": "1966",
-          "t": "Med kallt blod kommer ut som bok"
-        }
-      ],
-      "img": "https://static.bonniernews.se/ba/b9cb31ca-5be1-4d79-b2bb-f3b73c93a279.jpeg?io=1&width=1000",
-      "sources": [
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/kultur/sa-fodde-fyra-bestialiska-mord-en-helt-ny-litteraturform/"
-        },
-        {
-          "name": "Smithsonian",
-          "url": "https://www.smithsonianmag.com/smart-news/inside-the-brutal-murders-that-inspired-a-foundational-work-in-the-true-crime-genre-180985238/"
-        }
-      ]
-    },
-    {
-      "theme": "Fotboll",
-      "title": "Xabi Alonso möter sitt gamla Liverpool med Chelsea i dag",
-      "what": "Chelsea tar emot Liverpool på Stamford Bridge klockan 13.30 svensk tid. Chelsea har haft det tungt, medan Andoni Iraolas Liverpool har börjat hitta formen.",
-      "means": "Xabi Alonso vann Champions League som spelare i Liverpool och var länge en favorit att bli tränare där. Nu leder han Chelsea, som inte är ur svackan än. Liverpool är med i toppstriden. Joao Pedro väntas vara tillbaka i Chelseas trupp inom två veckor och missar matchen.",
-      "timeline": [
-        {
-          "d": "2004",
-          "t": "Alonso kommer till Liverpool"
-        },
-        {
-          "d": "2005",
-          "t": "Vinner Champions League i Istanbul"
-        },
-        {
-          "d": "I dag",
-          "t": "Möter Liverpool som Chelseatränare"
-        }
-      ],
-      "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04082208/PalmerWirtz.jpg",
-      "sources": [
-        {
-          "name": "The Athletic",
-          "url": "https://www.nytimes.com/athletic/7836282/2026/12/05/chelsea-liverpool-predictions-palmer-wirtz-analysis/"
-        }
-      ]
-    },
-    {
-      "theme": "Världen",
-      "title": "Gambia röstar med glaskulor i dag, men metoden kan försvinna",
-      "what": "Gambia väljer president i dag och väljarna lägger en glaskula i en tunna för sin kandidat. Systemet har funnits i över ett halvsekel, men nu vill vissa ersätta det med AI.",
-      "means": "Varje kandidat har en egen tunna med sin bild och färg. När kulan faller ner ringer en klocka, så att ingen kan rösta två gånger i smyg. Metoden kom till för att många inte kunde läsa. Den anses svår att fuska med och ger snabba resultat. President Adama Barrow söker nu en tredje mandatperiod.",
-      "timeline": [
-        {
-          "d": "1965",
-          "t": "Gambia blir självständigt från Storbritannien"
-        },
-        {
-          "d": "2016",
-          "t": "Barrow besegrar diktatorn Jammeh"
-        },
-        {
-          "d": "I dag",
-          "t": "Barrow söker tredje mandatperiod"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-Gambia-marbles-PROMO/05int-Gambia-marbles-PROMO-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/4/inside-the-gambias-election-why-votes-are-cast-with-marbles-and-bells"
-        }
-      ]
+     "d": "I dag",
+     "t": "Varnar för att konflikterna smälter samman"
     }
-  ],
-  "quiz": [
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-uk-mi6-pjfq/05int-uk-mi6-pjfq-mediumSquareAt3X.jpg",
+   "sources": [
     {
-      "q": "Vad konkurrerar drönarkriget i Ukraina om med AI-bolagens datacenter?",
-      "a": [
-        "Fiberkabel",
-        "Starlink-terminaler",
-        "Litiumbatterier"
-      ],
-      "r": 0
-    },
-    {
-      "q": "Varför ringer en klocka när gambierna röstar?",
-      "a": [
-        "Det öppnar vallokalen",
-        "Ingen ska kunna rösta två gånger",
-        "Det markerar en vinnare"
-      ],
-      "r": 1
-    },
-    {
-      "q": "Vad gick att läsa i klimatminister Ytterells öppna kalender?",
-      "a": [
-        "Ett hemligt regeringsbeslut",
-        "Hennes bankuppgifter",
-        "Lösenordet till ett C-möte"
-      ],
-      "r": 2
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html"
     }
-  ]
+   ]
+  },
+  {
+   "theme": "Sverige",
+   "title": "Ebba Busch hyllas i Israel som ”Israelvän” efter utnämningen",
+   "what": "Israeliska och arabiska medier beskriver nya utrikesministern Ebba Busch som pro-Israel. En orsak är en bild där hon bär en tröja från Israels försvarsmakt.",
+   "means": "Busch har tagit avstånd från bilden, och i går sa hon att Sverige ska fortsätta att fördöma Israel. Mottagandet visar att hon redan första dagen läses utifrån sin bakgrund som KD-ledare. Hur hon balanserar Mellanösternpolitiken blir en tidig prövning för den nya regeringen.",
+   "timeline": [
+    {
+     "d": "Tidigare",
+     "t": "Busch fotograferas i en IDF-tröja"
+    },
+    {
+     "d": "I går",
+     "t": "Utses till utrikesminister"
+    },
+    {
+     "d": "I dag",
+     "t": "Israeliska medier kallar henne Israelvän"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/4ed6521b-2412-4735-80b4-d3704cd6221a.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sverige/nya-utrikesministern-hyllas-i-israel-efter-bilden-israelvan/"
+    }
+   ]
+  },
+  {
+   "theme": "Ekonomi",
+   "title": "Amerikanska börsen öppnar för handel nästan dygnet runt",
+   "what": "Från den 6 december går det att handla aktier på amerikanska börser 23 timmar per dygn, fem dagar i veckan. Nasdaq och NYSE Arca inför en ny nattsession.",
+   "means": "Skälet är att allt fler utanför USA vill handla amerikanska aktier när det är dag hos dem. För svenska småsparare betyder det att man kan köpa och sälja under svensk dagtid. Kritiker varnar för att handeln på natten blir tunn, vilket kan ge större prissvängningar och sämre priser.",
+   "timeline": [
+    {
+     "d": "Aug 2026",
+     "t": "Nasdaq bekräftar 23-timmarshandel"
+    },
+    {
+     "d": "Höst 2026",
+     "t": "Börser och mäklare förbereder nattsessionen"
+    },
+    {
+     "d": "6 dec",
+     "t": "Den nya handeln startar"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/759f4b0b-df10-423e-8f39-73ef4566bb99.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/ekonomi/nattoppet-pa-usa-borsen-sa-paverkas-svenska-smasparare/"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://euronews.com/2026/12/01/what-23-hour-trading-of-us-stocks-means-for-european-investors"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Hizbollahs ledare: striden mot regeringen gäller rörelsens överlevnad",
+   "what": "Hizbollahs ledare Naim Qassem beskriver konflikten med Libanons regering som en kamp för att överleva. Protesterna i Beirut har vuxit de senaste dagarna.",
+   "means": "Regeringen vill att Hizbollah lämnar ifrån sig sina vapen, så att bara armén är beväpnad. Rörelsen är försvagad efter kriget med Israel men vägrar avväpnas. När ledaren talar om överlevnad blir det svårare att kompromissa, och risken för våld mellan libaneser ökar.",
+   "timeline": [
+    {
+     "d": "Aug 2025",
+     "t": "Regeringen ger armén i uppdrag att avväpna"
+    },
+    {
+     "d": "2 dec",
+     "t": "Soldat dödad vid vägspärrar i Beirut"
+    },
+    {
+     "d": "I dag",
+     "t": "Qassem: det handlar om att överleva"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-hezbollah-leader-bqcf/05int-hezbollah-leader-bqcf-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html"
+    }
+   ]
+  },
+  {
+   "theme": "Teknik",
+   "title": "AI-kapplöpningen mellan USA och Kina oroar resten av världen",
+   "what": "USA och Kina tävlar om att leda utvecklingen av AI. Många andra länder står utanför och tvingas välja sida, skriver New York Times.",
+   "means": "AI ses i dag som avgörande både för ekonomin och för militär makt. Den som saknar egna chip och datacenter blir beroende av någon av supermakterna. Det delar in världen i läger. För Europa och Sverige handlar frågan om hur mycket egen kapacitet man behöver.",
+   "timeline": [
+    {
+     "d": "2022",
+     "t": "USA börjar strypa Kinas tillgång till chip"
+    },
+    {
+     "d": "2025",
+     "t": "Kinesiska modeller utmanar de amerikanska"
+    },
+    {
+     "d": "Dec 2026",
+     "t": "Kongressen förhör Nvidia-chefen om Kina"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-ai-global-0-qzbj/06int-ai-global-0-qzbj-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Finska föräldrar häktade i Norge efter åren på flykt med barnen",
+   "what": "Ett finskt par som gripits i Norge efter två och ett halvt år på flykt med sina åtta barn häktades i dag. De misstänks för grovt frihetsberövande av sju av barnen.",
+   "means": "Häktningen hölls i Sarpsborg. Paret motsätter sig både häktning och att lämnas över till Finland. En finsk professor i straffrätt kallar fallet helt unikt och säger att brottsrubriceringarna kan ändras. Nu ska norsk domstol avgöra om de skickas tillbaka till Finland.",
+   "timeline": [
+    {
+     "d": "2024",
+     "t": "Familjen försvinner från Finland"
+    },
+    {
+     "d": "Torsdag",
+     "t": "Föräldrarna grips i Norge"
+    },
+    {
+     "d": "I dag",
+     "t": "Båda häktas i Sarpsborg"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/ae1f2a82-a074-4633-b25f-e0406b010be5.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/finska-foraldrar-begars-haktade-misstanks-ha-fort-bort-sina-sju-barn/"
+    },
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/experten-om-de-bortforda-finska-barnen-helt-unikt-fall/"
+    }
+   ]
+  },
+  {
+   "theme": "USA",
+   "title": "Trumps partiordförande utmanas efter förlusten i mellanårsvalet",
+   "what": "Joe Gruters, som Trump själv valde att leda Republikanernas partiorganisation, utmanas om posten. Striden visar hur splittrat partiet är efter valet.",
+   "means": "Utmanaren är KC Crosbie, som haft ledande poster i partiets nationella kommitté. Vita huset ska ha blivit rasande över utmaningen. Frågan gäller mer än en post: ska partiet hålla fast vid Trump eller börja planera för tiden efter honom, när han inte kan ställa upp igen 2028?",
+   "timeline": [
+    {
+     "d": "Aug 2025",
+     "t": "Gruters väljs till ordförande med Trumps stöd"
+    },
+    {
+     "d": "Nov 2026",
+     "t": "Republikanerna förlorar stort i valet"
+    },
+    {
+     "d": "Nov 2026",
+     "t": "Crosbie utmanar Gruters om posten"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/05/us/05pol-gop-clash/05pol-gop-clash-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/05/us/politics/trump-republican-party-chairman-fight.html"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/11/06/rnc-kc-crosbie-joe-gruters-chairman"
+    }
+   ]
+  },
+  {
+   "theme": "Kultur",
+   "title": "Samiske konstnären Aage Gaup får stor utställning på Moderna museet",
+   "what": "Moderna museet visar sin hittills största soloutställning med den samiske konstnären Aage Gaup. Han var både skulptör och scenograf.",
+   "means": "DN:s kritiker kallar honom nyskapande och skulpturerna mytiska och mäktiga. SVT beskriver vägen till Moderna museet som en lång resa av sorg och smärta. Utställningen är en del av en större rörelse där samisk konst flyttar in i de stora nationella museerna i Norden.",
+   "timeline": [
+    {
+     "d": "Tidigare",
+     "t": "Verksam som skulptör och scenograf"
+    },
+    {
+     "d": "2022",
+     "t": "Samisk konst får egen paviljong i Venedig"
+    },
+    {
+     "d": "Nu",
+     "t": "Största soloutställningen, i Stockholm"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/472948cb-b975-47d3-9aaf-710a92097266.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/kultur/mytisk-och-maktig-samisk-skulptur-pa-moderna-museet/"
+    },
+    {
+     "name": "SVT",
+     "url": "https://www.svt.se/nyheter/sapmi/aage-gaup-till-moderna-museet-en-lang-resa-av-sorg-och-smarta"
+    }
+   ]
+  },
+  {
+   "theme": "Sport",
+   "title": "Damlandslaget kan säkra VM-platsen mot Skottland i kväll",
+   "what": "Sverige möter Skottland i Stockholm i returen av VM-playoffet. Sverige vann första matchen med 2–0 i Skottland.",
+   "means": "Matchen spelas på 3Arena i Stockholm, och vinnaren går till damernas VM i Brasilien 2027. Sverige går vidare direkt om laget inte förlorar med två mål eller mer. Sverige tog brons i både VM 2019 och 2023, så att missa ett mästerskap vore ett stort bakslag.",
+   "timeline": [
+    {
+     "d": "Hösten",
+     "t": "Sverige missar direktplats och hamnar i playoff"
+    },
+    {
+     "d": "1 dec",
+     "t": "Vinner med 2–0 borta mot Skottland"
+    },
+    {
+     "d": "I kväll",
+     "t": "Returen i Stockholm"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sport/sverige-kan-sakra-vm-plats-mot-skottland/"
+    }
+   ]
+  },
+  {
+   "theme": "Kultur",
+   "title": "Rohingyer i flyktingläger håller hemlandet levande genom maten",
+   "what": "Rohingyer som flytt från Myanmar lagar mat från hemlandet trots livet i lägren. Maten är en av de sista länkarna till det de förlorat.",
+   "means": "Över en miljon rohingyer lever i läger i Bangladesh, de flesta sedan militärens våld 2017. Det är svårt att få tag på råvarorna hemifrån, och barn som fötts i lägren har aldrig sett Myanmar. När matbiståndet skurits ned blir det ännu svårare att laga de rätter som bär kulturen vidare.",
+   "timeline": [
+    {
+     "d": "2017",
+     "t": "Hundratusentals flyr Myanmars militär"
+    },
+    {
+     "d": "Mars 2026",
+     "t": "Matbiståndet i lägren skärs ned"
+    },
+    {
+     "d": "I dag",
+     "t": "Kulturen lever vidare i köken"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-rohingya-food-dispatch-01-lmfk/05int-rohingya-food-dispatch-01-lmfk-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/05/world/asia/rohingya-cooking-refugees-food.html"
+    }
+   ]
+  },
+  {
+   "theme": "Fotboll",
+   "title": "United-fans spärrade in laget, matchen mot Coventry blev försenad",
+   "what": "Omkring 80 maskerade supportrar blockerade Manchester Uniteds spelare från att lämna träningsanläggningen. Avsparken mot Coventry fick skjutas upp.",
+   "means": "Ilskan har vuxit sedan 0–4 hemma mot Brentford förra helgen, då fans också protesterade vid träningsanläggningen. Protesterna riktas mot hur klubben leds, och klubben gjorde sig nyss av med fotbollschefen Jason Wilcox. Att spelare hindras från att ta sig till en match är ovanligt även i engelsk fotboll.",
+   "timeline": [
+    {
+     "d": "29 nov",
+     "t": "United förlorar 0–4 hemma mot Brentford"
+    },
+    {
+     "d": "1 dec",
+     "t": "Fotbollschefen Wilcox lämnar klubben"
+    },
+    {
+     "d": "I dag",
+     "t": "Fans blockerar spelarbussen"
+    }
+   ],
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/05075959/IMG_8232-scaled-e1796475615273.jpg",
+   "sources": [
+    {
+     "name": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7838171/2026/12/05/manchester-united-training-ground-protest-police/"
+    }
+   ]
+  },
+  {
+   "theme": "Samhälle",
+   "title": "Så försöker Storbritanniens sämsta vägkrog vinna tillbaka sitt rykte",
+   "what": "Hartshead Moor East vid motorvägen M62 nära Leeds röstades fram som Storbritanniens sämsta motorvägsstation två år i rad. Guardian följer personalen som vill ändra på det.",
+   "means": "Rankningen bygger på en stor enkät där resenärer betygsätter allt från toaletter till personal och priser. Reportaget visar hur ett dåligt rykte kan fastna och påverka dem som jobbar där. Texten är skriven av Imogen West Knights och finns också som poddavsnitt.",
+   "timeline": [
+    {
+     "d": "2022",
+     "t": "Röstas fram som sämst i landet"
+    },
+    {
+     "d": "2023",
+     "t": "Sämst igen, andra året i rad"
+    },
+    {
+     "d": "Sedan dess",
+     "t": "Personalen arbetar för att vända ryktet"
+    }
+   ],
+   "img": "https://i.guim.co.uk/img/media/563ccb1ff6f78ea7d5f29c68ca9d29e747258b61/0_900_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=4603319fd1bd10e9e25ac499f19ce134",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/news/ng-interactive/2026/nov/12/motorway-services"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/news/audio/2026/nov/30/we-cant-be-at-the-bottom-indefinitely-can-britains-most-maligned-service-station-be-turned-around-podcast"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Vilka två länder pekade MI6-chefen ut som största hoten mot freden?",
+   "a": [
+    "Kina och Nordkorea",
+    "Ryssland och Iran",
+    "Iran och Syrien"
+   ],
+   "r": 1
+  },
+  {
+   "q": "Varför är Libanons regering i konflikt med Hizbollah?",
+   "a": [
+    "Den vill avväpna rörelsen",
+    "Den vill förbjuda protester",
+    "Den vill sluta fred med Iran"
+   ],
+   "r": 0
+  },
+  {
+   "q": "Vad räcker för att damlandslaget ska gå till VM?",
+   "a": [
+    "Bara seger",
+    "Minst två mål",
+    "Inte förlora med två mål eller mer"
+   ],
+   "r": 2
+  }
+ ]
 }
