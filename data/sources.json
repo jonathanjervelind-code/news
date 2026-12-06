@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-05T16:56:27Z",
+ "fetched": "2026-12-06T05:11:40Z",
  "report": {
-  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 15,
+  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 14,
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 58,
-  "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 21,
-  "https://www.dn.se/rss/": 118,
-  "https://www.nytimes.com/athletic/rss/news/": 22,
+  "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 22,
+  "https://www.dn.se/rss/": 120,
+  "https://www.nytimes.com/athletic/rss/news/": 28,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
@@ -13,22 +13,162 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
-   "link": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
-   "desc": "In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.",
-   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-jensen-transcript-cjqh/02biz-jensen-transcript-cjqh-mediumSquareAt3X.jpg",
-   "t": 1796476108000,
-   "theme": "Teknik"
+   "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
+   "link": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+   "desc": "Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was shot to death at Fort Hood in Texas.",
+   "img": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-hasan-HFO-topart-01-cjlz/05dc-hasan-HFO-topart-01-cjlz-mediumSquareAt3X.jpg",
+   "t": 1796517073000,
+   "theme": "Politik"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony",
-   "link": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
-   "desc": "The House released a transcript of the nearly 11-hour testimony given on Tuesday by Mr. Huang, the embattled chief executive of Nvidia.",
-   "img": "https://static01.nyt.com/images/2026/12/05/multimedia/05xp-nvidia-takeaways-ghwp/05xp-nvidia-takeaways-ghwp-mediumSquareAt3X.jpg",
-   "t": 1796458957000,
+   "title": "The Firing Squad Execution of the Fort Hood Killer",
+   "link": "https://www.nytimes.com/2026/12/05/us/nadil-hasan-execution-how-it-happened.html",
+   "desc": "A firing squad put former Maj. Nidal Malik Hasan to death for his 2009 shooting spree. About 55 victims and two reporters witnessed the execution over nine minutes.",
+   "img": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-hasan-HFO-topart-01-cjlz/05dc-hasan-HFO-topart-01-cjlz-mediumSquareAt3X.jpg",
+   "t": 1796518805000,
    "theme": "USA"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood",
+   "link": "https://www.nytimes.com/2026/12/05/us/fort-hood-execution-victims-families.html",
+   "desc": "Survivors and victims’ family members watched former Maj. Nidal Malik Hasan be put to death by firing squad. Outside the military base, those who oppose the death penalty protested.",
+   "img": "https://static01.nyt.com/images/2026/12/05/multimedia/05nat-fthood-scene-jvtq/05nat-fthood-scene-jvtq-mediumSquareAt3X.jpg",
+   "t": 1796528992000,
+   "theme": "USA"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "The Americans Who Are Giving Up on Polarized Politics",
+   "link": "https://www.nytimes.com/2026/12/05/us/politics/grass-roots-politics.html",
+   "desc": "A decade into the Trump era, the grimly familiar patterns of American partisanship may be changing.",
+   "img": "https://static01.nyt.com/images/2026/12/03/multimedia/00nat-mutual-aid-politics-01-zpvh/00nat-mutual-aid-politics-01-zpvh-mediumSquareAt3X.jpg",
+   "t": 1796464856000,
+   "theme": "Politik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Facing a Younger Challenger, Maxine Waters, 88, Pushes to Keep Her Post",
+   "link": "https://www.nytimes.com/2026/12/05/us/politics/maxine-waters-house-of-representatives.html",
+   "desc": "The congresswoman, defying calls for generational change, wants a final opportunity to chair a key House committee.",
+   "img": "https://static01.nyt.com/images/2026/12/04/multimedia/dc-waters-1-pkmz/dc-waters-1-pkmz-mediumSquareAt3X.jpg",
+   "t": 1796464929000,
+   "theme": "Politik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "G.O.P. Leadership Fight Reveals the Party’s Trump Conundrum",
+   "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-republican-party-chairman-fight.html",
+   "desc": "The president’s handpicked chair of the Republican National Committee is facing a challenge that has exposed the party’s divide over how to move forward after brutal midterm defeats.",
+   "img": "https://static01.nyt.com/images/2026/12/05/us/05pol-gop-clash/05pol-gop-clash-mediumSquareAt3X.jpg",
+   "t": 1796464919000,
+   "theme": "Politik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Wisconsin G.O.P. Votes Out Chairman After Dismal Midterm Election",
+   "link": "https://www.nytimes.com/2026/12/05/us/politics/wisconsin-republican-party-chairman-midterms.html",
+   "desc": "A state lawmaker swept out of office in the midterms leveraged frustration from the drubbing to win the top job in the state party in a key battleground.",
+   "img": "https://static01.nyt.com/images/2026/12/05/multimedia/05pol-wisconsin-gop-kzhc/05pol-wisconsin-gop-kzhc-mediumSquareAt3X.jpg",
+   "t": 1796518598000,
+   "theme": "Politik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "China Tested a Space-Based Weapon, U.S. Official Says",
+   "link": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html",
+   "desc": "Military experts say the test is a warning that space may rapidly become weaponized and that the United States needs to invest to protect an advantage it has long held.",
+   "img": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-china-space-weapon-gftz/05dc-china-space-weapon-gftz-mediumSquareAt3X.jpg",
+   "t": 1796517819000,
+   "theme": "Politik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Trump Golf Course Case Takes Toxic Turn in Judge Reyes’s Inbox",
+   "link": "https://www.nytimes.com/2026/12/05/us/politics/judge-reyes-threats-golf-course-trump.html",
+   "desc": "What began as a dispute over a D.C. golf course has become a magnet for bitter and belligerent letters to the judge handling it.",
+   "img": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-threats-PROMO-mpwq/05dc-threats-PROMO-mpwq-mediumSquareAt3X.jpg",
+   "t": 1796464830000,
+   "theme": "Politik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Casino Executive and Seller of Military Arms Among Trump’s Recent Pardon Recipients",
+   "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-pardon-recipients-casino-executive-arms-seller.html",
+   "desc": "In his second term, President Trump has used his clemency powers widely, including to grant relief to people convicted of white collar crimes.",
+   "img": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-pardons-topart-01-tzlf/05dc-pardons-topart-01-tzlf-mediumSquareAt3X.jpg",
+   "t": 1796514443000,
+   "theme": "Politik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Jesse Eisenberg Is Riddled With Jewish Guilt. He Wishes He’d Earned It.",
+   "link": "https://www.nytimes.com/2026/12/05/magazine/jesse-eisenberg-interview.html",
+   "desc": "The actor-writer-director on identity, anxiety and wrestling with the guilt of his easy life.",
+   "img": "https://static01.nyt.com/images/2026/12/13/magazine/13mag-interview-eisenberg-04/13mag-interview-eisenberg-04-mediumSquareAt3X.jpg",
+   "t": 1796479633000,
+   "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "What Life Isn’t Worth 8 Cents?",
+   "link": "https://www.nytimes.com/2026/12/05/opinion/malnutrition-starvation-usaid.html",
+   "desc": "If you could save a life for basically no money, would you?",
+   "img": "https://static01.nyt.com/images/2026/12/06/opinion/05kristof/05kristof-mediumSquareAt3X.jpg",
+   "t": 1796472597000,
+   "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "She Asked 27 Former Boko Haram Members How the Group Uses A.I. Their Answers Scared Her.",
+   "link": "https://www.nytimes.com/2026/12/02/opinion/ai-terrorism-boko-haram.html",
+   "desc": "The A.I. emergency we aren’t paying enough attention to.",
+   "img": "",
+   "t": 1796307609000,
+   "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Man Dies A Week After Subway Attack, Family Says",
+   "link": "https://www.nytimes.com/2026/12/04/nyregion/subway-attack-death.html",
+   "desc": "The man, Liang Jiecai, 42, was attacked last month by three youths, including a 12-year-old, prosecutors said. He had been in a coma ever since, his family said.",
+   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/04met-subway-attack/04met-subway-attack-mediumSquareAt3X-v2.jpg",
+   "t": 1796524768000,
+   "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+   "link": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+   "desc": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
+   "img": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-uk-mi6-pjfq/05int-uk-mi6-pjfq-mediumSquareAt3X.jpg",
+   "t": 1796513509000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
+   "link": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
+   "desc": "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.",
+   "img": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-Gambia-marbles-PROMO/05int-Gambia-marbles-PROMO-mediumSquareAt3X.jpg",
+   "t": 1796476986000,
+   "theme": "Världen"
   },
   {
    "feed": "nyt",
@@ -53,141 +193,11 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad",
-   "link": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html",
-   "desc": "The Supreme Court declined to intercede on Mr. Hasan’s behalf, and a firing squad will shoot him to death at Fort Hood, Texas, on Saturday. The execution had previously been scheduled to be live streamed.",
-   "img": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-execution-HFO-bqcz/05dc-execution-HFO-bqcz-mediumSquareAt3X.jpg",
-   "t": 1796483404000,
-   "theme": "Politik"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Military’s Firing Squad Follows a Contentious Period of Executions in U.S.",
-   "link": "https://www.nytimes.com/2026/12/05/us/nidal-hasan-fort-hood-shooter-execution-christa-pike.html",
-   "desc": "The botched execution of Christa Pike has renewed the focus on capital punishment across the country.",
-   "img": "https://static01.nyt.com/images/2026/12/05/multimedia/05nat-executions-america-vftw/05nat-executions-america-vftw-mediumSquareAt3X.jpg",
-   "t": 1796481840000,
-   "theme": "USA"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Fort Hood Execution Resurfaces Pain for Survivors and Victims’ Families",
-   "link": "https://www.nytimes.com/2026/12/04/us/fort-hood-hasan-survivors-families.html",
-   "desc": "Former Maj. Nidal Malik Hasan is scheduled to die by firing squad on Saturday for the 2009 mass shooting. Some survivors and families of the slain plan to watch, while others just want to move on.",
-   "img": "https://static01.nyt.com/images/2026/12/04/multimedia/04nat-execution-victims-zhtm/04nat-execution-victims-zhtm-mediumSquareAt3X.jpg",
-   "t": 1796441387000,
-   "theme": "USA"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Trump Chooses Michael Waltz to Be White House Press Secretary",
-   "link": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html",
-   "desc": "Mr. Waltz is the U.S. ambassador to the United Nations, and previously served as President Trump’s national security adviser.",
-   "img": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-waltz-asda/04dc-waltz-asda-mediumSquareAt3X.jpg",
-   "t": 1796480429000,
-   "theme": "Politik"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "G.O.P. Leadership Fight Reveals the Party’s Trump Conundrum",
-   "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-republican-party-chairman-fight.html",
-   "desc": "The president’s handpicked chair of the Republican National Committee is facing a challenge that has exposed the party’s divide over how to move forward after brutal midterm defeats.",
-   "img": "https://static01.nyt.com/images/2026/12/05/us/05pol-gop-clash/05pol-gop-clash-mediumSquareAt3X.jpg",
-   "t": 1796464919000,
-   "theme": "Politik"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
-   "link": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
-   "desc": "When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/BIZ-SKYDANCE-1-01-gpkm/BIZ-SKYDANCE-1-01-gpkm-mediumSquareAt3X.jpg",
-   "t": 1796476430000,
-   "theme": "Ekonomi"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Jesse Eisenberg Is Riddled With Jewish Guilt. He Wishes He’d Earned It.",
-   "link": "https://www.nytimes.com/2026/12/05/magazine/jesse-eisenberg-interview.html",
-   "desc": "The actor-writer-director on identity, anxiety and wrestling with the guilt of his easy life.",
-   "img": "https://static01.nyt.com/images/2026/12/13/magazine/13mag-interview-eisenberg-04/13mag-interview-eisenberg-04-mediumSquareAt3X.jpg",
-   "t": 1796479633000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "The C.I.A. Didn’t Kill J.F.K. What It Actually Did Is Bad Enough.",
-   "link": "https://www.nytimes.com/2026/12/05/opinion/mcdonagh-cia-coup-trump-cuba.html",
-   "desc": "A White House that will sabotage a government abroad may well subvert democracy at home.",
-   "img": "",
-   "t": 1796472024000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Grand Theft Chips",
-   "link": "https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-hearing-congress.html",
-   "desc": "Congress awakens to critique the merger of Huang & Huang.",
-   "img": "https://static01.nyt.com/images/2026/12/05/multimedia/05dowd-hpjq/05dowd-hpjq-mediumSquareAt3X-v2.jpg",
-   "t": 1796472016000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Annual Review",
-   "link": "https://www.nytimes.com/2026/12/05/briefing/annual-review.html",
-   "desc": "It’s the time of year when we hear about all the great culture we’ve missed. How can we enjoy it without overindulging?",
-   "img": "https://static01.nyt.com/images/2026/12/07/multimedia/05themorning-nl/05themorning-nl-mediumSquareAt3X.jpg",
-   "t": 1796471178000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Man Dies A Week After Subway Attack, Family Says",
-   "link": "https://www.nytimes.com/2026/12/04/nyregion/subway-attack-death.html",
-   "desc": "The man, Liang Jiecai, 42, had been attacked by three youths, including a 12-year-old, prosecutors said. He had been in a coma ever since, his family said.",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/04met-subway-attack/01met-subway-attack-2-mediumSquareAt3X.jpg",
-   "t": 1796482906000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
-   "link": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-   "desc": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
-   "img": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-uk-mi6-pjfq/05int-uk-mi6-pjfq-mediumSquareAt3X.jpg",
-   "t": 1796475792000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
-   "link": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
-   "desc": "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.",
-   "img": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-Gambia-marbles-PROMO/05int-Gambia-marbles-PROMO-mediumSquareAt3X.jpg",
-   "t": 1796476986000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+   "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
    "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-   "desc": "Authorities in Balochistan province said four civilians and one security official were killed and more than 950 people, including foreign nationals, had been brought to safety. Around two dozen people were still being held.",
+   "desc": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
    "img": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
-   "t": 1796465802000,
+   "t": 1796508491000,
    "theme": "Världen"
   },
   {
@@ -197,7 +207,7 @@
    "link": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
    "desc": "Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf ally.",
    "img": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-Sudan-UN-SWAP-mfwb/05int-Sudan-UN-SWAP-mfwb-mediumSquareAt3X-v2.jpg",
-   "t": 1796446878000,
+   "t": 1796446879000,
    "theme": "Världen"
   },
   {
@@ -283,12 +293,42 @@
   {
    "feed": "nyt",
    "source": "New York Times",
+   "title": "My Father’s Rusting Rifle and India’s Lost Love for Guns",
+   "link": "https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html",
+   "desc": "The semiautomatic rifle, which he fired on police duty and as part of family celebrations, is locked away, seemingly forever. Guns like it are no longer a common sight.",
+   "img": "https://static01.nyt.com/images/2026/08/25/world/00int-india-guns-promo/00int-india-guns-promo-mediumSquareAt3X.jpg",
+   "t": 1796533271000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "This Bar Cards Those Who Look Underage. Under 55, That Is.",
+   "link": "https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html",
+   "desc": "A bar in Stockholm that admits only older customers as an antidote to loneliness has grown so popular there are often lines out the door.",
+   "img": "https://static01.nyt.com/images/2026/12/04/world/04Int-Stockholm-bar-dispatch-top-art/04Int-Stockholm-bar-dispatch-top-art-mediumSquareAt3X.jpg",
+   "t": 1796533270000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
    "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
    "link": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
    "desc": "Escalating protests in Beirut, the Lebanese capital, over recent days have laid bare a simmering dispute over the government’s efforts to disarm the Iran-backed militia.",
    "img": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-hezbollah-leader-bqcf/05int-hezbollah-leader-bqcf-mediumSquareAt3X.jpg",
-   "t": 1796483590000,
+   "t": 1796483591000,
    "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Annual Review",
+   "link": "https://www.nytimes.com/2026/12/05/briefing/annual-review.html",
+   "desc": "It’s the time of year when we hear about all the great culture we’ve missed. How can we enjoy it without overindulging?",
+   "img": "https://static01.nyt.com/images/2026/12/07/multimedia/05themorning-nl/05themorning-nl-mediumSquareAt3X.jpg",
+   "t": 1796471178000,
+   "theme": ""
   },
   {
    "feed": "nyt",
@@ -327,7 +367,7 @@
    "link": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
    "desc": "The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed.",
    "img": "",
-   "t": 1796464271000,
+   "t": 1796464272000,
    "theme": "Världen"
   },
   {
@@ -691,26 +731,6 @@
    "theme": "Världen"
   },
   {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Review: Even With a Blazing Rosamund Pike, ‘Inter Alia’ Misfires",
-   "link": "https://www.nytimes.com/2026/12/01/theater/inter-alia-review-rosamund-pike.html",
-   "desc": "In this loud but inert London transfer, the actress plays a judge who, outside her courtroom, must contend with accusations against her son.",
-   "img": "https://static01.nyt.com/images/2026/12/03/multimedia/01cul-inter-alia-1-vtqm/01cul-inter-alia-1-vtqm-mediumSquareAt3X.jpg",
-   "t": 1796185805000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Trump Removes Longtime Sanctions on Azerbaijan",
-   "link": "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html",
-   "desc": "Several experts criticized President Trump’s decision to promise a long-term end to sanctions without Azerbaijan taking more concrete steps toward peace with Armenia.",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-trump-azerbaijan-gctz/01dc-trump-azerbaijan-gctz-mediumSquareAt3X.jpg",
-   "t": 1796169832000,
-   "theme": "Politik"
-  },
-  {
    "feed": "nyt-sci",
    "source": "New York Times",
    "title": "Gaia Telescope May Have Found the Debated Planet Proxima c",
@@ -727,7 +747,7 @@
    "link": "https://www.nytimes.com/2026/12/04/science/lost-glass-recipe-ancient-china.html",
    "desc": "The fiery-hued material will be on display at the Corning Museum of Glass.",
    "img": "https://static01.nyt.com/images/2026/10/23/multimedia/03SCI-GLASS-stillpromo/03SCI-GLASS-stillpromo-mediumSquareAt3X.jpg",
-   "t": 1796415598000,
+   "t": 1796415599000,
    "theme": "Vetenskap"
   },
   {
@@ -799,6 +819,16 @@
    "img": "https://static01.nyt.com/images/2026/11/16/multimedia/16SCI-UNKNOWNS-TAXONOMY-promo-3x2/16SCI-UNKNOWNS-TAXONOMY-promo-3x2-mediumSquareAt3X-v2.jpg",
    "t": 1796059960000,
    "theme": "Vetenskap"
+  },
+  {
+   "feed": "nyt-sci",
+   "source": "New York Times",
+   "title": "He Died After Eating a Cheesesteak, but a Tick Was Likely to Blame",
+   "link": "https://www.nytimes.com/2026/12/05/health/missouri-death-alpha-gal-syndrome.html",
+   "desc": "A 36-year-old Missouri man likely died from a tick-induced meat allergy, according to a new journal paper. Experts say the syndrome is spreading.",
+   "img": "https://static01.nyt.com/images/2026/12/04/multimedia/04xp-cheesesteak-jhqt/04xp-cheesesteak-jhqt-mediumSquareAt3X.jpg",
+   "t": 1796499003000,
+   "theme": "Hälsa"
   },
   {
    "feed": "nyt-sci",
@@ -913,6 +943,236 @@
   {
    "feed": "dn",
    "source": "DN",
+   "title": "Hur många barn ska en donator få ge liv till?",
+   "link": "https://www.dn.se/sverige/hur-manga-barn-ska-en-donator-fa-ge-liv-till/",
+   "desc": "Sverige och flera andra länder vädjar om att massproduktion av donatorbarn ska stoppas i Europa. Experter vill se en maxgräns. Ändå har frågan kört fast i EU. – Barnens rättigheter borde gå först, säger mamman Louv Brattgård.",
+   "img": "https://static.bonniernews.se/ba/cbebc434-a233-4e49-a368-e76344640a4e.jpeg?io=1&width=1000",
+   "t": 1796533570000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Så blir fotbolls-VM i Brasilien 2027 – stor guide",
+   "link": "https://www.dn.se/sport/sa-blir-fotbolls-vm-i-brasilien-2027-stor-guide/",
+   "desc": "De svenska fotbollsdamernas svit förblir intakt. Sverige är klart för VM-festen i Brasilien sommaren 2027. Här är allt du behöver veta om mästerskapet.",
+   "img": "https://static.bonniernews.se/ba/61477e87-b5ea-4755-ae15-5c0d63c78a98.jpeg?io=1&width=1000",
+   "t": 1796533312000,
+   "theme": "Sport"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Miljoner för VM-platsen – men stora frågetecken kring spelet: ”Ett bygge”",
+   "link": "https://www.dn.se/sport/miljoner-for-vm-platsen-men-stora-fragetecken-kring-spelet-ett-bygge/",
+   "desc": "Damlandslaget har säkrat en VM-biljett och klirr i kassan för Svenska fotbollförbundet. Men kvalspelet har inte klaffat – allra minst mot Skottland i playoffet. – Vi är inne i ett lagbygge, säger förbundskapten Tony Gustavsson.",
+   "img": "https://static.bonniernews.se/ba/8a438eaf-59dc-43fb-9d44-8c7fe4eb82b3.jpeg?io=1&width=1000",
+   "t": 1796533299000,
+   "theme": "Sport"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Dubbel fördel mot demens – yngre minns bättre än sina föräldrar",
+   "link": "https://www.dn.se/sverige/dubbel-fordel-mot-demens-yngre-minns-battre-an-sina-foraldrar/",
+   "desc": "Personer i medelåldern har inte bara en bättre minnesfunktion än vad deras föräldrar hade. De har också kvar sitt minne betydligt högre upp i åren. – Det är en betydande skillnad, säger professor Anders Martin Fjell.",
+   "img": "https://static.bonniernews.se/ba/01bf8b1d-bbd7-4340-80b5-65e68542fe47.jpeg?io=1&width=1000",
+   "t": 1796532773000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Julhaverikommissionen: Gävlebockens lillebror blir påkörd 2016",
+   "link": "https://www.dn.se/kultur/julhaverikommissionen-gavlebockens-lillebror-blir-pakord-2016/",
+   "desc": "I DN Kulturs adventskalender blickar vi tillbaka på olycklig eller misslyckad julstämning. I dag skriver Jacob Lundström om Gävlebocken och hans lillebror.",
+   "img": "https://static.bonniernews.se/ba/4f77cb51-7c40-439a-bd77-f2e22314828f.jpeg?io=1&width=1000",
+   "t": 1796530259000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Ledare: Ska vi vänta tills Ryssland bombar baltiska förskolor, eller ge Ukraina det stöd som behövs?",
+   "link": "https://www.dn.se/ledare/ska-vi-vanta-tills-ryssland-bombar-baltiska-forskolor-eller-ge-ukraina-det-stod-som-behovs/",
+   "desc": "Rysslands krig mot Ukraina är ett krig mot hela Europa. Det går inte längre att förneka.",
+   "img": "https://static.bonniernews.se/ba/7e657bdc-7f74-44ac-8323-9d87de6c5b49.jpeg?io=1&width=1000",
+   "t": 1796530238000,
+   "theme": "Analys"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Cherrie: ”Vid kriser lutar jag mig mot min tro”",
+   "link": "https://www.dn.se/insidan/cherrie-vid-kriser-lutar-jag-mig-mot-min-tro/",
+   "desc": "Det som är menat att hända tar ofta tid – så ha tålamod. Och hitta ett intresse där du får utlopp för dina känslor. I lucka 6 skickar artisten Cherrie ett budskap: saker och ting kommer att bli bra!",
+   "img": "https://static.bonniernews.se/ba/70ddd5e5-ca8b-412c-a347-a6ba870fd2b3.jpeg?io=1&width=1000",
+   "t": 1796530199000,
+   "theme": ""
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Insändare. Fel tänkt att elnätets flaskhalsar ligger mitt i Sverige",
+   "link": "https://www.dn.se/insandare/fel-tankt-att-elnatets-flaskhalsar-ligger-mitt-i-sverige/",
+   "desc": "INSÄNDARE. De extrema prisskillnaderna på el inom Sverige visar hur Svenska kraftnät har misslyckats med sitt uppdrag. Varför har inte utbyggnaden av stamnätet prioriterats så att flaskhalsarna i första hand hamnar vid landets gränser, frågar sig Tomas Stephanson, Täby.",
+   "img": "https://static.bonniernews.se/ba/f552dd71-9381-4ea8-98f4-6eea3188e6e7.jpeg?io=1&width=1000",
+   "t": 1796530085000,
+   "theme": ""
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Namn och Nytt: Palle, Stina och en Buschkabin",
+   "link": "https://www.dn.se/kultur/namn-och-nytt-palle-stina-och-en-buschkabin/",
+   "desc": "Här är dagens Namn och Nytt. En klassisk avdelning i DN – varje dag sedan 1909. Nuförtiden med kåserier, serier och läsarnas bidrag.",
+   "img": "https://static.bonniernews.se/ba/14bf42c9-03ce-4345-8b21-59660ecd5583.jpeg?io=1&width=1000",
+   "t": 1796511600000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Fort Hood-skytten avrättad i Texas",
+   "link": "https://www.dn.se/varlden/fort-hood-skytten-avrattad-i-texas/",
+   "desc": "Den dömde massmördaren Nidal Hasan har avrättats genom arkebusering, meddelar den amerikanska militären. ”Hasan förklarades död klockan 13.17 (lokal tid)” skriver militären i ett uttalande.",
+   "img": "https://static.bonniernews.se/ba/ebfc6189-144c-4591-95b7-44c7701396ba.jpeg?io=1&width=1000",
+   "t": 1796509839000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Många vill flyga grönare – få redo betala för det",
+   "link": "https://www.dn.se/ekonomi/manga-vill-flyga-gronare-fa-redo-betala-for-det/",
+   "desc": "Hållbart flygbränsle har länge pekats ut som en väg mot ett grönare flyg, men intresset är svagt. Dyra biljetter, mytbildning och hårdare regler för klimatlöften gör det svårt för flygbolagen att sälja in passagerarna på det miljövänligare och dyrare bränslet.",
+   "img": "https://static.bonniernews.se/ba/96258117-0173-43c1-804d-e1933e4772a5.jpeg?io=1&width=1000",
+   "t": 1796506164000,
+   "theme": "Ekonomi"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Fasad lossnade – avslöjade Mussolinis ansikte",
+   "link": "https://www.dn.se/varlden/fasad-lossnade-avslojade-mussolinis-ansikte/",
+   "desc": "När fasaden lossnade dök diktatorn Benito Mussolinis ansikte upp på husväggen. – Vissa skriver att hela byggnaden borde rivas, säger ägaren Alessandro Francardi.",
+   "img": "https://static.bonniernews.se/ba/1d9b7019-2084-41ae-8ad3-e1854c41d156.jpeg?io=1&width=1000",
+   "t": 1796506025000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Vilda grepp och smakfullt kitschig folkmusik med pionjären Merit Hemmingson",
+   "link": "https://www.dn.se/kultur/vilda-grepp-och-smakfullt-kitschig-folkmusik-med-pionjaren-merit-hemmingson/",
+   "desc": "67 år efter senaste konserten är folkmusikpionjären Merit Hemmingson tillbaka i Nalens stora sal. Bäst är det under konserten andra hälft, när de vilda greppen och hammondorgels hela register släpps lös, skriver Love Carbin.",
+   "img": "https://static.bonniernews.se/ba/f4a2b258-b3cf-46dc-8657-4bb9d407f35e.jpeg?io=1&width=1000",
+   "t": 1796505962000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "5 december: Missa inte dagens nyheter",
+   "link": "https://www.dn.se/varlden/5-december-missa-inte-dagens-nyheter/",
+   "desc": "Regeringens nya budget, svenska VM-biljetten och stoppade folkmordsmonumentet – här är nyheterna du inte får missa från dagen.",
+   "img": "",
+   "t": 1796502154000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Regeringen överens om budget: Elstöd till hushåll",
+   "link": "https://www.dn.se/sverige/regeringen-overens-om-budget-elstod-till-hushall/",
+   "desc": "Regeringen är överens om en budget, meddelar finansminister Elisabeth Svantesson. Förslaget innehåller elstöd till hushållen och sänkt skatt på jordbruksdiesel. ”Vi kommer nu att fortsätta samtalen med samtliga oppositionspartier.”",
+   "img": "https://static.bonniernews.se/ba/8321833c-f2a6-4770-b1a2-85ef6d526e7f.jpeg?io=1&width=1000",
+   "t": 1796502026000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Jennifer Falk efter superräddningarna: ”Så mycket lättnad”",
+   "link": "https://www.dn.se/sport/jennifer-falk-efter-superraddningarna-sa-mycket-lattnad/",
+   "desc": "VM-bronssommaren 2023 satt Jennifer Falk på bänken och mådde dåligt. På lördagen var det målvakten som med två jätteräddningar såg till att Sverige ens tog sig till nästa fotbolls-VM, 2027. – Det var så skönt när domaren blåste av, säger 33-åringen.",
+   "img": "https://static.bonniernews.se/ba/7ecc53ec-a42c-47a9-91cf-a7fafba6d7d6.jpeg?io=1&width=1000",
+   "t": 1796497512000,
+   "theme": "Sport"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "DN Debatt. ”Ge oss män samma chans till att överleva cancer som kvinnor”",
+   "link": "https://www.dn.se/debatt/ge-oss-man-samma-chans-till-att-overleva-cancer-som-kvinnor-har/",
+   "desc": "DN DEBATT. Jag har ägnat mitt yrkesliv åt att upptäcka bröstcancer hos kvinnor. När jag själv fick prostatacancer dröjde det hela åtta månader innan första provet togs. Nu måste Socialstyrelsen ompröva sin hållning till nationell screening så att nästa generation män får samma chans till fler levnadsår som kvinnor, skriver läkaren Per Sundén.",
+   "img": "https://static.bonniernews.se/ba/8efcd214-3c83-4a56-b50b-71659410cf94.jpeg?io=1&width=1000",
+   "t": 1796497200000,
+   "theme": "Analys"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Anna-Lena Laurén: Sprucket äktenskap visar hur svårt det är att vara opposition i exil",
+   "link": "https://www.dn.se/varlden/anna-lena-lauren-sprucket-aktenskap-visar-hur-svart-det-ar-att-vara-opposition-i-exil/",
+   "desc": "BERLIN. Deras kärlek och lojalitet var symbolen för den belarusiska oppositionen. Nu är Siarhej och Svjatlana Tsichanouskajas äktenskap krossat, och den belarusiska oppositionen lika splittrad som den ryska.",
+   "img": "https://static.bonniernews.se/ba/52e21a39-6043-4520-8b75-4f6e1d5d4098.jpeg?io=1&width=1000",
+   "t": 1796496783000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Liseberg tvingas sänka värdet på Oceana: ”Utmanande start”",
+   "link": "https://www.dn.se/sverige/liseberg-tvingas-sanka-vardet-pa-oceana-utmanande-start/",
+   "desc": "Trygg Hansa vägrar betala ut försäkringspengarna för Lisebergs nedbrunna Oceana. I väntan på att en lösning väntas Liseberg skriva ner värdet på vattenparken med ytterligare en dryg halv miljard. Vd:n Andreas Andersen säger att ”det blir en utmanande start”, men att nedskrivningen är ”odramatisk”.",
+   "img": "https://static.bonniernews.se/ba/6080d6f2-cf67-445a-beb3-544aee602383.jpeg?io=1&width=1000",
+   "t": 1796493006000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Gustav, 25, valde dummare telefon: ”Romantiserar att göra saker som förr”",
+   "link": "https://www.dn.se/insidan/gustav-25-valde-dummare-telefon-romantiserar-att-gora-saker-som-forr/",
+   "desc": "Det handlar inte bara om ren nostalgi när knapptelefoner ökar i försäljning. För många unga handlar det också om att ta kontroll över ett ständigt uppkopplat liv med oändliga informationsflöden. – Jag romantiserar att göra saker som man gjorde förr, säger 25-årige Gustav Philipson.",
+   "img": "https://static.bonniernews.se/ba/d7394048-b547-4f96-b729-ecc7c007364c.jpeg?io=1&width=1000",
+   "t": 1796491886000,
+   "theme": ""
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Johan Esk: Jennifer Falk räddade Sverige från historiskt fiasko",
+   "link": "https://www.dn.se/sport/johan-esk-jennifer-falk-raddade-sverige-fran-historiskt-fiasko/",
+   "desc": "Sverige gjorde en riktigt svag insats mot Skottland. Utom Jennifer Falk. Målvakten räddade det skakade Sverige från ett historiskt fiasko när VM-platsen säkrades.",
+   "img": "https://static.bonniernews.se/ba/d24e3140-1f44-4cf8-a6bf-94044687cb5d.jpeg?io=1&width=1000",
+   "t": 1796491736000,
+   "theme": "Sport"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Huthierna attackerade mål i Riyad",
+   "link": "https://www.dn.se/varlden/huthierna-attackerade-mal-i-riyad/",
+   "desc": "Huthirörelsen och Saudiarabien har attackerat varandra på lördagen. Samtidigt kommer hot om nya angrepp från den Iranstödda gruppen.",
+   "img": "https://static.bonniernews.se/ba/913a411d-8081-475a-9560-89565cddefe6.jpeg?io=1&width=1000",
+   "t": 1796491425000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Expert: Striderna med huthierna ett existentiellt hot för Saudiarabien",
+   "link": "https://www.dn.se/varlden/expert-striderna-med-huthierna-ett-existentiellt-hot-for-saudiarabien/",
+   "desc": "När huvudstadens jätteskrapor bombas är det svårt att dölja att landet ligger i fullt krig. Saudiarabiens framtid står på spel när striderna snabbt trappas upp. – Det är ett existentiellt hot, säger Fredrik Meiton vid Utrikespolitiska institutet.",
+   "img": "https://static.bonniernews.se/ba/43cdcb81-d949-4781-8cdf-3cda394b8703.jpeg?io=1&width=1000",
+   "t": 1796490832000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
    "title": "Här är fruarna som fick Nobelpristagarnas liv och verk att gå ihop",
    "link": "https://www.dn.se/kultur/har-ar-fruarna-som-fick-nobelpristagarnas-liv-och-verk-att-ga-ihop/",
    "desc": "Någon tog hand om Thomas Manns sex barn, någon försörjde John Steinbecks skrivande och någon hanterade Vargas Llosas ekonomi. I samtliga fall var ”någon” författarens hustru. DN:s Matilda Källén uppmärksammar sex kvinnor som gått bredvid, men oftast bakom, de Nobelprisade författarna.",
@@ -973,10 +1233,10 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Sverige vidare till fotbolls-VM efter superrysare",
+   "title": "Sverige vidare till fotbolls-VM efter superrysare: ”Sjukt”",
    "link": "https://www.dn.se/sport/sverige-kan-sakra-vm-plats-mot-skottland/",
-   "desc": "Playoffreturen i Stockholm utvecklade sig till en superrysare. Men de svenska fotbollsdamerna spelar VM i sommar. Skottland vann i Stockholm med 1–0, men Sverige knep biljetten till Brasilien efter totalt 2–1.",
-   "img": "https://static.bonniernews.se/ba/dd5395d6-675d-44a9-b951-89e998c25ad4.jpeg?io=1&width=1000",
+   "desc": "Playoffreturen utvecklade sig till en superrysare. Men de svenska fotbollsdamerna spelar VM i Brasilien i sommar. Skottland vann i Stockholm med 1–0, men Sverige knep biljetten efter 2–1-seger totalt. – Det är sjukt, säger lagkaptenen Nathalie Björn.",
+   "img": "https://static.bonniernews.se/ba/f8822083-50ce-48da-b7ab-b3e93a0d8ed2.jpeg?io=1&width=1000",
    "t": 1796482483000,
    "theme": "Sport"
   },
@@ -1013,7 +1273,7 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Nya utrikesministern hyllas i Israel efter bilden: ”Israelvän”",
+   "title": "Busch uppmärksammas i Israel efter bilden: ”Israelvän”",
    "link": "https://www.dn.se/sverige/nya-utrikesministern-hyllas-i-israel-efter-bilden-israelvan/",
    "desc": "Ebba Busch beskrivs vara pro-Israel i israeliska och arabiska medier efter att hon på fredagen utnämndes till utrikesminister. Anledningen är bland annat bilden på Busch iklädd försvarsmaktens, IDF, tröja – som hon tagit avstånd från.",
    "img": "https://static.bonniernews.se/ba/4ed6521b-2412-4735-80b4-d3704cd6221a.jpeg?io=1&width=1000",
@@ -1155,7 +1415,7 @@
    "source": "DN",
    "title": "Ordbråk om budgeten: Ingen förhandling, enligt S",
    "link": "https://www.dn.se/sverige/ordbrak-om-budgeten-ingen-forhandling-enligt-s/",
-   "desc": "C-ledaren Elisabeth Thand Ringqvist säger till TV4:s Nyhetsmorgon att budgetförhandlingar med S, V och MP pågår under helgen. Det tillbakavisas dock av samtliga partier. – Det här är teater, säger S:s ekonomisk-politiska talesperson Mikael Dambergs pressekreterare Mirjam Kontio.",
+   "desc": "C-ledaren Elisabeth Thand Ringqvist säger till TV4:s Nyhetsmorgon att budgetförhandlingar med S, V och MP pågår under helgen. Det tillbakavisas dock av samtliga partier. – Det här är teater, säger Socialdemokraternas ekonomisk-politiska talesperson Mikael Dambergs pressekreterare Mirjam Kontio.",
    "img": "https://static.bonniernews.se/ba/9f2cabe4-4a37-4a7d-9f7d-5b430aaf0a37.jpeg?io=1&width=1000",
    "t": 1796460964000,
    "theme": "Sverige"
@@ -1203,10 +1463,10 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "EKG: Jag överlevde black week – men inte Hammarby",
+   "title": "EKG: Det enda reafyndet jag gjorde var bältrosvaccin",
    "link": "https://www.dn.se/kultur/ekg-jag-overlevde-black-week-men-inte-hammarby/",
-   "desc": "Reorna gick att stå emot. Gulddrömmen som sprack var desto värre för EKG.",
-   "img": "https://static.bonniernews.se/ba/067ac5b3-6759-4c44-b509-023fa25f4fd1.jpeg?io=1&width=1000",
+   "desc": "Det var en dubbelsvart vecka, med gulddrömmar som sprack. EKG klarade i alla fall att stå emot reorna i år.",
+   "img": "https://static.bonniernews.se/ba/cce0e2e8-6e28-4ead-ba50-7f7922966fff.jpeg?io=1&width=1000",
    "t": 1796452200000,
    "theme": "Kultur"
   },
@@ -1279,16 +1539,6 @@
    "img": "https://static.bonniernews.se/ba/717c3afc-aefc-4446-aa0a-41c170d24fdc.jpeg?io=1&width=1000",
    "t": 1796444200000,
    "theme": ""
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Amanda Sokolnicki: Anders Borgs förtäckta hot visar hur illa ute Centern är",
-   "link": "https://www.dn.se/ledare/amanda-sokolnicki-anders-borgs-fortackta-hot-visar-hur-illa-ute-centern-ar/",
-   "desc": "Centern behöver inte förhandla budget med SD, sa borgerligheten för att få Elisabeth Thand Ringqvist att ta betet. Nu, när hon nappat, låter det annorlunda.",
-   "img": "https://static.bonniernews.se/ba/838d724b-42b1-49ef-9c77-c704f0ea6312.jpeg?io=1&width=1000",
-   "t": 1796444158000,
-   "theme": "Analys"
   },
   {
    "feed": "dn",
@@ -1783,202 +2033,12 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Skotska veteranen räds inte konstgräset i playoffdramat: ”Vi är vana”",
-   "link": "https://www.dn.se/sport/skotska-veteranen-rads-inte-konstgraset-i-playoffdramat-vi-ar-vana/",
-   "desc": "Den sista striden om en VM-plats avgörs på konstgräs i Stockholm. En klar svensk fördel, tror Sveriges fotbollsdamer. Skotska veteranen Claire Emslie kontrar: – Vi har alla vuxit upp med det. Tjejerna är vana.",
-   "img": "https://static.bonniernews.se/ba/d24dd099-19d6-4672-97fe-b20f3804ea9c.jpeg?io=1&width=1000",
-   "t": 1796385409000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Sverige bygger om – åtta debutanter tar plats i VM-truppen",
-   "link": "https://www.dn.se/sport/sverige-bygger-om-atta-debutanter-tar-plats-i-vm-truppen/",
-   "desc": "När Sverige ska vinna tillbaka VM-guldet i Finland kommer ett antal nya ansikten synas på plan. Åtta stycken för att vara exakt. Det svenska innebandylandslaget har möblerat om. – Det finns många som knackar på dörren och hävdar sin rätt, säger förbundskaptenen Thomas Brottman.",
-   "img": "https://static.bonniernews.se/ba/cc59a47a-ea9a-46fc-8cb4-3f49b9d7f8b2.jpeg?io=1&width=1000",
-   "t": 1796382704000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Ny svensk trippel – trots skandaltyskans jättelopp",
-   "link": "https://www.dn.se/sport/ny-svensk-trippel-trots-skandaltyskans-jattelopp/",
-   "desc": "De svenska skiddamernas överlägsenhet i världscupen fortsätter. Men den skandalomsusade Victoria Carl var nära att bryta dominansen i Trondheim. Tyskan slutade fyra – efter Frida Karlsson, Linn Svahn och Ebba Andersson i milloppet.",
-   "img": "https://static.bonniernews.se/ba/93b28a28-bb22-433f-ab28-47353d600e78.jpeg?io=1&width=1000",
-   "t": 1796382171000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Klimatministerns kalender ligger öppen på nätet – lösenord till VU-möte i klartext",
-   "link": "https://www.dn.se/sverige/klimatministerns-kalender-ligger-oppen-pa-natet-losenord-till-vu-mote-i-klartext/",
-   "desc": "Den nya klimatministern Emma Ytterells (C) privata Google-kalender ligger öppen för alla att läsa på internet. Den innehåller mest privata bokningar, men där finns också lösenordet till vad som ser ut att vara ett Teamsmöte med Centerpartiets verkställande utskott. ”Klantigt!”, skriver ministern.",
-   "img": "https://static.bonniernews.se/ba/a291a1a4-c67e-4166-ba30-c76775f6489e.jpeg?io=1&width=1000",
-   "t": 1796381829000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Kristersson: ”Kommer förhandla med alla som vill”",
-   "link": "https://www.dn.se/sverige/kristersson-kommer-forhandla-med-alla-som-vill/",
-   "desc": "Klimat, tillväxt och välfärd ska stå i fokus för Ulf Kristerssons nya regering. Men frågan är hur konstellationen ska få igenom sin politik i minoritet. – Vi kommer att förhandla med alla partier som vill förhandla och diskutera, även ekonomisk politik, säger statsministern.",
-   "img": "https://static.bonniernews.se/ba/14371d68-bd32-49bd-a8cc-e5ecd1feda27.jpeg?io=1&width=1000",
-   "t": 1796381212000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Ex-man och före detta svärfar döms till livstid efter mordet på Abby Choi",
-   "link": "https://www.dn.se/varlden/ex-man-och-fore-detta-svarfar-doms-till-livstid-efter-mordet-pa-abby-choi/",
-   "desc": "Hon var en framgångsrik modell, tillhörde Hongkongs societet och syntes ofta i sociala medier. Nu döms hennes ex-man, före detta svärfar och svåger till livstids fängelse för att ha mördat och styckat henne. – Det här var inte bara ett mord, det var en slakt, sade biträdande domare Brian Keith när domen avkunnades.",
-   "img": "https://static.bonniernews.se/ba/05e7d062-0532-424c-b6cb-32f8f8dc236e.jpeg?io=1&width=1000",
-   "t": 1796380792000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "De nya C-ministrarnas hårda ord om SD och Kristersson",
-   "link": "https://www.dn.se/sverige/de-nya-c-ministrarnas-harda-ord-om-sd-och-kristersson/",
-   "desc": "Ulf Kristerssons nya klimatminister har kritiserat honom för att låta ”notan för omställningen växa för varje dag”. Kulturministern har raljerat om statsministerns och SD:s retorik med grova sexuella anspelningar. Och arbetsmarknadsministern har anklagat Ulf Kristersson för att svika förintelseöverlevaren Hédi Fried. Nu ska de ingå i hans regering.",
-   "img": "https://static.bonniernews.se/ba/ee786ad4-eb5e-4eb3-b0fd-c5bdf7ce5f94.jpeg?io=1&width=1000",
-   "t": 1796380367000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Björn Wiman: En dansk som kulturminister – kan det verkligen gå väl?",
-   "link": "https://www.dn.se/kultur/bjorn-wiman-en-dansk-som-kulturminister-kan-det-verkligen-ga-val/",
-   "desc": "Centerpartisten Niels Paarup-Petersen, född och uppvuxen i Danmark, blir ny kulturminister. En överraskning, utom på det sättet att det är ytterligare en minister utan dokumenterad erfarenhet av kulturlivet, skriver DN:s Björn Wiman.",
-   "img": "https://static.bonniernews.se/ba/cec728ad-f6b6-4e53-8d07-2bfff89d6a0d.jpeg?io=1&width=1000",
-   "t": 1796377458000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Inflationen stiger: ”Ingen dramatik”",
-   "link": "https://www.dn.se/ekonomi/inflationen-stiger-ingen-dramatik/",
-   "desc": "Den svenska inflationen steg något mindre än väntat i november, vilket talar för ytterligare höjningar av styrräntan enligt Nordeas chefsekonom. – Det är ingen dramatik, det är en neutral nivå som svenska hushåll ska klara, säger Annika Winsth till DN.",
-   "img": "https://static.bonniernews.se/ba/f66f9601-5be7-4eca-b363-520781c576b9.jpeg?io=1&width=1000",
-   "t": 1796375372000,
-   "theme": "Ekonomi"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Detta är nya kulturministern Niels Paarup-Petersen: ”Jag är ju dansk, jag har rökt på”",
-   "link": "https://www.dn.se/kultur/detta-ar-nya-kulturministern-niels-paarup-petersen/",
-   "desc": "Niels Paarup-Petersen (C) blir kultur- och demokratiminister i den nya regeringen. Han efterträder Parisa Liljestrand (M) som blir infrastruktur- och bostadsminister. Nu vill han återskapa förtroendet mellan staten, regeringen och kulturutövarna, säger han till DN.",
-   "img": "https://static.bonniernews.se/ba/322b63d3-6137-4c10-812d-40a1b04c009a.jpeg?io=1&width=1000",
-   "t": 1796375163000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Sverige har fått en ny regering: Nya skrällar och veteraner",
-   "link": "https://www.dn.se/sverige/sverige-har-fatt-en-ny-regering/",
-   "desc": "Sverige har fått en ny regering. Åtta nya ministrar, var av två under 40 år, är med och bildar det lag som ska navigera på den svaga is som regeringsunderlaget är. – Stabilitet, kontinuitet och en rejäl dos förnyelse, beskriver statsminister Ulf Kristersson den regering där M har 11 statsråd, och KD och C får 5 var – medan L får 4.",
-   "img": "https://static.bonniernews.se/ba/457a1d98-ee40-44bc-9b65-66bb04dcabc7.jpeg?io=1&width=1000",
-   "t": 1796374646000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Meditativa ”Ett hus i Portugal” bjuder på charmerande vuxenromantik",
-   "link": "https://www.dn.se/kultur/meditativa-ett-hus-i-portugal-bjuder-pa-charmerande-vuxenromantik/",
-   "desc": "En engagerad geografilärare blir lämnad av sin fru men finner kärleken på nytt hos en mystisk kvinna med en tjusig boning. ”Ett hus i Portugal” har klassiska feel good-kvaliteter, men lyckas också lägga ett mer existentiellt pussel.",
-   "img": "https://static.bonniernews.se/ba/b6f48acc-f07b-419e-80b2-21402229a929.jpeg?io=1&width=1000",
-   "t": 1796372808000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Filmlistan vecka 49: Danska succén ”Dubbelfel” är ny på bio",
-   "link": "https://www.dn.se/kultur/filmlistan-vecka-49-danska-succen-dubbelfel-ar-ny-pa-bio/",
-   "desc": "Övertända danska sportmorsor och ett charmerande kärlekspar i Portugal dyker upp bland helgens premiärer. DN:s filmredaktör Helena Lindblad listar veckans bästa filmer som går upp på biograferna.",
-   "img": "https://static.bonniernews.se/ba/896fb0b5-04bc-4acb-967d-b9c9d21f2038.jpeg?io=1&width=1000",
-   "t": 1796372772000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Insändare. Nooshi Dadgostar måste avgå som partiledare",
    "link": "https://www.dn.se/insandare/nooshi-dadgostar-maste-avga-som-partiledare/",
    "desc": "INSÄNDARE. Att Vänsterpartiets ledning inte avkrävs större ansvar för att ha kraschat regeringsbildningen är en gåta. Partiledaren Nooshi Dadgostar och vice partiledaren Ida Gabrielsson har säkerställt högerpolitik i Sverige inom överskådlig framtid, skriver Omar Abdi.",
    "img": "https://static.bonniernews.se/ba/115d6c5a-6c9e-4d0e-8d71-3bb04ccc4096.jpeg?io=1&width=1000",
    "t": 1796370973000,
    "theme": ""
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Läkare åtalas – planerat mord på sina barn",
-   "link": "https://www.dn.se/sverige/lakare-atalas-planerat-mord-pa-sina-barn/",
-   "desc": "En kvinnlig läkare i Stockholmsområdet misstänks ha planerat mord på sina två barn. Nu åtalas hon för förberedelse till mord.",
-   "img": "https://static.bonniernews.se/ba/a12ae263-7274-4220-939b-7ea45f3f2d8e.jpeg?io=1&width=1000",
-   "t": 1796370579000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Säverman: En bortglömd kålrot gav mig favoriten tillbaka",
-   "link": "https://www.dn.se/kultur/saverman-en-bortglomd-kalrot-gav-mig-ehrenmark-tillbaka/",
-   "desc": "I dag står Säverman i köket. Men dofterna förflyttar honom plötsligt till DN:s redaktion, en lördagseftermiddag för länge sedan.",
-   "img": "https://static.bonniernews.se/ba/7b178bc7-e793-4d70-a12d-b7530bfe3772.jpeg?io=1&width=1000",
-   "t": 1796365800000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Raymond Chandler går igen i briljant animerat deckardrama",
-   "link": "https://www.dn.se/kultur/raymond-chandler-gar-igen-i-briljant-animerat-deckardrama/",
-   "desc": "Ray Gunn är klassisk privatdeckare i en korrumperad framtidsvärld. Brad Birds animerade skröna är full av briljanta tecknade futuristiska detaljer och fantasifulla karaktärer, men ingenting känns tillräckligt nytt, skriver Kerstin Gezelius.",
-   "img": "https://static.bonniernews.se/ba/54e81831-2f50-4d0e-a61e-0d1ace11b0ea.jpeg?io=1&width=1000",
-   "t": 1796364132000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "”Gardell-laget” ny kraft i svensk elitidrott: ”Vi har varit sena med det här”",
-   "link": "https://www.dn.se/sport/gardell-laget-ny-kraft-i-svensk-elitidrott-vi-har-varit-sena-med-det-har/",
-   "desc": "De tävlar i allt från störtlopp till judo – och har blivit en ny grupp i svensk elitidrott. Vi talar om idrottarna som stöttas av miljardären Christer Gardell. – Jag tror att vi i Sverige har varit lite sena med det här, men det han gör just nu är ”dunder”, säger alpinåkaren Felix Monsén. Är privata finansiärer den nya svenska modellen?",
-   "img": "https://static.bonniernews.se/ba/2b9d0674-4efe-4ae5-99f2-f19fef0e015a.jpeg?io=1&width=1000",
-   "t": 1796364059000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Kan kreatintillskott stärka hjärnan?",
-   "link": "https://www.dn.se/sverige/kan-kreatintillskott-starka-hjarnan/",
-   "desc": "Experter är i stort sett eniga om att kreatin bygger något starkare muskler. Men kan kosttillskottet också stärka hjärnan? Vi bad experter reda ut frågan. Den här texten publicerades först i The New York Times.",
-   "img": "https://static.bonniernews.se/ba/3a28eace-5529-4aea-be48-bb2e283224d2.jpeg?io=1&width=1000",
-   "t": 1796362131000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Johannes Klenell: C grundlurade väljarna – men jag går plus",
-   "link": "https://www.dn.se/kultur/johannes-klenell-c-grundlurade-valjarna-men-jag-gar-plus/",
-   "desc": "Den 30 november valdes Ulf Kristersson till statsminister och värdet på mina välfärdsaktier steg med hela sju procent. Därför var det aldrig något tvivel om Centerpartiets investering, skriver Johannes Klenell.",
-   "img": "https://static.bonniernews.se/ba/3cc79412-dfda-429d-89f4-d47387091fdd.jpeg?io=1&width=1000",
-   "t": 1796360857000,
-   "theme": "Kultur"
   },
   {
    "feed": "dn",
@@ -2073,16 +2133,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Insändare. Socialdemokraterna behöver ta vara på möjligheten",
-   "link": "https://www.dn.se/insandare/socialdemokraterna-behover-ta-vara-pa-mojligheten/",
-   "desc": "INSÄNDARE. Efter misslyckandet att få till stånd en rödgrön regering behöver Socialdemokraterna våga ompröva sin högersväng. Partiet har fått tid att tänka om och nu måste den tiden användas, skriver Ardenis Lulja, medlem i Socialdemokraterna, SSU och Reformisterna.",
-   "img": "https://static.bonniernews.se/ba/4adfd23b-b057-4957-864a-a5f2fd8d508c.jpeg?io=1&width=1000",
-   "t": 1796214068000,
-   "theme": ""
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Misstänktes ha dödat ettåring – frias efter 20 år",
    "link": "https://www.dn.se/podd/spotlight/misstanktes-ha-dodat-ettaring-frias-efter-20-ar/",
    "desc": "Hösten 2006 dör en ettårig flicka utanför Oslo. Misstankarna riktas snabbt mot hennes dagmamma: kan hon ha skadat barnet? Det som följer är en ovanligt lång rättsprocess där frågan om varför den lilla flickan dog visar sig vara medicinskt komplicerad. Under åren som går hinner fallet både läggas ner och tas upp igen, innan dagmamman döms mot sitt nekande. Nu, 20 år efter flickans död, har fallet till sist avgjorts. Vad var det egentligen som hände? Programledare: Olivia Bengtsson. Med Ulrika By, reporter på DN.",
@@ -2093,11 +2143,171 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Manchester United lead Coventry after fan protest delays kick-off: Live updates",
+   "title": "Indiana beats UCLA to win Big Ten Championship Game for second straight year: Live updates and reaction",
+   "link": "https://www.nytimes.com/athletic/live-blogs/ucla-vs-indiana-live-score-updates-big-10-championship-game-result/h5Cb5PbdDrva/",
+   "desc": "The Indiana Hoosiers knocked off UCLA for the Big Ten title to claim a spot in the College Football Playoff.",
+   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/h5Cb5PbdDrva_xAX6214SoOr8_1440x960.jpg",
+   "t": 1796533781000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "This was the lift-off Xabi Alonso and Chelsea needed",
+   "link": "https://www.nytimes.com/athletic/7838432/2026/12/06/xabi-alonso-chelsea-liverpool-analysis/",
+   "desc": "The 3-0 win against Liverpool was a statement from Alonso's side. Now it must be the benchmark",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/05113811/GettyImages-2308392442-scaled-e1796488719902.jpg",
+   "t": 1796533732000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "What Unai Emery's touchline reactions tell you about Aston Villa's current predicament",
+   "link": "https://www.nytimes.com/athletic/7838678/2026/12/06/unai-emery-aston-villa-touchline-analysis/",
+   "desc": "Villa secured a point after a thrilling comeback against Crystal Palace, but their manager's face told a different story",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/05144807/GettyImages-2308414650-scaled.jpg",
+   "t": 1796533548000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "2026 College Football Playoff projections: Latest odds for 12-team bracket",
+   "link": "https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/",
+   "desc": "",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/08/25174814/CFB_PlayoffProj_BracketPromo.jpg",
+   "t": 1796522410000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "USWNT salvages third-place finish in Concacaf, but roster still longs for its veterans",
+   "link": "https://www.nytimes.com/athletic/7839266/2026/12/05/uswnt-mexico-concacaf-third-place-experience/",
+   "desc": "The USWNT’s 3-1 win over Mexico proved experience still matters. But their availability for the World Cup isn't a guarentee.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/05195219/GettyImages-2308446726-scaled.jpg",
+   "t": 1796521163000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "College Football Playoff takeaways: As Georgia clinches No. 1, will Texas still get a bye?",
+   "link": "https://www.nytimes.com/athletic/7834100/2026/12/05/college-football-conference-championship-playoff-scenarios-takeaways/",
+   "desc": "As confetti falls and trophies are hoisted around the country this weekend, we're tracking what every result means for the CFP.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/05200728/GettyImages-2308458737-scaled.jpg",
+   "t": 1796519434000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "The SEC Championship Game is ending, but Georgia win over Texas still felt as big as ever",
+   "link": "https://www.nytimes.com/athletic/7839242/2026/12/05/georgia-texas-sec-championship-score-stockton-manning/",
+   "desc": "No. 1 Georgia beat No. 3 Texas 34-17 in the 35th and final SEC title game to lock up the No. 1 seed in the College Football Playoff.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/05211740/GettyImages-2308470553-scaled.jpg",
+   "t": 1796518477000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Man City denied late on at Brentford: Could defensive errors derail their title hopes?",
+   "link": "https://www.nytimes.com/athletic/7836782/2026/12/05/brentford-manchester-result-analysis/",
+   "desc": "Sam Lee and Liam Tharme analyse the main talking points from Manchester City's draw at Brentford",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/05165244/GettyImages-2308449761-scaled.jpg",
+   "t": 1796508482000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Mauricio Pochettino missed the passion of English football. Regrets? He will be relishing this",
+   "link": "https://www.nytimes.com/athletic/7838641/2026/12/05/mauricio-pochettino-man-united-protests-usmnt-column/",
+   "desc": "Some observers have pointed out how Pochettino could be enjoying an easy life in the U.S. rather than crisis at United. They don't know him",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/05131934/GettyImages-2308423219-scaled.jpg",
+   "t": 1796503152000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Wake Forest, 'Built in the Dark,' shining a light on the best story in college football",
+   "link": "https://www.nytimes.com/athletic/7838725/2026/12/05/wake-forest-miami-acc-championship-game-lopez-mensah/",
+   "desc": "There’s no hiding what Dickert has built in Winston-Salem anymore. For the first time in 20 years, Wake Forest is the ACC’s champion.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/05145830/2026-12-05T180906Z_1515270170_MT1USATODAY30517191_RTRMADP_3_NCAA-FOOTBALL-ACC-CHAMPIONSHIP-WAKE-FOREST-AT-MIAMI-scaled.jpg",
+   "t": 1796502190000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Pochettino says Leny Yoro injury due to rushed warm-up, calls for Premier League review",
+   "link": "https://www.nytimes.com/athletic/7838833/2026/12/05/leny-yoro-manchester-united-protests-injury-premier-league-update/",
+   "desc": "United emerged to warm up only 21 minutes before the delayed kick-off against Coventry City as protests at Carrington held up the team bus.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/05144545/GettyImages-2308410530-scaled-e1796499977397.jpg",
+   "t": 1796501856000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Manchester United defeat Coventry after fan protest delays kick-off: Live updates and reaction",
    "link": "https://www.nytimes.com/athletic/live-blogs/manchester-united-vs-coventry-live-updates-premier-league-score-result/g8kU4BYzrNZE/",
-   "desc": "United’s game against Coventry was delayed after fans blocked players from leaving the club’s training ground for Old Trafford.",
-   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/g8kU4BYzrNZE_OkLdeldFv1M7_1440x946.jpg",
-   "t": 1796489526000,
+   "desc": "United beat Coventry 3-1 with match delayed after fans blocked players from leaving the club’s training ground.",
+   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/g8kU4BYzrNZE_wmnX3LZXl9fV_1440x960.jpg",
+   "t": 1796501712000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Cyprien Sarrazin gets top-10 finish in return to World Cup, 2 years after traumatic crash",
+   "link": "https://www.nytimes.com/athletic/7838733/2026/12/05/cyprien-sarrazin-crash-world-cup-return-super-g-eighth/",
+   "desc": "\"As soon as I crossed the start gate, I was like, 'Yeah, this is why I love skiing,'\" Sarrazin said of his return to the World Cup tour.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/05143137/GettyImages-2307788639-scaled.jpg",
+   "t": 1796501032000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "England qualify for Women’s World Cup after beating Ukraine: Who else from Europe will be in Brazil?",
+   "link": "https://www.nytimes.com/athletic/7836098/2026/12/05/england-womens-world-cup-uefa-qualify/",
+   "desc": "Alessia Russo, Beth Mead and Georgia Stanway scored to send Sarina Wiegman's team to the tournament with a 7-0 aggregate win.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/05133416/GettyImages-2307772044-scaled-e1796495698438.jpg",
+   "t": 1796498655000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Ryan Richter named Philadelphia Union's permanent coach after interim success: Sources",
+   "link": "https://www.nytimes.com/athletic/7838730/2026/12/05/ryan-richter-philadelphia-union-permanent-coach-mls/",
+   "desc": "The Union were a different team after the World Cup under Richter's watch, and he'll remain in charge moving forward",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/05133600/GettyImages-2295144246-scaled.jpg",
+   "t": 1796495974000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Were Man United energised by fan protest? Did Pochettino inspire Cunha? Is Fernandes back in form?",
+   "link": "https://www.nytimes.com/athletic/7836783/2026/12/05/man-utd-coventry-result-analysis/",
+   "desc": "Chris McKenna analyses all the talking points from a chaotic day for Manchester United, which ended with a much-needed win over Coventry",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/05115304/GettyImages-2307758978-scaled.jpg",
+   "t": 1796495522000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Aston Villa's first-half performance in 3-3 comeback draw 'worst in four years' - Unai Emery",
+   "link": "https://www.nytimes.com/athletic/7838679/2026/12/05/aston-villa-palace-comeback-emery/",
+   "desc": "Emery said he was \"so disappointed\" when his side went 3-0 down against bottom side Crystal Palace before coming back to share the points.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/05131112/GettyImages-2308395628-scaled-e1796494289520.jpg",
+   "t": 1796494585000,
    "theme": "Fotboll"
   },
   {
@@ -2143,19 +2353,9 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "College football bowl projections: How Ohio State's opt-out alters the entire schedule",
-   "link": "https://www.nytimes.com/athletic/7834290/2026/12/05/college-football-bowl-projections-full-schedule-cfp/",
-   "desc": "Bowl invitations officially take place on Sunday following the CFP bracket's unveiling at noon ET.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04222021/2026-11-29T023306Z_821341556_MT1USATODAY30470933_RTRMADP_3_NCAA-FOOTBALL-AUBURN-AT-ALABAMA-scaled-e1796440849965.jpg",
-   "t": 1796473850000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Manchester United team bus barricaded in training ground by protestors hours before Coventry match",
+   "title": "How Manchester United protest delayed kick-off by blocking bus for three hours: What happened at Carrington?",
    "link": "https://www.nytimes.com/athletic/7838171/2026/12/05/manchester-united-training-ground-protest-police/",
-   "desc": "Around 80 protestors wearing black hoods and face coverings gathered outside the training ground.",
+   "desc": "United head coach Mauricio Pochettino tried to negotiate with protestors through the Carrington gates.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/05075959/IMG_8232-scaled-e1796475615273.jpg",
    "t": 1796472114000,
    "theme": "Fotboll"
@@ -2168,16 +2368,6 @@
    "desc": "Will the Dr Pepper Tuition Toss live to see another chest pass after conference championship games are no more?",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04195702/AP23338812339694-scaled-e1796432246471.jpg",
    "t": 1796472057000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "2026 College Football Playoff projections: Latest odds for 12-team bracket",
-   "link": "https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/",
-   "desc": "",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/08/25174814/CFB_PlayoffProj_BracketPromo.jpg",
-   "t": 1796472010000,
    "theme": "Fotboll"
   },
   {
@@ -2228,86 +2418,6 @@
    "desc": "Petitti also said he feels that the Big Ten champion should get a first-round home game and not open on the road.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04185642/GettyImages-2306787862-scaled-e1796428715592.jpg",
    "t": 1796431620000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Joao Pedro expected to return to Chelsea selection within two weeks",
-   "link": "https://www.nytimes.com/athletic/7837117/2026/12/04/joao-pedro-chelsea-injury-return-when/",
-   "desc": "The Brazil international last played for Chelsea in the two-goal win at Everton on October 17, missing seven weeks with a thigh injury.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04151146/GettyImages-2295103465-scaled.jpg",
-   "t": 1796423450000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Alabama mulls opting out of bowls if SEC doesn't let Tide skip top games: Source",
-   "link": "https://www.nytimes.com/athletic/7837359/2026/12/04/alabama-football-bowl-game-opt-out-skip/",
-   "desc": "The Crimson Tide prefer to play in the Gasparilla Bowl on Dec. 18, according to an industry source.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/10/08160412/GettyImages-2294966049.jpg",
-   "t": 1796422230000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Premier League news live updates: Nyoni signs new Liverpool contract, Maresca expects January exits, McAtee sidelined for Forest",
-   "link": "https://www.nytimes.com/athletic/live-blogs/premier-league-news-live-updates/oA1apk6jD11F/",
-   "desc": "Follow all the latest press conference news and injury updates from around the Premier League.",
-   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/oA1apk6jD11F_44dhFQODaKWc_1440x960.jpg",
-   "t": 1796415610000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Where do transfer portal players end up? 7 takeaways from new NCAA data",
-   "link": "https://www.nytimes.com/athletic/7837040/2026/12/04/ncaa-transfer-portal-data-dashboard-fbs-fcs-outcomes/",
-   "desc": "A new NCAA dashboard undercuts the idea that most portal entrants end up stranded, at least in the FBS.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04144151/AP24075674564131-1-scaled-e1796413891570.jpg",
-   "t": 1796413518000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Jose Mourinho and Real Madrid tell Endrick they want him to stay at club despite his exit desire",
-   "link": "https://www.nytimes.com/athletic/7834188/2026/12/04/endrick-real-madrid-transfer-news/",
-   "desc": "The 20-year-old striker has only started one Madrid game this season and played a combined total of just 160 minutes.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/11061456/GettyImages-2303200896-scaled.jpg",
-   "t": 1796410874000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "England's Lucy Bronze: FIFA needs to 'lead the way' on equal World Cup prize money",
-   "link": "https://www.nytimes.com/athletic/7836502/2026/12/04/lucy-bronze-world-cup-prize-money-fifa/",
-   "desc": "There is still an approximate $230m shortfall of proportionately equal prize money payments between the men's and women's tournaments.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04095821/GettyImages-2308224472-scaled-e1796396343793.jpg",
-   "t": 1796397340000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Xabi Alonso confident of Chelsea position even if form dips again",
-   "link": "https://www.nytimes.com/athletic/7836563/2026/12/04/xabi-alonso-chelsea-future/",
-   "desc": "Chelsea face Liverpool, Manchester City and Aston Villa in their next three Premier League fixtures.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04101211/xabi-alonso-dec-26-scaled-e1796397179419.jpg",
-   "t": 1796397282000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "How Lucas Bergvall’s goal saw Tottenham draw against Fulham in Premier League clash",
-   "link": "https://www.nytimes.com/athletic/live-blogs/tottenham-vs-fulham-live-updates-premier-league-score-result/gSxf5Fm1vPrr/",
-   "desc": "Spurs and Fulham shared the spoils at the Tottenham Hotspur Stadium.",
-   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/gSxf5Fm1vPrr_K5x5zUogFjOS_1440x1004.jpg",
-   "t": 1796394685000,
    "theme": "Fotboll"
   },
   {
