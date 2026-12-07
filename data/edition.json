@@ -1,399 +1,402 @@
 {
  "date": "2026-12-07",
- "slot": "lunch",
+ "slot": "kvall",
  "items": [
   {
-   "theme": "USA",
-   "title": "Soldat ställs inför rätta för vad om Maduros fall",
-   "what": "En amerikansk elitsoldat åtalas för att ha använt hemliga uppgifter om räden mot Venezuelas Maduro för att vinna drygt 400 000 dollar på Polymarket. Rättegången börjar i veckan i New York.",
-   "means": "Det är den första rättegången i sitt slag. Förutsägelsemarknader där man satsar pengar på vad som ska hända har vuxit snabbt, men reglerna för insiderspel är otydliga. Försvaret säger att åtalet saknar motstycke. Domen kan visa om det som gäller för aktiehandel med hemlig information också gäller vadslagning.",
+   "theme": "Världen",
+   "title": "AfD kan få styra en tysk delstat för första gången på tisdag",
+   "what": "Lantdagen i Sachsen-Anhalt väljer regeringschef på tisdag. AfD:s Ulrich Siegmund är segerviss, eftersom de andra partierna inte enats om en gemensam kandidat.",
+   "means": "AfD blev största parti i delstatsvalet i september. Hittills har övriga partier vägrat samarbeta med AfD, som tysk säkerhetstjänst ser som högerextremt. Vinner Siegmund blir han den förste från partiet att leda en delstat. Det vore ett tydligt brott mot hur tysk politik fungerat sedan kriget.",
    "timeline": [
     {
-     "d": "Jan 2026",
-     "t": "USA griper Maduro i en militär räd"
+     "d": "Feb 2020",
+     "t": "Thüringen: FDP-man vald med AfD:s röster"
     },
     {
-     "d": "Apr 2026",
-     "t": "Soldaten åtalas för sina vad på Polymarket"
+     "d": "Sep 2026",
+     "t": "AfD vinner valet i Sachsen-Anhalt"
     },
     {
-     "d": "I veckan",
-     "t": "Rättegången börjar i New York"
+     "d": "Tisdag",
+     "t": "Lantdagen röstar om ny regeringschef"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/07/multimedia/07met-maduro-betting-vgcp/07met-maduro-betting-vgcp-mediumSquareAt3X.jpg",
+   "img": "https://static.bonniernews.se/ba/9bfc211d-fed7-4e65-8340-355c5d0d1b44.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/historiskt-om-sachsen-anhalt-far-en-hogerradikal-president/"
+    },
+    {
+     "name": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/siegmund-will-ministerpraesident-magdeburg-100.html"
+    }
+   ]
+  },
+  {
+   "theme": "Ekonomi",
+   "title": "Tesla och SpaceX avbryter samtalen om att gå ihop",
+   "what": "Elon Musks två största bolag har slutat förhandla om en sammanslagning. De kunde inte enas om vad bolagen är värda, enligt dokument till myndigheterna.",
+   "means": "En fusion hade samlat Musks bilar, raketer och AI under ett tak. SpaceX slogs redan i februari ihop med AI-bolaget xAI, och många väntade att Tesla stod på tur. Frågan var hur ägarna i varje bolag skulle värderas mot varandra. Nu fortsätter bolagen var för sig, med Musk som största ägare i båda.",
+   "timeline": [
+    {
+     "d": "Feb 2026",
+     "t": "SpaceX går ihop med Musks AI-bolag xAI"
+    },
+    {
+     "d": "3 dec",
+     "t": "Tesla: ingen fusion än, inga garantier"
+    },
+    {
+     "d": "I dag",
+     "t": "Samtalen avslutas utan avtal"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/07/multimedia/biz-tesla-spacex-fmhc/biz-tesla-spacex-fmhc-mediumSquareAt3X.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/07/nyregion/maduro-polymarket-bets-soldier.html"
+     "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html"
     },
     {
      "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/04/24/special-forces-van-dyke-polymarket-bets-maduro-raid-kalshi.html"
+     "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
     }
    ]
   },
   {
    "theme": "Sverige",
-   "title": "Man tog sig in i utrikesminister Ebba Buschs hem",
-   "what": "En man tog sig in i Ebba Buschs hem i Uppsala i helgen och greps. Åklagaren bekräftar nu att det misstänkta hemfridsbrottet gäller den nya utrikesministern.",
-   "means": "Busch, KD-ledare sedan 2015, utsågs till utrikesminister i fredags. Hemfridsbrott betyder att någon olovligen tar sig in i eller stannar i någons bostad. Det är inte känt vad mannen ville. Händelsen väcker frågor om skyddet för politiker, som ofta utsätts för hot.",
+   "title": "VMA-testet kom en minut sent i mobilerna",
+   "what": "Testet av varningen i mobilen klockan 15 i dag nådde telefonerna med någon minuts fördröjning. SOS Alarm hade loggat in för tidigt och kastades ut när det var dags.",
+   "means": "Varningen skickas nu direkt till alla mobiler i ett område, även på ljudlöst, via systemet SE-Alert. Det testades samtidigt som Hesa Fredrik, som provas första måndagen i mars, juni, september och december. ”Vi var väl för ivriga”, säger Myndigheten för civilt försvar. Systemet fick också tekniska problem i höstas.",
    "timeline": [
     {
-     "d": "2015",
-     "t": "Ebba Busch blir partiledare för KD"
+     "d": "Aug 2026",
+     "t": "SE-Alert testas i Stockholm och på Gotland"
     },
     {
-     "d": "4 dec",
-     "t": "Hon utses till utrikesminister"
-    },
-    {
-     "d": "I helgen",
-     "t": "En man tar sig in i hennes hem"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/f85da787-fd60-4ebd-8456-802705bb55d0.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/aklagare-bekraftar-att-hemfridsbrottet-ror-busch/"
-    },
-    {
-     "name": "GP",
-     "url": "https://www.gp.se/nyheter/sverige/aklagare-bekraftar-att-hemfridsbrottet-ror-busch.cff6c1d3-59a0-5529-abb2-46aea9e06d4d"
-    }
-   ]
-  },
-  {
-   "theme": "Teknik",
-   "title": "Kina når amerikanska AI-chip via datacenter i Sydostasien",
-   "what": "Dussintals datacenter i Sydostasien har nära band till Kina, visar en granskning från New York Times. Många av dem har byggts med miljarder från amerikanska investerare.",
-   "means": "USA förbjuder export av de mest avancerade AI-chippen till Kina. Men ett datacenter i Malaysia eller Thailand kan låta kinesiska bolag använda Nvidias chip utan att chippen lämnar landet. Granskningen visar hur pengar från Wall Street har hjälpt till att bygga den vägen, samtidigt som kongressen pressar Nvidia.",
-   "timeline": [
-    {
-     "d": "Okt 2022",
-     "t": "USA stoppar export av AI-chip till Kina"
-    },
-    {
-     "d": "Nov 2026",
-     "t": "NYT kopplar datacenter i Malaysia till Alibaba"
+     "d": "Hösten",
+     "t": "Tekniskt fel i mobilvarningen"
     },
     {
      "d": "I dag",
-     "t": "Granskning av hela regionen"
+     "t": "Testet i hela landet kommer en minut sent"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/04/multimedia/2026-11-17-se-asia-data-center-index/2026-11-17-se-asia-data-center-index-mediumSquareAt3X-v9.png",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Spaniens blivande premiärminister vill ha Vox i regeringen",
-   "what": "Konservativa PP:s ledare Alberto Núñez Feijóo kräver att högerpopulistiska Vox tar plats i regeringen. Partierna vill bli överens om politiken före den 23 december.",
-   "means": "Pedro Sánchez socialister förlorade valet, och PP behöver Vox för att få majoritet. Ett regeringsparti långt till höger har Spanien inte haft sedan diktaturen. Enligt El Economista har Feijóo erbjudit Vox en vice premiärministerpost och fyra ministerier. Det följer ett mönster i Europa där högern går framåt.",
-   "timeline": [
-    {
-     "d": "1975",
-     "t": "Franco dör, Spanien blir demokrati"
-    },
-    {
-     "d": "Nov 2026",
-     "t": "PP vinner valet, Sánchez förlorar"
-    },
-    {
-     "d": "I helgen",
-     "t": "Feijóo kräver Vox i regeringen"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/e2c7465b-0091-4d6f-ae19-ddc51f0ce871.jpeg?io=1&width=1000",
+   "img": "https://static.bonniernews.se/ba/25d0a897-db9d-4925-9be7-d30a439e8972.jpeg?io=1&width=1000",
    "sources": [
     {
      "name": "DN",
-     "url": "https://www.dn.se/varlden/feijoo-kraver-att-hogerradikala-vox-tar-plats-i-regeringen/"
+     "url": "https://www.dn.se/sverige/darfor-drojde-vma-larmet-i-telefonerna/"
     },
     {
-     "name": "El Economista",
-     "url": "https://www.eleconomista.es/economia/noticias/14034251/12/26/feijoo-habria-ofrecido-a-vox-una-vicepresidencia-y-cuatro-ministerios-en-el-futuro-gobierno.html"
-    }
-   ]
-  },
-  {
-   "theme": "Design",
-   "title": "Trump visar bilder på ett nyklassiskt Kennedy Center",
-   "what": "Dagen efter att en domare lät Trump stänga Kennedy Center i två år visade han bilder på hur huset kan se ut. Den moderna byggnaden får kolonner i nyklassisk stil.",
-   "means": "Kennedy Center är USA:s nationella scen för musik, teater och dans, och ett minnesmärke över John F. Kennedy. Trump tog över som ordförande 2025. Ombyggnaden är en del av hans planer för Washington, som delvis betalas med pengar från förlikningar, bland annat med TikTok. Kritiker säger att husets ursprungliga form går förlorad.",
-   "timeline": [
-    {
-     "d": "1971",
-     "t": "Kennedy Center öppnar i Washington"
-    },
-    {
-     "d": "Feb 2025",
-     "t": "Trump blir ordförande för Kennedy Center"
-    },
-    {
-     "d": "5 dec",
-     "t": "Domare tillåter stängning i två år"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/06/multimedia/06cul-kencen-images-gbfz/06cul-kencen-images-gbfz-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html"
-    },
-    {
-     "name": "The Washington Post",
-     "url": "https://www.washingtonpost.com/politics/2026/12/06/trump-shares-rendering-transformed-neoclassical-kennedy-center/"
+     "name": "DN",
+     "url": "https://www.dn.se/kultur/kristofer-ahlstrom-var-vma-beredskap-ar-god-var-god-droj-en-minut/"
     }
    ]
   },
   {
    "theme": "USA",
-   "title": "Högsta domstolen prövar föräldrars rätt när transbarn rymmer",
-   "what": "USA:s högsta domstol hör i dag föräldrar som stämt delstaten Washington. De vill stoppa en lag som gör att föräldrar inte alltid får veta var ett barn som rymt hemifrån finns.",
-   "means": "Lagen från 2023 låter härbärgen kontakta delstaten i stället för föräldrarna om en minderårig som rymt söker vård för könsbekräftelse. Domstolen ska bland annat avgöra om föräldrarna alls har rätt att föra talan. Domstolen har tidigare gett delstater rätt att förbjuda sådan vård för unga. Ett beslut väntas till sommaren.",
+   "title": "Hochul vill beskatta rika för gratis barnomsorg i New York",
+   "what": "New Yorks guvernör Kathy Hochul vill höja skatten för företag som tjänar över 10 miljoner dollar och för personer som tjänar över 2 miljoner om året.",
+   "means": "Pengarna, över 3 miljarder dollar, ska betala barnomsorg utan avgift i hela delstaten. Hochul har tidigare lovat att inte höja skatter, och kritiker säger att hon nu bryter löftet. Gratis barnomsorg är också en hjärtefråga för New York Citys borgmästare Zohran Mamdani. Förslaget måste klubbas av delstatens parlament.",
    "timeline": [
     {
-     "d": "2023",
-     "t": "Washington stiftar lagen om rymlingar"
+     "d": "Jan 2026",
+     "t": "Hochul lovar barnomsorg för de minsta"
     },
     {
-     "d": "Jun 2026",
-     "t": "Högsta domstolen tar upp fallet"
+     "d": "Jan 2026",
+     "t": "Budgetförslag utan skattehöjningar"
     },
     {
      "d": "I dag",
-     "t": "Muntlig förhandling i domstolen"
+     "t": "Vill höja skatten för rika och storbolag"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-scotus-parents-vzql/07dc-scotus-parents-vzql-mediumSquareAt3X.jpg",
+   "img": "https://static01.nyt.com/images/2026/12/07/multimedia/07met-hochul-tax-top-01-tlbk/07met-hochul-tax-top-01-tlbk-mediumSquareAt3X-v2.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html"
+     "url": "https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html"
     },
     {
-     "name": "The Seattle Times",
-     "url": "https://www.seattletimes.com/seattle-news/law-justice/u-s-supreme-court-to-hear-challenge-to-wa-runaway-youth-law/"
+     "name": "NBC New York",
+     "url": "https://www.nbcnewyork.com/news/politics/ny-tax-increase-child-care-hochul-impact-how-work-wealthy-corporation/6580460/"
+    }
+   ]
+  },
+  {
+   "theme": "Film",
+   "title": "Nolans The Odyssey toppar Golden Globe-nomineringarna",
+   "what": "Christopher Nolans film om Homeros Odysseus fick nio nomineringar. La Bola Negra och The Invite fick sju vardera, medan Dune: del tre lämnades nästan helt utanför.",
+   "means": "Golden Globes är den första stora galan i prissäsongen och ses som en fingervisning inför Oscar. The Odyssey fick redan förra veckan rekordmånga nomineringar till Critics Choice. Att Denis Villeneuve och Timothée Chalamet förbigicks är en överraskning. En annan är Olivia Wildes starka resultat. Galan hålls den 10 januari.",
+   "timeline": [
+    {
+     "d": "Juli 2026",
+     "t": "The Odyssey har premiär"
+    },
+    {
+     "d": "4 dec",
+     "t": "Rekord: 19 Critics Choice-nomineringar"
+    },
+    {
+     "d": "I dag",
+     "t": "Nio nomineringar till Golden Globes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/07/movies/golden-globe-nominations-snubs-surprises-2027-dune.html"
     }
    ]
   },
   {
    "theme": "Världen",
-   "title": "Ryska skolbarn tränas till drönarpiloter",
-   "what": "Ryska skolor har i år gett mer tid åt praktisk militär utbildning. Barn ända ner till sju år uppmuntras att lära sig styra drönare.",
-   "means": "Drönare har blivit det viktigaste vapnet i kriget i Ukraina, och båda sidor behöver många som kan flyga dem. I Ryssland har drönarflygning blivit en del av skolans undervisning, ofta med soldater från kriget som lärare. Det visar hur Kreml förbereder en ny generation för ett långt krig.",
+   "title": "Vietnam vill bygga Trump Tower i Hanoi under tullstrid",
+   "what": "Vietnam har lagt fram planer på ett 86 våningar högt Trump Tower i Hanoi för 919 miljoner dollar. Landet hotas återigen av höga amerikanska tullar.",
+   "means": "Projektet ger pengar till Trumps familj och ligger på mark med koppling till bolaget som bygger en Trump-golfbana i landet. Vietnam säljer mycket till USA och är därför sårbart för tullar. Kritiker menar att länder försöker vinna Trumps gunst i handelsfrågor genom affärer med hans familjeföretag.",
    "timeline": [
     {
-     "d": "Feb 2022",
-     "t": "Ryssland invaderar hela Ukraina"
+     "d": "Apr 2025",
+     "t": "Trump aviserar 46 procents tull på Vietnam"
     },
     {
-     "d": "Sep 2024",
-     "t": "Nytt skolämne om försvar av fosterlandet"
-    },
-    {
-     "d": "2026",
-     "t": "Drönarflygning blir en del av skolan"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/4609653d-c3cf-48a0-af9e-5642ccf74274.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/ryska-elever-skolas-till-dronarpiloter/"
-    },
-    {
-     "name": "The Moscow Times",
-     "url": "https://www.themoscowtimes.com/2026/07/27/when-you-fly-a-drone-for-the-first-time-its-cool-drone-operation-enters-russias-school-curriculum"
-    }
-   ]
-  },
-  {
-   "theme": "Klimat",
-   "title": "Konkursade bränsleprojektet i Norrland får nytt liv",
-   "what": "Planerna på två fabriker för grönt bränsle i Umeå och Örnsköldsvik har återuppstått efter Liquid Winds konkurs. Nu backar tyska Thyssenkrupp projektet, som kräver omkring tio miljarder kronor.",
-   "means": "Fabrikerna ska göra e-metanol av vätgas och koldioxid, ett bränsle som framför allt sjöfarten vill ha för att minska sina utsläpp. Liquid Wind gick i konkurs i maj. Nu driver grundarens nya bolag projektet vidare. Om det blir av beror på om det går att hitta köpare som betalar mer för grönt bränsle.",
-   "timeline": [
-    {
-     "d": "Maj 2026",
-     "t": "Liquid Wind går i konkurs"
-    },
-    {
-     "d": "Nov 2026",
-     "t": "Nytt bolag går ihop med Thyssenkrupp"
+     "d": "Maj 2025",
+     "t": "Bygget av Trump-golfbana i Vietnam börjar"
     },
     {
      "d": "I dag",
-     "t": "Två fabriker planeras igen"
+     "t": "Planer på Trump Tower i Hanoi visas"
     }
    ],
-   "img": "https://static.bonniernews.se/ba/dc86cd36-c38c-4678-91aa-f4d9b773ee26.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/ekonomi/nysatsning-pa-grona-branslen-kravs-tio-miljarder/"
-    },
-    {
-     "name": "Hydrocarbon Processing",
-     "url": "https://hydrocarbonprocessing.com/news/2026/11/liquid-energy-design-and-thyssenkrupp-partner-to-develop-twin-100-000-tpy-emethanol-plants-in-sweden/"
-    }
-   ]
-  },
-  {
-   "theme": "Politik",
-   "title": "Centerns Martin Ådahl lämnar sina tunga uppdrag",
-   "what": "Martin Ådahl slutar som Centerpartiets ekonomisk-politiska talesperson. Han lämnar också sin plats i riksdagens finansutskott.",
-   "means": "Ådahl var en av de sju C-ledamöter som röstade nej till Ulf Kristersson som statsminister. Nu väntas Centern rösta för en budget som regeringen förhandlat fram med SD. Hans avgång visar hur splittrat partiet är efter beslutet att släppa fram den nya regeringen.",
-   "timeline": [
-    {
-     "d": "1 dec",
-     "t": "Sju C-ledamöter röstar nej till Kristersson"
-    },
-    {
-     "d": "4 dec",
-     "t": "Budgetuppgörelse med SD, utan Centern"
-    },
-    {
-     "d": "I dag",
-     "t": "Ådahl lämnar sina uppdrag"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/91596649-2e42-4764-8035-f87e31a9941b.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/adahl-c-lamnar-politiska-uppdrag/"
-    },
-    {
-     "name": "Altinget",
-     "url": "https://www.altinget.se/artikel/martin-aadahl-lamnar-tunga-uppdraget"
-    }
-   ]
-  },
-  {
-   "theme": "Samhälle",
-   "title": "Missnöjda amerikaner flyttar till Putins Ryssland",
-   "what": "Hundratals amerikaner har flyttat till Ryssland i jakt på ett bättre liv. De kommer från både höger och vänster och används flitigt i Kremls propaganda.",
-   "means": "Ryssland har ett särskilt visum för utlänningar som säger sig dela landets ”traditionella värderingar” och vill bort från västerländsk liberalism. Flyttarna lockas av lägre kostnader och en bild av ett tryggare samhälle. För Kreml är varje amerikan som väljer Ryssland ett bevis på att väst är i förfall.",
-   "timeline": [
-    {
-     "d": "1930-talet",
-     "t": "Arbetslösa amerikaner söker jobb i Sovjet"
-    },
-    {
-     "d": "Aug 2024",
-     "t": "Putin inför visum för ”delade värderingar”"
-    },
-    {
-     "d": "I dag",
-     "t": "NYT möter amerikanerna som flyttat"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/07/multimedia/07russia-americans-01-vtzl/07russia-americans-01-vtzl-mediumSquareAt3X.jpg",
+   "img": "https://static01.nyt.com/images/2026/12/07/multimedia/07int-vietnam-trump-01-kbtq/07int-vietnam-trump-01-kbtq-mediumSquareAt3X.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html"
+     "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/vietnam-says-919-million-trump-tower-project-planned-in-hanoi"
+    }
+   ]
+  },
+  {
+   "theme": "Kultur",
+   "title": "Skådespelaren Yvonne Lombard är död, 97 år gammal",
+   "what": "Yvonne Lombard har dött, meddelar hennes familj. Hon var mest känd för sina komiska roller på scen och i film.",
+   "means": "Lombard var en av Sveriges mest älskade komiker på scen. Först togs hon inte på allvar för att hon var för rolig, skriver DN:s kritiker Ingegärd Waaranperä. Med tiden visade hon att kvinnliga skådespelare kan fortsätta spela när de blir äldre. ”Det finns ingen som hon”, skriver vännen Sissela Kyle.",
+   "timeline": [
+    {
+     "d": "1929",
+     "t": "Yvonne Lombard föds"
+    },
+    {
+     "d": "Senare",
+     "t": "Spelar teater långt upp i åren"
+    },
+    {
+     "d": "I dag",
+     "t": "Familjen meddelar att hon är död"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/410a776a-3d86-4c03-9dd4-964c8ecc9ef0.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/kultur/skadespelaren-yvonne-lombard-ar-dod/"
+    },
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/kultur/ingegard-waaranpera-roliga-vassa-yvonne-lombard-var-ett-unikum-i-svensk-teater/"
+    }
+   ]
+  },
+  {
+   "theme": "Ekonomi",
+   "title": "New York Times köper filmappen Letterboxd",
+   "what": "New York Times köper Letterboxd för 330 miljoner dollar. Appen, där miljoner filmälskare loggar och recenserar filmer, ska förbli gratis.",
+   "means": "Times bygger ett paket av tjänster runt nyheterna: spel som Wordle, recept och sporten i The Athletic. Letterboxd har blivit ett viktigt ställe där unga pratar film. DN:s kritiker Mina Asp Romefors menar att köpet tar död på appens oberoende och känsla av undergrund. Appen ska drivas vidare som en egen tjänst.",
+   "timeline": [
+    {
+     "d": "2011",
+     "t": "Letterboxd startas i Nya Zeeland"
+    },
+    {
+     "d": "2022",
+     "t": "Times köper The Athletic och Wordle"
+    },
+    {
+     "d": "I dag",
+     "t": "Times köper Letterboxd"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/03/multimedia/LETTERBOXD-nyt-kpgv/LETTERBOXD-nyt-kpgv-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html"
+    },
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/kultur/mina-asp-romefors-forsaljningen-ar-en-dodsstot-for-letterboxd/"
+    }
+   ]
+  },
+  {
+   "theme": "Design",
+   "title": "Notre-Dames omstridda nya glasmålningar visas",
+   "what": "De nya glasfönstren i Notre-Dame i Paris har visats. De är gjorda av konstnären Claire Tabouret och ersätter fönster från 1800-talet.",
+   "means": "Det var president Macron som ville ha moderna fönster i katedralen efter branden. Beslutet väckte protester, eftersom de gamla fönstren av Viollet-le-Duc klarade branden. Kritiker menade att man tar bort ett kulturarv som inte var skadat. Försvararna menar att varje tid ska få sätta sina spår i en byggnad som ändrats många gånger.",
+   "timeline": [
+    {
+     "d": "Apr 2019",
+     "t": "Brand förstör stora delar av katedralen"
+    },
+    {
+     "d": "Dec 2024",
+     "t": "Notre-Dame öppnar igen, Tabouret utses"
+    },
+    {
+     "d": "I dag",
+     "t": "De nya fönstren visas"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/07/multimedia/07cul-notre-dame-promo-bmzk/07cul-notre-dame-promo-bmzk-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/07/arts/notre-dame-paris-stained-glass-windows.html"
+    },
+    {
+     "name": "designboom",
+     "url": "https://designboom.com/art/claire-tabouret-notre-dame-new-stained-glass-windows-paris"
+    }
+   ]
+  },
+  {
+   "theme": "Sverige",
+   "title": "Två hotade museer i Stockholm får 35 miljoner och räddas",
+   "what": "Världskulturmuseerna får 35 miljoner kronor extra nästa år. Då behöver Medelhavsmuseet och Östasiatiska museet inte stänga, säger SD:s Henrik Vinge.",
+   "means": "Höjda hyror slog hårt mot myndighetens ekonomi, och i oktober föreslog den att de två museerna skulle stängas. Beskedet kommer från SD, som stöder regeringens budget i riksdagen. Beskedet gäller nästa år, så frågan om museernas långsiktiga ekonomi är inte löst.",
+   "timeline": [
+    {
+     "d": "Hösten",
+     "t": "Hyreshöjning hotar museernas ekonomi"
+    },
+    {
+     "d": "Okt 2026",
+     "t": "Förslag om att stänga två museer"
+    },
+    {
+     "d": "I dag",
+     "t": "35 miljoner extra nästa år"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/69baedba-22d2-442b-a186-fcc98d592fca.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/kultur/varldskulturmuseerna-far-35-miljoner-kronor/"
+    },
+    {
+     "name": "SVT",
+     "url": "https://www.svt.se/kultur/hyreschock-vantar-museer-hotas-av-stangning"
     }
    ]
   },
   {
    "theme": "Fotboll",
-   "title": "Bezos-stödd grupp köper 38 procent av Liverpool",
-   "what": "Liverpool bekräftar att en grupp ledd av Amit Bhatia har fått klartecken att köpa 38 procent av klubben. I gruppen finns Jeff Bezos idrottsfond.",
-   "means": "Amerikanska FSG har ägt Liverpool sedan 2010 och behåller kontrollen tills vidare. Men köparna har möjlighet att öka sin andel inom ett år. Det öppnar för att klubben kan få nya ägare. Affären visar hur mycket pengar Premier League lockar från världens rikaste.",
+   "title": "Ny myndighet granskar Citys högsta chefer efter domen",
+   "what": "Englands nya fotbollsmyndighet ska pröva om Manchester Citys ordförande Khaldoon Al Mubarak och chefen Ferran Soriano är lämpliga att leda klubben.",
+   "means": "Båda pekas ut i den 958 sidor långa domen som publicerades i söndags, där City fälls för över hundra brott mot reglerna. Myndigheten kan pröva om ägare och chefer är lämpliga. Myndigheten är ny och detta blir ett test av hur hårt den vågar gå fram. Utfallet kan påverka vem som får leda Premier Leagues mest framgångsrika lag.",
    "timeline": [
     {
-     "d": "2010",
-     "t": "FSG köper Liverpool"
+     "d": "Feb 2023",
+     "t": "Premier League anklagar City för regelbrott"
     },
     {
-     "d": "Aug 2026",
-     "t": "FSG säljer en minoritetspost"
+     "d": "Söndag",
+     "t": "Hela domen på 958 sidor publiceras"
     },
     {
      "d": "I dag",
-     "t": "Köpet godkänns"
+     "t": "Myndigheten granskar cheferna"
     }
    ],
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07054157/liverpool-players-dec-26-scaled-e1796640170758.jpg",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07075825/khaldoon-soriano-scaled-e1796648351207.jpg",
    "sources": [
     {
      "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7844496/2026/12/07/liverpool-takeover-bhatia-bezos-fsg/"
+     "url": "https://www.nytimes.com/athletic/7844634/2026/12/07/manchester-city-regulator-soriano-mubarak-pearce/"
     },
     {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/11669/13573040/liverpool-fsg-sell-minority-stake-to-amazon-founder-jeff-bezos-backed-consortium-led-by-amit-bhatia"
+     "name": "ESPN",
+     "url": "https://www.espn.co.uk/football/story/_/id/50713419/independent-football-regulator-man-city-958-report"
     }
    ]
   },
   {
-   "theme": "Historia",
-   "title": "En av de sista navajokodtalarna är död, 101 år gammal",
-   "what": "Thomas H. Begay var en av de sista navajoindianerna som skickade USA:s militära meddelanden på sitt eget språk under andra världskriget. Han deltog i slaget om Iwo Jima.",
-   "means": "Navajo talades av få utanför reservatet och var nästan okänt för omvärlden. Marinkåren byggde en kod på det, och japanerna lyckades aldrig knäcka den. Kodtalarna fick hålla tyst om sitt arbete i decennier eftersom koden var hemlig. Först långt senare fick de erkännande.",
+   "theme": "Vetenskap",
+   "title": "Boltzmannhjärnor: när fysiken säger att du är en slump",
+   "what": "Enligt statistisk fysik är det troligare att en ensam hjärna uppstår av en slump i rymden än ett helt universum. Quanta förklarar varför forskare tar den absurda tanken på allvar.",
+   "means": "På 1890-talet föreslog Ludwig Boltzmann att vår ordnade värld kan vara en slumpmässig svängning i ett kaos. Men en liten slump, som en ensam hjärna med falska minnen, är mycket mer sannolik än en stor. En teori som förutsäger fler sådana hjärnor än vanliga iakttagare anses därför trasig. Absurditeten blir ett test för teorier om kosmos.",
    "timeline": [
     {
-     "d": "1942",
-     "t": "De första navajokodtalarna rekryteras"
+     "d": "1890-talet",
+     "t": "Boltzmann: vår värld kan vara en slump"
     },
     {
-     "d": "1945",
-     "t": "Slaget om Iwo Jima"
+     "d": "2004",
+     "t": "Begreppet Boltzmannhjärna myntas"
     },
     {
-     "d": "1968",
-     "t": "Koden blir offentlig"
+     "d": "I dag",
+     "t": "Quanta: absurditeten som måttstock"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/07/multimedia/07begay-khqj/07begay-khqj-mediumSquareAt3X.jpg",
+   "img": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Qualia_BoltzmannBrains-crOlgaKhaletskaya-Default.webp",
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/07/obituaries/thomas-begay-dead.html"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/07/nx-s1-6067814/thomas-begay-navajo-code-talker-obit"
+     "name": "Quanta Magazine",
+     "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/"
     }
    ]
   }
  ],
  "quiz": [
   {
-   "q": "Vad gör rättegången mot den amerikanske soldaten ovanlig?",
+   "q": "Varför kom VMA-testet en minut sent till mobilerna?",
    "a": [
-    "Den hålls i en militärdomstol",
-    "Han satsade på ett presidentval",
-    "Den gäller insiderspel på en vadmarknad"
+    "Mobilnäten var överbelastade",
+    "SOS Alarm var inloggat för länge",
+    "Texten måste översättas först"
    ],
-   "r": 2
+   "r": 1
   },
   {
-   "q": "Varför spelar datacenter i Sydostasien roll i striden om AI-chip?",
+   "q": "Vad ska Kathy Hochuls skattehöjning i New York betala?",
    "a": [
-    "Kinesiska bolag kan använda chippen där",
-    "Där tillverkas Nvidias chip",
-    "De ägs av amerikanska staten"
+    "Gratis barnomsorg",
+    "Billigare kollektivtrafik",
+    "Nya bostäder"
    ],
    "r": 0
   },
   {
-   "q": "Vad gjorde navajokodtalarna under andra världskriget?",
+   "q": "Varför var Notre-Dames nya glasfönster omstridda?",
    "a": [
-    "Knäckte Japans hemliga koder",
-    "Skickade meddelanden på navajo",
-    "Tolkade förhör med krigsfångar"
+    "De är gjorda av plast",
+    "De kostade mer än branden",
+    "De gamla fönstren klarade branden"
    ],
-   "r": 1
+   "r": 2
   }
  ]
 }
