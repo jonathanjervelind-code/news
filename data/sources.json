@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-07T16:43:25Z",
+ "fetched": "2026-12-07T17:10:30Z",
  "report": {
   "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 23,
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 56,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 26,
-  "https://www.dn.se/rss/": 119,
-  "https://www.nytimes.com/athletic/rss/news/": 28,
+  "https://www.dn.se/rss/": 120,
+  "https://www.nytimes.com/athletic/rss/news/": 26,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
@@ -47,7 +47,7 @@
    "link": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
    "desc": "Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found.",
    "img": "https://static01.nyt.com/images/2026/12/04/multimedia/2026-11-17-se-asia-data-center-index/2026-11-17-se-asia-data-center-index-mediumSquareAt3X-v9.png",
-   "t": 1796658654000,
+   "t": 1796662886000,
    "theme": "Teknik"
   },
   {
@@ -213,11 +213,11 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Chuck Schumer’s Real Victory",
-   "link": "https://www.nytimes.com/2026/12/07/opinion/chuck-schumer-democrats-senate.html",
-   "desc": "The incoming Senate majority leader always knew how to read the room.",
-   "img": "https://static01.nyt.com/images/2026/12/07/multimedia/07dionne-bfqt/07dionne-bfqt-mediumSquareAt3X.jpg",
-   "t": 1796658398000,
+   "title": "What on Earth Is Kevin Warsh Talking About?",
+   "link": "https://www.nytimes.com/2026/12/07/opinion/kevin-warsh-fed-interest-rates.html",
+   "desc": "Fed Chairs have often been elliptical, but not quite like this.",
+   "img": "https://static01.nyt.com/images/2026/12/07/opinion/07wessel/07wessel-mediumSquareAt3X.jpg",
+   "t": 1796637631000,
    "theme": ""
   },
   {
@@ -989,6 +989,36 @@
    "img": "https://static01.nyt.com/images/2026/12/01/climate/01cli-UN-nature/01cli-UN-nature-mediumSquareAt3X.jpg",
    "t": 1796158646000,
    "theme": "Klimat"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Skrek när hon fick veta sanningen om sin pappa",
+   "link": "https://www.dn.se/sverige/skrek-nar-hon-fick-veta-sanningen-om-sin-pappa/",
+   "desc": "I 35 år försökte Ditte Brix Andersson hitta likheter i sitt eget och sin pappas utseende – utan att lyckas. Nu har hon stämt den danska staten i hopp om att kunna stoppa anonym spermiedonation. – Man har medvetet raderat information från min historia, säger hon.",
+   "img": "https://static.bonniernews.se/cfcdn-screen9/img/v/O/vOIJUIE7JeBCgay_lsKC1w_image/image.jpg?io=1&width=1000",
+   "t": 1796663358000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Joachim tog farfarsledigt: ”Fler borde ta chansen”",
+   "link": "https://www.dn.se/sverige/joachim-tog-farfarsledigt-fler-borde-ta-chansen/",
+   "desc": "När mor- och farföräldrar kliver in som föräldralediga med barnbarnen är det oftast kvinnorna som tar ansvaret. 60-årige farfar Joachim Flodin är ett av undantagen. – Vi har fått ett speciellt band som jag tror kommer hålla hela livet, säger han.",
+   "img": "https://static.bonniernews.se/ba/3f851322-5f1d-4fc7-ac16-9c228d89ebf7.jpeg?io=1&width=1000",
+   "t": 1796663248000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Insändare. Noterat av DN:s läsare den 7 december",
+   "link": "https://www.dn.se/insandare/noterat-av-dns-lasare-den-7-december-3/",
+   "desc": "INSÄNDARE. Dagens Nyheters läsare ger sin syn på läget i Sverige och världen samt DN:s innehåll måndagen den 7 december.",
+   "img": "https://static.bonniernews.se/ba/0d0ca2c7-b055-40b0-b6af-c67580f67b20.jpeg?io=1&width=1000",
+   "t": 1796662413000,
+   "theme": ""
   },
   {
    "feed": "dn",
@@ -2063,16 +2093,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Sverige vidare till fotbolls-VM efter superrysare: ”Sjukt”",
-   "link": "https://www.dn.se/sport/sverige-kan-sakra-vm-plats-mot-skottland/",
-   "desc": "Playoffreturen utvecklade sig till en superrysare. Men de svenska fotbollsdamerna spelar VM i Brasilien i sommar. Skottland vann i Stockholm med 1–0, men Sverige knep biljetten efter 2–1-seger totalt. – Det är sjukt, säger lagkaptenen Nathalie Björn.",
-   "img": "https://static.bonniernews.se/ba/f8822083-50ce-48da-b7ab-b3e93a0d8ed2.jpeg?io=1&width=1000",
-   "t": 1796482483000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "En lite för ytlig sfärvandrare med känsla för rättvisa",
    "link": "https://www.dn.se/kultur/en-lite-for-ytlig-sfarvandrare-med-kansla-for-rattvisa/",
    "desc": "Albin Alvtegen inleder sin nya fantasyserie med mycket buller och bång. Det blir en aning trångt och kantigt ibland, hävdar Steven Ekholm.",
@@ -2163,16 +2183,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Insändare. Svar: Låt julskinkan vara och gör köttfrågan politisk",
-   "link": "https://www.dn.se/insandare/svar-lat-julskinkan-vara-och-gor-kottfragan-politisk/",
-   "desc": "SVAR PÅ INSÄNDARE. Jag känner faktiskt sympati för Edward Bloms önskan att veganer ska äta animalisk mat en dag om året. Kopplingen mellan minskad köttkonsumtion och personlig moral är olycklig och bör brytas, skriver Jonas Paulsson, partiledare för Växtbaserat Täby.",
-   "img": "https://static.bonniernews.se/ba/58583314-8194-4f2b-92f5-e8918e2c0c1c.jpeg?io=1&width=1000",
-   "t": 1796297002000,
-   "theme": ""
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "DN:s expert väljer årets bästa julöl",
    "link": "https://www.dn.se/mat-dryck/dns-expert-valjer-arets-basta-julol/",
    "desc": "Smak och tradition dominerar som vanligt i årets stora julölssläpp. DN:s expert Sanna Lindberg väljer sina favoriter – tolv härliga öl som passar till julmatsklassikerna – bland de som finns i stora volymer på de flesta systembolag.",
@@ -2187,7 +2197,17 @@
    "link": "https://www.nytimes.com/athletic/live-blogs/premier-league-news-live-updates-manchester-city-reaction/bbcus3qUCu4Y/",
    "desc": "Follow Manchester City case developments and more news across the league.",
    "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/bbcus3qUCu4Y_QK0MrXtfgM2Q_1440x960.jpg",
-   "t": 1796661604000,
+   "t": 1796663046000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "USWNT to face Nigeria, Uruguay in April friendlies ahead of 2027 Women’s World Cup",
+   "link": "https://www.nytimes.com/athletic/7845178/2026/12/07/uswnt-nigeria-uruguay-april-friendlies-2027-womens-world-cup/",
+   "desc": "With little more than six months until the World Cup, opportunities for Emma Hayes to experiment with her roster are becoming limited.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07113823/GettyImages-2307772542-scaled.jpg",
+   "t": 1796661737000,
    "theme": "Fotboll"
   },
   {
@@ -2363,26 +2383,6 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "12 things to know about the final 12-team College Football Playoff",
-   "link": "https://www.nytimes.com/athletic/7842829/2026/12/07/college-football-playoff-explained/",
-   "desc": "From how teams ended up at bowl games to scheduling times, here's everything to know about the final 12-team field.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/06182534/GettyImages-2308415670-scaled.jpg",
-   "t": 1796643154000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Is this the beginning of the end for FSG at Liverpool?",
-   "link": "https://www.nytimes.com/athletic/7787099/2026/12/07/fsg-liverpool-takeover-minority-investment/",
-   "desc": "1892 Holdings has committed more than £2bn for a minority stake in the club, with a variety of further investment options possible",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/16141620/GettyImages-2292555922-scaled-e1794856657159.jpg",
-   "t": 1796642102000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
    "title": "Liverpool confirm regulator has approved Amit Bhatia consortium's purchase of 38% stake in club",
    "link": "https://www.nytimes.com/athletic/7844496/2026/12/07/liverpool-takeover-bhatia-bezos-fsg/",
    "desc": "The consortium, which includes Jeff Bezos’ K5 Global sports fund, has options to increase its minority stake within the next 12 months.",
@@ -2448,16 +2448,6 @@
    "desc": "The Rose Bowl has prioritized retaining its Jan. 1 date as the expanded CFP reshapes the postseason calendar.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/06143809/vince-young-usc-rose-bowl-scaled.jpg",
    "t": 1796586117000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "In final year of a 12-team format, a CFP first. No Alabama or Ohio State in the field",
-   "link": "https://www.nytimes.com/athletic/7841562/2026/12/06/college-football-playoff-alabama-ohio-state-out/",
-   "desc": "The last time neither program had a chance to win the title entering the postseason was in 2013, the final year of the BCS title game.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/06142014/GettyImages-2300203408.jpg",
-   "t": 1796584933000,
    "theme": "Fotboll"
   },
   {
