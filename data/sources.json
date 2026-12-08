@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-08T16:43:16Z",
+ "fetched": "2026-12-08T17:17:04Z",
  "report": {
-  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 25,
-  "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 56,
+  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 24,
+  "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 57,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 27,
-  "https://www.dn.se/rss/": 125,
-  "https://www.nytimes.com/athletic/rss/news/": 31,
+  "https://www.dn.se/rss/": 124,
+  "https://www.nytimes.com/athletic/rss/news/": 30,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
@@ -15,9 +15,9 @@
    "source": "New York Times",
    "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
    "link": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
-   "desc": "Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet has incited alarm within the Trump administration.",
+   "desc": "Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet have incited alarm within the Trump administration.",
    "img": "https://static01.nyt.com/images/2026/12/07/us/DC-NSA/DC-NSA-mediumSquareAt3X.jpg",
-   "t": 1796744616000,
+   "t": 1796749731000,
    "theme": "Politik"
   },
   {
@@ -27,7 +27,7 @@
    "link": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
    "desc": "The company is trying to better understand what happens inside an A.I. model and create new ways of policing systems during training.",
    "img": "https://static01.nyt.com/images/2026/12/08/multimedia/08SCI-AI-MONITORING-pzhl/08SCI-AI-MONITORING-pzhl-mediumSquareAt3X.jpg",
-   "t": 1796724117000,
+   "t": 1796749702000,
    "theme": "Vetenskap"
   },
   {
@@ -73,12 +73,12 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
-   "link": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
-   "desc": "Tim Teter, Nvidia’s general counsel, told lawmakers he was no longer sure of Mr. Huang’s motivations after the C.E.O. admitted to an affair with a woman linked to Chinese intelligence.",
-   "img": "https://static01.nyt.com/images/2026/12/07/multimedia/live-blog-20261207-nvidia-teter-jensen-huang-header-02-hzck/live-blog-20261207-nvidia-teter-jensen-huang-header-02-hzck-mediumSquareAt3X.jpg",
-   "t": 1796694809000,
-   "theme": "Teknik"
+   "title": "U.S. Accuses Megaspeed of Illegally Diverting Nvidia Technology to China",
+   "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+   "desc": "An indictment of an executive who worked on Megaspeed’s behalf is the first criminal charge since revelations of Nvidia’s chief executive’s affair with a woman suspected of being a Chinese intelligence asset.",
+   "img": "https://static01.nyt.com/images/2026/12/08/multimedia/dc-justice-fkwm/dc-justice-fkwm-mediumSquareAt3X.jpg",
+   "t": 1796749548000,
+   "theme": "Politik"
   },
   {
    "feed": "nyt",
@@ -117,7 +117,7 @@
    "link": "https://www.nytimes.com/2026/12/07/magazine/amanda-seyfried-elizabeth-holmes-interview.html",
    "desc": "The actor spoke with us about the scene in “You Can See Everything” that she kept watching, her approach to playing Elizabeth Holmes and the first time she met Nathan Fielder.",
    "img": "",
-   "t": 1796745941000,
+   "t": 1796749941000,
    "theme": ""
   },
   {
@@ -173,12 +173,12 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Cough Into This iPad and A.I. Will Tell You if You Have TB",
-   "link": "https://www.nytimes.com/2026/12/08/health/tb-ai-diagnostics-nigeria.html",
-   "desc": "On a crowded Nigerian street corner, a pop-up lab tests passers-by for tuberculosis, an experiment that could make it cheaper and easier to help people who have the disease.",
-   "img": "",
-   "t": 1796733526000,
-   "theme": "Hälsa"
+   "title": "Tina Brown’s Son, and Her Secret Society of Helping Autistic Adults",
+   "link": "https://www.nytimes.com/2026/12/08/style/tina-brown-son-autism.html",
+   "desc": "For decades, the famously connected editor has also privately networked to find community in New York for neurodivergent adults like her son.",
+   "img": "https://static01.nyt.com/images/2026/12/08/multimedia/08TINA-BROWN-01-zpjm/08TINA-BROWN-01-zpjm-mediumSquareAt3X.jpg",
+   "t": 1796724036000,
+   "theme": ""
   },
   {
    "feed": "nyt",
@@ -239,16 +239,6 @@
    "img": "https://static01.nyt.com/images/2026/12/08/multimedia/08themorning-morris-performance/08themorning-morris-performance-mediumSquareAt3X.png",
    "t": 1796731021000,
    "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Kimmel Teases Trump for Leaning Hard on the John Wayne Name",
-   "link": "https://www.nytimes.com/2026/12/08/arts/television/latenight-jimmy-kimmel-trump-john-wayne.html",
-   "desc": "“I guess the bright side is he finally named something after someone other than him,” Kimmel quipped about the president renaming landmarks for the actor.",
-   "img": "",
-   "t": 1796717653000,
-   "theme": "Kultur"
   },
   {
    "feed": "nyt",
@@ -383,12 +373,12 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "U.S. Accuses Megaspeed of Illegally Diverting Technology to China",
-   "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-   "desc": "The indictment is the first new criminal charge since revelations that Nvidia’s chief executive had an affair with an executive suspected by U.S. authorities of being a Chinese intelligence asset.",
-   "img": "https://static01.nyt.com/images/2026/12/08/multimedia/dc-justice-fkwm/dc-justice-fkwm-mediumSquareAt3X.jpg",
-   "t": 1796748047000,
-   "theme": "Politik"
+   "title": "Solange Alexandre, Rare Woman to Lead French Resistance Unit, Dies at 104",
+   "link": "https://www.nytimes.com/2026/12/08/world/solange-alexandre-dead.html",
+   "desc": "On her old green bicycle, she rode hundreds of miles delivering documents, information and correspondence to the anti-German underground.",
+   "img": "",
+   "t": 1796749442000,
+   "theme": "Världen"
   },
   {
    "feed": "nyt",
@@ -457,7 +447,7 @@
    "link": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html",
    "desc": "Jessica Lancini, convicted of murdering her husband, escaped a Belgian prison on Sunday after a private visit with her daughter, who stayed in the facility.",
    "img": "https://static01.nyt.com/images/2026/12/07/multimedia/07xp-mom-escape2-pfhw/07xp-mom-escape2-pfhw-mediumSquareAt3X.jpg",
-   "t": 1796677821000,
+   "t": 1796748918000,
    "theme": "Världen"
   },
   {
@@ -1003,6 +993,26 @@
   {
    "feed": "dn",
    "source": "DN",
+   "title": "Kulturdebatt. Per Molander: Centerpartiet och Liberalerna har reducerats till zombiepartier",
+   "link": "https://www.dn.se/kultur/per-molander-centerpartiet-och-liberalerna-har-reducerats-till-zombiepartier/",
+   "desc": "De rödgröna kan inte hålla sams och borgerligheten paraderar högerut. Per Molander skriver en svensk vintersaga om marschen mot det politiska landskapets slukhål.",
+   "img": "https://static.bonniernews.se/ba/1af35753-7d17-45de-9df9-0efd23cb9936.jpeg?io=1&width=1000",
+   "t": 1796749468000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Sommarjobb, prispengar eller mormor – här är vinteridrottarnas största inkomstkällor",
+   "link": "https://www.dn.se/sport/sommarjobb-prispengar-eller-mormor-har-ar-vinteridrottarnas-storsta-inkomstkallor/",
+   "desc": "Någon klarar sig inte utan prispengar. En annan inte utan sommarjobb – eller mormor. Egna sponsorer har nästan blivit ett måste i vintersporten, liksom samarbeten på sociala medier. DN frågade 20 stjärnor: Vilken är din största inkomstkälla?",
+   "img": "https://static.bonniernews.se/ba/498b9032-37e5-43d8-a868-d80d91744bc9.jpeg?io=1&width=1000",
+   "t": 1796749045000,
+   "theme": "Sport"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
    "title": "Kulturdebatt. Svenska Pen: Utvisningen av Andreas Malm är ett hot mot yttrandefriheten",
    "link": "https://www.dn.se/kultur/svenska-pen-utvisningen-av-andreas-malm-ar-ett-hot-mot-yttrandefriheten/",
    "desc": "Andreas Malm frihetsberövades i Frankrike som ett ”hot mot den allmänna ordningen”. Anders Teglund, ordförande för Svenska Pen, konstaterar att yttrandefriheten blir lidande.",
@@ -1389,16 +1399,6 @@
    "img": "https://static.bonniernews.se/ba/3e4976e6-1cb1-4b5e-94af-7d33f7cafd42.jpeg?io=1&width=1000",
    "t": 1796702813000,
    "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "”Jag tror inte regeringen överlever ens ett år”",
-   "link": "https://www.dn.se/podd/armstrong-sokolnicki/jag-tror-inte-regeringen-overlever-ens-ett-ar/",
-   "desc": "Har den nya regeringen gemensamt kommit överens om att det inte är så kontroversiellt att ha rökt på längre? Vad är det egentligen som händer på budgetfronten? Och vad får vi för samhälle om vi inte agerar mot hat och hot mot politiker? Kirsty och Amanda reder ut! Ansvarig utgivare: Peter Wolodarski, Dagens Nyheter AB.",
-   "img": "https://static.bonniernews.se/gcs/bilder/podspace/qyfpdztc7qht4mkzodijecezjvfiru2taq6ksfflivdypn3u52la.png?io=1&width=1000",
-   "t": 1796688000000,
-   "theme": ""
   },
   {
    "feed": "dn",
@@ -2103,26 +2103,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Sverige fick revansch – tog enkel EM-seger",
-   "link": "https://www.dn.se/sport/sverige-fick-revansch-tog-enkel-em-seger/",
-   "desc": "Efter förlust i premiären mot Tyskland väntade hemmanationen Slovakien för de svenska handbollsdamerna i EM.",
-   "img": "https://static.bonniernews.se/ba/a91c3882-33c0-40cc-ae94-7d2ba7334cc8.jpeg?io=1&width=1000",
-   "t": 1796573334000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Debutanten slog till igen: ”Jag är i chock”",
-   "link": "https://www.dn.se/sport/sista-ryttaren-prisades-av-prinsen-efter-snabb-ritt/",
-   "desc": "Det blev en riktig spännande omhoppning när segraren i den sista – och mest prestigefyllda – hoppklassen skulle utses. Snabbast av alla var en svensk ryttare som bara för ett par veckor sedan fick beskedet att hon var uttagen. Under söndagen var det också kunglig glans över tävlingarna när Elvira Aaby-Ericsson vann Prins Carl Philips pris. Här är en rapport från den sista tävlingsdagen:",
-   "img": "https://static.bonniernews.se/ba/ee84e9c6-bcf8-47d9-83f8-98c19ec3f655.jpeg?io=1&width=1000",
-   "t": 1796570669000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Blicken dras mot klockan när julfilm blir teater",
    "link": "https://www.dn.se/kultur/blicken-dras-mot-klockan-nar-julfilm-blir-teater/",
    "desc": "Filmen ”Livet är underbart” blir julens lättsamma klassiker på Göteborgs stadsteater. Metagreppet med att iscensätta det hela som en radioteater är behållningen – och problemet, skriver DN:s Isa Andersson.",
@@ -2149,16 +2129,6 @@
    "img": "https://static.bonniernews.se/ba/3e008cdf-4d60-4822-9607-ab37ad530951.jpeg?io=1&width=1000",
    "t": 1796547643000,
    "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Hur många barn ska en donator få ge liv till?",
-   "link": "https://www.dn.se/sverige/hur-manga-barn-ska-en-donator-fa-ge-liv-till/",
-   "desc": "Sverige och flera andra länder vädjar om att massproduktion av donatorbarn ska stoppas i Europa. Experter vill se en maxgräns. Ändå har frågan kört fast i EU. – Barnens rättigheter borde gå först, säger mamman Louv Brattgård.",
-   "img": "https://static.bonniernews.se/ba/cbebc434-a233-4e49-a368-e76344640a4e.jpeg?io=1&width=1000",
-   "t": 1796533570000,
-   "theme": "Sverige"
   },
   {
    "feed": "dn",
@@ -2243,6 +2213,16 @@
   {
    "feed": "dn",
    "source": "DN",
+   "title": "”Gardell-laget” ny kraft i svensk elitidrott: ”Vi har varit sena med det här”",
+   "link": "https://www.dn.se/sport/gardell-laget-ny-kraft-i-svensk-elitidrott-vi-har-varit-sena-med-det-har/",
+   "desc": "De tävlar i allt från störtlopp till judo – och har blivit en ny grupp i svensk elitidrott. Vi talar om idrottarna som stöttas av miljardären Christer Gardell. – Jag tror att vi i Sverige har varit lite sena med det här, men det han gör just nu är ”dunder”, säger alpinåkaren Felix Monsén. Är privata finansiärer den nya svenska modellen?",
+   "img": "https://static.bonniernews.se/ba/2b9d0674-4efe-4ae5-99f2-f19fef0e015a.jpeg?io=1&width=1000",
+   "t": 1796364059000,
+   "theme": "Sport"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
    "title": "DN:s expert väljer årets bästa julöl",
    "link": "https://www.dn.se/mat-dryck/dns-expert-valjer-arets-basta-julol/",
    "desc": "Smak och tradition dominerar som vanligt i årets stora julölssläpp. DN:s expert Sanna Lindberg väljer sina favoriter – tolv härliga öl som passar till julmatsklassikerna – bland de som finns i stora volymer på de flesta systembolag.",
@@ -2253,11 +2233,41 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
+   "title": "Manchester United vs RB Leipzig live updates: Champions League match team news, predictions and more",
+   "link": "https://www.nytimes.com/athletic/live-blogs/manchester-united-vs-rb-leipzig-live-updates-champions-league-score-result/tWPQgRpkfzco/",
+   "desc": "Follow live as Mauricio Pochettino looks to build on his first win as Man Utd head coach.",
+   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/tWPQgRpkfzco_ODNOC5oTtQuN_1440x960.jpg",
+   "t": 1796749806000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
    "title": "Barcelona vs Manchester City live updates: Champions League match team news, predictions and more",
    "link": "https://www.nytimes.com/athletic/live-blogs/barcelona-vs-manchester-city-live-updates-champions-league-score-result/QxGV9svKDJoe/",
    "desc": "Follow live as two of Europe's best teams meet in the Champions League at Camp Nou.",
-   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/QxGV9svKDJoe_NIcKE8OSpGW2_1440x960.jpg",
-   "t": 1796747708000,
+   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/QxGV9svKDJoe_RucGCqx4FIeo_1440x960.jpg",
+   "t": 1796749502000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Liverpool are now owned by several billionaires, but do they actually need to spend more in the market?",
+   "link": "https://www.nytimes.com/athletic/7847095/2026/12/08/liverpool-ownership-investment-transfers/",
+   "desc": "The consortium has purchased a 38 per cent minority stake and fans will want them to invest heavily in the squad",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/29153109/liverpool-scaled-e1795984289759.jpg",
+   "t": 1796749233000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Ask the Ref: Did Arsenal get lucky against Spurs? Should Dan Burn have won a penalty for Newcastle?",
+   "link": "https://www.nytimes.com/athletic/7847426/2026/12/08/arsenal-tottenam-referee-decisions-maddison-konsa-newcastle-penalty-burn/",
+   "desc": "From Maddison's booking to unpicking the incident involving Solanke and Konsa, our refereeing expert Graham Scott answers your questions",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08111522/konsa.jpg",
+   "t": 1796748718000,
    "theme": "Fotboll"
   },
   {
@@ -2338,26 +2348,6 @@
    "desc": "The teenager scored four against Liverpool U18s in October and is described as having a mix of typically Spanish and English attributes",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/30131926/GettyImages-2300002989-scaled-e1796062806648.jpg",
    "t": 1796731202000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Ranking the College Football Playoff’s 25 most likely national championship games",
-   "link": "https://www.nytimes.com/athletic/7846980/2026/12/08/cfp-national-championship-game-rankings/",
-   "desc": "Which of the 12 College Football Playoff teams will make to to Las Vegas for the Jan. 25 national championship game?",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08060138/2025-01-03T022618Z_1879888065_MT1USATODAY25102815_RTRMADP_3_NCAA-FOOTBALL-SUGAR-BOWL-NOTRE-DAME-AT-GEORGIA-scaled.jpg",
-   "t": 1796729666000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Ohio State went from preseason No. 1 to missing the CFP. Here's what needs to change",
-   "link": "https://www.nytimes.com/athletic/7845640/2026/12/08/ohio-state-coaching-changes-transfer-portal/",
-   "desc": "Three things that Ohio State must take a different approach to heading into 2027 after falling well short of expectations in 2026.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07180459/GettyImages-2298324137-scaled.jpg",
-   "t": 1796729406000,
    "theme": "Fotboll"
   },
   {
@@ -2533,31 +2523,11 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Eileen Gu to miss Freestyle Ski World Cup event in China with dislocated shoulder",
-   "link": "https://www.nytimes.com/athletic/7844775/2026/12/07/eileen-gu-world-cup-china-shoulder-injury/",
-   "desc": "The American-born Chinese athlete had been expected to compete on home soil but is now aiming to return to competition in January.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07082635/GettyImages-2261551197-scaled-e1796650019701.jpg",
-   "t": 1796652056000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
    "title": "How Chris Boswell’s walk-off FG saw Steelers beat Texans on ‘Sunday Night Football’",
    "link": "https://www.nytimes.com/athletic/live-blogs/texans-vs-steelers-live-score-updates-nfl-snf-result/1RQLlMpLdyti/",
    "desc": "Pittsburgh boosted its playoff hopes with 13-10 victory over its AFC rivals at Acrisure Stadium.",
    "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/1RQLlMpLdyti_KWXkCuL3UyvQ_1440x960.jpg",
    "t": 1796623282000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "How Arsenal battled back to draw with Tottenham in entertaining Premier League derby",
-   "link": "https://www.nytimes.com/athletic/live-blogs/tottenham-vs-arsenal-live-updates-premier-league-score-result/Qx4Idx3MYoCk/",
-   "desc": "Tottenham were made to rue missed chances in a 1-1 draw with the champions in north London.",
-   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/Qx4Idx3MYoCk_UxGqEyWkAgWn_1440x960.jpg",
-   "t": 1796588415000,
    "theme": "Fotboll"
   },
   {
