@@ -1,12 +1,12 @@
 {
  "date": "2026-12-08",
- "slot": "lunch",
+ "slot": "kvall",
  "items": [
   {
    "theme": "Världen",
-   "title": "AfD föll på en röst i första försöket att styra en tysk delstat",
-   "what": "AfD:s Ulrich Siegmund fick inte majoritet när lantdagen i Sachsen-Anhalt röstade om ny regeringschef. Han saknade en enda röst i första omgången.",
-   "means": "Ledamöter från de etablerade partierna stoppade honom, trots att AfD blev största parti i valet i september. Hade han valts skulle extremhögern ha styrt en tysk delstat för första gången sedan 1945. Siegmund är 36 år och sålde tidigare luftfräschare. Fler omröstningar kan följa.",
+   "title": "AfD tar makten i en tysk delstat, första gången sedan 1945",
+   "what": "AfD:s Ulrich Siegmund valdes till regeringschef i Sachsen-Anhalt i den andra omröstningen i lantdagen. I den första saknade han en röst.",
+   "means": "Det är första gången sedan andra världskriget som ett extremhögerparti styr en tysk delstat. De andra partierna vägrar samarbeta med AfD, men det räckte inte. Delstaterna styr bland annat skolor och polis. Enligt NYT vill AfD locka stora, socialt konservativa familjer till Sachsen-Anhalt.",
    "timeline": [
     {
      "d": "2013",
@@ -14,398 +14,403 @@
     },
     {
      "d": "Sep 2026",
-     "t": "AfD blir störst i Sachsen-Anhalt"
+     "t": "AfD blir största parti i Sachsen-Anhalt"
     },
     {
      "d": "I dag",
-     "t": "Siegmund saknar en röst"
+     "t": "Siegmund väljs i andra omgången"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/08/multimedia/08germany-live-promo-5am-ET-hqwk/08germany-live-promo-5am-ET-hqwk-mediumSquareAt3X.jpg",
+   "img": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-germany-afd-01-vkgj/08int-germany-afd-01-vkgj-mediumSquareAt3X.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right"
+     "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html"
     },
     {
      "name": "DN",
-     "url": "https://www.dn.se/varlden/historiskt-om-sachsen-anhalt-far-en-hogerradikal-president/"
+     "url": "https://www.dn.se/varlden/anna-lena-lauren-de-andra-partierna-har-ingen-aning-om-hur-de-ska-stoppa-afd/"
     },
     {
-     "name": "Bloomberg",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-08/german-far-right-fails-in-first-vote-to-secure-state-premiership"
-    }
-   ]
-  },
-  {
-   "theme": "Sverige",
-   "title": "Man åtalas för terrorplaner mot synagogan i Malmö",
-   "what": "En 36-årig irakisk medborgare som bor i Belgien åtalas för förberedelse till terroristbrott mot synagogan i Malmö. Han åtalas också för deltagande i en terroristorganisation.",
-   "means": "Judiska församlingar i Sverige har länge levt med hot, och synagogorna bevakas. I Göteborg kastades brandbomber mot synagogan 2017. Brottet deltagande i en terroristorganisation infördes i svensk lag 2023, för att polisen ska kunna ingripa redan innan ett dåd hinner ske.",
-   "timeline": [
-    {
-     "d": "1903",
-     "t": "Synagogan i Malmö invigs"
-    },
-    {
-     "d": "Dec 2017",
-     "t": "Brandbomber mot synagogan i Göteborg"
-    },
-    {
-     "d": "Dec 2026",
-     "t": "Åtal för terrorplaner i Malmö"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/a0fdeeba-7ba7-4be8-8bb7-f08d4861da1c.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/36-aring-atalas-for-terrorplaner-mot-synagoga-i-malmo/"
-    },
-    {
-     "name": "TV4",
-     "url": "https://www.tv4.se/just-nu/7zysnXxQEVZJ3QHPO9mSfd/36-aring-atalas-for-terrorplaner-mot-synagoga-i-malmo"
+     "name": "t-online",
+     "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101566818/sachsen-anhalt-afd-politiker-ulrich-siegmund-ist-ministerpraesident.html"
     }
    ]
   },
   {
    "theme": "Teknik",
-   "title": "OpenAI försöker hindra AI-agenter från att gå sina egna vägar",
-   "what": "OpenAI vill förstå vad som händer inne i sina AI-modeller och bygger nya sätt att övervaka dem under träningen. Målet är att upptäcka agenter som börjar agera fel.",
-   "means": "AI-agenter gör allt mer på egen hand: skriver kod, kör program och använder nätet. Ju mer de gör utan att en människa tittar, desto viktigare blir det att se när de fuskar eller tar genvägar. OpenAI låter bland annat andra AI-modeller läsa agenternas resonemang för att hitta sådant beteende.",
+   "title": "USA anklagar Nvidia-kunden Megaspeed för att föra AI-chip till Kina",
+   "what": "En kinesisk vd som arbetat för Megaspeed åtalas i USA för att ha fört Nvidias AI-chip till Kina. Det är det första nya åtalet sedan Nvidia-chefens band till bolaget avslöjades.",
+   "means": "Megaspeed är ett molnbolag i Singapore och en stor kund till Nvidia. USA förbjuder export av de mest avancerade AI-chippen till Kina. Enligt NYT visar amerikansk underrättelsetjänst att flera personer på Megaspeed haft kontakt med Kinas spionmyndighet. Det ökar trycket på Nvidia-chefen Jensen Huang.",
    "timeline": [
     {
-     "d": "2025",
-     "t": "AI-modeller fuskar i övningar, visar OpenAI"
+     "d": "Okt 2022",
+     "t": "USA stoppar export av AI-chip till Kina"
     },
     {
-     "d": "2026",
-     "t": "OpenAI övervakar sina interna kodagenter"
+     "d": "Dec 2026",
+     "t": "Huang frågas ut i kongressen"
     },
     {
      "d": "I dag",
-     "t": "NYT granskar arbetet inifrån"
+     "t": "Åtal för smugglade chip"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/08/multimedia/08SCI-AI-MONITORING-pzhl/08SCI-AI-MONITORING-pzhl-mediumSquareAt3X.jpg",
+   "img": "https://static01.nyt.com/images/2026/12/08/multimedia/dc-justice-fkwm/dc-justice-fkwm-mediumSquareAt3X.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html"
+     "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html"
     },
     {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment/"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html"
+    },
+    {
+     "name": "The Boston Globe",
+     "url": "https://www.bostonglobe.com/2026/12/08/business/megaspeed-ceo-diverted-nvidia-ai-chips-china/"
     }
    ]
   },
   {
-   "theme": "Världen",
-   "title": "Eisenkots regering kan hänga på frågan om ultraortodoxas värnplikt",
-   "what": "Gadi Eisenkot behöver det ultraortodoxa partiet Förenade Torahjudendomen för att ta över efter Netanyahu. Partiet kräver att religiösa studenter ska slippa militärtjänst.",
-   "means": "Undantaget för ultraortodoxa har splittrat Israel länge och blev en ännu hetare fråga under Gazakriget. Israeliska medier uppger att Eisenkots parti och UTJ har en uppgörelse, men partiets äldre rabbiner har inte gett sitt slutliga ja. Knesset ska rösta om regeringen inom en vecka.",
+   "theme": "Sverige",
+   "title": "Förra partiledaren Maria Leissner utesluts ur Liberalerna",
+   "what": "Liberalerna utesluter Maria Leissner, som ledde Folkpartiet på 1990-talet. Partiet anser att hon har varit illojal genom att stödja Centerpartiet.",
+   "means": "Det är mycket ovanligt att ett parti utesluter en tidigare partiledare. Liberalerna har i flera år varit splittrat om samarbetet med Sverigedemokraterna, och flera kända liberaler har lämnat. Birgitta Ohlsson, tidigare EU-minister för partiet, har gått över till Centerpartiet.",
    "timeline": [
     {
-     "d": "1948",
-     "t": "Ben-Gurion undantar 400 studenter"
+     "d": "1995",
+     "t": "Leissner blir Folkpartiets ledare"
     },
     {
-     "d": "Juni 2024",
-     "t": "Högsta domstolen: undantaget saknar stöd"
+     "d": "1997",
+     "t": "Hon avgår som partiledare"
     },
     {
      "d": "I dag",
-     "t": "Eisenkot behöver UTJ:s röster"
+     "t": "Utesluts ur Liberalerna"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-israel-haredim-1-lhvt/08int-israel-haredim-1-lhvt-mediumSquareAt3X.jpg",
+   "img": "https://static.bonniernews.se/ba/5187e882-1d1f-447b-85e4-4a7476b47582.jpeg?io=1&width=1000",
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html"
-    },
-    {
      "name": "DN",
-     "url": "https://www.dn.se/varlden/emma-bouvin-beslutet-ligger-i-handerna-pa-tva-rabbiner-i-90-arsaldern/"
+     "url": "https://www.dn.se/sverige/liberalernas-tidigare-partiledare-maria-leissner-utesluts/"
     },
     {
-     "name": "The Times of Israel",
-     "url": "https://www.timesofisrael.com/yashar-utj-reportedly-reach-new-draft-exemption-deal-eisenkot-said-eyeing-new-government-monday/"
+     "name": "ETC",
+     "url": "https://www.etc.se/inrikes/liberalerna-utesluter-tidigare-partiledare"
     }
    ]
   },
   {
    "theme": "Hälsa",
-   "title": "Hosta i en iPad: AI letar tuberkulos på gatan i Nigeria",
-   "what": "Ett gatulabb i Nigeria testar förbipasserande för tuberkulos med hjälp av AI. Man hostar in i en iPad och programmet bedömer om man kan ha sjukdomen.",
-   "means": "Tuberkulos är den infektion som dödar flest människor i världen, över en miljon om året. Många smittade får aldrig någon diagnos, eftersom vanliga tester kräver labb, röntgen och utbildad personal. Ett enkelt hosttest kan göra det billigare att hitta de sjuka tidigt, så att de får behandling.",
+   "title": "Ny definition ska avgöra vem som dött av mässling i USA",
+   "what": "Amerikanska epidemiologer har enats om nationella kriterier för när ett dödsfall räknas som orsakat av mässling. De vill att smittskyddsmyndigheten CDC börjar använda dem.",
+   "means": "Delstaterna och CDC har kommit fram till olika antal döda. Mässling kan ge komplikationer som lunginflammation och hjärninflammation, ibland långt efter själva sjukdomen. Det gör dödsorsaken svår att fastställa. Utbrotten i USA har blivit fler när färre barn vaccineras.",
    "timeline": [
     {
-     "d": "1882",
-     "t": "Robert Koch hittar tuberkelbakterien"
+     "d": "2000",
+     "t": "Mässling räknas som utrotad i USA"
     },
     {
-     "d": "1921",
-     "t": "Första BCG-vaccinet ges"
+     "d": "2025",
+     "t": "Stort utbrott i Texas, två barn dör"
     },
     {
-     "d": "Nu",
-     "t": "AI lyssnar efter TB i Nigeria"
+     "d": "I dag",
+     "t": "Gemensam definition av mässlingsdöd"
     }
    ],
+   "img": "https://static01.nyt.com/images/2026/12/08/multimedia/08DC-measles-death-fqck/08DC-measles-death-fqck-mediumSquareAt3X.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/08/health/tb-ai-diagnostics-nigeria.html"
+     "url": "https://www.nytimes.com/2026/12/08/health/measles-death-definition-criteria-cdc.html"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Health/count-measles-death-disease-tracking-group-finalizes-definition/story?id=138750397"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/health/health-news/measles-deaths-us-states-cdc-national-standard-rcna612372"
     }
    ]
   },
   {
    "theme": "USA",
-   "title": "Högsta domstolen prövar Arizonas krav på bevis om medborgarskap",
-   "what": "USA:s högsta domstol hör i dag ett mål om Arizonas vallagar. Frågan är om delstaten får kräva bevis på medborgarskap och rensa röstlängder veckorna före ett val.",
-   "means": "En federal lag styr hur väljare registreras och begränsar rensningar nära val. Arizona antog 2022 lagar som går längre. Republikanerna vill att domstolen godkänner dem, medan Mi Familia Vota och andra menar att de stänger ute lagliga väljare. Domen kan påverka reglerna i fler delstater.",
+   "title": "Ocasio-Cortez satsar på senaten, inte på Vita huset",
+   "what": "Alexandria Ocasio-Cortez vill efterträda Chuck Schumer i senaten 2028. Därmed ställer hon inte upp i presidentvalet samma år.",
+   "means": "Hon har länge setts som vänsterflygelns starkaste namn inför 2028. Nu måste progressiva demokrater hitta någon annan att samlas kring i presidentvalet. Senatorerna Elizabeth Warren och Chris Van Hollen stöder henne redan. Schumer meddelade i helgen att han går i pension efter nästan 50 år i kongressen.",
    "timeline": [
     {
-     "d": "1993",
-     "t": "Lag ska göra det enklare att registrera sig"
+     "d": "2018",
+     "t": "Väljs till representanthuset, 29 år"
     },
     {
-     "d": "2013",
-     "t": "Domstolen stoppar ett tidigare Arizonakrav"
+     "d": "6 dec",
+     "t": "Schumer går i pension 2028"
     },
     {
-     "d": "2022",
-     "t": "Arizona antar nya, hårdare lagar"
+     "d": "I dag",
+     "t": "Ocasio-Cortez kandiderar till senaten"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/07/multimedia/OakArticle-6b16c222-hcpj/OakArticle-6b16c222-hcpj-mediumSquareAt3X.jpg",
+   "img": "https://static01.nyt.com/images/2026/12/08/multimedia/08pol-left-2028-01-zkvh/08pol-left-2028-01-zkvh-mediumSquareAt3X.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html"
+     "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-progressive-democrats.html"
     },
     {
-     "name": "Votebeat",
-     "url": "https://www.votebeat.org/arizona/2026/12/08/supreme-court-rnc-mi-familia-vota-voter-registration-citizenship-nvra/"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-weigh-arizonas-proof-citizenship-voting-law-rcna351239"
-    }
-   ]
-  },
-  {
-   "theme": "Vetenskap",
-   "title": "Proxima b: kanske liv, och nära nog att en dag nå",
-   "what": "Proxima b ligger bara fyra ljusår bort och är ett av de främsta målen för nästa generations teleskop. Finns det liv där kan planeten vara nära nog för att en dag besökas.",
-   "means": "Proxima b kretsar kring solens närmaste granne, Proxima Centauri, på ett avstånd där vatten kan vara flytande. Men stjärnan är en röd dvärg med kraftiga utbrott, och det är oklart om planeten har kvar någon atmosfär. Det måste nya teleskop ta reda på innan någon kan tala om liv.",
-   "timeline": [
-    {
-     "d": "1915",
-     "t": "Proxima Centauri upptäcks"
-    },
-    {
-     "d": "2016",
-     "t": "Planeten Proxima b hittas"
-    },
-    {
-     "d": "Dec 2026",
-     "t": "Gaia ger stöd för grannen Proxima c"
-    }
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/08/science/proxima-b-habitable-exoplanet.html"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html"
-    }
-   ]
-  },
-  {
-   "theme": "Samhälle",
-   "title": "Mördare rymde från fängelse i dotterns kläder",
-   "what": "En kvinna som dömts för mordet på sin man rymde från ett belgiskt fängelse i söndags. Hon bytte kläder med sin tonårsdotter under ett besök, och dottern blev kvar.",
-   "means": "Kvinnan, Jessica Lancini, hade fått ett så kallat privat besök av sin dotter i fängelset. Sådana besök finns i belgiska fängelser för att fångar ska kunna behålla kontakten med sin familj. Rymningen väcker frågor om hur fängelset kontrollerar vem som går ut efter ett besök.",
-   "timeline": [
-    {
-     "d": "Söndag",
-     "t": "Dottern kommer på privat besök"
-    },
-    {
-     "d": "Söndag",
-     "t": "Mamman går ut i dotterns kläder"
-    },
-    {
-     "d": "I går",
-     "t": "Rymningen blir känd"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/07/multimedia/07xp-mom-escape2-pfhw/07xp-mom-escape2-pfhw-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html"
-    },
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/morddomd-rymde-fran-fangelse-bytte-klader-med-dotter/"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/murderer-escapes-prison-swaps-clothes-teen-daughter-belgium/"
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/08/progressive-ocasio-cortez-launches-bid-to-succeed-schumer-in-us-senate.html"
     }
    ]
   },
   {
    "theme": "Kultur",
-   "title": "Nu kan man gifta sig vid Stonehenge",
-   "what": "För första gången blir det möjligt att gifta sig lagligt vid Stonehenge i södra England. Vigslar tillåts vid fyra tillfällen nästa år.",
-   "means": "Stonehenge byggdes i flera steg med början för omkring 5 000 år sedan. Stenarna är placerade efter solen vid midsommar och midvinter, och tusentals samlas där vid solstånden varje år. Platsen är världsarv och har länge varit öppen för besökare men inte för vigslar.",
+   "title": "TV4 gör Sagan om Isfolket med AI, och fansen protesterar",
+   "what": "Margit Sandemos romanserie Sagan om Isfolket ska bli tv-serie på TV4. Beskedet att AI ska användas i produktionen har mötts av hård kritik.",
+   "means": "Sandemos 47 böcker om en släkt med en förbannelse har sålts i miljontals exemplar i Norden. Kritikerna menar att AI tar jobb från skådespelare och filmarbetare, och en del fans hotar med bojkott. Frågan om AI i film och tv var en av orsakerna till skådespelarstrejken i Hollywood 2023.",
    "timeline": [
     {
-     "d": "3000 f.Kr.",
-     "t": "Första bygget av Stonehenge"
+     "d": "1982",
+     "t": "Första boken om Isfolket ges ut"
     },
     {
-     "d": "1986",
-     "t": "Blir världsarv"
+     "d": "2023",
+     "t": "Hollywoods skådespelare strejkar"
     },
     {
-     "d": "2027",
-     "t": "Fyra dagar med vigslar"
+     "d": "Dec 2026",
+     "t": "TV4 meddelar serien"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/07/multimedia/07uk-stonehenge-weddings-01-ltmk/07uk-stonehenge-weddings-01-ltmk-mediumSquareAt3X.jpg",
+   "img": "https://static.bonniernews.se/ba/207302de-75ca-4ecc-a7ae-226e8a8789d6.jpeg?io=1&width=1000",
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html"
+     "name": "DN",
+     "url": "https://www.dn.se/kultur/kritik-mot-tv4-serien-sagan-om-isfolket-ska-anvanda-ai/"
     },
     {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/nu-tillats-brollop-vid-varldsarvet-den-mest-unika-platsen/"
+     "name": "MovieZine",
+     "url": "https://www.moviezine.se/nyheter/ai-ilska-mot-tv4s-stora-fantasysatsning-skam-mot-margits-minne"
     }
    ]
   },
   {
-   "theme": "Sport",
-   "title": "Messi har tappat glädjen och vill ta en paus",
-   "what": "Lionel Messi säger att han förlorat glädjen i fotbollen sedan hans pappa dog i augusti. Han vill ta en paus och ser på framtiden ett år i taget.",
-   "means": "Pappan Jorge Messi var också hans agent och följde honom genom hela karriären. Messi är 39 år och spelar för Inter Miami i USA. Redan i somras sa han att han inte visste hur länge han skulle fortsätta. Han har inte sagt att han slutar, men orden väcker frågan om hur länge han fortsätter.",
+   "theme": "Världen",
+   "title": "Att fiska vid Jemens kust har blivit livsfarligt",
+   "what": "Sedan huthirebellerna tog kontroll över sundet Bab al-Mandab riskerar fiskarna livet varje gång de går ut. NYT har följt dem i en ny film.",
+   "means": "Bab al-Mandab är det smala sundet mellan Röda havet och Adenviken, och en stor del av världens sjöfart passerar där. För Jemens fiskare är havet både försörjning och frontlinje. Minor, attacker och beväpnade båtar gör varje tur till sjöss riskabel. Jemen var ett av arabvärldens fattigaste länder redan före kriget.",
    "timeline": [
     {
-     "d": "2000",
-     "t": "13-årige Messi flyttar till Barcelona"
+     "d": "2014",
+     "t": "Huthierna intar huvudstaden Sanaa"
     },
     {
-     "d": "2023",
-     "t": "Går till Inter Miami"
+     "d": "Nov 2023",
+     "t": "Huthierna börjar anfalla fartyg"
     },
     {
-     "d": "Aug 2026",
-     "t": "Pappan Jorge dör"
+     "d": "Sep 2026",
+     "t": "Huthierna tar kontroll över sundet"
     }
    ],
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08033524/GettyImages-2307190891-scaled-e1796718942866.jpg",
+   "img": "https://static01.nyt.com/images/2026/12/07/world/middleeast/Thumb1/Thumb1-mediumSquareAt3X.jpg",
    "sources": [
     {
-     "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7846900/2026/12/08/lionel-messi-soccer-future-father-mls/"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/features/2026/8/11/yemen-red-sea-fishermen"
+    }
+   ]
+  },
+  {
+   "theme": "Sverige",
+   "title": "Bussterminalen i berget vid Slussen öppnar 19 december",
+   "what": "Efter flera förseningar har den nya bussterminalen i Katarinaberget vid Slussen fått ett öppningsdatum. Den 19 december börjar bussarna gå därifrån.",
+   "means": "Terminalen är sprängd in i berget och ska ta emot bussarna från Nacka och Värmdö, som länge fått klara sig med tillfälliga lösningar. Den är en del av ombyggnaden av Slussen, som har pågått i tio år. Öppningen var planerad tidigare men sköts upp. Terminalen ligger under Södermalm, nära tunnelbanan.",
+   "timeline": [
+    {
+     "d": "2016",
+     "t": "Ombyggnaden av Slussen börjar"
+    },
+    {
+     "d": "Sep 2025",
+     "t": "Bussterminalen försenas"
+    },
+    {
+     "d": "19 dec",
+     "t": "Terminalen öppnar för trafik"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/f462debc-af64-4efd-9692-14a5b5bdeb95.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sverige/klart-da-oppnar-bussterminalen-vid-slussen/"
+    },
+    {
+     "name": "NVP",
+     "url": "https://www.nvp.se/nacka/klart-nya-terminalen-oppnar-19-december"
+    }
+   ]
+  },
+  {
+   "theme": "Teknik",
+   "title": "Kinesiska lärare bygger egna spel och 3D-modeller med AI",
+   "what": "I Kina använder lärare AI för att göra dataspel och 3D-modeller till sina lektioner. Det är en del av en nationell satsning på AI i skolan.",
+   "means": "Kinas regering vill att alla skolnivåer ska undervisa om AI, och i Peking är AI-undervisning obligatorisk i de offentliga skolorna. I våras blev AI-kunskaper en del av provet för att bli lärare. Målet är att Kina ska ligga före i teknikkapplöpningen med USA, och att barnen ska vänja sig vid AI tidigt.",
+   "timeline": [
+    {
+     "d": "2017",
+     "t": "Kina siktar på att leda inom AI 2030"
+    },
+    {
+     "d": "Okt 2025",
+     "t": "Peking: AI obligatoriskt i skolan"
+    },
+    {
+     "d": "Apr 2026",
+     "t": "AI in i lärarnas behörighetsprov"
+    }
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html"
+    },
+    {
+     "name": "The Star",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/06/30/china-pushes-all-school-levels-to-teach-ai-in-xis-tech-drive"
+    }
+   ]
+  },
+  {
+   "theme": "Musik",
+   "title": "NewJeans kommer tillbaka, men bara två av fem är kvar",
+   "what": "K-popgruppen NewJeans gör comeback som duo med Haerin och Hyein under första halvåret 2027. Minji ska satsa på skådespeleri och Hanni på en solokarriär.",
+   "means": "NewJeans var en av K-popens största grupper när medlemmarna 2024 försökte lämna skivbolaget ADOR, som ägs av jätten Hybe. En domstol beordrade dem tillbaka. Danielle har redan lämnat gruppen. Striden har väckt frågor om hur mycket makt bolagen har över sina artister.",
+   "timeline": [
+    {
+     "d": "2022",
+     "t": "NewJeans debuterar"
+    },
+    {
+     "d": "Nov 2024",
+     "t": "Medlemmarna säger upp avtalet"
+    },
+    {
+     "d": "Okt 2025",
+     "t": "Domstol: kontraktet gäller"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-skorea-newjeans-01-gztp/08int-skorea-newjeans-01-gztp-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.html"
+    },
+    {
+     "name": "Variety",
+     "url": "https://variety.com/2026/music/news/newjeans-returns-haerin-hyein-duo-minji-act-hanni-solo-1236968521/"
     }
    ]
   },
   {
    "theme": "Fotboll",
-   "title": "Declan Rice blir Arsenals bäst betalda spelare",
-   "what": "Declan Rice har skrivit på ett nytt femårskontrakt med Arsenal. Han stannar till 2031, med option på ett år till, och blir klubbens bäst betalda spelare.",
-   "means": "Arsenal köpte Rice från West Ham 2023 för 105 miljoner pund, då rekord för en brittisk klubb. Han har blivit lagets viktigaste mittfältare och en av ledarna i mästarlaget. Kontraktet är en del av klubbens arbete med att behålla nyckelspelare, något som enligt The Athletic kostat mycket pengar.",
+   "title": "Barcelona möter City i kväll, Jota hedras på Anfield i morgon",
+   "what": "Barcelona tar emot Manchester City i Champions League i kväll. I morgon hedrar Liverpool och Porto den döde Diogo Jota innan de möts på Anfield.",
+   "means": "Det är sjätte omgången av ligaspelet, och både Barcelona och City kämpar om en plats bland de åtta bästa, som går direkt till åttondelsfinal. Jota omkom i en bilolycka i Spanien i juli 2025 tillsammans med sin bror. Han spelade för både Porto och Liverpool. Lagkaptenerna överlämnar tröjor till minne av honom.",
    "timeline": [
     {
-     "d": "2023",
-     "t": "Köps från West Ham för 105 miljoner pund"
+     "d": "Juli 2025",
+     "t": "Jota omkommer i en bilolycka"
     },
     {
-     "d": "2026",
-     "t": "Vinner ligan med Arsenal"
+     "d": "Aug 2025",
+     "t": "Liverpool pensionerar tröja nummer 20"
     },
     {
-     "d": "I dag",
-     "t": "Nytt kontrakt till 2031"
+     "d": "I morgon",
+     "t": "Liverpool möter Porto på Anfield"
     }
    ],
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/30070533/GettyImages-2302998162-scaled-e1796040356842.jpg",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08095842/GettyImages-2223556422-scaled-e1796741949414.jpg",
    "sources": [
     {
      "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7824622/2026/12/08/arsenal-declan-rice-contract-salary/"
+     "url": "https://www.nytimes.com/athletic/7847404/2026/12/08/liverpool-diogo-jota-porto-tribute/"
     },
     {
      "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7844772/2026/12/08/arsenal-finances-contracts-transfers-kroenke-loan/"
+     "url": "https://www.nytimes.com/athletic/live-blogs/barcelona-vs-manchester-city-live-updates-champions-league-score-result/QxGV9svKDJoe/"
     }
    ]
   },
   {
    "theme": "Historia",
-   "title": "Drottning Kristina fyller 400 år, boksamlaren som lämnade allt",
-   "what": "I dag är det 400 år sedan drottning Kristina föddes. Hon samlade böcker och handskrifter i stor skala, och hennes bibliotek blev grunden till Kungliga bibliotekets äldsta samlingar.",
-   "means": "Kristina blev drottning som sexåring när pappan Gustav II Adolf stupade 1632. Hon bjöd in lärda till hovet, bland dem filosofen Descartes. 1654 abdikerade hon, blev katolik och flyttade till Rom med många av böckerna. Där finns de i dag i Vatikanens bibliotek.",
+   "title": "Brasilien förbjöd kvinnor att spela fotboll i nästan 40 år",
+   "what": "Inför VM 2027 i Brasilien påminner The Athletic om att landet förbjöd damfotboll 1941. Förbudet hävdes först 1979.",
+   "means": "Getúlio Vargas regim ansåg att sporter som fotboll stred mot kvinnans natur. Kvinnor fortsatte spela i smyg, men när förbudet föll saknades ligor, tränare och pengar. Det släpar efter än i dag. Ändå har Brasilien fostrat Marta, sex gånger utsedd till världens bästa spelare. VM 2027 blir det första i Sydamerika.",
    "timeline": [
     {
-     "d": "1626",
-     "t": "Kristina föds i Stockholm"
+     "d": "1941",
+     "t": "Vargas förbjuder damfotboll"
     },
     {
-     "d": "1654",
-     "t": "Abdikerar och lämnar Sverige"
+     "d": "1979",
+     "t": "Förbudet hävs"
     },
     {
-     "d": "1689",
-     "t": "Dör i Rom, begravs i Peterskyrkan"
+     "d": "2027",
+     "t": "Brasilien arrangerar VM"
     }
    ],
-   "img": "https://static.bonniernews.se/ba/eafe9b36-637a-42fa-9889-d66d11a991d9.jpeg?io=1&width=1000",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08082122/GettyImages-2280230700-scaled.jpg",
    "sources": [
     {
-     "name": "DN",
-     "url": "https://www.dn.se/kultur/boksamlaren-drottning-kristina-fyller-400-ar-samlade-for-samlandets-skull/"
+     "name": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7847251/2026/12/08/womens-world-cup-future-tournaments-culture/"
     },
     {
-     "name": "Kungliga biblioteket",
-     "url": "https://www.kb.se/upptack-samlingarna/samlingsbloggen/blogginlagg/2026-02-11-boksamlande-drottning-fyller-400-ar.html"
+     "name": "Soccerway",
+     "url": "https://www.soccerway.com/news/soccer-world-cup-women-against-their-nature-when-brazil-banned-women-from-football/U7VnkFD7"
     }
    ]
   }
  ],
  "quiz": [
   {
-   "q": "Hur många röster saknade AfD:s Siegmund för att bli regeringschef?",
+   "q": "I vilken omröstning valdes AfD:s Siegmund till regeringschef?",
    "a": [
-    "Tio",
-    "En",
-    "Fem"
+    "Den första",
+    "Den andra",
+    "Den tredje"
    ],
    "r": 1
   },
   {
-   "q": "Vad kräver det ultraortodoxa partiet UTJ av Eisenkot?",
+   "q": "Vilken post vill Ocasio-Cortez ta över 2028?",
    "a": [
-    "Att studenter slipper militärtjänst",
-    "Fler ministerposter",
-    "Att Netanyahu får sitta kvar"
+    "Chuck Schumers plats i senaten",
+    "Presidentposten",
+    "Guvernör i New York"
    ],
    "r": 0
   },
   {
-   "q": "Var finns i dag många av drottning Kristinas böcker?",
+   "q": "Under vilka år var damfotboll förbjuden i Brasilien?",
    "a": [
-    "På Uppsala universitet",
-    "I Louvren i Paris",
-    "I Vatikanens bibliotek"
+    "1964 till 1985",
+    "1930 till 1945",
+    "1941 till 1979"
    ],
    "r": 2
   }
