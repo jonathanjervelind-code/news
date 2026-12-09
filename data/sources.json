@@ -1,25 +1,15 @@
 {
- "fetched": "2026-12-09T16:43:13Z",
+ "fetched": "2026-12-09T17:39:18Z",
  "report": {
-  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 24,
+  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 22,
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 57,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 30,
-  "https://www.dn.se/rss/": 123,
-  "https://www.nytimes.com/athletic/rss/news/": 31,
+  "https://www.dn.se/rss/": 122,
+  "https://www.nytimes.com/athletic/rss/news/": 30,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
  "items": [
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "What to Know About Trump’s Third-Country Deportations",
-   "link": "https://www.nytimes.com/2026/12/09/us/politics/trump-third-country-deportations-what-to-know.html",
-   "desc": "The Supreme Court will weigh the legality of a tactic that is central to the Trump administration’s mass deportation campaign.",
-   "img": "https://static01.nyt.com/images/2026/08/24/multimedia/09scotus-deport-WTK/24int-liberia-2-jkgb-mediumSquareAt3X.jpg",
-   "t": 1796810474000,
-   "theme": "Politik"
-  },
   {
    "feed": "nyt",
    "source": "New York Times",
@@ -43,21 +33,11 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
+   "title": "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting",
    "link": "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
    "desc": "President Trump reached out to members of the Federal Reserve’s Board of Governors on Saturday evening, according to people familiar with the matter.",
    "img": "https://static01.nyt.com/images/2026/12/08/multimedia/08DC-TRUMP-FED-cbhf/08DC-TRUMP-FED-cbhf-mediumSquareAt3X.jpg",
-   "t": 1796788642000,
-   "theme": "Ekonomi"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Fed Is Widely Expected to Raise Interest Rates at December Meeting: What to Watch",
-   "link": "https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html",
-   "desc": "The central bank is widely expected to raise interest rates again at its final gathering of the year.",
-   "img": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-fed-preview-cpvm/09dc-fed-preview-cpvm-mediumSquareAt3X.jpg",
-   "t": 1796810633000,
+   "t": 1796834756000,
    "theme": "Ekonomi"
   },
   {
@@ -79,36 +59,6 @@
    "img": "",
    "t": 1796815727000,
    "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Best Theater of 2026",
-   "link": "https://www.nytimes.com/2026/12/09/theater/best-theater-of-2026.html",
-   "desc": "Our chief theater critic on this year’s 10 best plays and musicals, on and Off Broadway.",
-   "img": "https://static01.nyt.com/images/2026/12/13/arts/13cul-best-theater-promo/13cul-best-theater-promo-mediumSquareAt3X.jpg",
-   "t": 1796810446000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu",
-   "link": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
-   "desc": "Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.",
-   "img": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-Israel-vote-chbv/09int-Israel-vote-chbv-mediumSquareAt3X.jpg",
-   "t": 1796823483000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
-   "link": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
-   "desc": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.",
-   "img": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-hamas-resurgence-top-tlgq/03int-hamas-resurgence-top-tlgq-mediumSquareAt3X-v2.jpg",
-   "t": 1796816846000,
-   "theme": "Världen"
   },
   {
    "feed": "nyt",
@@ -153,11 +103,31 @@
   {
    "feed": "nyt",
    "source": "New York Times",
+   "title": "Best Theater of 2026",
+   "link": "https://www.nytimes.com/2026/12/09/theater/best-theater-of-2026.html",
+   "desc": "Our chief theater critic on this year’s 10 best plays and musicals, on and Off Broadway.",
+   "img": "https://static01.nyt.com/images/2026/12/13/arts/13cul-best-theater-promo/13cul-best-theater-promo-mediumSquareAt3X.jpg",
+   "t": 1796810446000,
+   "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
+   "link": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+   "desc": "Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.",
+   "img": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-Israel-vote-chbv/09int-Israel-vote-chbv-mediumSquareAt3X.jpg",
+   "t": 1796823483000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
    "title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
    "link": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
-   "desc": "The impromptu announcement of a national holiday underscored the challenges the country faces heading into winter.",
+   "desc": "The impromptu announcement of a one-day national shutdown underscored the challenges the country faces heading into winter.",
    "img": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-Iran-Shutdown-vhkc/09int-Iran-Shutdown-vhkc-mediumSquareAt3X.jpg",
-   "t": 1796818287000,
+   "t": 1796834794000,
    "theme": "Världen"
   },
   {
@@ -173,52 +143,32 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
-   "link": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
-   "desc": "The showdown has entered a second week, heightening concerns that the tensions could fuel broader instability across the country.",
-   "img": "https://static01.nyt.com/images/2026/12/09/multimedia/09Lebanon-Strike-01-ljzk/09Lebanon-Strike-01-ljzk-mediumSquareAt3X.jpg",
-   "t": 1796816743000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
-   "link": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
-   "desc": "European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting.",
-   "img": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-europe-ukraine-1-qkhv/09int-europe-ukraine-1-qkhv-mediumSquareAt3X.jpg",
-   "t": 1796818638000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home",
-   "link": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
-   "desc": "A vast, mostly Russian-owned refinery is helping Moscow replenish its fuel supplies, sending oil on a 16,000-mile round trip.",
-   "img": "https://static01.nyt.com/images/2026/12/09/multimedia/09Biz-India-RussianOil-PROMO-01/09Biz-India-RussianOil-01-pfzj-mediumSquareAt3X.jpg",
-   "t": 1796828381000,
-   "theme": "Ekonomi"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Families of Trans Children and Teens Adrift Amid Shifting Landscape",
-   "link": "https://www.nytimes.com/2026/12/09/us/transgender-children-teens-medical-treatment.html",
-   "desc": "Major pediatric hospitals have halted gender treatments, citing pressure from the Trump administration. Some parents say the clear guidance they once got from doctors feels murkier now.",
-   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02nat-trans-medicine-1-glbc/02nat-trans-medicine-1-glbc-mediumSquareAt3X.jpg",
-   "t": 1796830922000,
-   "theme": "USA"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "How an NYT Reporter Sought the Trust of Trans Teens and Their Parents",
-   "link": "https://www.nytimes.com/2026/12/09/insider/trans-teens-health-news-reporting.html",
-   "desc": "A look inside efforts by The Times to explore the experiences of parents and teens who felt abandoned and confused over shifting views of gender medicine.",
-   "img": "https://static01.nyt.com/images/2026/12/07/multimedia/00trans-coverage-insider-2-hzfk/00trans-coverage-insider-2-hzfk-mediumSquareAt3X.jpg",
-   "t": 1796810627000,
+   "title": "The 1876 Brooklyn Theater Fire Is One of NYC’s Deadliest. Hardly Anyone Knows of It.",
+   "link": "https://www.nytimes.com/2026/12/09/nyregion/brooklyn-theater-fire-1876.html",
+   "desc": "A fire at a packed theater killed nearly 300 people, 103 of them never identified. An amateur historian asks, Why does nobody know about this?",
+   "img": "https://static01.nyt.com/images/2026/12/13/nyregion/13met-brooklyn-theater-tragedy-lwph/02met-brooklyn-theater-tragedy-lwph-mediumSquareAt3X.jpg",
+   "t": 1796823696000,
    "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Severe Cannabis Side Effects Are Afflicting More Teens, and Treatment Is Scarce",
+   "link": "https://www.nytimes.com/2026/12/09/health/cannabis-teens-treatment.html",
+   "desc": "Although fewer teenagers are trying weed, more are using daily and developing insomnia, uncontrollable vomiting, even psychosis. Few dedicated programs exist to help.",
+   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/00dc-TeenCannabis-01-jtmk/00dc-TeenCannabis-01-jtmk-mediumSquareAt3X.jpg",
+   "t": 1796835301000,
+   "theme": "Hälsa"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Death at the Wellness Clinic",
+   "link": "https://www.nytimes.com/2026/12/09/well/wellness-spa-clinic-death-risks.html",
+   "desc": "An incident in the Bronx this summer underscores the potential dangers of under-regulated med spas and wellness centers.",
+   "img": "https://static01.nyt.com/images/2026/12/09/well/09WELL-MEDSPA-DEATH-image/09WELL-MEDSPA-DEATH-image-mediumSquareAt3X.jpg",
+   "t": 1796810448000,
+   "theme": "Hälsa"
   },
   {
    "feed": "nyt",
@@ -227,18 +177,18 @@
    "link": "https://www.nytimes.com/2026/12/09/style/princess-diana-revenge-dress-auction.html",
    "desc": "The dress represented a cultural, political and social pivot point.",
    "img": "https://static01.nyt.com/images/2026/12/09/multimedia/09REVENGE-DRESS-SALE-wpzv/09REVENGE-DRESS-SALE-wpzv-mediumSquareAt3X.jpg",
-   "t": 1796833937000,
+   "t": 1796836226000,
    "theme": ""
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Ocasio-Cortez Isn’t Running for President. Good.",
-   "link": "https://www.nytimes.com/2026/12/09/opinion/ocasio-cortez-president-senate.html",
-   "desc": "The future of progressivism in America was never about one person.",
-   "img": "https://static01.nyt.com/images/2026/12/09/opinion/09polgreen-el/09polgreen-el-mediumSquareAt3X.jpg",
-   "t": 1796811331000,
-   "theme": ""
+   "title": "The Wide Lens of The Times’s First Black Photographer",
+   "link": "https://www.nytimes.com/2026/12/09/us/nyt-first-black-photographer-don-hogan-charles.html",
+   "desc": "Don Hogan Charles endured racism to capture defining images of both the civil rights era and everyday Black life.",
+   "img": "https://static01.nyt.com/images/2026/12/07/multimedia/00-PROJECTS-175-EYEWITNESS-CHARLES-zgch/00-PROJECTS-175-EYEWITNESS-CHARLES-zgch-mediumSquareAt3X.jpg",
+   "t": 1796818736000,
+   "theme": "USA"
   },
   {
    "feed": "nyt",
@@ -253,11 +203,61 @@
   {
    "feed": "nyt",
    "source": "New York Times",
+   "title": "Barack Obama’s Advice to the Incoming Democrats",
+   "link": "https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html",
+   "desc": "The former president discusses how Democrats should use their power, what A.I. regulation should look like, and his case for ending the filibuster.",
+   "img": "https://static01.nyt.com/images/2026/12/09/opinion/09eks-obama-image01/09eks-obama-image01-mediumSquareAt3X.png",
+   "t": 1796832047000,
+   "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "A ‘Generational Talent’",
+   "link": "https://www.nytimes.com/2026/12/09/briefing/alexandria-ocasio-cortez.html",
+   "desc": "We take a look at Representative Alexandria Ocasio-Cortez.",
+   "img": "https://static01.nyt.com/images/2026/12/09/multimedia/09themorning-nl-AOC-cpmw/09themorning-nl-AOC-cpmw-mediumSquareAt3X.jpg",
+   "t": 1796817717000,
+   "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Families of Trans Children and Teens Adrift Amid Shifting Landscape",
+   "link": "https://www.nytimes.com/2026/12/09/us/transgender-children-teens-medical-treatment.html",
+   "desc": "Major pediatric hospitals have halted gender treatments, citing pressure from the Trump administration. Some parents say the clear guidance they once got from doctors feels murkier now.",
+   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02nat-trans-medicine-1-glbc/02nat-trans-medicine-1-glbc-mediumSquareAt3X.jpg",
+   "t": 1796830922000,
+   "theme": "USA"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
+   "link": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
+   "desc": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.",
+   "img": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-hamas-resurgence-top-tlgq/03int-hamas-resurgence-top-tlgq-mediumSquareAt3X-v2.jpg",
+   "t": 1796816846000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
    "title": "The Far-Right AfD’s Win in Germany Rattles Europe",
    "link": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
    "desc": "A system built to prevent a rerun of Nazism worked for decades to marginalize parties deemed extreme. That’s over now, and Europe is rattled.",
    "img": "https://static01.nyt.com/images/2026/12/09/multimedia/09vid-AfD-reax-cover/09vid-AfD-reax-cover-mediumSquareAt3X.jpg",
    "t": 1796810969000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
+   "link": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
+   "desc": "European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting.",
+   "img": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-europe-ukraine-1-qkhv/09int-europe-ukraine-1-qkhv-mediumSquareAt3X.jpg",
+   "t": 1796818638000,
    "theme": "Världen"
   },
   {
@@ -278,6 +278,16 @@
    "desc": "An insurgent attack on Pakistan’s most ambitious mining project inflamed tensions between the two countries, expanding their ‘open war’ to a new region.",
    "img": "https://static01.nyt.com/images/2026/12/09/multimedia/09pakistan-mine-retaliation-fzcl/09pakistan-mine-retaliation-fzcl-mediumSquareAt3X.jpg",
    "t": 1796828061000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
+   "link": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+   "desc": "The showdown has entered a second week, heightening concerns that the tensions could fuel broader instability across the country.",
+   "img": "https://static01.nyt.com/images/2026/12/09/multimedia/09Lebanon-Strike-01-ljzk/09Lebanon-Strike-01-ljzk-mediumSquareAt3X.jpg",
+   "t": 1796816743000,
    "theme": "Världen"
   },
   {
@@ -328,6 +338,16 @@
    "desc": "In the world’s third-largest democracy, the consequences of criticizing the government of President Prabowo Subianto are becoming increasingly severe.",
    "img": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-indonesia-freedom-tpzb/08int-indonesia-freedom-tpzb-mediumSquareAt3X.jpg",
    "t": 1796724152000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "52 Years After She Made It, a Family Finally Eats Grandma’s Christmas Pudding",
+   "link": "https://www.nytimes.com/2026/12/09/world/europe/christmas-pudding-1974-family-uk.html",
+   "desc": "Prepared in England, the dehydrated Christmas pudding was an heirloom until it was eaten last month at a gathering of relatives. “There was a bit of a tang,” one said.",
+   "img": "https://static01.nyt.com/images/2026/12/09/multimedia/09xp-pudding-01-promo/09xp-pudding-01-promo-mediumSquareAt3X.jpg",
+   "t": 1796836332000,
    "theme": "Världen"
   },
   {
@@ -751,16 +771,6 @@
    "theme": "Världen"
   },
   {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
-   "link": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
-   "desc": "Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation.",
-   "img": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-gambia-election-pkmj/06int-gambia-election-pkmj-mediumSquareAt3X.jpg",
-   "t": 1796591758000,
-   "theme": "Världen"
-  },
-  {
    "feed": "nyt-sci",
    "source": "New York Times",
    "title": "There Were More Types of Velociraptors Than We Previously Thought",
@@ -829,16 +839,6 @@
    "img": "",
    "t": 1796678133000,
    "theme": "Vetenskap"
-  },
-  {
-   "feed": "nyt-sci",
-   "source": "New York Times",
-   "title": "Severe Cannabis Side Effects Are Afflicting More Teens, and Treatment Is Scarce",
-   "link": "https://www.nytimes.com/2026/12/09/health/cannabis-teens-treatment.html",
-   "desc": "Although fewer teenagers are trying weed, more are using daily and developing insomnia, uncontrollable vomiting, even psychosis. Few dedicated programs exist to help.",
-   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/00dc-TeenCannabis-01-jtmk/00dc-TeenCannabis-01-jtmk-mediumSquareAt3X.jpg",
-   "t": 1796831296000,
-   "theme": "Hälsa"
   },
   {
    "feed": "nyt-sci",
@@ -1029,6 +1029,56 @@
    "img": "https://static01.nyt.com/images/2026/12/05/multimedia/03cul-raul-esparza-whct/03cul-raul-esparza-whct-mediumSquareAt3X.jpg",
    "t": 1796292187000,
    "theme": ""
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Rysk konvoj eskorteras av krigsfartyg utanför Sverige",
+   "link": "https://www.dn.se/varlden/rysk-konvoj-eskorteras-av-krigsfartyg-utanfor-sverige/",
+   "desc": "En rysk fartygskonvoj eskorteras på onsdagen av ett krigsfartyg utanför Sveriges kust. Flera gånger i veckan passerar fartyg med koppling till Rysslands militär och vapenindustri och de är tänkbara måltavlor för Ukraina. – Ukraina har en ambition att nå Ryssland på oväntade ställen. Men det måste vägas emot riskerna, säger Hans Liwång vid Försvarshögskolan.",
+   "img": "https://static.bonniernews.se/ba/76bb54fb-f6e2-42fb-944c-3e2bc318fcb2.jpeg?io=1&width=1000",
+   "t": 1796836402000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Nobelpristagaren Anne Carson träffar elever på Rinkeby bibliotek: ”Hon verkade kaffesugen”",
+   "link": "https://www.dn.se/kultur/nobelpristagaren-anne-carson-traffar-elever-pa-rinkeby-bibliotek-hon-verkade-kaffesugen/",
+   "desc": "Elever från Enbacksskolan i Tensta och Askebyskolan i Rinkeby välkomnade årets Nobelpristagare i litteratur Anne Carson till Rinkeby bibliotek – med luciatåg, fika och diktuppläsning. – Jag frågade om det är kallt att bo på Island och varför hon skriver om mytologi, säger niondeklassaren Ahmed Abdinasir Ali.",
+   "img": "https://static.bonniernews.se/ba/b16cfd90-7d70-43e8-8023-523825432776.jpeg?io=1&width=1000",
+   "t": 1796836018000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Svenska blodsugare sprider skräck på Sundance-festivalen",
+   "link": "https://www.dn.se/kultur/svenska-blodsugare-sprider-skrack-pa-sundance-festivalen/",
+   "desc": "Elin Grönbloms ”Bloodsuckers” får världspremiär på Sundancefestivalen i början av 2027. Den psykologiska thrillern har valts ut till festivalens Midnight-sektion, ett skyltfönster för nyskapande genrefilm från hela världen.",
+   "img": "https://static.bonniernews.se/ba/75c50675-a371-493c-9f04-4b209ad43f79.jpeg?io=1&width=1000",
+   "t": 1796835649000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Elin Peters svarar: Hur ska jag besvara den tjatiga frågan?",
+   "link": "https://www.dn.se/mat-dryck/elin-peters-svarar-hur-ska-jag-besvara-den-tjatiga-fragan/",
+   "desc": "DN:s matredaktör Elin Peters svarar på frågor om matvett, krogrätt och god etikett.",
+   "img": "https://static.bonniernews.se/ba/9359b51e-405f-4d42-9120-6eb74e955a6e.jpeg?io=1&width=1000",
+   "t": 1796835129000,
+   "theme": ""
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Nya sjukdomsfall på SSAB – grannar kräver svar",
+   "link": "https://www.dn.se/sverige/nya-sjukdomsfall-pa-ssab-grannar-kraver-svar/",
+   "desc": "LULEÅ. SSAB har pausat arbetet med att bygga ett nytt stålverk i Luleå – efter ett 20-tal nya sjukdomsfall under den senaste veckan. Stålbolagets grannar vill veta vad som gör människor sjuka. – Jag vill ha fakta, säger pensionären Gemila Roberts.",
+   "img": "https://static.bonniernews.se/ba/6895d272-9212-4363-a390-89aab8e833e1.jpeg?io=1&width=1000",
+   "t": 1796834757000,
+   "theme": "Sverige"
   },
   {
    "feed": "dn",
@@ -1349,16 +1399,6 @@
    "img": "https://static.bonniernews.se/ba/c1c6e7a0-495f-4a71-bf58-dd364ff4600e.jpeg?io=1&width=1000",
    "t": 1796797128000,
    "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Ledare: Ulf Kristersson talar mjukt om ”breda samarbeten” – menar han vad han säger?",
-   "link": "https://www.dn.se/ledare/ulf-kristersson-talar-mjukt-om-breda-samarbeten-menar-han-vad-han-sager/",
-   "desc": "Ulf Kristersson sa att han vill ha ”breda samarbeten” i sin regeringsförklaring. Omedelbart därefter berättade SD:s Henrik Vinge att han slutit en överenskommelse med M, KD och L om budgeten – och att C körts över. Är planen att det ska fortsätta så?",
-   "img": "https://static.bonniernews.se/ba/2240cd88-72fa-42a6-b322-bf7bbaed17df.jpeg?io=1&width=1000",
-   "t": 1796793387000,
-   "theme": "Analys"
   },
   {
    "feed": "dn",
@@ -2083,62 +2123,12 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Johanna Frändén: Superklubbarnas affärsmodeller kan aldrig matcha allsvenskans magi",
-   "link": "https://www.dn.se/sport/johanna-franden-superklubbarnas-affarsmodeller-kan-aldrig-matcha-allsvenskans-magi/",
-   "desc": "Alla vill vinna i fotboll, men de europeiska superklubbarna är inte längre beroende av sportslig framgång för sina affärsmodeller. I ett parallellt universum firar ännu en klubb sitt första SM-guld i total eufori. Det har sagts tidigare, men det tål att upprepas: Svensk fotboll har få skäl att avundas de stora.",
-   "img": "https://static.bonniernews.se/ba/f20cf77c-c7c1-4819-babd-b9450ecd2982.jpeg?io=1&width=1000",
-   "t": 1796666001000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Skrek när hon fick veta sanningen om sin pappa",
-   "link": "https://www.dn.se/sverige/skrek-nar-hon-fick-veta-sanningen-om-sin-pappa/",
-   "desc": "I 35 år försökte Ditte Brix Andersson hitta likheter i sitt eget och sin pappas utseende – utan att lyckas. Nu har hon stämt den danska staten i hopp om att kunna stoppa anonym spermiedonation. – Man har medvetet raderat information från min historia, säger hon.",
-   "img": "https://static.bonniernews.se/cfcdn-screen9/img/v/O/vOIJUIE7JeBCgay_lsKC1w_image/image.jpg?io=1&width=1000",
-   "t": 1796663358000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Joachim Flodin tog farfarsledigt: ”Fler borde ta chansen”",
-   "link": "https://www.dn.se/sverige/joachim-tog-farfarsledigt-fler-borde-ta-chansen/",
-   "desc": "När mor- och farföräldrar kliver in som föräldralediga med barnbarnen är det oftast kvinnorna som tar ansvaret. 60-årige farfar Joachim Flodin är ett av undantagen. – Vi har fått ett speciellt band som jag tror kommer hålla hela livet, säger han.",
-   "img": "https://static.bonniernews.se/ba/3f851322-5f1d-4fc7-ac16-9c228d89ebf7.jpeg?io=1&width=1000",
-   "t": 1796663248000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Insändare. Noterat av DN:s läsare den 7 december",
    "link": "https://www.dn.se/insandare/noterat-av-dns-lasare-den-7-december-3/",
    "desc": "INSÄNDARE. Dagens Nyheters läsare ger sin syn på läget i Sverige och världen samt DN:s innehåll måndagen den 7 december.",
    "img": "https://static.bonniernews.se/ba/0d0ca2c7-b055-40b0-b6af-c67580f67b20.jpeg?io=1&width=1000",
    "t": 1796662413000,
    "theme": ""
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Emma Bouvin: Beslutet ligger i händerna på två rabbiner i 90-årsåldern",
-   "link": "https://www.dn.se/varlden/emma-bouvin-beslutet-ligger-i-handerna-pa-tva-rabbiner-i-90-arsaldern/",
-   "desc": "Inom en vecka kan Benjamin Netanyahus tid vid makten vara över. Gadi Eisenkot satsar på att bli Israels nästa premiärminister – och om han lyckas blir han den första som röstas igenom utan att vara säker på vad han egentligen har för stöd. Hur ska det gå till? DN:s Emma Bouvin svarar på fem frågor.",
-   "img": "https://static.bonniernews.se/ba/452e95e3-6136-4e6e-9eb7-ffe0bc92759f.jpeg?io=1&width=1000",
-   "t": 1796661660000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Tolkningar av Nobelpriset lyser upp Stockholm",
-   "link": "https://www.dn.se/sverige/tolkningar-av-nobelpriset-lyser-upp-stockholm/",
-   "desc": "Totalt 19 ljusinstallationer lyser nu upp delar av Tensta och centrala Stockholm. Veckan av ljuskonst ämnar fira Nobelveckan och att priset delades ut för första gången för 125 år sedan.",
-   "img": "https://static.bonniernews.se/cfcdn-screen9/img/9/P/9PxCYcZdnOKYN-79oVKPCA_fg/image_6.jpg?io=1&width=1000",
-   "t": 1796659807000,
-   "theme": "Sverige"
   },
   {
    "feed": "dn",
@@ -2266,8 +2256,8 @@
    "title": "Arsenal vs Real Madrid live updates: Champions League match team news, predictions and more",
    "link": "https://www.nytimes.com/athletic/live-blogs/arsenal-vs-real-madrid-live-updates-champions-league-score-result/EqC36z0aMv1B/",
    "desc": "Follow live as Arsenal host Real Madrid in a highly-anticipated Champions League clash.",
-   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/EqC36z0aMv1B_TWDmidZipJGT_1440x960.jpg",
-   "t": 1796833813000,
+   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/EqC36z0aMv1B_4VNyffG5vgoS_1440x960.jpg",
+   "t": 1796837622000,
    "theme": "Fotboll"
   },
   {
@@ -2543,16 +2533,6 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Mikel Arteta 'not being tough' on Myles Lewis-Skelly, wants to see more for midfield recall",
-   "link": "https://www.nytimes.com/athletic/7847371/2026/12/08/myles-lewis-skelly-mikel-arteta-midfield/",
-   "desc": "Arteta says he wants to see more from Lewis-Skelly before affording the Arsenal youngster a run of games in midfield.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08093432/GettyImages-2306700066-scaled-e1796740496841.jpg",
-   "t": 1796742958000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
    "title": "How Seahawks crushed Cowboys on ‘Monday Night Football’ to diminish Dallas’ playoff hopes",
    "link": "https://www.nytimes.com/athletic/live-blogs/cowboys-vs-seahawks-live-score-updates-nfl-mnf-result/ro6nSR0qwzaR/",
    "desc": "The Cowboys dropped to 5-8 after being smashed 36-10 by a resurgent Seahawks at Lumen Field.",
@@ -2773,6 +2753,16 @@
   {
    "feed": "quanta",
    "source": "Quanta",
+   "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+   "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+   "desc": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem first appeared on Quanta Magazine",
+   "img": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Default.webp",
+   "t": 1796835925000,
+   "theme": ""
+  },
+  {
+   "feed": "quanta",
+   "source": "Quanta",
    "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
    "link": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
    "desc": "Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick. The post What Can We Learn From the Absurdity of Boltzmann Brains? first appeared on Quanta Magazine",
@@ -2808,16 +2798,6 @@
    "desc": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems. The post Does Behavior Emerge From Beyond the Physical World? first appeared on Quanta Magazine",
    "img": "https://www.quantamagazine.org/wp-content/uploads/2026/11/Qualia_PlatonicSpaces-crInbarKranz-Default.webp",
    "t": 1796051655000,
-   "theme": ""
-  },
-  {
-   "feed": "quanta",
-   "source": "Quanta",
-   "title": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
-   "link": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/",
-   "desc": "Scientists are inventing new ways to search for the missing mass of the universe. The post Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter first appeared on Quanta Magazine",
-   "img": "https://www.quantamagazine.org/wp-content/uploads/2026/11/UltralightDarkMatter-crCelsiusPictor-Default.webp",
-   "t": 1795615249000,
    "theme": ""
   }
  ]
