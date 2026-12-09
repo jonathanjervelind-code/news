@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-09T05:13:45Z",
+ "fetched": "2026-12-09T05:42:34Z",
  "report": {
   "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 19,
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 57,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 27,
   "https://www.dn.se/rss/": 124,
-  "https://www.nytimes.com/athletic/rss/news/": 34,
+  "https://www.nytimes.com/athletic/rss/news/": 39,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
@@ -207,7 +207,7 @@
    "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
    "desc": "The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era.",
    "img": "https://static01.nyt.com/images/2026/12/08/multimedia/08germany-afd-life-header-sub-tpwj/08germany-afd-life-header-sub-tpwj-mediumSquareAt3X-v3.jpg",
-   "t": 1796761321000,
+   "t": 1796794562000,
    "theme": "Världen"
   },
   {
@@ -989,6 +989,16 @@
    "img": "https://static01.nyt.com/images/2026/12/05/multimedia/03cul-raul-esparza-whct/03cul-raul-esparza-whct-mediumSquareAt3X.jpg",
    "t": 1796292187000,
    "theme": ""
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Ledare: Ulf Kristersson talar mjukt om ”breda samarbeten” – menar han vad han säger?",
+   "link": "https://www.dn.se/ledare/ulf-kristersson-talar-mjukt-om-breda-samarbeten-menar-han-vad-han-sager/",
+   "desc": "Ulf Kristersson sa att han vill ha ”breda samarbeten” i sin regeringsförklaring. Omedelbart därefter berättade SD:s Henrik Vinge att han slutit en överenskommelse med M, KD och L om budgeten – och att C körts över. Är planen att det ska fortsätta så?",
+   "img": "https://static.bonniernews.se/ba/2240cd88-72fa-42a6-b322-bf7bbaed17df.jpeg?io=1&width=1000",
+   "t": 1796793387000,
+   "theme": "Analys"
   },
   {
    "feed": "dn",
@@ -2213,22 +2223,72 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "”Gardell-laget” ny kraft i svensk elitidrott: ”Vi har varit sena med det här”",
-   "link": "https://www.dn.se/sport/gardell-laget-ny-kraft-i-svensk-elitidrott-vi-har-varit-sena-med-det-har/",
-   "desc": "De tävlar i allt från störtlopp till judo – och har blivit en ny grupp i svensk elitidrott. Vi talar om idrottarna som stöttas av miljardären Christer Gardell. – Jag tror att vi i Sverige har varit lite sena med det här, men det han gör just nu är ”dunder”, säger alpinåkaren Felix Monsén. Är privata finansiärer den nya svenska modellen?",
-   "img": "https://static.bonniernews.se/ba/2b9d0674-4efe-4ae5-99f2-f19fef0e015a.jpeg?io=1&width=1000",
-   "t": 1796364059000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "DN:s expert väljer årets bästa julöl",
    "link": "https://www.dn.se/mat-dryck/dns-expert-valjer-arets-basta-julol/",
    "desc": "Smak och tradition dominerar som vanligt i årets stora julölssläpp. DN:s expert Sanna Lindberg väljer sina favoriter – tolv härliga öl som passar till julmatsklassikerna – bland de som finns i stora volymer på de flesta systembolag.",
    "img": "https://static.bonniernews.se/ba/dafe824f-31b4-4321-9bd0-2e616700f2ec.jpeg?io=1&width=1000",
    "t": 1796274000000,
    "theme": ""
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "How Mohammed Kudus can build on his brilliant back-post goal against Arsenal",
+   "link": "https://www.nytimes.com/athletic/7847437/2026/12/09/mohammed-kudus-back-post-tottenham-arsenal/",
+   "desc": "The forward stole the headlines against Arsenal... and there could be more to come",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08135254/GettyImages-2307981607.jpg",
+   "t": 1796793789000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Nico Elvedi on his strong start in the Premier League, and the friendliness of Leeds United",
+   "link": "https://www.nytimes.com/athletic/7847351/2026/12/09/nico-elvedi-intervie-leeds-premier-league-farke/",
+   "desc": "The Swiss defender speaks to The Athletic about life at Elland Road and why working with Daniel Farke again is so satisfying",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08105512/GettyImages-2292742537-scaled-e1796745408799.jpg",
+   "t": 1796793693000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "The ex-Liverpool coach and 'football geek' back at Anfield via Brazil, Qatar and Florida",
+   "link": "https://www.nytimes.com/athletic/7844485/2026/12/09/liverpool-porto-callum-walsh-interview/",
+   "desc": "Callum Walsh worked in the Liverpool academy and is back at the club tonight in the Champions League after a varied career path",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08142744/2590e688-0f7f-4f2f-9108-f3a4c4e82658-e1796758089717.jpg",
+   "t": 1796793523000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Marco Palestra's thrilling yet intriguing breakout Chelsea performance",
+   "link": "https://www.nytimes.com/athletic/7847042/2026/12/09/marco-palestra-chelsea-liverpool-analysis/",
+   "desc": "The young Italian could be one of the Premier League's most fascinating recent summer signings",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08141728/GettyImages-2308391680-scaled.jpg",
+   "t": 1796793416000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Brands Rice and Bellingham: England’s two stars breaking ground on and off the pitch",
+   "link": "https://www.nytimes.com/athletic/7834140/2026/12/09/declan-rice-jude-bellingham-champions-league/",
+   "desc": "The Arsenal and Real Madrid stars meet at the Emirates tonight. They symoblise the rise of the modern commercially minded athlete",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08132638/1209_RiceBellingham-scaled.jpg",
+   "t": 1796793204000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Vinicius Jr, Real Madrid and Arsenal: Who got better deal after summer contract saga?",
+   "link": "https://www.nytimes.com/athletic/7846998/2026/12/09/vinicius-jr-real-madrid-arsenal-transfer-contract/",
+   "desc": "Brazil forward eventually signed an extension following talks over a move to Premier League champions he is now set to face tonight",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08070820/GettyImages-2308741219-scaled-e1796731721680.jpg",
+   "t": 1796793055000,
+   "theme": "Fotboll"
   },
   {
    "feed": "athletic",
@@ -2528,16 +2588,6 @@
    "desc": "In the wake of \"Troy's gone after the season,\" how did the longtime on-air partners seem together on ESPN on Monday night?",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07152101/2025-12-08T073355Z_107033170_MT1USATODAY27770324_RTRMADP_3_ESPN-ABC-MONDAY-NIGHT-FOOTBALL-COMMENTATORS-JOE-BUCK-LEFT-e1796674894913.jpg",
    "t": 1796692554000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Kalen DeBoer says he has 'no interest' in leaving Alabama: What now for Michigan search?",
-   "link": "https://www.nytimes.com/athletic/7846244/2026/12/07/kalen-deboer-staying-alabama-michigan-search/",
-   "desc": "DeBoer is 29-11 in three seasons since replacing Nick Saban, but he has missed the College Football Playoff twice, including this year.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07183139/GettyImages-2293215543-scaled-e1796686318459.jpg",
-   "t": 1796686885000,
    "theme": "Fotboll"
   },
   {
