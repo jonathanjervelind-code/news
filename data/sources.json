@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-10T05:13:05Z",
+ "fetched": "2026-12-10T05:52:02Z",
  "report": {
   "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 20,
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 56,
@@ -353,11 +353,11 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Russian Court Extends Japanese Journalist’s Detention for 3 Months",
+   "title": "Russian Court Extends Japanese Journalist’s Detention by 3 Months",
    "link": "https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html",
    "desc": "Yuki Imai, a foreign correspondent for the Hokkaido Shimbun, was arrested in October and accused of espionage, which he denies.",
    "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-Japan-journalist-pqtw/10int-Japan-journalist-pqtw-mediumSquareAt3X.jpg",
-   "t": 1796879382000,
+   "t": 1796881549000,
    "theme": "Världen"
   },
   {
@@ -1039,6 +1039,26 @@
    "img": "https://static01.nyt.com/images/2026/12/05/multimedia/03cul-raul-esparza-whct/03cul-raul-esparza-whct-mediumSquareAt3X.jpg",
    "t": 1796292187000,
    "theme": ""
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Så firar Nobel 125-årsdagen",
+   "link": "https://www.dn.se/sverige/sa-firar-nobel-125-arsdagen/",
+   "desc": "I dag fyller Nobelpriset 125 år. Så kommer dagen att firas.",
+   "img": "https://static.bonniernews.se/ba/92a84652-f94e-4ff4-9acb-e52dd541cebe.jpeg?io=1&width=1000",
+   "t": 1796880680000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Ekonomipristagaren: Stora effekter av AI – men det finns osäkerhet",
+   "link": "https://www.dn.se/ekonomi/ekonomipristagaren-stora-effekter-av-ai-men-det-finns-osakerhet/",
+   "desc": "Ekonomipristagaren Michael Woodfords forskning har gett metoder för att stabilisera läget vid ekonomisk oro. Nu skänker han ett räkneverktyg till Nobelprismuseet och säger i en DN-intervju att han ser osäkerhet kring AI. – Just nu går det enorma resurser till den bästa idén för tillfället, säger han.",
+   "img": "https://static.bonniernews.se/ba/a3c1f9ec-1bd8-45af-9c9f-a721a794827b.jpeg?io=1&width=1000",
+   "t": 1796880343000,
+   "theme": "Ekonomi"
   },
   {
    "feed": "dn",
@@ -2123,32 +2143,12 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Han ska skapa konst om tunnelbygge i tio år",
-   "link": "https://www.dn.se/kultur/han-ska-skapa-konst-om-tunnelbygge-i-tio-ar/",
-   "desc": "En gång om året i tio år ska konstnären David Larsson presentera en ny del av verket ”Tids-skrift” som gestaltar bygget av Lindholmsförbindelsen i Göteborg.",
-   "img": "https://static.bonniernews.se/ba/3f5333ed-6de8-4bea-a6e3-d2cdcdf75b7a.jpeg?io=1&width=1000",
-   "t": 1796721773000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Insändare. Alla banker känner tydligen inte till betaltjänstlagen",
    "link": "https://www.dn.se/insandare/alla-banker-kanner-tydligen-inte-till-betaltjanstlagen/",
    "desc": "INSÄNDARE. Utan förvarning gick det inte längre att betala räkningarna på det sätt som har fungerat i 40 år. Hur stora och självgoda kan egentligen bankerna tillåtas vara, frågar sig Ylva Persson, pensionär.",
    "img": "https://static.bonniernews.se/ba/0bc13d9f-e222-4cb4-a666-50825b9c6d84.jpeg?io=1&width=1000",
    "t": 1796720280000,
    "theme": ""
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "36-åring åtalas för terrorplaner mot synagoga i Malmö",
-   "link": "https://www.dn.se/sverige/36-aring-atalas-for-terrorplaner-mot-synagoga-i-malmo/",
-   "desc": "En 36-årig irakisk medborgare hemmahörande i Belgien åtalas för förberedelse till terroristbrott och deltagande i terroristorganisation. Mannen ska bland annat ha riktat in sig på synagogan i Malmö.",
-   "img": "https://static.bonniernews.se/ba/a0fdeeba-7ba7-4be8-8bb7-f08d4861da1c.jpeg?io=1&width=1000",
-   "t": 1796720167000,
-   "theme": "Sverige"
   },
   {
    "feed": "dn",
@@ -2273,6 +2273,36 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
+   "title": "Fantasy Premier League: How to avoid the Gameweek 15 fixture trap",
+   "link": "https://www.nytimes.com/athletic/7850082/2026/12/10/fantasy-premier-league-gameweek-15-tips-fixtures/",
+   "desc": "Some of the game's most popular players face each other this weekend – but that doesn't mean you have to bench your best assets",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/09120725/evanilson-gabriel.png",
+   "t": 1796880617000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Welcome to Manchester, the city rebuilt by Abu Dhabi - and now under a cloud",
+   "link": "https://www.nytimes.com/athletic/7845083/2026/12/10/manchester-city-abu-dhabi-investment/",
+   "desc": "The scandal engulfing Manchester City's ownership has repercussions for the club's hometown, which has used its money to fund a modern boom",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08064121/1113_City-scaled.jpg",
+   "t": 1796879731000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "The teams, the players, the prize money: What has changed since the 2023 Women's World Cup?",
+   "link": "https://www.nytimes.com/athletic/7827518/2026/12/10/womens-world-cup-what-you-missed/",
+   "desc": "So much has happened since Spain lifted the trophy in Australia in 2023. We recap the key stories you may have missed",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/09130246/GettyImages-1627170816-scaled.jpg",
+   "t": 1796879727000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
    "title": "Raphinha's Barcelona metamorphosis has Messi and Ronaldo's scoring records in sight",
    "link": "https://www.nytimes.com/athletic/7850066/2026/12/10/barcelona-raphinha-striker-transformation/",
    "desc": "The 29-year-old Brazil forward has been transformed into a clinical No 9 at Barca under German manager Hansi Flick",
@@ -2323,7 +2353,7 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "USMNT's Ricardo Pepi gives PSV Eindhoven a Champions League boost with goal vs. Atletico Madrid",
+   "title": "USMNT's Ricardo Pepi scores clutch Champions League goal for PSV in draw vs. Atletico Madrid",
    "link": "https://www.nytimes.com/athletic/7851182/2026/12/09/usmnt-ricardo-pepi-champions-league-ps-eindhoven-atletico-madrid/",
    "desc": "Pepi's tying goal increases PSV Eindhoven’s hopes of reaching Champions League knockout stage.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/09181604/AP26343786806696.jpg",
@@ -2413,16 +2443,6 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Barcelona changed against Man City. Hansi Flick made a key move for Champions League success",
-   "link": "https://www.nytimes.com/athletic/7850052/2026/12/09/barcelona-man-city-champions-league-defence/",
-   "desc": "As a response to concerns over the team's intense attacking style, the coach is fielding four centre-backs in their biggest games",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/09095337/GettyImages-2308365947-scaled.jpg",
-   "t": 1796830522000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
    "title": "Spain's Supreme Court upholds decision to clear Dani Alves of sexual assault",
    "link": "https://www.nytimes.com/athletic/7849862/2026/12/09/dani-alves-cleared-spain-supreme-court/",
    "desc": "In March 2025, an appeal court quashed the former Barcelona defender's conviction and overturned his four-and-a-half year prison sentence.",
@@ -2443,31 +2463,11 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "The Premier League risked it all in pursuing Manchester City. It has been vindicated - for now",
-   "link": "https://www.nytimes.com/athletic/7849670/2026/12/09/premier-league-manchester-city-judgment/",
-   "desc": "The positions of senior league executives would have been in jeopardy had the independent panel's decision gone against it",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/09063840/GettyImages-1398635859-scaled.jpg",
-   "t": 1796824443000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
    "title": "Manchester City objected to clubs covering Premier League board's legal costs",
    "link": "https://www.nytimes.com/athletic/7847181/2026/12/09/man-city-case-legal-costs-premier-league-meeting/",
    "desc": "Only City and Nottingham Forest voted against the motion, which means Richard Masters will be covered if a case is brought against him.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08074516/GettyImages-2168200870-scaled-e1796733980392.jpg",
    "t": 1796823785000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Start? Sit? Craft your best Week 14 fantasy football lineup with our tool",
-   "link": "https://www.nytimes.com/athletic/7538205/2026/12/09/fantasy-football-start-sit-advice-lineup-tips-player-rankings/",
-   "desc": "Need fantasy football lineup advice for Week 14? Use our interactive start/sit tool to help you decide.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/08/02101704/FantasyFootball_FantasyConceirge-1.png",
-   "t": 1796823332000,
    "theme": "Fotboll"
   },
   {
