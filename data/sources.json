@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-10T11:13:17Z",
+ "fetched": "2026-12-10T11:53:03Z",
  "report": {
-  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 22,
+  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 23,
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 54,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 35,
   "https://www.dn.se/rss/": 119,
-  "https://www.nytimes.com/athletic/rss/news/": 31,
+  "https://www.nytimes.com/athletic/rss/news/": 30,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
@@ -145,9 +145,9 @@
    "source": "New York Times",
    "title": "As Ukraine War Weighs on Russians, Putin Holds Marathon Annual News Conference",
    "link": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
-   "desc": "President Vladimir V. Putin’s annual news conference is a centerpiece of the Kremlin’s domestic public relations effort.",
+   "desc": "President Vladimir V. Putin used his annual news conference to issue a broadside against Ukraine’s European allies.",
    "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-putin-news-conference-gqht/10int-putin-news-conference-gqht-mediumSquareAt3X.jpg",
-   "t": 1796896661000,
+   "t": 1796902599000,
    "theme": "Världen"
   },
   {
@@ -208,6 +208,16 @@
    "desc": "More than 1,400 of you wrote in about your complicated families. Esther Perel, Nadja Spiegelman and Tressie McMillan Cottom discuss going “no contact” in time for the holidays.",
    "img": "https://static01.nyt.com/images/2026/12/10/opinion/10opinions-estrangement-image/10opinions-estrangement-image-mediumSquareAt3X-v3.png",
    "t": 1796896996000,
+   "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "In Limbo",
+   "link": "https://www.nytimes.com/2026/12/10/briefing/transgender-teens.html",
+   "desc": "We look at the status of health care for transgender teens.",
+   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/10themorning-trans/10themorning-trans-mediumSquareAt3X.jpg",
+   "t": 1796902679000,
    "theme": ""
   },
   {
@@ -747,7 +757,7 @@
    "link": "https://www.nytimes.com/2026/12/10/science/space/6000-new-objects-rubin-b612.html",
    "desc": "The discoveries include an asteroid considered “potentially hazardous” to Earth and an object that could be a comet.",
    "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10sci-rubin-asteroids-01-zwch/10sci-rubin-asteroids-01-zwch-mediumSquareAt3X.jpg",
-   "t": 1796897105000,
+   "t": 1796897106000,
    "theme": "Vetenskap"
   },
   {
@@ -1049,6 +1059,26 @@
    "img": "https://static01.nyt.com/images/2026/12/03/multimedia/03cli-permitting-trump-wind-01-fqkz/03cli-permitting-trump-wind-01-fqkz-mediumSquareAt3X.jpg",
    "t": 1796335893000,
    "theme": "Klimat"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "SD och rödgröna pressade C-ministern",
+   "link": "https://www.dn.se/sverige/sd-och-rodgrona-pressade-c-ministern/",
+   "desc": "Förhandlingar pågår med Danmark om fortsatt skydd för sill och strömming i Östersjön. Det är miljöminister Emma Ytterells besked efter att de rödgröna och SD tillsammans satt press på regeringen.",
+   "img": "https://static.bonniernews.se/ba/3d532160-3f6e-4f05-a009-bce032b74dc3.jpeg?io=1&width=1000",
+   "t": 1796902726000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Anna-Lena Laurén: Putin avslöjar sina komplex mot väst under ”heta linjen”",
+   "link": "https://www.dn.se/varlden/anna-lena-lauren-putin-avslojar-sina-komplex-mot-vast-under-heta-linjen/",
+   "desc": "BERLIN. Årets ”heta linje” med Vladimir Putin var en sammanfattning av hans egna komplex. Den ryske presidenten klagade på att européerna ”ser ner” på ryssar. Vad det handlar om är att västliga ledare ser ner på Putin.",
+   "img": "https://static.bonniernews.se/ba/acae849a-5e9f-4bf3-a651-edddc4a47390.jpeg?io=1&width=1000",
+   "t": 1796902050000,
+   "theme": "Världen"
   },
   {
    "feed": "dn",
@@ -1385,7 +1415,7 @@
    "source": "DN",
    "title": "Uppgifter: Filer saknas fortfarande i Epsteinfallet",
    "link": "https://www.dn.se/varlden/uppgifter-filer-saknas-fortfarande-i-epsteinfallet/",
-   "desc": "Det saknas fortfarande handlingar i Epsteinfallet, avslöjar nu New York Times. USA:s justitiedepartement har uppgett att alla Epsteinfiler gjorts tillgängliga tidigare i år. Men enligt tidningen fattas det ännu underlag från bland annat FBI-förhör och bevismaterial.",
+   "desc": "Det saknas fortfarande handlingar i Epsteinfallet, avslöjar nu New York Times. USA:s justitiedepartement har uppgett att alla Epsteinfiler gjorts tillgängliga tidigare i år. Men enligt tidningen fattas det ännu FBI-förhör och bevismaterial.",
    "img": "https://static.bonniernews.se/ba/e51e064d-2477-4cdb-b5a3-e69efe861184.jpeg?io=1&width=1000",
    "t": 1796845639000,
    "theme": "Världen"
@@ -2133,26 +2163,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Klart: Då öppnar bussterminalen vid Slussen",
-   "link": "https://www.dn.se/sverige/klart-da-oppnar-bussterminalen-vid-slussen/",
-   "desc": "Det har tagit tid, men nu finns ett datum för öppnandet av bussterminalen i Katarinaberget vid Slussen.",
-   "img": "https://static.bonniernews.se/ba/f462debc-af64-4efd-9692-14a5b5bdeb95.jpeg?io=1&width=1000",
-   "t": 1796744844000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Tunnelbanemordet som chockar New York – 12-åring pekas ut",
-   "link": "https://www.dn.se/varlden/tunnelbanemordet-som-chockar-new-york-12-aring-pekas-ut/",
-   "desc": "NEW YORK. Bilderna på en 12-årig pojke som stampar en liggande man i ansiktet chockar New York. Mannen, en 42-årig kinesisk invandrare, dog senare av sina skador. Dödsmisshandeln får många att ifrågasätta säkerheten i storstadens tunnelbana.",
-   "img": "https://static.bonniernews.se/ba/396253e6-5a2a-4552-ba6a-65b0da205dfc.jpeg?io=1&width=1000",
-   "t": 1796744332000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Insändare. Alla banker känner tydligen inte till betaltjänstlagen",
    "link": "https://www.dn.se/insandare/alla-banker-kanner-tydligen-inte-till-betaltjanstlagen/",
    "desc": "INSÄNDARE. Utan förvarning gick det inte längre att betala räkningarna på det sätt som har fungerat i 40 år. Hur stora och självgoda kan egentligen bankerna tillåtas vara, frågar sig Ylva Persson, pensionär.",
@@ -2338,16 +2348,6 @@
    "desc": "A new 135,000-capacity stadium in Hanoi is being eyed as the venue, with Paris Saint-Germain one of the opponents.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10040354/GettyImages-2288841765-scaled-e1796893456476.jpg",
    "t": 1796897424000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "USWNT's road to Women's World Cup: Can a rebuilt identity deliver redemption under Emma Hayes?",
-   "link": "https://www.nytimes.com/athletic/7849447/2026/12/10/women-world-cup-2027-uswnt-rebuilt-under-emma-hayes/",
-   "desc": "Crashing out of the 2023 Women's World Cup set the U.S. on an unfamiliar journey to the top — one that it is still navigating.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/09220450/GettyImages-2307158119-scaled.jpg",
-   "t": 1796897301000,
    "theme": "Fotboll"
   },
   {
