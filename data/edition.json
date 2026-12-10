@@ -1,405 +1,408 @@
 {
  "date": "2026-12-10",
- "slot": "morgon",
+ "slot": "lunch",
  "items": [
   {
-   "theme": "Klimat",
-   "title": "November blev första månaden över två graders uppvärmning",
-   "what": "Jordens medeltemperatur i november låg för första gången mer än 2 °C över förindustriell nivå. Det visar data från EU:s klimattjänst Copernicus.",
-   "means": "Två grader är gränsen som Parisavtalet säger att världen ska hålla sig långt under. En enskild månad betyder inte att gränsen är passerad, den gäller ett snitt över många år. En stark El Niño, som enligt Copernicus ännu inte nått full styrka, lägger värme ovanpå den långsiktiga uppvärmningen.",
+   "theme": "Världen",
+   "title": "Putin: hela Donetsk kommer att bli ryskt",
+   "what": "Putin höll i dag sin årliga presskonferens och frågestund på tv. Han sade att Ryssland kommer att ta hela Donetskregionen och att försvaret i Kaliningrad ska byggas ut.",
+   "means": "Den årliga frågestunden är Kremls viktigaste pr-evenemang på hemmaplan. Den visar vad Putin vill att ryssarna ska tro om kriget, som nu tynger ekonomin och vardagen. Beskedet om Donetsk tyder på att hans krav inte har ändrats, medan fredssamtalen står still.",
    "timeline": [
     {
-     "d": "2015",
-     "t": "Parisavtalet: långt under 2 grader"
+     "d": "Feb 2022",
+     "t": "Rysslands fullskaliga invasion av Ukraina"
     },
     {
-     "d": "2024",
-     "t": "Första året över 1,5 grader"
+     "d": "Dec 2022",
+     "t": "Putin ställer in presskonferensen"
     },
     {
-     "d": "I går",
-     "t": "November över 2 grader för första gången"
+     "d": "I dag",
+     "t": "Lovar att ta hela Donetsk"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/09/multimedia/2026-12-09-cli-monthly-air-anom-index/2026-12-09-cli-monthly-air-anom-index-mediumSquareAt3X-v4.png",
+   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-putin-news-conference-gqht/10int-putin-news-conference-gqht-mediumSquareAt3X.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/09/climate/hottest-november-global-warming.html"
+     "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html"
     },
     {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/el-nino-bakom-extremvarm-host-har-fortfarande-inte-natt-full-styrka/"
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261210-live-putin-gives-annual-year-end-news-conference-as-ukraine-war-drags-on"
     }
    ]
   },
   {
-   "theme": "Ekonomi",
-   "title": "Fed höjer räntan igen, trots Trumps krav på sänkning",
-   "what": "USA:s centralbank höjde styrräntan med 0,25 procentenheter till 4,00–4,25 procent. Beslutet var enhälligt och Fed signalerar fler höjningar.",
-   "means": "Det är andra höjningen i år. Inflationen i USA är fortfarande för hög, och Fed går emot presidenten som skrivit direkt till ledamöterna och krävt lägre ränta. Högre ränta i USA påverkar dollarn och räntorna i resten av världen, även i Sverige. Bostadsmarknaden känner redan av det: husförsäljningen i november var den lägsta sedan 2010.",
+   "theme": "Sverige",
+   "title": "It-attack stoppar presentkort i 130 butiker mitt i julhandeln",
+   "what": "En it-attack mot leverantören Retain24 har slagit ut presentkort i omkring 130 butiker. Systemet har legat nere i över en vecka och ingen vet när det fungerar igen.",
+   "means": "Bland de drabbade finns Naturkompaniet. Kunder kan varken köpa eller lösa in presentkort, mitt i årets viktigaste försäljningsperiod. Attacken visar hur sårbar handeln blir när många butiker använder samma underleverantör: ett enda intrång slår mot alla samtidigt.",
    "timeline": [
-    {
-     "d": "Sep 2026",
-     "t": "Första höjningen på tre år"
-    },
     {
      "d": "Dec 2026",
-     "t": "Trumps mejl till Fed blir känt"
+     "t": "Retain24 drabbas av it-attack"
     },
     {
-     "d": "I går",
-     "t": "Ny höjning, fler aviseras"
+     "d": "Förra v.",
+     "t": "Presentkort stoppas i butikerna"
+    },
+    {
+     "d": "I dag",
+     "t": "Fortfarande inget besked om lösning"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/09/multimedia/2026-12-08-fed-rate-change-index/2026-12-08-fed-rate-change-index-mediumSquareAt3X-v4.png",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html"
-    },
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/ekonomi/enig-centralbank-hojer-usas-ranta-mer-att-vanta/"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html"
-    }
-   ]
-  },
-  {
-   "theme": "Vetenskap",
-   "title": "Nobelprisen delas ut i dag, kemipriset löser en gåta från Pasteur",
-   "what": "I eftermiddag delas Nobelprisen ut i Konserthuset i Stockholm, 125 år efter de första. Kemipriset går till Henri Kagan och Kenso Soai.",
-   "means": "Många molekyler finns i en vänster- och en högerversion, som spegelbilder. Livet bygger nästan bara på den ena versionen, och ingen vet hur det valet gick till. Pasteur upptäckte fenomenet men lyckades aldrig förklara det. Soai visade att en reaktion kan förstärka ett litet överskott av ena sorten tills nästan bara den finns kvar.",
-   "timeline": [
-    {
-     "d": "1848",
-     "t": "Pasteur upptäcker molekylers handhet"
-    },
-    {
-     "d": "1995",
-     "t": "Soai visar förstärkningen"
-    },
-    {
-     "d": "Okt 2026",
-     "t": "Kagan och Soai får kemipriset"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/d2aebfdf-14fa-4ba6-85a0-3ea261849212.jpeg?io=1&width=1000",
+   "img": "https://static.bonniernews.se/ba/8c8f5b0b-a545-4441-a124-a440c58935e9.jpeg?io=1&width=1000",
    "sources": [
     {
      "name": "DN",
-     "url": "https://www.dn.se/sverige/nobelpristagaren-lyckades-dar-pasteur-tvingades-ge-upp/"
+     "url": "https://www.dn.se/ekonomi/presentkortshaveri-i-julruschen-manga-butiker-drabbade-frustration-och-besvikelse/"
     },
     {
-     "name": "Kungl. Vetenskapsakademien",
-     "url": "https://www.kva.se/en/prizes/nobel-prizes/they-solved-chemistrys-asymmetric-mystery/"
+     "name": "Hushållsekonomi",
+     "url": "https://hushallsekonomi.se/konsument/stopp-for-presentkort-retain24-it-attack/"
     }
    ]
   },
   {
    "theme": "Världen",
-   "title": "Pakistan och Afghanistan anfaller varandra efter gruvattack",
-   "what": "Efter attacken mot gruvprojektet Reko Diq har Pakistan och Afghanistan bytt flyganfall. Konflikten har spridit sig till provinsen Balochistan.",
-   "means": "Reko Diq är en av världens största fyndigheter av koppar och guld och Pakistans största satsning på gruvor. Pakistan anklagar talibanstyret för att skydda väpnade grupper som anfaller över gränsen. Länderna har varit i öppen konflikt i år. Nu riskerar striderna att skrämma bort de utländska investerare som Pakistan behöver.",
+   "title": "Sydkoreas högsta domare ställs inför riksrätt, en första gång",
+   "what": "Sydkoreas parlament röstade i dag för att ställa chefsdomaren Jo Hee-de inför riksrätt. Det har aldrig hänt förut, och han stängs av medan författningsdomstolen avgör saken.",
+   "means": "Regeringspartiet drev igenom beslutet trots protester och handgemäng från oppositionen. Kritiken gäller hur domstolen hanterat målen om Yoon Suk Yeols undantagstillstånd. Striden visar hur djup splittringen är i landet, två år efter att Yoon försökte sätta in militären.",
    "timeline": [
     {
-     "d": "Feb 2026",
-     "t": "Pakistan bombar mål i Afghanistan"
+     "d": "Dec 2024",
+     "t": "Yoon utlyser undantagstillstånd"
     },
     {
-     "d": "Början dec",
-     "t": "Väpnade män anfaller Reko Diq"
+     "d": "Apr 2025",
+     "t": "Yoon avsätts av författningsdomstolen"
     },
     {
-     "d": "I går",
-     "t": "Flyganfall åt båda hållen"
+     "d": "I dag",
+     "t": "Chefsdomaren ställs inför riksrätt"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/09/multimedia/09pakistan-mine-retaliation-fzcl/09pakistan-mine-retaliation-fzcl-mediumSquareAt3X.jpg",
+   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10skorea-chief-justice-01-zjfh/10skorea-chief-justice-01-zjfh-mediumSquareAt3X.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html"
+     "url": "https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet"
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/sk-chief-justice-impeach/"
     }
    ]
   },
   {
-   "theme": "Sverige",
-   "title": "Energimyndigheten: fortsatt risk för höga elpriser i vinter",
-   "what": "Energimyndigheten bedömer att risken för höga elpriser i vinter är förhöjd, även om försörjningen är stabil. Elbolagen får många samtal från oroliga kunder.",
-   "means": "Höga priser i södra Sverige har redan gett chockräkningar. Vattenfall har ökat bemanningen i kundtjänsten, och flera bolag erbjuder att dela upp räkningen. Eon varnar för att kunder kan bygga upp skulder, eftersom allt ändå ska betalas. Regeringens budget, som klubbades i går, innehåller ett elstöd.",
+   "theme": "Teknik",
+   "title": "Nvidia varnar för fler problem, Huang förhörs i hemlighet i dag",
+   "what": "Nvidia lämnade sin försenade kvartalsrapport strax före tidsgränsen och varnar för att mer kan komma fram. I dag förhörs Jensen Huang bakom stängda dörrar av representanthusets underrättelseutskott.",
+   "means": "Rapporten listar statliga utredningar och risken att förlora Huang som hot mot bolaget. Den visar också att han avstått från 189 miljoner dollar och nu har en lön på en dollar. Utskottet vill fråga om kinesiskt spionage, efter misstankarna om att Nvidias chip smugglats till Kina.",
    "timeline": [
     {
+     "d": "3 dec",
+     "t": "Huang förhörs öppet i senaten"
+    },
+    {
      "d": "4 dec",
-     "t": "Dyraste elen på flera år i södra Sverige"
+     "t": "Nvidia missar tidsfristen för rapporten"
     },
     {
-     "d": "9 dec",
-     "t": "Riksdagen klubbar budget med elstöd"
-    },
-    {
-     "d": "I går",
-     "t": "Myndigheten varnar för vintern"
+     "d": "I dag",
+     "t": "Hemligt förhör i underrättelseutskottet"
     }
    ],
-   "img": "https://static.bonniernews.se/ba/fcb63a68-e527-4720-80c4-7ac1dbfada99.jpeg?io=1&width=1000",
+   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-huang-hearing-lmtf/10biz-huang-hearing-lmtf-mediumSquareAt3X.jpg",
    "sources": [
     {
-     "name": "DN",
-     "url": "https://www.dn.se/ekonomi/pressade-elkunder-kan-fa-hjalpt-med-chockrakning-erbjuds-delbetalning/"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html"
     },
     {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/myndighet-risk-for-fortsatt-hoga-elpriser/"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html"
     },
     {
-     "name": "Energimyndigheten",
-     "url": "https://www.energimyndigheten.se/nyhetsarkiv/2026/stabil-energiforsorjning-men-fortsatt-forhojd-risk-for-hoga-elpriser/"
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html"
     }
    ]
   },
   {
    "theme": "Vetenskap",
-   "title": "AI löser en del av ett av matematikens största problem",
-   "what": "Två genombrott gjorda med AI har delvis löst Yang–Mills-problemet, ett av sju milleniumproblem. Forskare ändrar nu hur de arbetar för att hinna med.",
-   "means": "Yang–Mills-teorin beskriver krafterna som håller ihop atomkärnor, men ingen har kunnat bevisa matematiskt att den hänger ihop. Clayinstitutet utlovade år 2000 en miljon dollar för ett bevis. Hela problemet är inte löst. Men att AI bidrar till ett så djupt fält har väckt liv i ett område där det länge stått still.",
+   "title": "Över 6 000 okända objekt hittade i solsystemet",
+   "what": "Fler än 6 000 nya objekt har hittats i data från Rubin-observatoriet i Chile. Bland dem finns en asteroid som klassas som potentiellt farlig för jorden och något som kan vara en komet.",
+   "means": "Rubin fotograferar hela den södra himlen om och om igen, och programvara letar efter prickar som rör sig mellan bilderna. Ju fler asteroider som hittas och kartläggs tidigt, desto bättre chans att upptäcka en som är på väg mot jorden i god tid. Det här är bara början på teleskopets tioåriga kartläggning.",
    "timeline": [
     {
-     "d": "1954",
-     "t": "Yang och Mills lägger fram teorin"
+     "d": "Juni 2025",
+     "t": "Rubin visar sina första bilder"
     },
     {
-     "d": "2000",
-     "t": "Blir ett av sju milleniumproblem"
+     "d": "Apr 2026",
+     "t": "11 000 nya asteroider i tidiga data"
+    },
+    {
+     "d": "I dag",
+     "t": "Över 6 000 nya objekt till"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10sci-rubin-asteroids-01-zwch/10sci-rubin-asteroids-01-zwch-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/10/science/space/6000-new-objects-rubin-b612.html"
+    },
+    {
+     "name": "University of Washington",
+     "url": "https://www.washington.edu/news/2026/04/02/rubin-observatory-11000-new-asteroids/"
+    }
+   ]
+  },
+  {
+   "theme": "USA",
+   "title": "Representanthuset röstar för förbud mot aktieköp för makthavare",
+   "what": "Representanthuset röstade 296 mot 126 för ett förbud mot att köpa enskilda aktier. Det gäller kongressen, presidenten, vicepresidenten och domarna i Högsta domstolen.",
+   "means": "Frågan har fått stöd från båda partierna efter en lång rad anklagelser om att makthavare tjänar pengar på information de får i jobbet. Sedan 2012 måste kongressledamöter redovisa sina affärer, men inte avstå från dem. Lagen ska nu prövas i senaten, där utgången är oviss.",
+   "timeline": [
+    {
+     "d": "2012",
+     "t": "Lag kräver att politiker redovisar aktieaffärer"
+    },
+    {
+     "d": "2022",
+     "t": "Krav på förbud växer i båda partierna"
     },
     {
      "d": "I går",
-     "t": "Quanta: AI har löst en del"
+     "t": "Representanthuset röstar ja, 296–126"
     }
    ],
-   "img": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Default.webp",
+   "img": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-cong-stocks-pfhm/09dc-cong-stocks-pfhm-mediumSquareAt3X.jpg",
    "sources": [
     {
-     "name": "Quanta Magazine",
-     "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html"
     },
     {
-     "name": "Science",
-     "url": "https://www.science.org/content/article/ai-rivals-tackle-one-physics-deepest-mathematical-challenges"
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban"
     }
    ]
   },
   {
    "theme": "Sverige",
-   "title": "Ryskt krigsfartyg eskorterade konvoj förbi svenska kusten",
-   "what": "En rysk fartygskonvoj eskorterades i går av ett krigsfartyg utanför Sverige. Flera gånger i veckan passerar fartyg med koppling till Rysslands militär.",
-   "means": "Fartyg som fraktar för Rysslands krigsindustri kan vara mål för Ukraina, som vill slå till på oväntade platser. Därför skyddar Ryssland sina transporter med örlogsfartyg. Det gör läget i Östersjön mer spänt. Enligt Hans Liwång vid Försvarshögskolan måste Ukraina väga ett sådant anfall mot riskerna.",
+   "title": "TNT-fabrik vid sjön Vikern väcker ilska i Nor",
+   "what": "I Nor, norr om Örebro, ska bolaget Swebal bygga en fabrik för sprängämnet TNT. Många boende säger att bygden redan förändrats, och att fabriken förstört deras liv.",
+   "means": "TNT används bland annat i artillerigranater, och efterfrågan har ökat sedan Rysslands invasion av Ukraina. Bolaget lyfter fram Sveriges försvarsförmåga. För de boende i en kulturhistorisk bergsmansbygd betyder det i stället en stor industri med risker intill sjön. Konflikten är ett exempel på vad upprustningen kostar lokalt.",
    "timeline": [
-    {
-     "d": "Feb 2022",
-     "t": "Ryssland invaderar Ukraina fullt ut"
-    },
-    {
-     "d": "Mars 2024",
-     "t": "Sverige går med i Nato"
-    },
-    {
-     "d": "I går",
-     "t": "Krigsfartyg eskorterar konvoj"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/76bb54fb-f6e2-42fb-944c-3e2bc318fcb2.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/rysk-konvoj-eskorteras-av-krigsfartyg-utanfor-sverige/"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/09/norway-tracks-russian-convoy-in-baltic-that-turned-back-after-ukrainian-strike"
-    }
-   ]
-  },
-  {
-   "theme": "USA",
-   "title": "FBI-chefen Kash Patel gjorde ett hemligt besök i Moskva",
-   "what": "FBI-chefen Kash Patel har varit i Ryssland utan att besöket meddelats. Enligt Axios träffade han chefen för säkerhetstjänsten FSB, Aleksandr Bortnikov.",
-   "means": "Det är första gången sedan Robert Mueller 2013 som en FBI-chef reser till Ryssland. Syftet är oklart. Länderna har tidigare samarbetat om terrorism, men FBI utreder också rysk spionage och påverkan i USA. Besöket väcker frågor hos allierade som redan oroar sig för hur nära Trumpregeringen står Moskva.",
-   "timeline": [
-    {
-     "d": "2013",
-     "t": "Mueller besöker Moskva som FBI-chef"
-    },
-    {
-     "d": "Jul 2026",
-     "t": "Politico: Patel planerar resa"
-    },
-    {
-     "d": "I går",
-     "t": "Besöket blir känt"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/09/multimedia/dc-fbi-qmwg/dc-fbi-qmwg-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/09/us/politics/kash-patel-fbi-russia-visit.html"
-    },
-    {
-     "name": "Axios",
-     "url": "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow"
-    }
-   ]
-  },
-  {
-   "theme": "Kultur",
-   "title": "Författaren Torbjörn Säfve är död, 85 år gammal",
-   "what": "Författaren och dramatikern Torbjörn Säfve är död. Han var känd för sina romaner om poeten Vladimir Majakovskij och konstnären Ivan Aguéli.",
-   "means": "Båda romanernas huvudpersoner var konstnärer som gick sin egen väg. Majakovskij var den ryska revolutionens stora poet. Aguéli var en svensk målare från Sala som konverterade till islam och dog 1917. I dag räknas han som en pionjär inom svenskt modernt måleri.",
-   "timeline": [
-    {
-     "d": "1917",
-     "t": "Ivan Aguéli dör i Spanien"
-    },
-    {
-     "d": "1930",
-     "t": "Majakovskij dör i Moskva"
-    },
-    {
-     "d": "I går",
-     "t": "Familjen meddelar Säfves död"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/9d97d8c7-3b25-4502-b48b-1859ba6432b0.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/kultur/forfattaren-torbjorn-safve-ar-dod-blev-85-ar/"
-    }
-   ]
-  },
-  {
-   "theme": "USA",
-   "title": "Advokatsamfundet ABA förlorar rätten att godkänna juristskolor",
-   "what": "Trumpregeringen har tagit ifrån American Bar Association rätten att ackreditera juristutbildningar. ABA är landets största juristorganisation.",
-   "means": "Sedan 1950-talet har ABA:s godkännande avgjort vilka juristskolor som räknas, och i de flesta delstater krävs examen från en sådan för att bli advokat. Regeringen har kritiserat ABA för krav på mångfald. Beslutet är en del av ett bredare försök att styra om högre utbildning i USA.",
-   "timeline": [
-    {
-     "d": "1952",
-     "t": "ABA erkänns som ackrediterare"
-    },
     {
      "d": "2025",
-     "t": "Trump angriper ackrediterare"
+     "t": "Noras politiker ger klartecken"
     },
     {
-     "d": "I går",
-     "t": "ABA förlorar rätten"
+     "d": "Dec 2025",
+     "t": "Miljödomstolen ger tillstånd"
+    },
+    {
+     "d": "I dag",
+     "t": "Grannarna: fabriken förstör bygden"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-law-schools-hwpg/09dc-law-schools-hwpg-mediumSquareAt3X.jpg",
+   "img": "https://static.bonniernews.se/ba/6589fe8e-86c0-447b-b3c9-109b8b243f8a.jpeg?io=1&width=1000",
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html"
+     "name": "DN",
+     "url": "https://www.dn.se/sverige/ilska-bland-invanarna-nar-nor-far-tnt-fabrik-forstort-vara-liv/"
     },
     {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/politics/trump-administration/education-department-american-bar-association-law-school-accreditor-rcna613837"
+     "name": "Syre",
+     "url": "https://tidningensyre.se/2025/17-december-2025/mark-och-miljodomstolen-beviljar-tillstand-for-tnt-fabrik-i-nora/"
     }
    ]
   },
   {
-   "theme": "Fotboll",
-   "title": "Mbappé sänkte Arsenal: Real Madrid vann med 4–2 i London",
-   "what": "Arsenal förlorade med 2–4 hemma mot Real Madrid i Champions League. Kylian Mbappé gjorde två mål för Mourinhos lag.",
-   "means": "Real Madrid har nu vunnit alla sex matcher i ligaspelet. För Arsenal var det försvaret som brast, och laget har haft svårt att vinna matcher på sistone. Ingen Premier League-klubb vann i Champions League den här omgången. Det väcker frågor om ligans styrka mot Europas bästa.",
+   "theme": "Världen",
+   "title": "Colombias president: drönare riktades mot min helikopter",
+   "what": "President Abelardo De La Espriella säger att en drönare med sprängämnen siktade på hans helikopter i staden Pasto. Drönaren missade och dödade i stället en kvinna några kvarter bort.",
+   "means": "De La Espriella tillträdde i augusti och lovade att slå hårt mot landets väpnade grupper. Drönare har blivit ett allt vanligare vapen för gerillor och kriminella grupper i Colombia. Om attacken verkligen gällde presidenten visar den hur långt våldet når, trots fredsavtalet från 2016.",
    "timeline": [
     {
-     "d": "Apr 2025",
-     "t": "Arsenal slår ut Real i kvartsfinal"
+     "d": "2016",
+     "t": "Fredsavtal med Farc-gerillan"
     },
     {
-     "d": "6 dec",
-     "t": "Arsenal 1–1 mot Tottenham"
+     "d": "Aug 2026",
+     "t": "De La Espriella blir president"
     },
     {
      "d": "I går",
-     "t": "2–4 mot Real Madrid"
+     "t": "Drönarattack i Pasto, en död"
     }
    ],
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/09155412/GettyImages-2309061464-scaled.jpg",
+   "img": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-colombia-tmcw/09int-colombia-tmcw-mediumSquareAt3X.jpg",
    "sources": [
     {
-     "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7845008/2026/12/09/arsenal-real-madrid-champions-league-recap-analysis/"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html"
     },
     {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/arsenal-vs-real-madrid/report/577696"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him"
+    }
+   ]
+  },
+  {
+   "theme": "Film",
+   "title": "Unga skräckfilmare från Youtube har blivit Hollywoods räddning",
+   "what": "Skräckfilmerna Backrooms och Obsession, gjorda av unga Youtubeprofiler, har blivit stora biosuccéer. Nu letar Hollywood på nätet efter nästa billiga skräckhit.",
+   "means": "Backrooms gjorde den största premiären i bolaget A24:s historia, och Obsession har dragit in över 100 miljoner dollar i USA. Filmskaparna har redan en stor publik från nätet och vet vad den vill se. Det utmanar studiornas gamla sätt att hitta regissörer, via filmskolor och festivaler.",
+   "timeline": [
+    {
+     "d": "2019",
+     "t": "Backrooms-bilden sprids på nätet"
+    },
+    {
+     "d": "2022",
+     "t": "Kane Parsons gör Youtubeserien"
+    },
+    {
+     "d": "2026",
+     "t": "Filmerna toppar biotopplistorna"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/20/magazine/20mag-hollywood-03/20mag-hollywood-03-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/10/magazine/horror-movies-youtube-reddit-directors.html"
+    },
+    {
+     "name": "Variety",
+     "url": "https://variety.com/2026/film/box-office/backrooms-box-office-kane-parsons-1236763407/"
     }
    ]
   },
   {
    "theme": "Historia",
-   "title": "Polska matematiker knäckte Enigma före britterna",
-   "what": "Storbritannien har länge tagit åt sig äran för att ha knäckt Tysklands chiffermaskin Enigma. Nu menar forskare att polska matematiker borde få mer av den.",
-   "means": "Redan 1932 lyckades Marian Rejewski, med Jerzy Różycki och Henryk Zygalski, läsa tyska Enigmameddelanden. Fem veckor före krigsutbrottet 1939 gav polackerna sina resultat till britter och fransmän. Det blev grunden för arbetet i Bletchley Park, där Alan Turing och andra byggde vidare. Länge talades det lite om polackernas roll.",
+   "title": "125 000 år gamla spetsar kan vara världens äldsta giftvapen",
+   "what": "Stenspetsar från en forntida sjöstrand i Saudiarabien bär spår av gift. De är omkring 125 000 år gamla och flyttar bakåt tiden för när människor började använda giftvapen.",
+   "means": "Giftet gjorde att jägare kunde fälla stora djur utan att komma nära. Det kräver kunskap om vilka växter eller djur som är giftiga och hur giftet ska fästa. Arabiska halvön var då grönare, med sjöar, och en viktig väg för människor som lämnade Afrika.",
    "timeline": [
     {
-     "d": "1932",
-     "t": "Rejewski knäcker Enigma"
+     "d": "Jan 2026",
+     "t": "60 000 år gamla giftpilar i Sydafrika"
     },
     {
-     "d": "Jul 1939",
-     "t": "Polen delar med Storbritannien"
+     "d": "Nov 2026",
+     "t": "Studie om spetsarna i Saudiarabien"
     },
     {
-     "d": "1940-talet",
-     "t": "Bletchley Park läser tysk trafik"
+     "d": "I dag",
+     "t": "Fynden får uppmärksamhet"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/10/world/10int-uk-enigma/10int-uk-enigma-mediumSquareAt3X.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html"
+     "url": "https://www.nytimes.com/2026/12/10/science/oldest-poisoned-weapons-saudi-arabia.html"
+    },
+    {
+     "name": "Live Science",
+     "url": "https://www.livescience.com/archaeology/middle-east/125-000-year-old-poisoned-stone-points-discovered-on-shore-of-ancient-lake-in-saudi-arabia"
+    }
+   ]
+  },
+  {
+   "theme": "Fotboll",
+   "title": "Emery stannar i Aston Villa till 2031",
+   "what": "Aston Villa har gett tränaren Unai Emery ett nytt femårskontrakt. Han hade lockat intresse från Manchester United.",
+   "means": "Emery tog över ett Villa nära nedflyttningsstrecket och förde laget till Champions League. Klubben vill nu bygga något långsiktigt runt honom, som Manchester United en gång gjorde med Alex Ferguson. Avtalet sätter stopp för spekulationerna om en flytt till United.",
+   "timeline": [
+    {
+     "d": "Okt 2022",
+     "t": "Emery tar över Aston Villa"
+    },
+    {
+     "d": "Maj 2024",
+     "t": "Villa klart för Champions League"
+    },
+    {
+     "d": "I dag",
+     "t": "Nytt kontrakt till 2031"
+    }
+   ],
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/11161349/GettyImages-2293680802-scaled.jpg",
+   "sources": [
+    {
+     "name": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7767203/2026/12/10/inside-unai-emery-new-aston-villa-contract/"
+    },
+    {
+     "name": "Aston Villa",
+     "url": "https://www.avfc.co.uk/news/2026/december/10/news-unai-emery-signs-new-long-term-contract/"
+    }
+   ]
+  },
+  {
+   "theme": "Samhälle",
+   "title": "Slöjan ändrade inte vem hon var, bara hur andra såg henne",
+   "what": "En kvinna som flydde Afghanistan som barn berättar i Guardian om att börja bära hijab som 17-åring i London. Hon beskriver hur främlingar plötsligt började ha åsikter om hennes kropp.",
+   "means": "Samma år som hon började bära slöjan upptäckte hon också ravefesterna. Hennes poäng är att muslimska kvinnors kroppar har blivit allas sak utom deras egen. Texten ger en personlig bild av en debatt som ofta förs i abstrakta termer, om vem som får bestämma över vad en kvinna bär.",
+   "timeline": [
+    {
+     "d": "1992",
+     "t": "Familjen flyr när Kabul bombas"
+    },
+    {
+     "d": "Sent 1990",
+     "t": "Hon kommer till London som 11-åring"
+    },
+    {
+     "d": "17 år",
+     "t": "Hon börjar bära hijab"
+    }
+   ],
+   "img": "https://i.guim.co.uk/img/media/9be42a1eede2a2e11b026bbc4dedae63bd136d44/143_0_2981_2384/master/2981.jpg?width=140&quality=85&auto=format&fit=max&s=0188eb90c79c7fb0a40036c9fe464f16",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/news/2026/dec/10/the-first-time-i-was-told-to-take-off-my-headscarf-i-saw-how-people-feel-about-muslim-women"
     }
    ]
   }
  ],
  "quiz": [
   {
-   "q": "Vad visar Soais kemiska reaktion, som belönas med Nobelpriset i dag?",
+   "q": "Varför drabbades så många butiker samtidigt av presentkortsstoppet?",
    "a": [
-    "Att liv kan uppstå i rymden",
-    "Att ett litet överskott kan förstärkas",
-    "Att spegelmolekyler är giftiga"
+    "En ny EU-regel trädde i kraft",
+    "De använder samma leverantör",
+    "Bankerna stoppade betalningar"
    ],
    "r": 1
   },
   {
-   "q": "Varför är novembers två grader inte samma sak som att Parisgränsen passerats?",
+   "q": "Vad gör de 125 000 år gamla spetsarna från Saudiarabien speciella?",
    "a": [
-    "Gränsen gäller ett snitt över många år",
-    "Mätningen gällde bara Europa",
-    "Gränsen är satt till tre grader"
+    "De bär spår av gift",
+    "De är gjorda av metall",
+    "De hittades i en grav"
    ],
    "r": 0
   },
   {
-   "q": "Vad gjorde Polen fem veckor innan andra världskriget bröt ut?",
+   "q": "Vilka omfattas av aktieförbudet som representanthuset röstade igenom?",
    "a": [
-    "Byggde den första datorn",
-    "Sålde Enigma till Sovjet",
-    "Gav sina Enigmaresultat till britterna"
+    "Bara kongressens ledamöter",
+    "Alla federalt anställda",
+    "Kongressen, presidenten och HD-domarna"
    ],
    "r": 2
   }
