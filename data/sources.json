@@ -1,15 +1,25 @@
 {
- "fetched": "2026-12-10T16:43:02Z",
+ "fetched": "2026-12-10T17:45:01Z",
  "report": {
-  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 19,
+  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 21,
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 55,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 35,
-  "https://www.dn.se/rss/": 118,
-  "https://www.nytimes.com/athletic/rss/news/": 30,
+  "https://www.dn.se/rss/": 117,
+  "https://www.nytimes.com/athletic/rss/news/": 28,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
  "items": [
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Inflation Eased in November, but Price Increases Remain Widespread",
+   "link": "https://www.nytimes.com/2026/12/10/business/economy/heres-the-latest.html",
+   "desc": "The Consumer Price Index ticked down with sinking oil prices, even as energy costs weighed on other areas and consumers kept spending.",
+   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-inflation-gjzp/10biz-inflation-gjzp-mediumSquareAt3X.jpg",
+   "t": 1796924211000,
+   "theme": "Ekonomi"
+  },
   {
    "feed": "nyt",
    "source": "New York Times",
@@ -27,7 +37,7 @@
    "link": "https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html",
    "desc": "Officials sent a decisive message on Wednesday that they are serious about taming inflation even as they maintained they could do so without harming the labor market.",
    "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-fed-flph/10dc-fed-flph-mediumSquareAt3X.jpg",
-   "t": 1796914164000,
+   "t": 1796923667000,
    "theme": "Ekonomi"
   },
   {
@@ -67,8 +77,18 @@
    "link": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
    "desc": "Europe has long been in the middle of superpower jockeying for tech supremacy. Now it’s balancing its interests amid suspicions heightened by evidence of a lax U.S.",
    "img": "https://static01.nyt.com/images/2026/12/09/multimedia/09Biz-Nvidia-Europe-04-fmtp/09Biz-Nvidia-Europe-04-fmtp-mediumSquareAt3X.jpg",
-   "t": 1796911902000,
+   "t": 1796921088000,
    "theme": "Ekonomi"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Two Emerging Timelines in the Nvidia Scandal",
+   "link": "https://www.nytimes.com/video/us/100000011330408/two-emerging-timelines-in-the-nvidia-scandal.html",
+   "desc": "Testimony before Congress by Nvidia’s leaders shows two intersecting timelines: Jensen Huang’s affair with an executive at a company on Nvidia’s no-sell list, and the Trump administration’s dealings with Nvidia. Maggie Haberman, a White House correspondent for The New York Times, walks through the most significant revelations from these timelines.",
+   "img": "",
+   "t": 1796920688000,
+   "theme": ""
   },
   {
    "feed": "nyt",
@@ -103,6 +123,56 @@
   {
    "feed": "nyt",
    "source": "New York Times",
+   "title": "I Wrapped My Mom in a Real-Life Hallmark Christmas",
+   "link": "https://www.nytimes.com/2026/12/10/business/media/hallmark-christmas-experience.html",
+   "desc": "A trip to Kansas City for the company’s holiday bash gave the author’s mother a chance to see a stage show, pick up limited-edition merchandise and even kiss her TV movie crush.",
+   "img": "https://static01.nyt.com/images/2026/12/08/multimedia/BIZ-HALLMARK-19-tvkq/BIZ-HALLMARK-19-tvkq-mediumSquareAt3X.jpg",
+   "t": 1796913291000,
+   "theme": "Ekonomi"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Sarah Chihaya Has Died at 44. She Wrote ‘Bibliophobia,’ a Memoir of Depression.",
+   "link": "https://www.nytimes.com/2026/12/10/books/sarah-chihaya-dead.html",
+   "desc": "The book was a Pulitzer finalist and changed her life. Then she developed a rare neurological disease.",
+   "img": "",
+   "t": 1796923864000,
+   "theme": "Böcker"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Can State Democrats Really Make American Life More Affordable?",
+   "link": "https://www.nytimes.com/2026/12/10/us/politics/democrats-state-governments-agenda.html",
+   "desc": "Newly Democratic statehouses could be forced to take up issues that a divided federal government has been unable to tackle, like regulating A.I. and subsidizing health care.",
+   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10nat-state-democrats-02-fkwj/10nat-state-democrats-02-fkwj-mediumSquareAt3X.jpg",
+   "t": 1796917243000,
+   "theme": "Politik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Democrats Won Big in Texas. Now Mayors Want Their Power Back.",
+   "link": "https://www.nytimes.com/2026/12/10/us/texas-mayors-power-democratic-control.html",
+   "desc": "As Democrats take the reins of state government, city leaders mostly agree on the need for more local control, but not on how — or whether — they should push for social change.",
+   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10nat-tx-cities-cwbz/10nat-tx-cities-cwbz-mediumSquareAt3X.jpg",
+   "t": 1796922269000,
+   "theme": "USA"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Houston Schools Consider Resignation of Superintendent Mike Miles",
+   "link": "https://www.nytimes.com/2026/12/10/us/mike-miles-houston-schools-superintendent.html",
+   "desc": "Superintendent Mike Miles, who embraced a highly structured approach to education reform, angered some families and teachers.",
+   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10nat-Houston-superintendent-1-vlhf/10nat-Houston-superintendent-1-vlhf-mediumSquareAt3X.jpg",
+   "t": 1796921706000,
+   "theme": "USA"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
    "title": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
    "link": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
    "desc": "President Vladimir V. Putin of Russia used his annual news conference to issue a broadside against Ukraine’s European allies.",
@@ -117,48 +187,8 @@
    "link": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
    "desc": "At least 40 civilians have been killed as the war in Ukraine increasingly spills into European waters, endangering merchant seafarers and testing the Western military alliance.",
    "img": "",
-   "t": 1796896929000,
+   "t": 1796921880000,
    "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "How the U.S. Economic War Broke Iran’s Once-Praised Health System",
-   "link": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
-   "desc": "A U.S. push to isolate Iran with a naval blockade, punishing sanctions and other economic measures has led to shortages and soaring costs of medicines, vaccines and treatments.",
-   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-iran-medical-01-gqjv/10int-iran-medical-01-gqjv-mediumSquareAt3X.jpg",
-   "t": 1796914254000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Before Iran War, Top Commander Pushed for More Planning in Secret Message",
-   "link": "https://www.nytimes.com/2026/12/09/us/politics/iran-war-memo.html",
-   "desc": "The leader of U.S. forces in the Middle East laid out the risks of attacking Iran without clearer goals for what would come afterward. “Otherwise, we risk being left in a position that could be ugly,” he wrote.",
-   "img": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-iran-planning-top-mtjb/09dc-iran-planning-top-mtjb-mediumSquareAt3X.jpg",
-   "t": 1796857441000,
-   "theme": "Politik"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Trump’s Attorney General Pushes New York to Accept Federal Agents to Combat Subway Crime",
-   "link": "https://www.nytimes.com/2026/12/09/us/politics/new-york-subway-attack-blanche-mamdani.html",
-   "desc": "“The only path forward” was a surge of federal law enforcement, the U.S. attorney general said in a letter to Mayor Zohran Mamdani, echoing an offer President Trump made to the mayor.",
-   "img": "https://static01.nyt.com/images/2026/12/09/multimedia/dc-blanche-mamdani-jtzv/dc-blanche-mamdani-jtzv-mediumSquareAt3X-v3.jpg",
-   "t": 1796873733000,
-   "theme": "Politik"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Liang Jiecai’s Killing Puts a Spotlight on New York’s Juvenile Justice Laws",
-   "link": "https://www.nytimes.com/2026/12/10/nyregion/subway-attack-liang-jiecai-family-court.html",
-   "desc": "The 13-year-old and the 15-year-old charged in the assault on Mr. Liang will be tried in family court under New York State law.",
-   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10met-subway-minors-tzjh/10met-subway-minors-tzjh-mediumSquareAt3X.jpg",
-   "t": 1796889613000,
-   "theme": ""
   },
   {
    "feed": "nyt",
@@ -193,12 +223,12 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Late Night Takes Interest in Trump’s Unusual Appeal to the Fed",
-   "link": "https://www.nytimes.com/2026/12/10/arts/television/late-night-trump-fed-interest-rates.html",
-   "desc": "Ronny Chieng said the president “doesn’t get bogged down in concepts like ‘monetary theory,’ or ‘how the economy works.’”",
-   "img": "",
-   "t": 1796886038000,
-   "theme": "Kultur"
+   "title": "Live Updates: Eisenkot Makes Case to Israel’s Parliament Before Vote on New Government",
+   "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+   "desc": "Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister and attacked his rival’s coalition.",
+   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-update-zqcb/10israel-update-zqcb-mediumSquareAt3X.jpg",
+   "t": 1796924266000,
+   "theme": "Världen"
   },
   {
    "feed": "nyt",
@@ -213,21 +243,11 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Israel Live Updates: Netanyahu Attacks Eisenkot’s Coalition Before Vote on New Government",
-   "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
-   "desc": "Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister.",
-   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-update-zqcb/10israel-update-zqcb-mediumSquareAt3X.jpg",
-   "t": 1796920915000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
    "title": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
    "link": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html",
    "desc": "The move is part of a plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours.",
    "img": "https://static01.nyt.com/images/2026/12/10/world/10int-canada-intelligence/10int-canada-intelligence-mediumSquareAt3X.jpg",
-   "t": 1796920016000,
+   "t": 1796924055000,
    "theme": "Världen"
   },
   {
@@ -247,17 +267,27 @@
    "link": "https://www.nytimes.com/2026/12/10/world/europe/ginette-kolinka-dead.html",
    "desc": "For decades, she would not speak about her ordeal in Nazi death camps. Later in life, she decided to share her story.",
    "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-france-kolinka-obit-02-zfwh/10int-france-kolinka-obit-02-zfwh-mediumSquareAt3X.jpg",
-   "t": 1796911227000,
+   "t": 1796923155000,
    "theme": "Världen"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Nobel Peace Laureate Condemns U.S. Sanctions on International Court",
+   "title": "Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.",
    "link": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
    "desc": "In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.",
    "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10INT-NORWAY-NOBEL-01-kqzc/10INT-NORWAY-NOBEL-01-kqzc-mediumSquareAt3X.jpg",
-   "t": 1796913769000,
+   "t": 1796920990000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "How the U.S. Economic War Broke Iran’s Once-Praised Health System",
+   "link": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
+   "desc": "A U.S. push to isolate Iran with a naval blockade, punishing sanctions and other economic measures has led to shortages and soaring costs of medicines, vaccines and treatments.",
+   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-iran-medical-01-gqjv/10int-iran-medical-01-gqjv-mediumSquareAt3X.jpg",
+   "t": 1796914254000,
    "theme": "Världen"
   },
   {
@@ -313,6 +343,26 @@
   {
    "feed": "nyt",
    "source": "New York Times",
+   "title": "Lawmaker From Netanyahu’s Party Calls on Him to Resign",
+   "link": "https://www.nytimes.com/2026/12/10/world/middleeast/lawmaker-from-netanyahus-party-calls-on-him-to-resign.html",
+   "desc": "Hours before a new Israeli government took office, Nir Barkat, a Likud lawmaker, urged Mr. Netanyahu to resign so their party could join a unity government.",
+   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-blog-barkat-gfvb/10israel-blog-barkat-gfvb-mediumSquareAt3X.jpg",
+   "t": 1796922183000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Hunt for an Escaped Tiger Transfixes India",
+   "link": "https://www.nytimes.com/2026/12/10/world/asia/tiger-south-india-search.html",
+   "desc": "Since Saturday, a search near the city of Chennai has drawn alarm, amusement and a sweeping operation to find the big cat.",
+   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10xp-tiger-bhcp/10xp-tiger-bhcp-mediumSquareAt3X.jpg",
+   "t": 1796921966000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
    "title": "Who could be in the new Israeli government?",
    "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/israel-new-government-coalition-who",
    "desc": "",
@@ -347,7 +397,7 @@
    "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/heres-the-latest",
    "desc": "",
    "img": "",
-   "t": 1796920913000,
+   "t": 1796921556000,
    "theme": "Världen"
   },
   {
@@ -397,7 +447,7 @@
    "link": "https://www.nytimes.com/2026/12/09/world/asia/japan-inflation-christmas-holidays.html",
    "desc": "It’s beginning to look like a low-budget Christmas, as inflation hits cakes, travel and even Santa’s red suit.",
    "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-japan-christmas-ltfm/10int-japan-christmas-ltfm-mediumSquareAt3X.jpg",
-   "t": 1796853607000,
+   "t": 1796853608000,
    "theme": "Världen"
   },
   {
@@ -701,26 +751,6 @@
    "theme": "Världen"
   },
   {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Who is Ulrich Siegmund?",
-   "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt",
-   "desc": "Ulrich Siegmund, 36, once sold air fresheners. Now his far-right party is the favorite to win a state election in eastern Germany on Sunday.",
-   "img": "https://static01.nyt.com/images/2026/09/06/multimedia/08int-germany-afd-siegmund-VERSION/06int-germany-siegmund-1-vcpk-mediumSquareAt3X-v3.jpg",
-   "t": 1796718578000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Here’s the latest.",
-   "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/heres-the-latest",
-   "desc": "",
-   "img": "",
-   "t": 1796737250000,
-   "theme": "Världen"
-  },
-  {
    "feed": "nyt-sci",
    "source": "New York Times",
    "title": "More Than 6,000 Newfound Objects Are Cruising Through the Solar System",
@@ -837,7 +867,7 @@
    "link": "https://www.nytimes.com/2026/12/08/climate/california-solar-tax-deduction-ending.html",
    "desc": "A key property tax exemption is going away, changing the math for going solar and alarming the rooftop industry nationwide.",
    "img": "https://static01.nyt.com/images/2026/12/01/multimedia/00cli-solar-kzvm/00cli-solar-kzvm-mediumSquareAt3X.jpg",
-   "t": 1796765873000,
+   "t": 1796924209000,
    "theme": "Klimat"
   },
   {
@@ -1033,6 +1063,26 @@
   {
    "feed": "dn",
    "source": "DN",
+   "title": "Bråk i knesset när Israel ska rösta om ny regering",
+   "link": "https://www.dn.se/varlden/brak-i-knesset-nar-israel-ska-rosta-om-ny-regering/",
+   "desc": "Bråk och avbrott präglar debatten i israeliska knesset inför torsdagens avgörande omröstning om en ny regering. Flera ledamöter kastades ut ur salen när Gadi Eisenkot höll sitt anförande.",
+   "img": "https://static.bonniernews.se/ba/ece59281-2152-4d1d-ab7f-28bbb3f75c43.jpeg?io=1&width=1000",
+   "t": 1796923455000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Johanna Frändén: Fotbollsmiljonärer som öppnar munnen navigerar på ett minfält",
+   "link": "https://www.dn.se/sport/johanna-franden-fotbollsmiljonarer-som-oppnar-munnen-navigerar-pa-ett-minfalt/",
+   "desc": "Medan Manchester Citys finansiella korthus faller ihop kräver en högljudd offentlighet klubbens spelare på svar om krisen. Man ska dra sig för att betrakta privilegierade fotbollsmiljonärer som offer, men en motfråga inställer sig ändå: Vad i hela världen ska de säga?",
+   "img": "https://static.bonniernews.se/ba/5233dab8-5ea6-478d-9961-cc4a2cd2bf61.jpeg?io=1&width=1000",
+   "t": 1796922023000,
+   "theme": "Sport"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
    "title": "Nicholas Wennö: Här är veckans bästa strömningstips",
    "link": "https://www.dn.se/kultur/nicholas-wenno-har-ar-veckans-basta-stromningstips-2026-12-10/",
    "desc": "Ett romantiskt litet julmirakel i Baltimore, en ny säsong av lysande brittisk deckarserie, en rufsig nytolkning av Austens älskade klassiker och Steve Martins charmiga hobbydeckare på vift i London. Dessutom en drös nya toppfilmer, en omstridd dokuserie om Justin Timberlake och tidernas bästa gangsterdrama som fått en ansiktslyftning. Detta är några av nyheterna i veckans strömningsdjungel.",
@@ -1134,11 +1184,11 @@
    "feed": "dn",
    "source": "DN",
    "title": "Dags för årets Nobelfestligheter – följ rapporteringen här",
-   "link": "https://www.dn.se/kultur/dags-for-arets-nobelfestligheter-folj-rapporteringen-har/",
+   "link": "https://www.dn.se/sverige/dags-for-arets-nobelfestligheter-folj-rapporteringen-har/",
    "desc": "Festblåsor, kungafamiljen och middag i Blå hallen. Nu är det dags för Nobelprisutdelning och den efterföljande banketten i stadshuset. Följ festligheterna här.",
    "img": "https://static.bonniernews.se/ba/a61b5907-7421-4660-a771-6a56514adaf2.jpeg?io=1&width=1000",
    "t": 1796912204000,
-   "theme": "Kultur"
+   "theme": "Sverige"
   },
   {
    "feed": "dn",
@@ -1289,16 +1339,6 @@
    "img": "https://static.bonniernews.se/ba/48c3a8f4-7a93-494a-adb7-e99911895b4a.jpeg?io=1&width=1000",
    "t": 1796896800000,
    "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Isobel Hadley-Kamptz: I år lästes äntligen rätt namn upp i Börssalen",
-   "link": "https://www.dn.se/ledare/isobel-hadley-kamptz-i-ar-lastes-antligen-ratt-namn-upp-i-borssalen/",
-   "desc": "Anne Carson är en förebild för alla oss som en gång var aparta, lillgamla och möjligen alltför självmedvetna barn.",
-   "img": "https://static.bonniernews.se/ba/0a1b4e3d-274c-4f47-aa57-3d0a8238eed3.jpeg?io=1&width=1000",
-   "t": 1796896451000,
-   "theme": "Analys"
   },
   {
    "feed": "dn",
@@ -2133,26 +2173,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Ingmar Nevéus: AOC:s besked skapar ett vakuum till vänster inför nästa presidentval",
-   "link": "https://www.dn.se/varlden/ingmar-neveus-aocs-besked-skapar-ett-vakuum-till-vanster-infor-nasta-presidentval/",
-   "desc": "NEW YORK. Alexandria Ocasio-Cortez, den amerikanska vänsterns stora stjärna, ställer upp i val till senaten 2028. Det meddelade hon på tisdagen. Den stora nyheten är att hon alltså inte ställer upp i presidentvalet om två år.",
-   "img": "https://static.bonniernews.se/ba/5055c4c5-a566-4a8f-a7eb-d31909c5c5c6.jpeg?io=1&width=1000",
-   "t": 1796761748000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Vinterväder på ingång – snökanoner och gul varning",
-   "link": "https://www.dn.se/sverige/vintervader-pa-ingang-snokanoner-och-gul-varning/",
-   "desc": "I veckan väntas stora delar av Sverige kläs i vinterskrud då snön drar in. I Stockholm kan uppemot 15 centimeter falla på torsdagen och längs östkusten kan väderfenomenet snökanoner uppstå. – Då blir det större snömängder än det annars skulle varit, säger meteorologen Christopher Greenland.",
-   "img": "https://static.bonniernews.se/ba/8806ab16-879b-4be7-9dcd-c2b78e162377.jpeg?io=1&width=1000",
-   "t": 1796760592000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Insändare. Noterat av DN:s läsare den 8 december",
    "link": "https://www.dn.se/insandare/noterat-av-dns-lasare-den-8-december-4/",
    "desc": "INSÄNDARE. Dagens Nyheters läsare ger sin syn på läget i Sverige och världen samt DN:s innehåll tisdagen den 8 december.",
@@ -2213,9 +2233,29 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
+   "title": "The Champions League penalty that nobody can agree on",
+   "link": "https://www.nytimes.com/athletic/7852384/2026/12/10/dortmund-penalty-inter-goalkeeper-foul-champions-league/",
+   "desc": "We asked two former 'keepers and an ex-referee if the Dortmund penalty should have been given vs Inter. Their opinions might surprise you",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10113651/GettyImages-2308497572-scaled.jpg",
+   "t": 1796922052000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Manchester United protests and the different fan culture in the UK and U.S.",
+   "link": "https://www.nytimes.com/athletic/7852187/2026/12/10/man-united-protest-uk-us/",
+   "desc": "UK and US sports fans have different ways to protest, but while there can be success in Europe, there has been very little in the US.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10085316/GettyImages-2308410431-scaled.jpg",
+   "t": 1796922028000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
    "title": "Mbappe's 'spectacular' goal against Arsenal: Run from own half, shorts pull, Ronaldo 'chop'",
    "link": "https://www.nytimes.com/athletic/7852557/2026/12/10/mbappe-ronaldo-chop-arsenal-real-madrid/",
-   "desc": "The Frenchman borrowed a move - and showed blistering pace and cunning - to outwit Arsenal.",
+   "desc": "The Frenchman borrowed a move - and showed blistering pace and cunning - to outwit Arsenal",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10093308/GettyImages-2309062297-scaled.jpg",
    "t": 1796919141000,
    "theme": "Fotboll"
@@ -2333,16 +2373,6 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "College football All-Portal team: Who have been the most impactful transfers?",
-   "link": "https://www.nytimes.com/athletic/7850014/2026/12/10/college-football-all-transfer-team-2026/",
-   "desc": "Transfer portal additions have played a huge role in shaping this college football season. These are the best at every position.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/09184136/2026-12-05T013157Z_299519630_MT1USATODAY30512738_RTRMADP_3_NCAA-FOOTBALL-BIG-12-CHAMPIONSHIP-TEXAS-TECH-AT-UTAH-scaled.jpg",
-   "t": 1796900931000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
    "title": "Manchester United agree deal to play pre-season games in Vietnam",
    "link": "https://www.nytimes.com/athletic/7852164/2026/12/10/manchester-united-preseason-vietnam/",
    "desc": "A new 135,000-capacity stadium in Hanoi is being eyed as the venue, with Paris Saint-Germain one of the opponents.",
@@ -2448,36 +2478,6 @@
    "desc": "Only City and Nottingham Forest voted against the motion, which means Richard Masters will be covered if a case is brought against him.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08074516/GettyImages-2168200870-scaled-e1796733980392.jpg",
    "t": 1796823785000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Ex-Tottenham midfielder Christian Eriksen retires from professional football at 34",
-   "link": "https://www.nytimes.com/athletic/7849882/2026/12/09/christian-eriksen-retirement-health/",
-   "desc": "The Denmark international issued a health update in his goodbye video, saying \"no doctor told me to stop\" and it was his decision.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/09073620/GettyImages-2273210760-scaled-e1796819824792.jpg",
-   "t": 1796822708000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Police increased security at Manchester United game after tip about possible pitch invasion",
-   "link": "https://www.nytimes.com/athletic/7849814/2026/12/09/man-united-old-trafford-pitch-invasion-police/",
-   "desc": "Senior officers from Greater Manchester Police took up strategic positions around the edge of the pitch, interspersed with match stewards.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/09072340/GettyImages-2308888789-scaled.jpg",
-   "t": 1796821112000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Kansas City Current owners expand their multi-club model with Brazilian team",
-   "link": "https://www.nytimes.com/athletic/7846487/2026/12/09/kansas-city-current-multi-club-expansion-brazil/",
-   "desc": "With the establishment of iara fc, the Longs now have professional women’s soccer interests across three continents.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08232930/GettyImages-2245851141-scaled-e1796790589920.jpg",
-   "t": 1796814056000,
    "theme": "Fotboll"
   },
   {
