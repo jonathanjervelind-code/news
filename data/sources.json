@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-11T11:13:07Z",
+ "fetched": "2026-12-11T11:41:51Z",
  "report": {
   "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 20,
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 54,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 31,
-  "https://www.dn.se/rss/": 119,
-  "https://www.nytimes.com/athletic/rss/news/": 21,
+  "https://www.dn.se/rss/": 116,
+  "https://www.nytimes.com/athletic/rss/news/": 20,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
@@ -167,7 +167,7 @@
    "link": "https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html",
    "desc": "The Alternative for Germany took power in an eastern state on Tuesday. It has since announced an all-male cabinet and appointed people with both extremist and centrist backgrounds.",
    "img": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-germany-1-tfbw/11int-germany-1-tfbw-mediumSquareAt3X.jpg",
-   "t": 1796985262000,
+   "t": 1796985263000,
    "theme": "Världen"
   },
   {
@@ -233,6 +233,16 @@
   {
    "feed": "nyt",
    "source": "New York Times",
+   "title": "Kenyan Mother Returns Home After Saudi Court Overturns Lashing Sentence",
+   "link": "https://www.nytimes.com/2026/12/11/world/middleeast/saudi-arabia-lashing-kenyan-woman.html",
+   "desc": "The ruling ended the ordeal of Esther Wanja Muthoni, a domestic worker who had been sentenced to 100 lashes for giving birth out of wedlock.",
+   "img": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-kenya-saudi-mother-jvzk/11int-kenya-saudi-mother-jvzk-mediumSquareAt3X.jpg",
+   "t": 1796988871000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
    "title": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government",
    "link": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
    "desc": "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
@@ -277,7 +287,7 @@
    "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
    "desc": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
    "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-blog-promo530p/10israel-blog-promo530p-mediumSquareAt3X.jpg",
-   "t": 1796986258000,
+   "t": 1796989001000,
    "theme": "Världen"
   },
   {
@@ -298,16 +308,6 @@
    "desc": "The move is part of a plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours.",
    "img": "https://static01.nyt.com/images/2026/12/10/world/10int-canada-intelligence/10int-canada-intelligence-mediumSquareAt3X.jpg",
    "t": 1796934963000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Danish Network Coerced the Man It Pranked in TV Show, Inquiry Finds",
-   "link": "https://www.nytimes.com/2026/12/10/world/europe/denmark-bullying-rasmus-show.html",
-   "desc": "Investigators reported that a Danish comedian, Rasmus Wallbridge, who had been tricked by his friends into thinking he was making a movie, was coerced into participating.",
-   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-denmark-1-vwpl/10int-denmark-1-vwpl-mediumSquareAt3X.jpg",
-   "t": 1796938190000,
    "theme": "Världen"
   },
   {
@@ -428,6 +428,16 @@
    "desc": "",
    "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-blog-netanyahu-speech-pgkl/10israel-blog-netanyahu-speech-pgkl-mediumSquareAt3X.jpg",
    "t": 1796931462000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Danish Network Coerced the Man It Pranked in TV Show, Inquiry Finds",
+   "link": "https://www.nytimes.com/2026/12/10/world/europe/denmark-bullying-rasmus-show.html",
+   "desc": "Investigators reported that a Danish comedian, Rasmus Wallbridge, who had been tricked by his friends into thinking he was making a movie, was coerced into participating.",
+   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-denmark-1-vwpl/10int-denmark-1-vwpl-mediumSquareAt3X.jpg",
+   "t": 1796938190000,
    "theme": "Världen"
   },
   {
@@ -679,16 +689,6 @@
    "img": "",
    "t": 1796832006000,
    "theme": "Vetenskap"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Abducted Striking Miners in Venezuela Reappear After 48-Hour Ordeal",
-   "link": "https://www.nytimes.com/2026/12/09/world/americas/venezuela-abducted-miners-freed.html",
-   "desc": "The workers, on strike at a state-owned iron ore facility, say they were beaten and left bound near a cemetery, challenging Venezuela’s claims of political transformation.",
-   "img": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-venezuela-wmqc/09int-venezuela-wmqc-mediumSquareAt3X.jpg",
-   "t": 1796831808000,
-   "theme": "Världen"
   },
   {
    "feed": "nyt-sci",
@@ -973,6 +973,26 @@
   {
    "feed": "dn",
    "source": "DN",
+   "title": "Busch om personskyddet: Går för långt, skapar otrygghet",
+   "link": "https://www.dn.se/sverige/busch-om-personskyddet-gar-for-langt-skapar-otrygghet/",
+   "desc": "Utrikesminister Ebba Busch (KD) kritiserar personskyddet hon och hennes familj fått efter att en man trängts sig in i hennes bostad. – Det saknas fog för det utifrån en hotbildssituation. En del av de trygghetsskapande åtgärderna ökar otryggheten för mina två barn och mig, säger hon.",
+   "img": "https://static.bonniernews.se/ba/bfc20a5f-0835-406d-a09e-c238cafc219e.jpeg?io=1&width=1000",
+   "t": 1796989016000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Pappas livsavgörande beslut blir ett njutbart ensembledrama på Kulturhuset Stadsteatern",
+   "link": "https://www.dn.se/kultur/pappas-livsavgorande-beslut-blir-ett-njutbart-ensembledrama-pa-kulturhuset-stadsteatern/",
+   "desc": "Hos den norska dramatikern Arne Lygre får vi vara både förljugna och egoistiska. ”Ge mig handen” är en förskonande pjäs som med Kulturhuset Stadsteaterns självlysande skådespelare, blir ett imponerande körverk, skriver Anna Håkansson.",
+   "img": "https://static.bonniernews.se/ba/07d7c6b0-157f-49ef-a693-0e598ce890eb.jpeg?io=1&width=1000",
+   "t": 1796987922000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
    "title": "Därför kan Kim Kardashian bli USA:s president",
    "link": "https://www.dn.se/kultur/darfor-kan-kim-kardashian-bli-usas-president/",
    "desc": "Hon skolades till kändis och hon blomstrar mitt i skandalerna. Vad ska hända härnäst för en av världens mest kända kvinnor? ”I den sjuka verklighet som är vår tid och som är USA är svaret kanske bara: politik”, skriver DN:s Filippa Kindblom, som har läst biografin ”Citizen Kim. The woman who created the future”.",
@@ -1163,16 +1183,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Ledare: Putins presskonferens är något alldeles extra",
-   "link": "https://www.dn.se/ledare/putins-presskonferens-ar-nagot-alldeles-extra/",
-   "desc": "I en noggrant koreograferad show bjuder Vladimir Putin på ett spektakel som har oerhört lite med verkligheten att göra. Hur länge håller det innan ryssarna konstaterar det självklara?",
-   "img": "https://static.bonniernews.se/ba/56796272-7417-413d-9a2b-ce111c25526f.jpeg?io=1&width=1000",
-   "t": 1796966959000,
-   "theme": "Analys"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Maria Gunther: Känslan var att nu kan vad som helst hända",
    "link": "https://www.dn.se/sverige/maria-gunther-kanslan-var-att-nu-kan-vad-som-helst-handa/",
    "desc": "Nobelpriset firar 125-årsjubileet med 1 250 gäster på banketten i Stadshuset i Stockholm. Hur var det egentligen? DN:s vetenskapsredaktör Maria Gunther var där.",
@@ -1248,16 +1258,6 @@
    "desc": "INSÄNDARE. Välorganiserade särintressen gör att friskolekoncerner kan fortsätta att dela ut miljonvinster. Sveriges skolpolitiker väljer att lyssna på lobbyisterna snarare än på sina väljare, skriver Iwan Langermo.",
    "img": "https://static.bonniernews.se/ba/7408cf6c-0c83-4afe-bcee-4c2fb889096e.jpeg?io=1&width=1000",
    "t": 1796961540000,
-   "theme": ""
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Åtta glas vin är bättre än ett glas",
-   "link": "https://www.dn.se/podd/kara-dagbok/atta-glas-vin-ar-battre-an-ett-glas/",
-   "desc": "Hanna Fahl reagerar på organisationen IQ:s nya pop-up-barkoncept “Ett glas” och Sebastian Nowacki tycker inte att amatörer hör hemma på Dramatens scen. Ansvarig utgivare: Peter Wolodarski, Dagens Nyheter AB.",
-   "img": "https://static.bonniernews.se/gcs/bilder/podspace/hleil2wixzx7vh7xttd7nc2lhzxdqbzo7aa5nkrw6giy7vmsa3eq.png?io=1&width=1000",
-   "t": 1796947200000,
    "theme": ""
   },
   {
@@ -2083,26 +2083,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Magdalena Andersson avfärdar avgångskrav",
-   "link": "https://www.dn.se/sverige/magdalena-andersson-avfardar-avgangskrav/",
-   "desc": "S-ledaren Magdalena Andersson är fokuserad på att bilda en ”stark opposition” mot regeringen. Hon tänker inte avgå. – Nu kommer jag att sitta kvar, säger Andersson.",
-   "img": "https://static.bonniernews.se/ba/d64c4c93-50a4-426f-8cd9-6218d50d695f.jpeg?io=1&width=1000",
-   "t": 1796831943000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Kristina Lindquist: Har Sverige blivit mindre fritt? Ta en öl",
-   "link": "https://www.dn.se/kultur/kristina-lindquist-har-sverige-blivit-mindre-fritt-ta-en-ol/",
-   "desc": "Civilsamhällesorganisationen Civicus har nedgraderat Sveriges status från ”öppet” till ”begränsat”. Här gäller det att vakta sin tunga, konstaterar Kristina Lindquist.",
-   "img": "https://static.bonniernews.se/ba/c203f861-adba-4168-a781-3cdb15dc6ab1.jpeg?io=1&width=1000",
-   "t": 1796830968000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Uppgifter: Påstår att han ville bjuda Ebba Busch på bakverk",
    "link": "https://www.dn.se/sverige/uppgifter-pastar-att-han-ville-bjuda-ebba-busch-pa-bakverk/",
    "desc": "Mannen som misstänks ha tagit sig in hos utrikesminister Ebba Busch (KD) har en historik av psykisk ohälsa och påstod att han ville bjuda på bakverk, enligt uppgifter till DN.",
@@ -2149,16 +2129,6 @@
    "img": "https://static.bonniernews.se/ba/19e6bae0-9f72-4b7e-9f03-5d3caa5f34ca.jpeg?io=1&width=1000",
    "t": 1796800621000,
    "theme": ""
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "För Rainer Maria Rilke blev konsten till en världsåskådning",
-   "link": "https://www.dn.se/kultur/for-rainer-maria-rilke-blev-konsten-till-en-varldsaskadning/",
-   "desc": "En ny svensk antologi synar Rilkes konstintresse i många sömmar. Aris Fioretos har läst en samling essäer om hur konsten hjälpte till att förlösa poesin.",
-   "img": "https://static.bonniernews.se/ba/8a6fa555-948b-4f8d-8d8d-f3662aad2a9a.jpeg?io=1&width=1000",
-   "t": 1796709600000,
-   "theme": "Kultur"
   },
   {
    "feed": "athletic",
@@ -2338,16 +2308,6 @@
    "desc": "Leader of the Conservative Party Kemi Badenoch has called on Andy Burnham to release the dossier of his meetings by the end of the week.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10062854/GettyImages-2308974893-scaled-e1796902158176.jpg",
    "t": 1796904969000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Manchester United agree deal to play pre-season games in Vietnam",
-   "link": "https://www.nytimes.com/athletic/7852164/2026/12/10/manchester-united-preseason-vietnam/",
-   "desc": "A new 135,000-capacity stadium in Hanoi is being eyed as the venue, with Paris Saint-Germain one of the opponents.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10040354/GettyImages-2288841765-scaled-e1796893456476.jpg",
-   "t": 1796897424000,
    "theme": "Fotboll"
   },
   {
