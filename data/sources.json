@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-11T05:13:32Z",
+ "fetched": "2026-12-11T05:48:33Z",
  "report": {
   "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 22,
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 54,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 33,
-  "https://www.dn.se/rss/": 119,
-  "https://www.nytimes.com/athletic/rss/news/": 24,
+  "https://www.dn.se/rss/": 120,
+  "https://www.nytimes.com/athletic/rss/news/": 30,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
@@ -1039,6 +1039,26 @@
    "img": "https://static01.nyt.com/images/2026/10/23/multimedia/03SCI-GLASS-stillpromo/03SCI-GLASS-stillpromo-mediumSquareAt3X.jpg",
    "t": 1796415599000,
    "theme": "Vetenskap"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Politiker vill skydda underrättelser efter AFD:s seger",
+   "link": "https://www.dn.se/varlden/politiker-vill-skydda-underrattelser-efter-afds-seger/",
+   "desc": "AFD:s seger i Sachsen-Anhalt bryter mot ett av de största tabuna i tysk politik. Nu vill politiker hindra känslig information från att nå det högernationalistiska partiet. – Det finns historiska skäl i Tyskland till att brandväggen mot dem är så tjock, säger statsvetaren Ann-Kristin Kölln.",
+   "img": "https://static.bonniernews.se/ba/ef6f3453-538b-46f6-9b1f-efb4ef87dae5.jpeg?io=1&width=1000",
+   "t": 1796967920000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Ledare: Putins presskonferens är något alldeles extra",
+   "link": "https://www.dn.se/ledare/putins-presskonferens-ar-nagot-alldeles-extra/",
+   "desc": "I en noggrant koreograferad show bjuder Vladimir Putin på ett spektakel som har oerhört lite med verkligheten att göra. Hur länge håller det innan ryssarna konstaterar det självklara?",
+   "img": "https://static.bonniernews.se/ba/56796272-7417-413d-9a2b-ce111c25526f.jpeg?io=1&width=1000",
+   "t": 1796966959000,
+   "theme": "Analys"
   },
   {
    "feed": "dn",
@@ -2163,16 +2183,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Ståljätten SSAB pausar arbetet – igen",
-   "link": "https://www.dn.se/sverige/staljatten-ssab-pausar-arbetet-igen/",
-   "desc": "SSAB stänger hela byggarbetsplatsen för det nya elektrostålverket i Luleå. Det sker efter den senaste veckans larm om fler sjukdomsfall i området. – Det är en förebyggande åtgärd som vi gör, säger Martin Gidlund, kommunikatör vid stålbolaget, till DN.",
-   "img": "https://static.bonniernews.se/ba/12663347-0c9e-4228-be51-2f78b7cc8928.jpeg?io=1&width=1000",
-   "t": 1796808824000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Fängslande Nobelkonsert med färgstarkt orkesterspel på topp",
    "link": "https://www.dn.se/kultur/fangslande-nobelkonsert-med-fargstarkt-orkesterspel-pa-topp/",
    "desc": "Nobelkonserten bjöd på något av en repris från tidigare upplagor, men i ny tappning. Kvällen inleddes med ett nyskrivet verk om kolonialt förtryck och gick i mål med ett orkesterfyrverkeri på högsta nivå. DN:s Camilla Lundberg var på plats i Konserthuset.",
@@ -2233,21 +2243,91 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Endrick is Real Madrid's underused wonderkid. What's his next move?",
-   "link": "https://www.nytimes.com/athletic/7852326/2026/12/11/endrick-real-madrid-future-transfer-milan/",
-   "desc": "The 20-year-old forward has played the equivalent of 12 full matches for the club since joining in July 2024. Something has to change...",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10102551/GettyImages-2309060540-scaled.jpg",
-   "t": 1796965849000,
+   "title": "Vikings outlast Patriots in defensive slugfest on 'Thursday Night Football': Live updates and reaction",
+   "link": "https://www.nytimes.com/athletic/live-blogs/vikings-vs-patriots-live-score-updates-nfl-tnf-result/TRIwevFyWyxY/",
+   "desc": "Minnesota's defense shut down Tommy DeVito to overcome three Vikings turnovers, including two Kirk Cousins interceptions.",
+   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/TRIwevFyWyxY_SzyOX3C5kgHY_1440x960.jpg",
+   "t": 1796967917000,
    "theme": "Fotboll"
   },
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Vikings outlast Patriots in defensive slugfest on 'Thursday Night Football': Live updates and reaction",
-   "link": "https://www.nytimes.com/athletic/live-blogs/vikings-vs-patriots-live-score-updates-nfl-tnf-result/TRIwevFyWyxY/",
-   "desc": "Minnesota's defense shut down Tommy DeVito to overcome three Vikings turnovers, including two Kirk Cousins interceptions.",
-   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/TRIwevFyWyxY_SzyOX3C5kgHY_1440x960.jpg",
-   "t": 1796965840000,
+   "title": "Fantasy Premier League Gameweek 15 preview: Players to watch over the festive period",
+   "link": "https://www.nytimes.com/athletic/7852364/2026/12/11/fantasy-premier-league-gameweek-15-preview/",
+   "desc": "From Jeremy Jacquet to Igor Thiago, these differentials could turn your solid season into a great one over this busy part of the schedule",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10083229/jacquet-thiago.png",
+   "t": 1796967008000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Newcastle's CEO meets their Supporters Trust - 'I expect there to be healthy tension'",
+   "link": "https://www.nytimes.com/athletic/7852154/2026/12/11/newcastle-uniteds-ceo-meets-the-supporters-trust-i-expect-there-to-be-healthy-tension/",
+   "desc": "On Wednesday, David Hopkinson fielded questions from NUST members: \"The match on Sunday, new stadium - whatever you want to talk about\"",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10112121/GettyImages-2307910251-scaled-e1796919703965.jpg",
+   "t": 1796966525000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Underlaps, overlaps, wandering free: How De Zerbi is utilising his full-backs in Spurs' attack",
+   "link": "https://www.nytimes.com/athletic/7847180/2026/12/11/tottenham-full-backs-tactics-de-zerbi/",
+   "desc": "Tottenham's wide defenders are playing an increasingly crucial role in their team's offensive approach",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08122431/Spurs_full_backs_9-1.png",
+   "t": 1796966505000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Aston Villa's unorthodox recruitment structure and why summer window was so important",
+   "link": "https://www.nytimes.com/athletic/7798074/2026/12/11/aston-villa-recruitment-structure-transfers/",
+   "desc": "Villa’s recruitment is not straightforward and there will be creases along the way, but Villa are positive about how their summer went.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10055322/GettyImages-2302891188-scaled.jpg",
+   "t": 1796966444000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Tiredness? Isak? Midfield balance? The key questions for Liverpool and Iraola on the pitch",
+   "link": "https://www.nytimes.com/athletic/7853262/2026/12/11/liverpool-premier-league-andoni-iraola-issues/",
+   "desc": "The team's form has dipped in the past couple of matches, and there are a series of concerns to tackle in a bid to revive it",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10150048/GettyImages-2308479129-scaled.jpg",
+   "t": 1796966424000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Man Utd are heading to Vietnam - will the world's biggest football stadium be ready for them?",
+   "link": "https://www.nytimes.com/athletic/7852912/2026/12/11/man-united-vietnam-hanoi-trong-dong-stadium-biggest-world/",
+   "desc": "The new Trong Dong Stadium in Hanoi is projected to have a 135,000 capacity but there is plenty of work to do for it to be open next summer",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10141351/GettyImages-2268754275-scaled.jpg",
+   "t": 1796966118000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Premier League predictions: Man City vs Chelsea, Liverpool vs Leeds and rest of GW15",
+   "link": "https://www.nytimes.com/athletic/7852433/2026/12/11/premier-league-predictions-gw15/",
+   "desc": "Who do our writers back this week? Are they, the algorithm, a child or the subscribers top of the leaderboard? Here is The Athletic's guide",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10095745/gameweek-15-promo.png",
+   "t": 1796966034000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Endrick is Real Madrid's underused wonderkid. What's his next move?",
+   "link": "https://www.nytimes.com/athletic/7852326/2026/12/11/endrick-real-madrid-future-transfer-milan/",
+   "desc": "The 20-year-old forward has played the equivalent of 12 full matches for the club since joining in July 2024. Something has to change...",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10102551/GettyImages-2309060540-scaled.jpg",
+   "t": 1796965849000,
    "theme": "Fotboll"
   },
   {
@@ -2368,16 +2448,6 @@
    "desc": "UK and US sports fans have different ways to protest, but while there can be success in Europe, there has been very little in the US.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10085316/GettyImages-2308410431-scaled.jpg",
    "t": 1796922028000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Mbappe's 'spectacular' goal against Arsenal: Run from own half, shorts pull, Ronaldo 'chop'",
-   "link": "https://www.nytimes.com/athletic/7852557/2026/12/10/mbappe-ronaldo-chop-arsenal-real-madrid/",
-   "desc": "The Frenchman borrowed a move - and showed blistering pace and cunning - to outwit Arsenal",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10093308/GettyImages-2309062297-scaled.jpg",
-   "t": 1796919141000,
    "theme": "Fotboll"
   },
   {
