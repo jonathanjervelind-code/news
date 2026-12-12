@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-12T16:43:24Z",
+ "fetched": "2026-12-12T17:16:17Z",
  "report": {
-  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 21,
-  "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 56,
+  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 19,
+  "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 57,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 31,
   "https://www.dn.se/rss/": 121,
-  "https://www.nytimes.com/athletic/rss/news/": 22,
+  "https://www.nytimes.com/athletic/rss/news/": 24,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
@@ -89,26 +89,6 @@
    "img": "https://static01.nyt.com/images/2026/12/12/multimedia/12xp-mosque-wwk-bmjv/12xp-mosque-wwk-bmjv-mediumSquareAt3X.jpg",
    "t": 1797077626000,
    "theme": "USA"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
-   "link": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
-   "desc": "Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?",
-   "img": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-israel-netanyahu-01-lvmw/12int-israel-netanyahu-01-lvmw-mediumSquareAt3X.jpg",
-   "t": 1797090395000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "5 Things to Know About Gadi Eisenkot, Israel’s Next Prime Minister",
-   "link": "https://www.nytimes.com/2026/12/06/world/middleeast/who-gadi-eisenkot-israel.html",
-   "desc": "The center-right former military chief of staff differs sharply from the former prime minister, Benjamin Netanyahu.",
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/00israel-blog-who-is-eisenkot-cpmv/00israel-blog-who-is-eisenkot-cpmv-mediumSquareAt3X.jpg",
-   "t": 1797025306000,
-   "theme": "Världen"
   },
   {
    "feed": "nyt",
@@ -226,8 +206,18 @@
    "title": "Live Updates: At Least 11 Killed in Blasts at Serbian Explosives Plant",
    "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion",
    "desc": "More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.",
-   "img": "https://static01.nyt.com/images/2026/12/13/multimedia/12serbia-explosion-live-promo-start/13serbia-explosion-live-header-start-pjhv-mediumSquareAt3X.jpg",
-   "t": 1797093737000,
+   "img": "https://static01.nyt.com/images/2026/12/12/multimedia/12serbia-explosion-ru-twgz-promo2/12serbia-explosion-ru-twgz-mediumSquareAt3X.jpg",
+   "t": 1797095472000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
+   "link": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+   "desc": "Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?",
+   "img": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-israel-netanyahu-01-lvmw/12int-israel-netanyahu-01-lvmw-mediumSquareAt3X.jpg",
+   "t": 1797090395000,
    "theme": "Världen"
   },
   {
@@ -258,6 +248,16 @@
    "desc": "David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.",
    "img": "https://static01.nyt.com/images/2026/12/13/multimedia/13france-Lisnard-01-cbjz/13france-Lisnard-01-cbjz-mediumSquareAt3X.jpg",
    "t": 1797051677000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
+   "link": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html",
+   "desc": "The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.",
+   "img": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-belgium-resign-bhjm/12int-belgium-resign-bhjm-mediumSquareAt3X.jpg",
+   "t": 1797093924000,
    "theme": "Världen"
   },
   {
@@ -323,11 +323,11 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Kenyan Mother Returns Home After Saudi Court Overturns Lashing Sentence",
-   "link": "https://www.nytimes.com/2026/12/11/world/middleeast/saudi-arabia-lashing-kenyan-woman.html",
-   "desc": "The ruling ended the ordeal of Esther Wanja Muthoni, a domestic worker who had been sentenced to 100 lashes for giving birth out of wedlock.",
-   "img": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-kenya-saudi-mother-jvzk/11int-kenya-saudi-mother-jvzk-mediumSquareAt3X.jpg",
-   "t": 1796988871000,
+   "title": "Serbia’s arms industry for years sold to Ukraine’s military, an audit shows.",
+   "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/serbias-arms-industry-for-years-sold-to-ukraines-military-an-audit-shows",
+   "desc": "",
+   "img": "https://static01.nyt.com/images/2026/12/12/multimedia/12serbia-explosion-ukraine-topart-kfmc/12serbia-explosion-ukraine-topart-kfmc-mediumSquareAt3X.jpg",
+   "t": 1797095196000,
    "theme": "Världen"
   },
   {
@@ -377,7 +377,7 @@
    "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest",
    "desc": "",
    "img": "",
-   "t": 1797093723000,
+   "t": 1797095470000,
    "theme": "Världen"
   },
   {
@@ -428,6 +428,16 @@
    "desc": "The Trump administration has cut off oil imports for nearly a year, worsening a humanitarian crisis.",
    "img": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-Cuba-WTK-bptw/11int-Cuba-WTK-bptw-mediumSquareAt3X.jpg",
    "t": 1797025024000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Kenyan Mother Returns Home After Saudi Court Overturns Lashing Sentence",
+   "link": "https://www.nytimes.com/2026/12/11/world/middleeast/saudi-arabia-lashing-kenyan-woman.html",
+   "desc": "The ruling ended the ordeal of Esther Wanja Muthoni, a domestic worker who had been sentenced to 100 lashes for giving birth out of wedlock.",
+   "img": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-kenya-saudi-mother-jvzk/11int-kenya-saudi-mother-jvzk-mediumSquareAt3X.jpg",
+   "t": 1796988871000,
    "theme": "Världen"
   },
   {
@@ -698,16 +708,6 @@
    "desc": "Hours before a new Israeli government took office, Nir Barkat, a Likud lawmaker, urged Mr. Netanyahu to resign so their party could join a unity government.",
    "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-blog-barkat-gfvb/10israel-blog-barkat-gfvb-mediumSquareAt3X.jpg",
    "t": 1796928708000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Hunt for an Escaped Tiger Transfixes India",
-   "link": "https://www.nytimes.com/2026/12/10/world/asia/tiger-south-india-search.html",
-   "desc": "Since Saturday, a search near the city of Chennai has drawn alarm, amusement and a sweeping operation to find the big cat.",
-   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10xp-tiger-bhcp/10xp-tiger-bhcp-mediumSquareAt3X.jpg",
-   "t": 1796921966000,
    "theme": "Världen"
   },
   {
@@ -1003,6 +1003,16 @@
   {
    "feed": "dn",
    "source": "DN",
+   "title": "Så styrs polisens drönare från hemliga kameracentralen",
+   "link": "https://www.dn.se/sverige/sa-styrs-polisens-dronare-fran-hemliga-kameracentralen/",
+   "desc": "Tusentals fasta kameror i kombination med drönare utplacerade på tak ger Stockholmspolisen unik överblick vid pågående utryckningar. DN har besökt polisens kamerabevakningscentral – där högteknologin kan innebära skillnaden mellan liv och död.",
+   "img": "https://static.bonniernews.se/ba/b7c0a517-7d9f-4aff-8b94-0406f9f02266.jpeg?io=1&width=1000",
+   "t": 1797094102000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
    "title": "Klubbens nyöppning gör Stockholm till en värdig huvudstad",
    "link": "https://www.dn.se/kultur/klubbens-nyoppning-gor-stockholm-till-en-vardig-huvudstad/",
    "desc": "Debaser Slussens arv vakar över nattklubben Spice 99 när den flyttar in i huvudstadens nybygge. Invigningskvällen bjuder på såväl medeltida performancekonst som melodisk techno och lekfull electro, skriver Love Carbin.",
@@ -1245,7 +1255,7 @@
    "source": "DN",
    "title": "Flera döda och över tusen skadade i explosioner i Serbien",
    "link": "https://www.dn.se/varlden/manga-skadade-i-explosion-i-serbien/",
-   "desc": "Över 1 700 personer har skadats och minst elva har dödats efter flera kraftiga explosioner på en sprängämnesfabrik utanför Belgrad. Vad som orsakat explosionerna är ännu oklart. Serbien har utlyst tre dagars landssorg.",
+   "desc": "Över 1 700 personer har skadats och minst elva har dödats efter flera kraftiga explosioner på en sprängämnesfabrik utanför Belgrad. Vad som orsakat explosionerna är oklart. Serbien har utlyst tre dagars landssorg.",
    "img": "https://static.bonniernews.se/cfcdn-screen9/img/H/J/HJWZLip6LXKtAvo-f1qgWg_image/image.jpg?io=1&width=1000",
    "t": 1797059002000,
    "theme": "Världen"
@@ -2103,16 +2113,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Guide: Fyra svenskar spelar dart-VM – tiotals miljoner kronor på spel",
-   "link": "https://www.dn.se/sport/guide-fyra-svenskar-spelar-dart-vm-tiotals-miljoner-kronor-pa-spel/",
-   "desc": "Fyra svenskar – däribland en elektriker och en lagerarbetare – ska spela årets dart-VM i London. Totalt ligger 67,4 miljoner kronor i prispotten. Här är allt du behöver veta om turneringen.",
-   "img": "https://static.bonniernews.se/ba/01613adc-dbe3-46d5-86cb-c10549584a76.jpeg?io=1&width=1000",
-   "t": 1796929049000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Minnesvärd återresa till våra drömmars stad strax före millenniebuggen",
    "link": "https://www.dn.se/kultur/minnesvard-aterresa-till-vara-drommars-stad-strax-fore-millenniebuggen/",
    "desc": "Mats Jonsson har fyllt i ett kapitel som han inte hann med till sitt klassiska seriealbum ”Hey Princess”. Jonas Thente har läst ”Not forever” med förtjusning.",
@@ -2216,8 +2216,28 @@
    "title": "Manchester City vs Chelsea live updates: Premier League match team news and predictions as Emegha, Bouaddi start",
    "link": "https://www.nytimes.com/athletic/live-blogs/manchester-city-vs-chelsea-live-updates-premier-league-score-result/zTyRhy1XkCWH/",
    "desc": "Follow live updates as Manchester City host Chelsea in the Premier League.",
-   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/zTyRhy1XkCWH_ymnLlU9n3ITR_1440x960.jpg",
-   "t": 1797093536000,
+   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/zTyRhy1XkCWH_C0tYSYGmGFG7_1440x960.jpg",
+   "t": 1797095640000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Liverpool 0 Leeds 0 - More frustration for Iraola? An opportunity missed for Farke's side?",
+   "link": "https://www.nytimes.com/athletic/7852856/2026/12/12/liverpool-leeds-analysis-recap-premier-league/",
+   "desc": "Analysis from Anfield as Liverpool and Leeds shared the points with a goalless draw",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/12114512/GettyImages-2308941819-1-scaled.jpg",
+   "t": 1797094884000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Ipswich 0 Newcastle 3: Three goals in nine minutes as Fernandez-Pardo announces himself",
+   "link": "https://www.nytimes.com/athletic/7852854/2026/12/12/ipswich-0-newcastle-3-fernandez-pardo-jaissle/",
+   "desc": "A trio of quick-fire goals put Mathias Jaissle's side into the Premier League record books and moved them up to ninth in the table",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/12112652/GettyImages-2309504828-scaled-e1797092938188.jpg",
+   "t": 1797094418000,
    "theme": "Fotboll"
   },
   {
