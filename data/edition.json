@@ -1,389 +1,390 @@
 {
  "date": "2026-12-12",
- "slot": "lunch",
+ "slot": "kvall",
  "items": [
   {
    "theme": "Världen",
-   "title": "Explosioner vid sprängämnesfabrik i Serbien, hundratals skadade",
-   "what": "En rad explosioner slog till mot en sprängämnesfabrik utanför Belgrad på lördagen. Flera personer kan ha dött och hundratals har skadats.",
-   "means": "Enligt DN får minst 1 000 patienter vård. Hus i närheten skadades och boende evakuerades. Hur många som dött är ännu oklart, liksom vad som orsakade explosionerna. Serbien har en stor vapen- och ammunitionsindustri, och flera fabriker har drabbats av dödliga olyckor de senaste åren.",
+   "title": "Minst elva döda i Serbien, myndigheterna utesluter inte sabotage",
+   "what": "Explosionerna vid sprängämnesfabriken utanför Belgrad har dödat minst elva människor. Över 1 600 har skadats, och myndigheterna säger att sabotage inte kan uteslutas.",
+   "means": "Orsaken är fortfarande okänd. Försvarsministern säger att varje persons ansvar ska utredas. Fabriken tillverkar sprängämnen för militärt bruk, och enligt en expert i DN är efterfrågan på sådana nu mycket stor. Olyckan sker när Serbien saknar regering: studentrörelsen som fällde den förra har ännu inte föreslagit någon premiärminister.",
+   "timeline": [
+    {
+     "d": "Nov 2021",
+     "t": "Två arbetare dör i serbisk ammunitionsfabrik"
+    },
+    {
+     "d": "I morse",
+     "t": "Explosioner i Barič utanför Belgrad"
+    },
+    {
+     "d": "I kväll",
+     "t": "Minst elva döda, sabotage utreds"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/12/multimedia/12serbia-explosion-europe-jcpl/12serbia-explosion-europe-jcpl-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html"
+    },
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/detta-vet-vi-om-explosionerna-pa-sprangamnesfabriken-i-serbien/"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations"
+    }
+   ]
+  },
+  {
+   "theme": "USA",
+   "title": "ICE vill själv få utreda när dess agenter skjuter",
+   "what": "Inrikessäkerhetsministern Markwayne Mullin har skrivit ett pm där migrationsmyndigheten ICE får rätt att utreda skjutningar som de egna agenterna gjort.",
+   "means": "Beskedet kommer efter frustration på justitiedepartementet och FBI över hur skjutningar med migrationsagenter ska utredas, skriver New York Times. ICE har ökat sina insatser kraftigt under Trumps andra period, och flera skjutningar i år har fått kongressledamöter att kräva svar av Mullin.",
+   "timeline": [
+    {
+     "d": "Juli 2026",
+     "t": "Senatorer kräver svar om dödliga ICE-skjutningar"
+    },
+    {
+     "d": "Sept 2026",
+     "t": "Ny skjutning i Austin väcker frågor"
+    },
+    {
+     "d": "I dag",
+     "t": "Pm: ICE ska utreda sig självt"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-ice-memo-bkwm/10dc-ice-memo-bkwm-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html"
+    }
+   ]
+  },
+  {
+   "theme": "Politik",
+   "title": "Netanyahu lovar att fälla Eisenkots regering",
+   "what": "Benjamin Netanyahu, som förlorade makten i veckan, kallar den nya regeringen en katastrof. Han har uppmanat till massprotester och lovar att fälla den.",
+   "means": "Netanyahu har kommit tillbaka förr. När han förlorade makten 2021 lovade han att återvända, och efter drygt ett år var han premiärminister igen. Eisenkots regering är en minoritetsregering och kan vara skör. Men den här gången står Netanyahu utan regeringsmakten, och frågan är om det blir hans sista strid.",
    "timeline": [
     {
      "d": "Juni 2021",
-     "t": "Explosioner vid vapenfabrik ger evakuering"
+     "t": "Netanyahu förlorar makten första gången"
     },
     {
-     "d": "Nov 2021",
-     "t": "Två arbetare dör i ammunitionsfabrik"
+     "d": "Dec 2022",
+     "t": "Tillbaka som premiärminister"
     },
     {
-     "d": "I dag",
-     "t": "Explosioner vid fabrik utanför Belgrad"
+     "d": "10 dec",
+     "t": "Eisenkot tar över, Netanyahu ute"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/13/multimedia/12serbia-explosion-live-promo-start/13serbia-explosion-live-header-start-pjhv-mediumSquareAt3X.jpg",
+   "img": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-israel-netanyahu-01-lvmw/12int-israel-netanyahu-01-lvmw-mediumSquareAt3X.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion"
+     "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html"
     },
     {
      "name": "DN",
-     "url": "https://www.dn.se/varlden/manga-skadade-i-explosion-i-serbien/"
+     "url": "https://www.dn.se/varlden/nathan-shachar-netanyahu-ar-besegrad-men-har-atervant-forr/"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
-    }
-   ]
-  },
-  {
-   "theme": "Sverige",
-   "title": "Ebba Busch: personskyddet går för långt och skapar otrygghet",
-   "what": "Utrikesminister Ebba Busch kritiserar skyddet hon och familjen fått sedan en man tog sig in i hennes hem. Hon säger att hotbilden inte motiverar det.",
-   "means": "Det är ovanligt att en minister offentligt säger emot det skydd hon får. Busch säger att en del av åtgärderna gör det mer otryggt för henne och hennes två barn. Personskyddet för statsråd sköts av Säpo, som bedömer hotbilden. Frågan är hur skyddet ska vägas mot ett vanligt familjeliv.",
-   "timeline": [
-    {
-     "d": "2015",
-     "t": "Ebba Busch blir partiledare för KD"
-    },
-    {
-     "d": "4 dec",
-     "t": "Hon utses till utrikesminister"
-    },
-    {
-     "d": "Helgen",
-     "t": "En man tar sig in i hennes hem"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/bfc20a5f-0835-406d-a09e-c238cafc219e.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/busch-om-personskyddet-gar-for-langt-skapar-otrygghet/"
-    }
-   ]
-  },
-  {
-   "theme": "Ekonomi",
-   "title": "Irankriget kan ha satt fart på en ny energiordning",
-   "what": "Höga olje- och gaspriser under Irankriget har fått länder och hushåll att satsa på elbilar och solpaneler. Frågan är om det håller i sig när bränslet blir billigare.",
-   "means": "Precis som oljekriserna på 1970-talet har kriget visat hur sårbart det är att vara beroende av importerad olja och gas. Investeringarna i teknik som skyddar mot prischocker har ökat. Men när oljepriset faller blir det billigare att fortsätta som förut, och då kan omställningen bromsa in.",
-   "timeline": [
-    {
-     "d": "1973",
-     "t": "Oljekrisen får länder att spara energi"
-    },
-    {
-     "d": "2026",
-     "t": "Irankriget driver upp olje- och gaspriset"
-    },
-    {
-     "d": "November",
-     "t": "Billigare olja, inflationen i USA sjunker"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/12/multimedia/12biz-energy-outlook--01-bwml/12biz-energy-outlook--01-bwml-mediumSquareAt3X-v2.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html"
-    },
-    {
-     "name": "NPR",
-     "url": "https://npr.org/2026/07/09/nx-s1-5872786/iran-war-evs-solar-energy-transition"
-    }
-   ]
-  },
-  {
-   "theme": "Teknik",
-   "title": "Ryskt bolag säger att det gjort duvor till drönare",
-   "what": "Moskvabolaget Neiry påstår att hjärnimplantat gör duvor till fjärrstyrda fotodrönare. Forskare tvivlar på att tekniken fungerar som det sägs.",
-   "means": "Idén är att styra fågelns flygriktning med elektriska signaler i hjärnan, medan en kamera på ryggen filmar. Bolaget har inte visat data som andra forskare kan granska. Experter ifrågasätter också etiken. Att använda djur i spaning är inte nytt: brevduvor bar kameror redan före första världskriget.",
-   "timeline": [
-    {
-     "d": "1907",
-     "t": "Tysk apotekare fäster kameror på brevduvor"
-    },
-    {
-     "d": "Feb 2026",
-     "t": "Neiry visar upp sina duvor"
-    },
-    {
-     "d": "I dag",
-     "t": "Forskare sågar påståendena"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/11/science/11sci-pigeon-drones/11sci-pigeon-drones-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/12/world/europe/a-company-says-it-has-turned-pigeons-into-drones-scientists-are-crying-foul.html"
-    },
-    {
-     "name": "CNN",
-     "url": "https://keyt.com/news/national-world/cnn-world/2026/12/06/a-russian-firm-claims-it-has-turned-pigeons-into-drones-the-science-and-ethics-are-dubious/"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Modi i Kanada för första gången sedan 2015, vill få handelsavtal",
-   "what": "Indiens premiärminister Narendra Modi höll ett stort möte i Toronto. I dag, lördag, söker han ett handelsavtal i Ottawa.",
-   "means": "Relationen bröt nästan samman 2023, när Kanada anklagade Indien för att ligga bakom mordet på sikhledaren Hardeep Singh Nijjar. Mark Carney har sedan försökt laga den. Båda länderna har drabbats av Trumps tullar och söker nya handelspartner. Modi reser sedan vidare till USA.",
-   "timeline": [
-    {
-     "d": "2023",
-     "t": "Kanada pekar ut Indien för mordet på Nijjar"
-    },
-    {
-     "d": "Mars 2026",
-     "t": "Carney i Indien, avtal om uran"
-    },
-    {
-     "d": "I går",
-     "t": "Modi håller möte i Toronto"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-canada-rally-top-modi-01-ckjb/11int-canada-rally-top-modi-01-ckjb-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/3/2/india-canada-aim-for-trade-pact-by-year-end-agree-uranium-deal"
-    }
-   ]
-  },
-  {
-   "theme": "Sverige",
-   "title": "Svårt sjuka barn kan förlora sina boenden efter Ivos granskning",
-   "what": "Ivo vill stänga flera LSS-hem för barn med svåra funktionsnedsättningar. Skälet är att kommunerna slarvat med registerkontroller av personalen.",
-   "means": "Registerkontrollen ska hindra att personer som dömts för vissa brott arbetar med barn. Men en stängning drabbar barnen, som kan tvingas flytta från personal de känner. Uddevalla är en av kommunerna som riskerar att få stänga. I Ösmo stängde Ivo tidigare fyra LSS-hem med bara nio dagars varsel.",
-   "timeline": [
-    {
-     "d": "2011",
-     "t": "Krav på registerkontroll i LSS-hem för barn"
-    },
-    {
-     "d": "Tidigare",
-     "t": "Ivo stänger fyra LSS-hem i Ösmo"
-    },
-    {
-     "d": "Nu",
-     "t": "Fler hem hotas, bland annat i Uddevalla"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/b7ac040b-6222-4815-880e-06bd5f5bf412.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/svart-sjuka-barn-kan-tvingas-flytta-efter-ivos-tillsyn/"
-    },
-    {
-     "name": "SVT",
-     "url": "https://svt.se/nyheter/lokalt/stockholm/ivo-stanger-fyra-lss-boenden-i-osmo-med-nio-dagars-varsel-inte-bra-for-barnen"
-    }
-   ]
-  },
-  {
-   "theme": "Samhälle",
-   "title": "Världens äldsta människa, Ethel Caterham, är död, 117 år gammal",
-   "what": "Britten Ethel Caterham har dött, 117 år gammal. Hon var den första britten som nådde den åldern.",
-   "means": "Caterham föddes 1909 och var den sista levande människan som fötts under kung Edvard VII, drottning Victorias son. Hon blev världens äldsta 2025 och bodde på ett äldreboende i Surrey. Titeln går nu till en amerikan. Allt fler blir mycket gamla, och Japan har flest hundraåringar i världen.",
-   "timeline": [
-    {
-     "d": "1909",
-     "t": "Ethel Caterham föds i England"
-    },
-    {
-     "d": "2025",
-     "t": "Hon blir världens äldsta levande person"
-    },
-    {
-     "d": "Aug 2026",
-     "t": "Hon fyller 117 år"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/11/multimedia/11xp-caterham-wvch/11xp-caterham-wvch-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html"
-    },
-    {
-     "name": "Guinness World Records",
-     "url": "https://www.guinnessworldrecords.com/news/2026/12/worlds-oldest-person-ethel-caterham-dies-at-age-117-just-weeks-before-christmas"
-    },
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/japan-svammar-over-av-100-aringar-tidigare-kamikazepilot-berattar-hemligheten/"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Kim Jong-un kan ha en äldre son, säger Sydkorea",
-   "what": "Sydkoreas underrättelsetjänst tror att Nordkoreas ledare har en hemlig son som är äldre än dottern Kim Ju-ae. Hon har setts som trolig efterträdare.",
-   "means": "Nordkorea har styrts av samma familj i tre generationer, och vem som tar över är en av världens mest bevakade frågor. Dottern har länge visats upp vid Kims sida. Uppgiften om en son är inte ny men har aldrig bekräftats. Enligt sydkoreanska medier tror underrättelsetjänsten ändå inte att sonen blir efterträdare.",
-   "timeline": [
-    {
-     "d": "2011",
-     "t": "Kim Jong-un tar över efter sin far"
-    },
-    {
-     "d": "Nov 2022",
-     "t": "Dottern Kim Ju-ae visas upp för första gången"
-    },
-    {
-     "d": "2023",
-     "t": "Sydkorea: Kims äldsta barn är en son"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/5cc5bc66-a726-4b35-8e2b-f52dfaf06617.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/uppgifter-diktatorn-kim-jong-un-kan-ha-en-hemlig-son/"
-    },
-    {
-     "name": "Korea JoongAng Daily",
-     "url": "https://www.koreajoongangdaily.com/korea/nis-says-kim-jonguns-possible-older-son-wont-be-successor/13007587"
-    }
-   ]
-  },
-  {
-   "theme": "Teknik",
-   "title": "Ryanair, Norwegian och Wizz Air hackade, se upp för falska mejl",
-   "what": "Mejl- och bokningsuppgifter för hundratusentals resenärer har stulits från tre lågprisflygbolag. Risken är att uppgifterna används för att lura folk.",
-   "means": "Med riktiga bokningsuppgifter kan bedragare skriva mejl som ser äkta ut, till exempel om en extra avgift för resan. Den som klickar kan lämna ut kortuppgifter. DN:s råd är att inte klicka på länkar i oväntade utskick, utan att logga in direkt hos flygbolaget och kontrollera bokningen där.",
-   "timeline": [
-    {
-     "d": "2019",
-     "t": "Wizz Air nollställer lösenord för miljontals"
-    },
-    {
-     "d": "Nyligen",
-     "t": "Tre flygbolag drabbas av dataläckor"
-    },
-    {
-     "d": "I dag",
-     "t": "DN varnar för falska utskick"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/0af9f3ba-f3d2-49ac-aa4f-2ce2c4c4a22b.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/ekonomi/flera-lagprisflygbolag-hackade-se-upp-for-bedragerier/"
-    }
-   ]
-  },
-  {
-   "theme": "Böcker",
-   "title": "Mats Jonsson skriver kapitlet som saknades i Hey Princess",
-   "what": "Serietecknaren Mats Jonsson har gjort ”Not forever”, en återresa till Stockholm strax före millennieskiftet. DN:s Jonas Thente har läst den med förtjusning.",
-   "means": "”Hey Princess” från 2001 handlade om en ung man från Norrland som flyttar till Stockholm och letar efter kärlek. Den blev en klassiker i svensk självbiografisk serie. Nu fyller Jonsson i ett kapitel han inte hann med då. Han har senare skrivit om bland annat sin familjs samiska rötter.",
-   "timeline": [
-    {
-     "d": "2001",
-     "t": "Hey Princess kommer ut"
-    },
-    {
-     "d": "2021",
-     "t": "När vi var samer, om familjens rötter"
-    },
-    {
-     "d": "Nu",
-     "t": "Not forever fyller i luckan"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/c90d6017-38e4-4897-ab2f-29c6d3c7e305.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/kultur/minnesvard-aterresa-till-vara-drommars-stad-strax-fore-millenniebuggen/"
-    }
-   ]
-  },
-  {
-   "theme": "Fotboll",
-   "title": "Premiärminister Burnham har mött City-ägarna 54 gånger",
-   "what": "Andy Burnham har träffat Manchester Citys ägare från Abu Dhabi 54 gånger, visar en lista från hans kansli. Den släpptes efter hårt politiskt tryck.",
-   "means": "Burnham var tidigare borgmästare i Manchester och har stått nära klubben. Nu har City fällts i det stora målet om brott mot ekonomiska regler, och en myndighet granskar klubbens bokföring. Oppositionen har anklagat honom för att dölja möten. Frågan är om han kan hålla avstånd till fallet.",
-   "timeline": [
-    {
-     "d": "Okt 2026",
-     "t": "Burnham lovar att redovisa sina City-möten"
-    },
-    {
-     "d": "Dec 2026",
-     "t": "958 sidor lång dom mot City publiceras"
-    },
-    {
-     "d": "I går",
-     "t": "Listan med 54 möten släpps"
-    }
-   ],
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/11132728/GettyImages-1167404312-e1797013667800.jpg",
-   "sources": [
-    {
-     "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7855934/2026/12/11/andy-burnham-prime-minister-manchester-city-ownership-dossier-meetings/"
-    },
-    {
-     "name": "ITV News",
-     "url": "https://www.itv.com/news/2026-10-11/burnham-to-publish-details-of-all-meetings-with-scandal-hit-manchester-city"
+     "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster"
     }
    ]
   },
   {
    "theme": "Vetenskap",
-   "title": "Snöflugan lever i kyla som borde döda den",
-   "what": "Snöflugor är aktiva i minusgrader som dödar de flesta djur. De klarar det genom att låna knep från både fiskar och däggdjur.",
-   "means": "De vinglösa flugorna kryper över snön mitt i vintern. Forskare har visat att de har frostskyddsproteiner som liknar dem hos fiskar i polarhav, som hindrar iskristaller från att växa. När det blir riktigt kallt kan de också skapa egen värme i korta pulser, ungefär som däggdjur.",
-   "img": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Default.webp",
-   "sources": [
+   "title": "Udda trestjärnesystem nära jorden borde inte finnas",
+   "what": "Astronomer har hittat ett system med tre stjärnor bara 28 ljusår bort: en röd dvärg och två vita dvärgar. Det är så ovanligt att forskarna förvånas över att det finns.",
+   "means": "Vita dvärgar är resterna av stjärnor som brunnit ut. På vägen dit sväller stjärnor upp kraftigt, vilket brukar störa grannar i ett tätt system. Att trion ändå hänger ihop säger något om hur stjärnor åldras i par och grupper. Eftersom systemet ligger så nära kan det studeras i detalj.",
+   "timeline": [
     {
-     "name": "Quanta",
-     "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/"
+     "d": "Nov 2026",
+     "t": "Upptäckten presenteras"
     },
     {
-     "name": "Northwestern University",
-     "url": "https://www.mccormick.northwestern.edu/news/articles/2026/03/some-like-it-cold-snow-flies-create-their-own-heat-to-avoid-freezing/"
+     "d": "I dag",
+     "t": "New York Times rapporterar"
+    }
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/12/science/space/closest-triple-star-system.html"
+    },
+    {
+     "name": "Universe Today",
+     "url": "https://www.universetoday.com/articles/a-triple-star-system-that-shouldnt-exist-only-28-light-years-from-earth"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Över 50 döda när fängelse i Jemen bombades",
+   "what": "Ett anfall mot ett fängelse som huthierna kontrollerar i Jemen har dödat minst 57 människor. Huthierna lägger skulden på Saudiarabien.",
+   "means": "Anfallet kom några dagar efter att huthierna, som stöds av Iran, träffat en skyskrapa mitt i Riyad. Saudiarabien har sagt att landet slår tillbaka mot huthiernas attacker. Fängelser har drabbats förut: 2022 dödades över 70 i ett flyganfall mot ett fängelse i Saada.",
+   "timeline": [
+    {
+     "d": "Jan 2022",
+     "t": "Flyganfall mot fängelse i Saada"
+    },
+    {
+     "d": "9 dec",
+     "t": "Huthierna träffar Kingdom Tower i Riyad"
+    },
+    {
+     "d": "I dag",
+     "t": "Minst 57 döda i fängelseanfall"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-Yemen-prison-btpc/12int-Yemen-prison-btpc-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html"
+    }
+   ]
+  },
+  {
+   "theme": "Sverige",
+   "title": "Staten får mer i moms på elen än elstödet kostar",
+   "what": "När elpriset stiger ökar också statens momsintäkter. De extra pengarna är många gånger större än det elstöd regeringen betalar ut.",
+   "means": "Det är 25 procents moms på el, så varje höjning av priset ger staten mer. Elstödet ger alltså tillbaka bara en liten del. Det märks mest i södra Sverige, där priserna är högst och där en villaägare i Skåne kan betala mycket mer i vinter.",
+   "timeline": [
+    {
+     "d": "2022",
+     "t": "Första elstödet efter energikrisen"
+    },
+    {
+     "d": "Dec 2026",
+     "t": "Regeringens budget med nytt elstöd"
+    },
+    {
+     "d": "I dag",
+     "t": "Momsen visar sig ge staten mer"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/ad8eabe0-2fad-4896-a5bb-72ae38a24b8b.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/ekonomi/stigande-momsintakter-mangfalt-hogre-an-elstodet/"
+    }
+   ]
+  },
+  {
+   "theme": "Kultur",
+   "title": "Dramaten sätter upp El Akkads bok om Gaza",
+   "what": "Omar El Akkads bok om västvärldens hållning till Gaza har blivit teater på Dramaten. DN:s kritiker kallar den en skoningslös uppgörelse.",
+   "means": "Boken heter på svenska ”En dag kommer alla alltid att ha varit mot det här”. Titeln syftar på att människor i efterhand brukar säga att de var emot ett övergrepp. El Akkad är egyptisk-kanadensisk journalist, och boken vann National Book Award 2025. Uppsättningen granskar språket som används om kriget.",
+   "timeline": [
+    {
+     "d": "2025",
+     "t": "Boken kommer ut på engelska"
+    },
+    {
+     "d": "Nov 2025",
+     "t": "Vinner National Book Award"
+    },
+    {
+     "d": "I dag",
+     "t": "DN recenserar uppsättningen"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/509ab62e-5712-4f89-b1cc-daf06466058c.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/kultur/skoningslos-uppgorelse-med-vastvarldens-sprak-om-gaza/"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Kaliningrad har blivit en ny konfliktpunkt mellan Ryssland och Europa",
+   "what": "Putin har lovat mer militär i Kaliningrad. Han anklagar Europa för att planera att ta exklaven eller skära av den från Ryssland.",
+   "means": "Kaliningrad ligger mellan Polen och Litauen, utan landförbindelse med resten av Ryssland. Mellan exklaven och Belarus går Suwałkikorridoren, en smal landremsa som är Baltikums enda landväg till övriga Nato. Den ses som en av alliansens svagaste punkter, och därför oroar varje rysk upprustning där.",
+   "timeline": [
+    {
+     "d": "1945",
+     "t": "Röda armén intar tyska Königsberg"
+    },
+    {
+     "d": "2004",
+     "t": "Polen och Litauen med i Nato och EU"
+    },
+    {
+     "d": "I veckan",
+     "t": "Putin lovar mer militär i exklaven"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-russia-kaliningrad-plzq/12int-russia-kaliningrad-plzq-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html"
+    },
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/michael-winiarski-sa-utnyttjas-kaliningrad-i-konflikten-med-nato/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin"
+    }
+   ]
+  },
+  {
+   "theme": "Ekonomi",
+   "title": "USA:s press på Sydostasien kan bli Mexikos chans",
+   "what": "Nya amerikanska tullar och chipregler slår mot Sydostasien, av oro för att varor och AI-chip når Kina den vägen. Mexiko hoppas kunna ta över en del av tillverkningen.",
+   "means": "Länder som Vietnam och Malaysia växte när företag flyttade fabriker från Kina. Nu misstänker USA att de blivit en omväg för Kina, och Nvidia har pausat leveranser av chip till regionen. Mexiko ligger nära USA och har frihandel med landet, vilket kan locka företag som vill undvika tullarna.",
+   "timeline": [
+    {
+     "d": "2018",
+     "t": "Handelskriget får fabriker att lämna Kina"
+    },
+    {
+     "d": "Nov 2026",
+     "t": "Nvidia pausar chip till Sydostasien"
+    },
+    {
+     "d": "I dag",
+     "t": "Mexiko ser en öppning"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-asia-latam-01-kmhw/11int-asia-latam-01-kmhw-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+    }
+   ]
+  },
+  {
+   "theme": "Sport",
+   "title": "Samuelsson fick tredjeplatsen efter juryns beslut",
+   "what": "Sebastian Samuelsson blev först fyra i jaktstarten i Le Grand-Bornand. Juryn gav honom sedan tredjeplatsen efter att fransmannen Eric Perrot stängt in honom på upploppet.",
+   "means": "Perrot hindrade Samuelsson i spurten, och juryn ändrade därför resultatet. Hos damerna bommade Elvira Öberg ett skott i sista stående skyttet och missade segern. Samuelsson vann sprinten i torsdags.",
+   "timeline": [
+    {
+     "d": "Torsdag",
+     "t": "Samuelsson vinner sprinten"
+    },
+    {
+     "d": "I dag",
+     "t": "Öberg bommar bort segern"
+    },
+    {
+     "d": "I dag",
+     "t": "Juryn ger Samuelsson pallplats"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/44f96e56-813a-49ea-9cf3-fa1ffdac5dac.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sport/vandningen-samuelsson-pa-pallen-efter-drama/"
+    }
+   ]
+  },
+  {
+   "theme": "Fotboll",
+   "title": "Hugo Lloris slutar, Frankrikes världsmästarkapten",
+   "what": "Målvakten Hugo Lloris, 39 år, avslutar karriären. Han ledde Frankrike till VM-guld 2018 och spelar i dag i LAFC i USA.",
+   "means": "Lloris har spelat flest Premier League-matcher av alla i Tottenham, 361 stycken. Han kom till klubben 2012 och var lagkapten i många år, men vann aldrig någon stor titel med Spurs. Han lämnade för Los Angeles 2024. I kväll spelar Manchester City mot Chelsea i Premier League.",
+   "timeline": [
+    {
+     "d": "2012",
+     "t": "Kommer till Tottenham från Lyon"
+    },
+    {
+     "d": "2018",
+     "t": "Lyfter VM-pokalen som Frankrikes kapten"
+    },
+    {
+     "d": "I går",
+     "t": "Meddelar att han slutar"
+    }
+   ],
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2022/10/25113245/GettyImages-999517164-scaled.jpg",
+   "sources": [
+    {
+     "name": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7856152/2026/12/11/hugo-lloris-retirement-lafc-france-tottenham/"
+    }
+   ]
+  },
+  {
+   "theme": "Samhälle",
+   "title": "Den nya rashygienen säljs som ett val för föräldrar",
+   "what": "Företag erbjuder att rangordna embryon efter förväntad intelligens och hälsa. I Guardian Long Read frågar Jan Grue vad det säger om vår syn på människovärde.",
+   "means": "På 1900-talet ville stater förbättra befolkningen med tvång, och Sverige steriliserade tusentals. Den nya varianten kallas liberal eugenik: ingen tvingas, föräldrar köper själva. Grue är norsk författare och har själv en funktionsnedsättning. Han ser oroande likheter med den gamla jakten på perfekta människor.",
+   "timeline": [
+    {
+     "d": "1934",
+     "t": "Sverige inför steriliseringslag"
+    },
+    {
+     "d": "1976",
+     "t": "Tvångssteriliseringen upphör"
+    },
+    {
+     "d": "2026",
+     "t": "Bolag säljer urval av embryon"
+    }
+   ],
+   "img": "https://i.guim.co.uk/img/media/6991475377c0d8fb27941596fd196b4e2ad59ad5/0_630_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=7fa9558a8e5425bfdd930d6812d5fd92",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/news/audio/2026/nov/23/would-you-pay-to-have-the-best-baby-liberal-eugenics-and-the-troubling-quest-for-human-perfection-podcast"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/05/06/nx-s1-5704317/genetic-embryo-screening"
     }
    ]
   }
  ],
  "quiz": [
   {
-   "q": "Varför kan Ivo stänga LSS-hem för svårt sjuka barn?",
+   "q": "Varför oroar rysk upprustning i Kaliningrad Nato särskilt?",
    "a": [
-    "Kommunerna har slarvat med registerkontroller",
-    "Hemmen saknar tillstånd för barn",
-    "Personalen har strejkat"
-   ],
-   "r": 0
-  },
-  {
-   "q": "Vad bröt nästan relationen mellan Kanada och Indien 2023?",
-   "a": [
-    "En tvist om tullar på bilar",
-    "Mordet på sikhledaren Nijjar",
-    "Ett avbrutet uranavtal"
+    "Exklaven har Rysslands största hamn",
+    "Den ligger vid Baltikums enda landväg",
+    "Den gränsar till Finland"
    ],
    "r": 1
   },
   {
-   "q": "Hur klarar snöflugor stark kyla?",
+   "q": "Varför får staten mer pengar när elpriset stiger?",
    "a": [
-    "De gräver ner sig djupt i marken",
-    "De fryser och tinar upp på våren",
-    "Frostskyddsproteiner och egna värmepulser"
+    "Elstödet sänks automatiskt",
+    "Staten äger alla elbolag",
+    "Momsen tas ut på ett högre pris"
    ],
    "r": 2
+  },
+  {
+   "q": "Vad gör trestjärnesystemet nära jorden så förvånande?",
+   "a": [
+    "Två döda stjärnor borde ha splittrat det",
+    "Alla tre är svarta hål",
+    "Det har tolv planeter"
+   ],
+   "r": 0
   }
  ]
 }
