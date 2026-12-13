@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-13T05:13:24Z",
+ "fetched": "2026-12-13T06:09:19Z",
  "report": {
-  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 14,
+  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 16,
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 56,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 31,
-  "https://www.dn.se/rss/": 119,
-  "https://www.nytimes.com/athletic/rss/news/": 27,
+  "https://www.dn.se/rss/": 118,
+  "https://www.nytimes.com/athletic/rss/news/": 29,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
@@ -53,11 +53,21 @@
   {
    "feed": "nyt",
    "source": "New York Times",
+   "title": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course",
+   "link": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html",
+   "desc": "The decision was part of a larger confrontation over the future of East Potomac Park, where President Trump wants to build a championship-level course.",
+   "img": "https://static01.nyt.com/images/2026/12/12/multimedia/12dc-golf-bvkj/12dc-golf-bvkj-mediumSquareAt3X.jpg",
+   "t": 1797141722000,
+   "theme": "Politik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
    "title": "New Yorkers Gather, With Candles and Song, for Liang Jiecai’s Vigil",
    "link": "https://www.nytimes.com/2026/12/12/nyregion/liang-jiecai-vigil-nyc.html",
    "desc": "The gathering was one of several across the country organized to memorialize Mr. Liang and to combat anti-Asian hate.",
    "img": "https://static01.nyt.com/images/2026/12/12/multimedia/12met-liang-vigil-topart-01-tzmk/12met-liang-vigil-topart-01-tzmk-mediumSquareAt3X.jpg",
-   "t": 1797124566000,
+   "t": 1797139948000,
    "theme": ""
   },
   {
@@ -133,11 +143,21 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Picking the Most Corrupt Moment of 2026 Was Hard. But We Did It.",
-   "link": "https://www.nytimes.com/2026/12/12/opinion/losers-winners-politics-2026.html",
-   "desc": "Who won 2026? Who lost it? Our year-end list.",
-   "img": "https://static01.nyt.com/images/2026/12/12/opinion/12opinions-roundtable-image/12opinions-roundtable-image-mediumSquareAt3X-v3.png",
-   "t": 1797084929000,
+   "title": "Please Save Me From Productivity",
+   "link": "https://www.nytimes.com/2026/12/13/opinion/efficiency-saving-time-christmas.html",
+   "desc": "The efficiency economy is booming. But what we save in time, we lose in the togetherness we create in the messy inefficiency of human effort.",
+   "img": "https://static01.nyt.com/images/2026/12/13/opinion/13mccaulley-image/13mccaulley-image-mediumSquareAt3X.png",
+   "t": 1797141605000,
+   "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "How to Understand Gen Z",
+   "link": "https://www.nytimes.com/2026/12/11/opinion/gen-z-mental-health-speechwriter-pandemic.html",
+   "desc": "The panic over Gen Z says as much about older generations as it does about us.",
+   "img": "https://static01.nyt.com/images/2026/12/11/opinion/11ChanThumbnail/11ChanThumbnail-mediumSquareAt3X-v3.jpg",
+   "t": 1797055515000,
    "theme": ""
   },
   {
@@ -969,6 +989,36 @@
    "img": "",
    "t": 1796854601000,
    "theme": "Vetenskap"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Björn Wiman: Regeringen borde lära sig av småknattarna i Södertälje",
+   "link": "https://www.dn.se/kultur/bjorn-wiman-regeringen-borde-lara-sig-av-smaknattarna-i-sodertalje/",
+   "desc": "Nobelpristagaren Anne Carson besöker Rinkeby och småknattar lär sig läsa på Läslandet i Södertälje. Det är verksamheter som är lika viktiga för Sverige som försvarssatsningar eller infrastruktur, skriver Björn Wiman.",
+   "img": "https://static.bonniernews.se/ba/0adbeca2-f0ed-4a75-9253-2ff5b6681e4d.jpeg?io=1&width=1000",
+   "t": 1797139853000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Nitlotten var julklappen förbundet inte ville ha",
+   "link": "https://www.dn.se/sport/nitlotten-var-julklappen-forbundet-inte-ville-ha/",
+   "desc": "Esks elva, vecka 50. DN-sportens krönikör Johan Esk om veckan som varit.",
+   "img": "https://static.bonniernews.se/ba/a9a3b153-da9a-4fe9-a836-8f387b804580.jpeg?io=1&width=1000",
+   "t": 1797139832000,
+   "theme": "Sport"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Johan Esk: Sveriges första ”supporterminister” borde få ståplats att jubla",
+   "link": "https://www.dn.se/sport/johan-esk-sveriges-forsta-supporterminister-borde-fa-staplats-att-jubla/",
+   "desc": "När Sveriges nya idrottsminister pratar låter det som en röst från en allsvensk ståplatsläktare. Inte så konstigt. Nike Örbrink har stått där.",
+   "img": "https://static.bonniernews.se/ba/2e423fe1-94f5-498c-a0d1-e2a0c7ee03da.jpeg?io=1&width=1000",
+   "t": 1797139826000,
+   "theme": "Sport"
   },
   {
    "feed": "dn",
@@ -2043,46 +2093,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Filmlistan vecka 50: ”Dante & miljonerna” är ny på bio",
-   "link": "https://www.dn.se/kultur/filmlistan-vecka-50-dante-miljonerna-ar-ny-pa-bio/",
-   "desc": "Linda Hambäcks animerade barnthriller ”Dante & miljonerna” hamnar högt denna vecka. DN:s filmredaktör Helena Lindblad listar veckans bästa filmer som går upp på biograferna.",
-   "img": "https://static.bonniernews.se/ba/05cca444-26c3-49ce-8f71-9bcb4e7f5605.jpeg?io=1&width=1000",
-   "t": 1796976685000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Västlänken firas – men kampen om notan skärps",
-   "link": "https://www.dn.se/ekonomi/vastlanken-firas-men-kampen-om-notan-skarps/",
-   "desc": "Vad invigs med sång av Idolvinnare, operasopran och luciakör och kostar tio miljoner kronor per meter? Svar: Västlänken, ”Göteborgs tunnelbana”. Bakom helgens festligheter pågår en djup konflikt om hur jättenotan ska betalas där stora advokatbyråer är vinnare. Västlänkenchefen säger samtidigt att öppningen av hela projektet kan försenas ytterligare efter 2030.",
-   "img": "https://static.bonniernews.se/ba/b1b5ac0a-e008-4715-8873-3ce876ffe863.jpeg?io=1&width=1000",
-   "t": 1796976674000,
-   "theme": "Ekonomi"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Minnen av våldet spränger familjen i ”Vindens sång”",
-   "link": "https://www.dn.se/kultur/minnen-av-valdet-spranger-familjen-i-vindens-sang/",
-   "desc": "En kvinnlig läkare med kurdiska rötter brinner för jobbet men glömmer man och barn. Svenska Dilan Gwyn lyfter det på ytan stillsamma familjedramat ”Vindens sång” som laddas av historiska minnen av tortyr och förföljelser.",
-   "img": "https://static.bonniernews.se/ba/87df7823-40ae-4a2b-88f9-0ee0444bd9a2.jpeg?io=1&width=1000",
-   "t": 1796976000000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Här dödas ryska soldater som i ett tv-spel – DN på plats i dödliga zonen",
-   "link": "https://www.dn.se/varlden/har-dodas-ryska-soldater-som-i-ett-tv-spel-dn-pa-plats-i-dodliga-zonen/",
-   "desc": "DONETSK LÄN. En efter en dödas ryska soldater på fältet och på den ukrainska ledningscentralen jublar befälhavarna. På skärmarna liknar kriget ett tv-spel – men ute i frontområdet är hotet högst verkligt där drönarna är på ständig jakt efter allt som rör sig. DN har besökt de ukrainska styrkorna i området där Ryssland nu satsar allt på ett genombrott och striderna är några av krigets allra blodigaste.",
-   "img": "https://static.bonniernews.se/ba/dd9d8b4f-349f-433b-99e7-888f32bfb895.jpeg?io=1&width=1000",
-   "t": 1796965588000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Insändare. Flera fördelar med att låta friskvårdsbidraget gälla för kultur",
    "link": "https://www.dn.se/insandare/flera-fordelar-med-att-lata-friskvardsbidraget-galla-for-kultur/",
    "desc": "INSÄNDARE. Hälsa handlar om mer än bara muskler och kondition. Att låta friskvårdspengen omfatta till exempel teater-, bio- och museibesök skulle göra bidraget mer rättvist och låta pengarna komma till större nytta, skriver Gültekin Bover, Botkyrka.",
@@ -2159,6 +2169,36 @@
    "img": "https://static.bonniernews.se/gcs/bilder/podspace/qyfpdztc7qht4mkzodijecezjvfiru2taq6ksfflivdypn3u52la.png?io=1&width=1000",
    "t": 1796688000000,
    "theme": ""
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Man City showed character and personality again. But is it masking deeper flaws under Maresca?",
+   "link": "https://www.nytimes.com/athletic/7857692/2026/12/13/manchester-city-chelsea-premier-league-maresca/",
+   "desc": "The 3-3 draw with Chelsea was a game filled with emotion and drama, leaving Manchester City supporters entertained but not exactly reassured",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/12174200/GettyImages-2309537617-scaled.jpg",
+   "t": 1797139399000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Has Trent Alexander-Arnold's Real Madrid situation become 'unsustainable'?",
+   "link": "https://www.nytimes.com/athletic/7855241/2026/12/13/alexander-arnold-real-madrid-future-valverde/",
+   "desc": "The 28-year-old England international has barely played for the Spanish club this term, with his Uruguayan team-mate preferred at right-back",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/11084432/GettyImages-2306349033-scaled.jpg",
+   "t": 1797139221000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Premier League Forum: Are Liverpool wasting a golden opportunity this season? Are Brentford the second-best team in London?",
+   "link": "https://www.nytimes.com/athletic/7857745/2026/12/13/premier-league-talking-points-man-city-anderson-brentford-london-liverpool-title-race-ipswich-oneil/",
+   "desc": "Our writers analyse key talking points from Saturday's Premier League action ahead of five matches on Sunday",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/12173152/GettyImages-2309544788-scaled-e1797114732810.jpg",
+   "t": 1797138915000,
+   "theme": "Fotboll"
   },
   {
    "feed": "athletic",
@@ -2408,16 +2448,6 @@
    "desc": "The Premier League was seeking to obtain information related to both UEFA's investigation into City and the club's subsequent appeal to CAS.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/05/04102839/GettyImages-1258589971-e1777904943670.jpg",
    "t": 1797006833000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Liverpool confirm Pedro Marques to leave FSG director of football development role",
-   "link": "https://www.nytimes.com/athletic/7855514/2026/12/11/pedro-marques-liverpool-fsg-director-of-football-mallorca/",
-   "desc": "The 44-year-old joined in 2024 as the ownership group restructured but is now set to take up Mallorca's sporting director job.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/11104408/GettyImages-2294344873-scaled-e1797003892566.jpg",
-   "t": 1797004342000,
    "theme": "Fotboll"
   },
   {
