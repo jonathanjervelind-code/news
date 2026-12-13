@@ -1,218 +1,415 @@
 {
-  "date": "2026-12-13",
-  "slot": "lunch",
-  "items": [
+ "date": "2026-12-13",
+ "slot": "kvall",
+ "items": [
+  {
+   "theme": "Politik",
+   "title": "Trump vill få Kina att nedrusta, men Kina bygger ut kärnvapnen",
+   "what": "Trump och Xi Jinping möts på måndag vid G20-mötet i Miami. Trump vill tala om kärnvapen, men nya uppgifter tyder på att Kina bygger ut sin arsenal allt snabbare.",
+   "means": "Trump talar om ”denuklearisering”, alltså att stormakterna ska minska sina kärnvapen. Kina har länge haft långt färre än USA och Ryssland och verkar vilja komma ikapp. På mötet väntas Trump också ta upp amerikanska forskare som hålls fängslade i Kina, samtidigt som USA själv griper kinesiska forskare.",
+   "timeline": [
     {
-      "theme": "Världen",
-      "title": "Så lurade Ukraina ett ryskt forskningsfartyg i en fälla vid Svalbard",
-      "what": "New York Times berättar hur ukrainarna lockade fartyget Professor Molchanov till Svalbard. Där beslagtogs det i september av Norge.",
-      "means": "Beslaget ska hjälpa det ukrainska energibolaget Naftogaz att få betalt. En domstol i Haag dömde 2023 Ryssland att betala fem miljarder dollar för bolagets tillgångar på Krim. Ett fartyg täcker bara en liten del av summan, men visar att ryska tillgångar går att komma åt i andra länder.",
-      "timeline": [
-        { "d": "2014", "t": "Ryssland tar Krim och Naftogaz tillgångar" },
-        { "d": "April 2023", "t": "Domstol i Haag: Ryssland ska betala" },
-        { "d": "Sept 2026", "t": "Norge beslagtar fartyget på Svalbard" }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/13/multimedia/13arctic-ship-01-lcjq/13arctic-ship-01-lcjq-mediumSquareAt3X.jpg",
-      "sources": [
-        { "name": "New York Times", "url": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html" },
-        { "name": "Kyiv Independent", "url": "https://kyivindependent.com/norway-seizes-russian-ship-on-behalf-of-ukraines-naftogaz/" }
-      ]
+     "d": "Dec 2024",
+     "t": "Pentagon: Kina har över 600 stridsspetsar"
     },
     {
-      "theme": "Sverige",
-      "title": "Riksbanken väntas låta räntan vara på onsdag, men höja nästa år",
-      "what": "Ekonomerna tror att Riksbanken lämnar styrräntan på 2 procent i årets sista räntebesked på onsdag. Nästa år väntas den höjas.",
-      "means": "I november höjde Riksbanken räntan för första gången på tre år, från 1,75 till 2 procent. Det betyder att perioden med sänkta räntor är över. För den som har bolån med rörlig ränta blir det alltså troligen dyrare att låna under 2027, om bankernas prognoser stämmer.",
-      "timeline": [
-        { "d": "2024–2025", "t": "Riksbanken sänker räntan flera gånger" },
-        { "d": "Nov 2026", "t": "Första höjningen på tre år, till 2 %" },
-        { "d": "Onsdag", "t": "Årets sista räntebesked" }
-      ],
-      "img": "https://static.bonniernews.se/ba/7db4b3c8-893a-41ec-a211-849060ea3efd.jpeg?io=1&width=1000",
-      "sources": [
-        { "name": "DN", "url": "https://www.dn.se/ekonomi/infor-rantebeskedet-rakna-med-dyrare-lan-nasta-ar/" },
-        { "name": "Riksbanken", "url": "https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2026/styrrantan-hojs-till-2-procent/" }
-      ]
+     "d": "Nov 2026",
+     "t": "Trump, Xi och Putin talar kärnvapen, utan resultat"
     },
     {
-      "theme": "USA",
-      "title": "Mordet i New Yorks tunnelbana har blivit en nationell fråga",
-      "what": "Kocken Jie Cai Liang, 42, misshandlades till döds på väg hem från jobbet i Brooklyns tunnelbana. I helgen hölls minnesstunder på flera håll i USA.",
-      "means": "Tonåringar har åtalats för mordet. Fallet har väckt ilska över våld mot asiatiska amerikaner och satt press på borgmästaren Zohran Mamdani. Trump vill nu att även barn ska kunna dömas till livstids fängelse. Hur de misstänkta straffas kan bli helt olika, eftersom de är olika gamla.",
-      "timeline": [
-        { "d": "Dec 2026", "t": "Liang misshandlas i tunnelbanan" },
-        { "d": "Därefter", "t": "Tonåringar åtalas för mord" },
-        { "d": "I går", "t": "Minnesstunder i flera städer" }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/12/multimedia/12met-liang-vigil-topart-01-tzmk/12met-liang-vigil-topart-01-tzmk-mediumSquareAt3X.jpg",
-      "sources": [
-        { "name": "New York Times", "url": "https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html" },
-        { "name": "DN", "url": "https://www.dn.se/varlden/trump-om-t-banemordet-infor-livstidsstraff-for-barn/" },
-        { "name": "New York Times", "url": "https://www.nytimes.com/2026/12/12/nyregion/liang-jiecai-vigil-nyc.html" }
-      ]
-    },
-    {
-      "theme": "Vetenskap",
-      "title": "Geminiderna når sin topp i natt, och månen stör nästan inte",
-      "what": "Årets bästa stjärnfallsregn, Geminiderna, är som störst natten mot måndag. Månen är bara 17 procent full, så himlen blir mörk.",
-      "means": "De flesta stjärnfall kommer från kometer, men Geminiderna kommer från asteroiden Phaethon, som lämnar efter sig grus i sin bana. När jorden passerar gruset brinner bitarna upp i atmosfären. Under en mörk himmel kan man se över hundra i timmen. Titta bort från stadsljus och ge ögonen tid att vänja sig.",
-      "timeline": [
-        { "d": "1800-talet", "t": "Geminiderna börjar synas" },
-        { "d": "1983", "t": "Asteroiden Phaethon upptäcks" },
-        { "d": "I natt", "t": "Årets topp, med svag måne" }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/13/science/13sci-geminids/13sci-geminids-mediumSquareAt3X.jpg",
-      "sources": [
-        { "name": "New York Times", "url": "https://www.nytimes.com/2026/12/13/science/geminids-meteor-shower-peak.html" },
-        { "name": "NASA", "url": "https://science.nasa.gov/solar-system/meteors-meteorites/geminids" }
-      ]
-    },
-    {
-      "theme": "Världen",
-      "title": "Ett år efter Bondi är Australien fortfarande splittrat",
-      "what": "I morgon är det ett år sedan 15 människor dödades när två män sköt mot ett chanukafirande på Bondi Beach i Sydney.",
-      "means": "Många hoppades att attacken skulle ena landet. Enligt New York Times har det inte blivit så. Premiärminister Albanese säger att årsdagen är mycket svår för judiska australier. Tidningen berättar också om 15-åriga Chaya Dadon, som sprang för att rädda små barn under skjutningen och fortfarande försöker förstå vad som hände.",
-      "timeline": [
-        { "d": "Dec 2025", "t": "Skjutning vid chanukafirande, 15 döda" },
-        { "d": "Början dec", "t": "Tusentals samlas på Bondi Beach" },
-        { "d": "I morgon", "t": "Ett år sedan attacken" }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-oz-anniversary-gzqk/13int-oz-anniversary-gzqk-mediumSquareAt3X.jpg",
-      "sources": [
-        { "name": "New York Times", "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html" },
-        { "name": "New York Times", "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html" },
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/6/australia-remembers-bondi-shooting-victims-almost-one-year-on" }
-      ]
-    },
-    {
-      "theme": "Sverige",
-      "title": "Polisens drönare på taken ger överblick över Stockholm",
-      "what": "DN har besökt polisens kamerabevakningscentral i Stockholm. Därifrån styrs tusentals fasta kameror och drönare som står på tak.",
-      "means": "Kamerorna och drönarna ger polisen överblick medan en utryckning pågår, något DN beskriver som skillnaden mellan liv och död. Under hösten har polisen beslutat om drönarbevakning i allt fler delar av Stockholm. Tekniken väcker också frågor om hur mycket av staden som ska övervakas.",
-      "timeline": [
-        { "d": "Aug 2025", "t": "Drönarbevakning i centrala Stockholm" },
-        { "d": "Hösten", "t": "Bevakningen byggs ut till fler områden" },
-        { "d": "I helgen", "t": "DN besöker kameracentralen" }
-      ],
-      "img": "https://static.bonniernews.se/ba/b7c0a517-7d9f-4aff-8b94-0406f9f02266.jpeg?io=1&width=1000",
-      "sources": [
-        { "name": "DN", "url": "https://www.dn.se/sverige/sa-styrs-polisens-dronare-fran-hemliga-kameracentralen/" },
-        { "name": "Polisen", "url": "https://polisen.se/aktuellt/nyheter/stockholm/2026/december/kamerabevakning-med-dronare-i-stockholms-innerstad2/" }
-      ]
-    },
-    {
-      "theme": "Politik",
-      "title": "Vance: Republikanerna måste ta fattigdomen på allvar",
-      "what": "Vicepresident JD Vance säger att bostäder, sjukvård och inkomstklyftor avgör partiets framtid. Annars kan väljarna vända sig till vänstern.",
-      "means": "Det är Vances svar på förlusten i mellanårsvalet, där Demokraterna vann. Han säger att partiet borde ha gjort något åt sjukvårdskostnaderna innan valet. Vance räknas som en möjlig presidentkandidat 2028, och tonen skiljer sig från Trumps, som oftast har tonat ned hur dyrt det är att leva i USA.",
-      "timeline": [
-        { "d": "Nov 2026", "t": "Republikanerna förlorar mellanårsvalet" },
-        { "d": "Dec 2026", "t": "Vance: ”Sluta slicka såren”" },
-        { "d": "I går", "t": "Sista valen avgörs i Louisiana" }
-      ],
-      "img": "https://static.bonniernews.se/ba/4fb05c3e-5fda-4dc8-9e80-22c9103997f4.jpeg?io=1&width=1000",
-      "sources": [
-        { "name": "DN", "url": "https://www.dn.se/varlden/vance-varnar-republikanerna-maste-ta-fattigdomen-pa-allvar/" },
-        { "name": "WABE", "url": "https://www.wabe.org/vance-tells-republicans-to-stop-licking-our-wounds-after-losses-and-to-address-economic-insecurity/" }
-      ]
-    },
-    {
-      "theme": "Kultur",
-      "title": "Guggenheim öppnar i Abu Dhabi, men hemma i New York går det sämre",
-      "what": "Guggenheim Abu Dhabi, som betalats av Emiraten, har öppnat med pompa. Samtidigt försämras ekonomin för museet i New York.",
-      "means": "Satsningen i Abu Dhabi har kostat runt en miljard dollar och tog nästan 20 år att bli klar. Under tiden har det klassiska museet i New York fått det svårare och har sagt upp personal flera gånger. New York Times frågar om ett museum kan vara ett globalt varumärke och samtidigt sköta sitt eget hus.",
-      "timeline": [
-        { "d": "1959", "t": "Wrights Guggenheim öppnar i New York" },
-        { "d": "2006", "t": "Avtal om museum i Abu Dhabi" },
-        { "d": "Dec 2026", "t": "Abu Dhabi öppnar, New York kämpar" }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/11/multimedia/11cul-new-guggenheim-finances-04-tlvw/11cul-new-guggenheim-finances-04-tlvw-mediumSquareAt3X.jpg",
-      "sources": [
-        { "name": "New York Times", "url": "https://www.nytimes.com/2026/12/13/arts/design/guggenheim-finances-endowment-abu-dhabi.html" },
-        { "name": "Hyperallergic", "url": "https://hyperallergic.com/993439/guggenheim-museum-to-lay-off-20-workers/" }
-      ]
-    },
-    {
-      "theme": "Vetenskap",
-      "title": "Artemis II-besättningen såg saker på månen som kameror missar",
-      "what": "Astronauterna som flög runt månen i våras använde enkla verktyg för att beskriva vad de såg. Nu kommer de första vetenskapliga resultaten.",
-      "means": "Det mänskliga ögat ser färger och ljus på ett annat sätt än kameror. Därför fick besättningen i uppdrag att beskriva månytan, ungefär som upptäcktsresande förr i tiden. NASA:s första rapport visar hur mycket vetenskap människor kan göra på plats. Det är viktigt inför kommande landningar.",
-      "timeline": [
-        { "d": "1972", "t": "Apollo 17, sista bemannade månresan" },
-        { "d": "April 2026", "t": "Artemis II flyger runt månen" },
-        { "d": "Nu", "t": "De första resultaten sammanställs" }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/01/science/00SCI-LUNAR-SCIENCE-promo/00SCI-LUNAR-SCIENCE-promo-mediumSquareAt3X-v2.jpg",
-      "sources": [
-        { "name": "New York Times", "url": "https://www.nytimes.com/2026/12/13/science/artemis-ii-moon-science-results.html" },
-        { "name": "NASA", "url": "https://science.nasa.gov/feature/artemis-ii-preliminary-lunar-science-report/" },
-        { "name": "Science News", "url": "https://sciencenews.org/article/artemis-ii-human-moon-science" }
-      ]
-    },
-    {
-      "theme": "Världen",
-      "title": "Nordkorea bygger skidort för utländska turister nära Kina",
-      "what": "Satellitbilder visar en ny skidort i bergen nära gränsen till Kina. Den ligger intill en gammal bas för ett skidåkande militärförband.",
-      "means": "Nordkorea vill tjäna pengar på turism, en av få inkomster som inte stoppas av sanktionerna. Men landet har varit nästan stängt för utlänningar sedan pandemin. Badorten Wonsan-Kalma öppnade 2025, men utländska turister stängdes snart ute. Kim Jong-un besökte bygget med fru och dotter.",
-      "timeline": [
-        { "d": "2013", "t": "Skidorten Masikryong öppnar" },
-        { "d": "2020", "t": "Gränserna stängs i pandemin" },
-        { "d": "Juli 2025", "t": "Badorten Wonsan-Kalma öppnar" }
-      ],
-      "img": "https://static.bonniernews.se/ba/3df83e3a-df98-40a4-a12c-801493e1c82b.jpeg?io=1&width=1000",
-      "sources": [
-        { "name": "DN", "url": "https://www.dn.se/varlden/nordkorea-bygger-skidort-for-utlandska-turister/" },
-        { "name": "NK News", "url": "https://www.nknews.org/pro/north-korea-building-new-ski-resort-in-holy-land-near-chinese-border-imagery/" }
-      ]
-    },
-    {
-      "theme": "Fotboll",
-      "title": "Netflix köper VM i USA, första gången utan vanlig tv",
-      "what": "Netflix har bjudit över Fox och vunnit rätten att sända herrarnas VM 2030 och 2034 i USA. Turneringen visas då bara via strömning.",
-      "means": "Fox har sänt VM i USA sedan 2018. Nu flyttar världens största idrottsevenemang bakom en betalvägg, vilket enligt uppgifter kostar Netflix runt fyra miljarder dollar. Netflix har redan köpt damernas VM 2027 och 2031 i USA. Det visar hur strömningsjättarna tar över sport som förr var gratis-tv.",
-      "timeline": [
-        { "d": "2018", "t": "Fox börjar sända VM i USA" },
-        { "d": "Dec 2024", "t": "Netflix köper dam-VM 2027 och 2031" },
-        { "d": "I fredags", "t": "Netflix vinner herr-VM 2030 och 2034" }
-      ],
-      "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/11113224/GettyImages-2308785535-scaled.jpg",
-      "sources": [
-        { "name": "The Athletic", "url": "https://www.nytimes.com/athletic/7855589/2026/12/11/netflix-fifa-world-cup-2030-tv-rights-deal/" },
-        { "name": "OPB", "url": "https://www.opb.org/article/2026/12/11/netflix-wins-us-broadcast-rights-to-the-2030-and-2034-men-s-world-cups-ap-sources-say/" }
-      ]
-    },
-    {
-      "theme": "Teknik",
-      "title": "Sellafield: att stänga en kärnkraftsplats tar hundra år",
-      "what": "Inget tillverkas längre på Sellafield i nordvästra England. Guardian Long Read berättar om jobbet att göra platsen säker.",
-      "means": "Sellafield var navet i Storbritanniens kärnvapen- och kärnkraftsprogram. Kvar finns radioaktivt avfall i gamla bassänger och silor, som ingen byggde för att någon gång tömmas. Den brittiska riksrevisionen räknar med att städningen pågår till runt 2125 och kostar 136 miljarder pund. Ingen som jobbar där nu får se slutet.",
-      "timeline": [
-        { "d": "1950-talet", "t": "Plutonium för Storbritanniens atombomb" },
-        { "d": "1957", "t": "Branden i Windscale, värsta olyckan" },
-        { "d": "2125", "t": "Beräknat slut för städningen" }
-      ],
-      "img": "https://i.guim.co.uk/img/media/032236680ff28a433b3a553f56d2fe75cceb09e6/0_888_3189_2550/master/3189.jpg?width=140&quality=85&auto=format&fit=max&s=405e1ff5bd2d83f1d4da80be4b06bcda",
-      "sources": [
-        { "name": "The Guardian", "url": "https://www.theguardian.com/news/audio/2026/nov/25/from-the-archive-dismantling-sellafield-the-epic-task-of-shutting-down-a-nuclear-site-podcast" },
-        { "name": "National Audit Office", "url": "https://www.nao.org.uk/reports/decommissioning-sellafield/" }
-      ]
+     "d": "I morgon",
+     "t": "Trump och Xi möts igen, nu i Miami"
     }
-  ],
-  "quiz": [
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/10/science/00DC-G20-CHINA-NUKES/00DC-G20-CHINA-NUKES-mediumSquareAt3X.jpg",
+   "sources": [
     {
-      "q": "Varför beslagtogs det ryska fartyget Professor Molchanov på Svalbard?",
-      "a": ["Det spionerade på norska kablar", "För att driva in Naftogaz krav för Krim", "Det fiskade olagligt"],
-      "r": 1
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/13/us/politics/trump-wants-denuclearization-china-appears-to-seek-the-opposite.html"
     },
     {
-      "q": "Vad gör Geminiderna ovanliga bland stjärnfallsregn?",
-      "a": ["De kommer från en asteroid, inte komet", "De syns bara från södra halvklotet", "De kommer vart tionde år"],
-      "r": 0
-    },
-    {
-      "q": "Vad är nytt med Netflix VM-affär i USA?",
-      "a": ["Netflix sänder bara damernas VM", "Matcherna visas gratis på nätet", "VM visas bara via strömning"],
-      "r": 2
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html"
     }
-  ]
+   ]
+  },
+  {
+   "theme": "Sverige",
+   "title": "Ilska i Jokkmokk mot norskt AI-datacenter: ”Elpriset först”",
+   "what": "Ett norskt bolag vill bygga ett AI-datacenter i Jokkmokk. Nu växer protesterna på orten, där många vill se skäliga elpriser innan nya elslukare flyttar in.",
+   "means": "AI-bolag från hela världen vill åt billig el i norra Sverige. DN:s Linus Larsson skriver att det inte är en slump: regeringar från både vänster och höger har i åratal lockat datacenter med skattelättnader. Samtidigt klagar hushåll och företag på höga elpriser, och frågan är vem elen i norr ska räcka till.",
+   "timeline": [
+    {
+     "d": "2013",
+     "t": "Facebook öppnar datacenter i Luleå"
+    },
+    {
+     "d": "11 dec",
+     "t": "Skåne kräver hjälp mot höga elpriser"
+    },
+    {
+     "d": "I dag",
+     "t": "Protester mot AI-satsning i Jokkmokk"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/9e2c86b1-be2d-499a-9002-69cdc8624a77.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/ekonomi/ilskan-mot-norsk-ai-satsning-vi-maste-fa-skaliga-elpriser-forst/"
+    },
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/ekonomi/linus-larsson-svenska-politiker-har-baddat-for-fler-elslukande-datacenter-i-aratal/"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Japan rustar för rekordsumma, men det kan öka spänningen",
+   "what": "Japans premiärminister Sanae Takaichi har lagt fram en femårsplan för försvaret på 66,3 biljoner yen. Det är rekord för landet.",
+   "means": "Japan har Kina, Ryssland och Nordkorea som grannar och säger att hoten ökar. Den nya planen är ungefär hälften större än den förra. Statsvetaren Linus Hagström säger till DN att upprustningen också kan få motsatt effekt, eftersom grannarna svarar med att rusta själva. Japans grundlag har sedan kriget begränsat militären.",
+   "timeline": [
+    {
+     "d": "1947",
+     "t": "Japans fredsgrundlag träder i kraft"
+    },
+    {
+     "d": "Dec 2022",
+     "t": "Plan: 43 biljoner yen till försvaret"
+    },
+    {
+     "d": "11 dec",
+     "t": "Takaichi: 66,3 biljoner yen på fem år"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/9f4dfc1a-e769-4059-bea9-59cd506f0d84.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/japan-satsar-miljarder-pa-forsvaret-kan-sla-tillbaka/"
+    },
+    {
+     "name": "The Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/11/japan-takaichi-defense-spending/adcec384-f584-11f1-86fa-1c77a3d526b5_story.html"
+    }
+   ]
+  },
+  {
+   "theme": "Klimat",
+   "title": "Den vita julen blir ovanligare i södra Sverige",
+   "what": "DN har gått igenom hur ofta det varit snö på julafton runt om i landet. I söder blir de vita jularna allt färre.",
+   "means": "Varmare vintrar gör att snön i södra Sverige oftare har smält eller aldrig kommit till jul. Men i norr kan effekten bli den omvända. Ett varmare klimat ger mer nederbörd, och där det fortfarande är kallt nog faller den som snö. SMHI har sett samma mönster: färre vita jular i söder, men fortfarande normalt med julsnö i norr.",
+   "timeline": [
+    {
+     "d": "Dec 2024",
+     "t": "SMHI: färre vita jular i söder"
+    },
+    {
+     "d": "Nov 2026",
+     "t": "Första månaden över två graders uppvärmning"
+    },
+    {
+     "d": "I dag",
+     "t": "DN kartlägger vita jular i hela landet"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/ffb93164-3187-4c74-b165-65a7136269d7.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sverige/allt-farre-vita-jular-i-sverige-sa-ser-forandringen-ut-i-din-del-av-landet/"
+    },
+    {
+     "name": "SMHI",
+     "url": "https://www.smhi.se/nyheter/nyheter/2024-12-16-mindre-sno-och-farre-vita-jular-i-soder-men-fortsatt-normalt-med-julsno-i-norr"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Påven Leo utser sina första kardinaler, en är New Yorks ärkebiskop",
+   "what": "Påven Leo XIV meddelade i dag att han ska göra sju nya kardinaler. En av dem är Ronald Hicks, ärkebiskop i New York.",
+   "means": "Kardinalerna är påvens närmaste rådgivare, och de som är under 80 år väljer nästa påve. Den som utser kardinaler påverkar alltså kyrkans framtid. Leo är den förste påven från USA och har hittills ärvt Franciskus kardinaler. De nya kardinalerna ska enligt Crux få sina röda hattar i februari.",
+   "timeline": [
+    {
+     "d": "Dec 2024",
+     "t": "Franciskus gör 21 nya kardinaler"
+    },
+    {
+     "d": "Maj 2025",
+     "t": "Leo XIV väljs, förste påven från USA"
+    },
+    {
+     "d": "I dag",
+     "t": "Leo meddelar sju nya kardinaler"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-pope-cardinals-pbqm/13int-pope-cardinals-pbqm-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html"
+    },
+    {
+     "name": "Crux",
+     "url": "https://cruxnow.com/vatican/2026/12/leo-xiv-to-create-7-new-cardinals-in-feb-2027/"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/pope-leo-xiv-announces-7-new-cardinals-including-american/"
+    }
+   ]
+  },
+  {
+   "theme": "Ekonomi",
+   "title": "Svenska Roam får pengar till 226 000 elmotorcyklar i Kenya",
+   "what": "Det svenska startupbolaget Roam, som bygger elmotorcyklar i Kenya, har slutit ett klimatavtal med Schweiz. Det ska finansiera 226 000 motorcyklar.",
+   "means": "Enligt Parisavtalet får ett land betala för utsläppsminskningar i ett annat land och räkna in dem i sina egna mål. Schweiz har gjort flera sådana avtal. I Östafrika är motorcykeltaxi ett vanligt sätt att resa, och de flesta går på bensin. Att byta till el kan minska utsläppen och sänka förarnas kostnader.",
+   "timeline": [
+    {
+     "d": "2015",
+     "t": "Parisavtalet tillåter handel med minskningar"
+    },
+    {
+     "d": "April 2022",
+     "t": "Opibus byter namn till Roam"
+    },
+    {
+     "d": "I dag",
+     "t": "Avtal med Schweiz om 226 000 motorcyklar"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/810db8ff-4611-409b-bff5-a17dd6df7da6.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/motor/roam-sakrar-finansieringen-for-226-000-stycken-elmotorcyklar/"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2025-11-19/kenya-e-motorcycle-company-plugs-into-carbon-offsets-trade"
+    }
+   ]
+  },
+  {
+   "theme": "USA",
+   "title": "Nithya Raman blir borgmästare i Los Angeles i dag",
+   "what": "Nithya Raman svärs i dag in som borgmästare i Los Angeles, USA:s näst största stad. Hon har valt bara kvinnor till sin närmaste ledning.",
+   "means": "Raman står för en ny generation i stadens politik. Hon kom in i kommunfullmäktige 2020 och är känd för sitt arbete med hemlöshet och bostäder. Hemlösheten är fortfarande stadens största problem, och hon tar över en splittrad stad. Med nya löften kommer samma gamla svåra frågor, skriver New York Times.",
+   "timeline": [
+    {
+     "d": "2020",
+     "t": "Raman väljs in i stadens fullmäktige"
+    },
+    {
+     "d": "Nov 2026",
+     "t": "Raman vinner borgmästarvalet"
+    },
+    {
+     "d": "I dag",
+     "t": "Raman svärs in som borgmästare"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/13/multimedia/13nat-raman-inauguration-01-gmvb/13nat-raman-inauguration-01-gmvb-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html"
+    },
+    {
+     "name": "LAist",
+     "url": "https://laist.com/news/politics/nithya-raman-los-angeles-mayor-first-hires"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "127 gick ombord på båten mot Kanarieöarna, 44 kom fram",
+   "what": "En träbåt hittades utanför Kanarieöarna. Den hade inte sjunkit, men de flesta av passagerarna saknades. DN försöker ta reda på vad som hände.",
+   "means": "Vägen över Atlanten från Västafrika till Kanarieöarna är en av de farligaste migrationsvägarna i världen. Båtarna är ofta överfulla och kan driva i veckor om motorn går sönder eller bränslet tar slut. Många dör av törst och svält. Hur många som dör vet ingen säkert, eftersom båtar kan försvinna utan spår.",
+   "timeline": [
+    {
+     "d": "2006",
+     "t": "Tiotusentals når Kanarieöarna med båt"
+    },
+    {
+     "d": "2024",
+     "t": "Rekordmånga båtmigranter till öarna"
+    },
+    {
+     "d": "Sept 2026",
+     "t": "Båt med över 80 döda hittas drivande"
+    }
+   ],
+   "img": "https://static.bonniernews.se/cfcdn-screen9/img/D/w/DwvNWQnWbxi8f3-0gSO9GA_fg/image_4.jpg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/127-manniskor-klev-ombord-44-kom-i-land/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/9/3/five-killed-dozens-more-feared-dead-in-boat-adrift-off-canary-islands"
+    }
+   ]
+  },
+  {
+   "theme": "Film",
+   "title": "Lee Majors är död, Sexmiljonersmannen blev 87 år",
+   "what": "Den amerikanske skådespelaren Lee Majors är död. Han var känd som Steve Austin i Sexmiljonersmannen och som stuntmannen i The Fall Guy.",
+   "means": "I Sexmiljonersmannen spelade Majors en astronaut som efter en olycka byggs om med maskindelar och får övermänskliga krafter. Serien blev en stor succé på 1970-talet och en tidig förebild för superhjältar på tv. Han var också gift med Farrah Fawcett, och de var ett av tidens mest kända par.",
+   "timeline": [
+    {
+     "d": "1965",
+     "t": "Genombrott i westernserien Big Valley"
+    },
+    {
+     "d": "1974",
+     "t": "Blir Steve Austin i Sexmiljonersmannen"
+    },
+    {
+     "d": "1981",
+     "t": "Spelar stuntman i The Fall Guy"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/13/obituaries/13majors-lee/13majors-lee-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died"
+    }
+   ]
+  },
+  {
+   "theme": "Samhälle",
+   "title": "Unga skåningar slutar skorra",
+   "what": "Flera studier visar att unga i Skåne byter det bakre r-ljudet mot ett främre. DN:s Anders Svensson undrar om skånskans särart är på väg bort.",
+   "means": "Det bakre, skorrande r-et är ett av de tydligaste dragen i skånskan och i södra Sveriges dialekter. Forskare vid Göteborgs universitet har också studerat hur unga formar en ny sorts skånska. Språk förändras ofta när unga flyttar, möts och tar efter varandra mer än sina föräldrar.",
+   "timeline": [
+    {
+     "d": "Länge",
+     "t": "Bakre r dominerar i Skåne"
+    },
+    {
+     "d": "Senare år",
+     "t": "Studier: unga väljer främre r"
+    },
+    {
+     "d": "I dag",
+     "t": "DN: skorret är på reträtt"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/1c2008a8-b708-4578-8287-e2cfaa1bfc68.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/kultur/anders-svensson-det-ser-ut-som-om-skorret-ar-pa-retratt-i-skane/"
+    },
+    {
+     "name": "Göteborgs universitet",
+     "url": "https://www.gu.se/nyheter/unga-formar-en-ny-sorts-skanska"
+    }
+   ]
+  },
+  {
+   "theme": "Fotboll",
+   "title": "Ødegaard gjorde två när Arsenal vann med 4–1 och drog ifrån",
+   "what": "Arsenal slog Bournemouth med 4–1 på Emirates. Martin Ødegaard gjorde två mål, och laget leder nu Premier League med sex poäng.",
+   "means": "Segern bröt en svit på sex matcher utan vinst i alla turneringar, med bland annat 1–1 mot Tottenham och 2–4 mot Real Madrid. The Athletic lyfter fram mittfältet som lagets styrka i matchen. För Bournemouths Tyler Adams blev det en dag att glömma. Bournemouth vann på Emirates i april, men nu var det helt omvänt.",
+   "timeline": [
+    {
+     "d": "April 2026",
+     "t": "Bournemouth vinner 2–1 på Emirates"
+    },
+    {
+     "d": "9 dec",
+     "t": "Arsenal förlorar 2–4 mot Real Madrid"
+    },
+    {
+     "d": "I dag",
+     "t": "4–1 mot Bournemouth, sex poäng före"
+    }
+   ],
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/13103230/GettyImages-2309113321-scaled-e1797176004686.jpg",
+   "sources": [
+    {
+     "name": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7859050/2026/12/13/arsenal-bournemouth-result-analysis-odegaard-adams-penalties/"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13622325/arsenal-4-1-bournemouth-martin-odegaard-scores-twice-as-gunners-go-six-points-clear-at-top-of-premier-league"
+    }
+   ]
+  },
+  {
+   "theme": "Vetenskap",
+   "title": "Fröbanken på Svalbard, världens försäkring för grödor",
+   "what": "En reporter från New York Times har besökt fröbanken på Svalbard. Där, inne i ett berg, förvaras frön från en stor del av världens grödor.",
+   "means": "Fröbanken är en reserv om andra fröbanker förstörs av krig, katastrofer eller misskötsel. Länder och institut lämnar in kopior av sina frön och äger dem själva. Kylan och permafrosten ska hålla fröna gångbara i lång tid. Första gången frön togs ut var 2015, när kriget i Syrien slog ut en fröbank nära Aleppo.",
+   "timeline": [
+    {
+     "d": "2008",
+     "t": "Fröbanken på Svalbard öppnar"
+    },
+    {
+     "d": "2015",
+     "t": "Syrienkriget ger första uttaget"
+    },
+    {
+     "d": "Juni 2026",
+     "t": "Över 1,4 miljoner fröprover förvaras"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/13/multimedia/13gettleman-times-insider-bqfl/13gettleman-times-insider-bqfl-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2015/09/23/442858657/syrian-civil-war-prompts-first-withdrawal-from-doomsday-seed-vault-in-the-arctic"
+    },
+    {
+     "name": "Crop Trust",
+     "url": "https://www.croptrust.org/news-events/news/svalbard-global-seed-vault-crosses-major-milestone-14-million-seed-samples-secured"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Vad tyder nya uppgifter om Kinas kärnvapen på inför mötet med Trump?",
+   "a": [
+    "Kina bygger ut allt snabbare",
+    "Kina har börjat skrota vapen",
+    "Kina har frusit sin arsenal"
+   ],
+   "r": 0
+  },
+  {
+   "q": "Varför protesterar många i Jokkmokk mot det norska AI-datacentret?",
+   "a": [
+    "Det ska byggas i en nationalpark",
+    "De vill ha skäliga elpriser först",
+    "Bolaget anställer bara norrmän"
+   ],
+   "r": 1
+  },
+  {
+   "q": "Hur ska Roams 226 000 elmotorcyklar i Kenya finansieras?",
+   "a": [
+    "Med bidrag från EU",
+    "Genom en börsnotering i Nairobi",
+    "Genom ett klimatavtal med Schweiz"
+   ],
+   "r": 2
+  }
+ ]
 }
