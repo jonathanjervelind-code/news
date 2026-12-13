@@ -1,407 +1,218 @@
 {
- "date": "2026-12-13",
- "slot": "morgon",
- "items": [
-  {
-   "theme": "Världen",
-   "title": "Belgiens regering har fallit, De Wever avgår",
-   "what": "Kung Philippe godtog i går premiärminister Bart De Wevers avgång. Regeringen kunde inte enas om nästa års budget.",
-   "means": "De Wever leder det flamländska partiet N-VA och blev premiärminister i början av 2025, efter en regeringsbildning på över sju månader. Hans koalition med fem partier har bråkat om hur budgetunderskottet ska minskas. Nu måste kungen samråda med partierna. DN:s korrespondent skriver att De Wever ändå kan komma tillbaka.",
-   "timeline": [
+  "date": "2026-12-13",
+  "slot": "lunch",
+  "items": [
     {
-     "d": "Juni 2024",
-     "t": "Val, N-VA blir största parti"
+      "theme": "Världen",
+      "title": "Så lurade Ukraina ett ryskt forskningsfartyg i en fälla vid Svalbard",
+      "what": "New York Times berättar hur ukrainarna lockade fartyget Professor Molchanov till Svalbard. Där beslagtogs det i september av Norge.",
+      "means": "Beslaget ska hjälpa det ukrainska energibolaget Naftogaz att få betalt. En domstol i Haag dömde 2023 Ryssland att betala fem miljarder dollar för bolagets tillgångar på Krim. Ett fartyg täcker bara en liten del av summan, men visar att ryska tillgångar går att komma åt i andra länder.",
+      "timeline": [
+        { "d": "2014", "t": "Ryssland tar Krim och Naftogaz tillgångar" },
+        { "d": "April 2023", "t": "Domstol i Haag: Ryssland ska betala" },
+        { "d": "Sept 2026", "t": "Norge beslagtar fartyget på Svalbard" }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/13/multimedia/13arctic-ship-01-lcjq/13arctic-ship-01-lcjq-mediumSquareAt3X.jpg",
+      "sources": [
+        { "name": "New York Times", "url": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html" },
+        { "name": "Kyiv Independent", "url": "https://kyivindependent.com/norway-seizes-russian-ship-on-behalf-of-ukraines-naftogaz/" }
+      ]
     },
     {
-     "d": "Feb 2025",
-     "t": "De Wever blir premiärminister"
+      "theme": "Sverige",
+      "title": "Riksbanken väntas låta räntan vara på onsdag, men höja nästa år",
+      "what": "Ekonomerna tror att Riksbanken lämnar styrräntan på 2 procent i årets sista räntebesked på onsdag. Nästa år väntas den höjas.",
+      "means": "I november höjde Riksbanken räntan för första gången på tre år, från 1,75 till 2 procent. Det betyder att perioden med sänkta räntor är över. För den som har bolån med rörlig ränta blir det alltså troligen dyrare att låna under 2027, om bankernas prognoser stämmer.",
+      "timeline": [
+        { "d": "2024–2025", "t": "Riksbanken sänker räntan flera gånger" },
+        { "d": "Nov 2026", "t": "Första höjningen på tre år, till 2 %" },
+        { "d": "Onsdag", "t": "Årets sista räntebesked" }
+      ],
+      "img": "https://static.bonniernews.se/ba/7db4b3c8-893a-41ec-a211-849060ea3efd.jpeg?io=1&width=1000",
+      "sources": [
+        { "name": "DN", "url": "https://www.dn.se/ekonomi/infor-rantebeskedet-rakna-med-dyrare-lan-nasta-ar/" },
+        { "name": "Riksbanken", "url": "https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2026/styrrantan-hojs-till-2-procent/" }
+      ]
     },
     {
-     "d": "I går",
-     "t": "Kungen godtar hans avgång"
+      "theme": "USA",
+      "title": "Mordet i New Yorks tunnelbana har blivit en nationell fråga",
+      "what": "Kocken Jie Cai Liang, 42, misshandlades till döds på väg hem från jobbet i Brooklyns tunnelbana. I helgen hölls minnesstunder på flera håll i USA.",
+      "means": "Tonåringar har åtalats för mordet. Fallet har väckt ilska över våld mot asiatiska amerikaner och satt press på borgmästaren Zohran Mamdani. Trump vill nu att även barn ska kunna dömas till livstids fängelse. Hur de misstänkta straffas kan bli helt olika, eftersom de är olika gamla.",
+      "timeline": [
+        { "d": "Dec 2026", "t": "Liang misshandlas i tunnelbanan" },
+        { "d": "Därefter", "t": "Tonåringar åtalas för mord" },
+        { "d": "I går", "t": "Minnesstunder i flera städer" }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/12/multimedia/12met-liang-vigil-topart-01-tzmk/12met-liang-vigil-topart-01-tzmk-mediumSquareAt3X.jpg",
+      "sources": [
+        { "name": "New York Times", "url": "https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html" },
+        { "name": "DN", "url": "https://www.dn.se/varlden/trump-om-t-banemordet-infor-livstidsstraff-for-barn/" },
+        { "name": "New York Times", "url": "https://www.nytimes.com/2026/12/12/nyregion/liang-jiecai-vigil-nyc.html" }
+      ]
+    },
+    {
+      "theme": "Vetenskap",
+      "title": "Geminiderna når sin topp i natt, och månen stör nästan inte",
+      "what": "Årets bästa stjärnfallsregn, Geminiderna, är som störst natten mot måndag. Månen är bara 17 procent full, så himlen blir mörk.",
+      "means": "De flesta stjärnfall kommer från kometer, men Geminiderna kommer från asteroiden Phaethon, som lämnar efter sig grus i sin bana. När jorden passerar gruset brinner bitarna upp i atmosfären. Under en mörk himmel kan man se över hundra i timmen. Titta bort från stadsljus och ge ögonen tid att vänja sig.",
+      "timeline": [
+        { "d": "1800-talet", "t": "Geminiderna börjar synas" },
+        { "d": "1983", "t": "Asteroiden Phaethon upptäcks" },
+        { "d": "I natt", "t": "Årets topp, med svag måne" }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/13/science/13sci-geminids/13sci-geminids-mediumSquareAt3X.jpg",
+      "sources": [
+        { "name": "New York Times", "url": "https://www.nytimes.com/2026/12/13/science/geminids-meteor-shower-peak.html" },
+        { "name": "NASA", "url": "https://science.nasa.gov/solar-system/meteors-meteorites/geminids" }
+      ]
+    },
+    {
+      "theme": "Världen",
+      "title": "Ett år efter Bondi är Australien fortfarande splittrat",
+      "what": "I morgon är det ett år sedan 15 människor dödades när två män sköt mot ett chanukafirande på Bondi Beach i Sydney.",
+      "means": "Många hoppades att attacken skulle ena landet. Enligt New York Times har det inte blivit så. Premiärminister Albanese säger att årsdagen är mycket svår för judiska australier. Tidningen berättar också om 15-åriga Chaya Dadon, som sprang för att rädda små barn under skjutningen och fortfarande försöker förstå vad som hände.",
+      "timeline": [
+        { "d": "Dec 2025", "t": "Skjutning vid chanukafirande, 15 döda" },
+        { "d": "Början dec", "t": "Tusentals samlas på Bondi Beach" },
+        { "d": "I morgon", "t": "Ett år sedan attacken" }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-oz-anniversary-gzqk/13int-oz-anniversary-gzqk-mediumSquareAt3X.jpg",
+      "sources": [
+        { "name": "New York Times", "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html" },
+        { "name": "New York Times", "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html" },
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/6/australia-remembers-bondi-shooting-victims-almost-one-year-on" }
+      ]
+    },
+    {
+      "theme": "Sverige",
+      "title": "Polisens drönare på taken ger överblick över Stockholm",
+      "what": "DN har besökt polisens kamerabevakningscentral i Stockholm. Därifrån styrs tusentals fasta kameror och drönare som står på tak.",
+      "means": "Kamerorna och drönarna ger polisen överblick medan en utryckning pågår, något DN beskriver som skillnaden mellan liv och död. Under hösten har polisen beslutat om drönarbevakning i allt fler delar av Stockholm. Tekniken väcker också frågor om hur mycket av staden som ska övervakas.",
+      "timeline": [
+        { "d": "Aug 2025", "t": "Drönarbevakning i centrala Stockholm" },
+        { "d": "Hösten", "t": "Bevakningen byggs ut till fler områden" },
+        { "d": "I helgen", "t": "DN besöker kameracentralen" }
+      ],
+      "img": "https://static.bonniernews.se/ba/b7c0a517-7d9f-4aff-8b94-0406f9f02266.jpeg?io=1&width=1000",
+      "sources": [
+        { "name": "DN", "url": "https://www.dn.se/sverige/sa-styrs-polisens-dronare-fran-hemliga-kameracentralen/" },
+        { "name": "Polisen", "url": "https://polisen.se/aktuellt/nyheter/stockholm/2026/december/kamerabevakning-med-dronare-i-stockholms-innerstad2/" }
+      ]
+    },
+    {
+      "theme": "Politik",
+      "title": "Vance: Republikanerna måste ta fattigdomen på allvar",
+      "what": "Vicepresident JD Vance säger att bostäder, sjukvård och inkomstklyftor avgör partiets framtid. Annars kan väljarna vända sig till vänstern.",
+      "means": "Det är Vances svar på förlusten i mellanårsvalet, där Demokraterna vann. Han säger att partiet borde ha gjort något åt sjukvårdskostnaderna innan valet. Vance räknas som en möjlig presidentkandidat 2028, och tonen skiljer sig från Trumps, som oftast har tonat ned hur dyrt det är att leva i USA.",
+      "timeline": [
+        { "d": "Nov 2026", "t": "Republikanerna förlorar mellanårsvalet" },
+        { "d": "Dec 2026", "t": "Vance: ”Sluta slicka såren”" },
+        { "d": "I går", "t": "Sista valen avgörs i Louisiana" }
+      ],
+      "img": "https://static.bonniernews.se/ba/4fb05c3e-5fda-4dc8-9e80-22c9103997f4.jpeg?io=1&width=1000",
+      "sources": [
+        { "name": "DN", "url": "https://www.dn.se/varlden/vance-varnar-republikanerna-maste-ta-fattigdomen-pa-allvar/" },
+        { "name": "WABE", "url": "https://www.wabe.org/vance-tells-republicans-to-stop-licking-our-wounds-after-losses-and-to-address-economic-insecurity/" }
+      ]
+    },
+    {
+      "theme": "Kultur",
+      "title": "Guggenheim öppnar i Abu Dhabi, men hemma i New York går det sämre",
+      "what": "Guggenheim Abu Dhabi, som betalats av Emiraten, har öppnat med pompa. Samtidigt försämras ekonomin för museet i New York.",
+      "means": "Satsningen i Abu Dhabi har kostat runt en miljard dollar och tog nästan 20 år att bli klar. Under tiden har det klassiska museet i New York fått det svårare och har sagt upp personal flera gånger. New York Times frågar om ett museum kan vara ett globalt varumärke och samtidigt sköta sitt eget hus.",
+      "timeline": [
+        { "d": "1959", "t": "Wrights Guggenheim öppnar i New York" },
+        { "d": "2006", "t": "Avtal om museum i Abu Dhabi" },
+        { "d": "Dec 2026", "t": "Abu Dhabi öppnar, New York kämpar" }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/11/multimedia/11cul-new-guggenheim-finances-04-tlvw/11cul-new-guggenheim-finances-04-tlvw-mediumSquareAt3X.jpg",
+      "sources": [
+        { "name": "New York Times", "url": "https://www.nytimes.com/2026/12/13/arts/design/guggenheim-finances-endowment-abu-dhabi.html" },
+        { "name": "Hyperallergic", "url": "https://hyperallergic.com/993439/guggenheim-museum-to-lay-off-20-workers/" }
+      ]
+    },
+    {
+      "theme": "Vetenskap",
+      "title": "Artemis II-besättningen såg saker på månen som kameror missar",
+      "what": "Astronauterna som flög runt månen i våras använde enkla verktyg för att beskriva vad de såg. Nu kommer de första vetenskapliga resultaten.",
+      "means": "Det mänskliga ögat ser färger och ljus på ett annat sätt än kameror. Därför fick besättningen i uppdrag att beskriva månytan, ungefär som upptäcktsresande förr i tiden. NASA:s första rapport visar hur mycket vetenskap människor kan göra på plats. Det är viktigt inför kommande landningar.",
+      "timeline": [
+        { "d": "1972", "t": "Apollo 17, sista bemannade månresan" },
+        { "d": "April 2026", "t": "Artemis II flyger runt månen" },
+        { "d": "Nu", "t": "De första resultaten sammanställs" }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/01/science/00SCI-LUNAR-SCIENCE-promo/00SCI-LUNAR-SCIENCE-promo-mediumSquareAt3X-v2.jpg",
+      "sources": [
+        { "name": "New York Times", "url": "https://www.nytimes.com/2026/12/13/science/artemis-ii-moon-science-results.html" },
+        { "name": "NASA", "url": "https://science.nasa.gov/feature/artemis-ii-preliminary-lunar-science-report/" },
+        { "name": "Science News", "url": "https://sciencenews.org/article/artemis-ii-human-moon-science" }
+      ]
+    },
+    {
+      "theme": "Världen",
+      "title": "Nordkorea bygger skidort för utländska turister nära Kina",
+      "what": "Satellitbilder visar en ny skidort i bergen nära gränsen till Kina. Den ligger intill en gammal bas för ett skidåkande militärförband.",
+      "means": "Nordkorea vill tjäna pengar på turism, en av få inkomster som inte stoppas av sanktionerna. Men landet har varit nästan stängt för utlänningar sedan pandemin. Badorten Wonsan-Kalma öppnade 2025, men utländska turister stängdes snart ute. Kim Jong-un besökte bygget med fru och dotter.",
+      "timeline": [
+        { "d": "2013", "t": "Skidorten Masikryong öppnar" },
+        { "d": "2020", "t": "Gränserna stängs i pandemin" },
+        { "d": "Juli 2025", "t": "Badorten Wonsan-Kalma öppnar" }
+      ],
+      "img": "https://static.bonniernews.se/ba/3df83e3a-df98-40a4-a12c-801493e1c82b.jpeg?io=1&width=1000",
+      "sources": [
+        { "name": "DN", "url": "https://www.dn.se/varlden/nordkorea-bygger-skidort-for-utlandska-turister/" },
+        { "name": "NK News", "url": "https://www.nknews.org/pro/north-korea-building-new-ski-resort-in-holy-land-near-chinese-border-imagery/" }
+      ]
+    },
+    {
+      "theme": "Fotboll",
+      "title": "Netflix köper VM i USA, första gången utan vanlig tv",
+      "what": "Netflix har bjudit över Fox och vunnit rätten att sända herrarnas VM 2030 och 2034 i USA. Turneringen visas då bara via strömning.",
+      "means": "Fox har sänt VM i USA sedan 2018. Nu flyttar världens största idrottsevenemang bakom en betalvägg, vilket enligt uppgifter kostar Netflix runt fyra miljarder dollar. Netflix har redan köpt damernas VM 2027 och 2031 i USA. Det visar hur strömningsjättarna tar över sport som förr var gratis-tv.",
+      "timeline": [
+        { "d": "2018", "t": "Fox börjar sända VM i USA" },
+        { "d": "Dec 2024", "t": "Netflix köper dam-VM 2027 och 2031" },
+        { "d": "I fredags", "t": "Netflix vinner herr-VM 2030 och 2034" }
+      ],
+      "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/11113224/GettyImages-2308785535-scaled.jpg",
+      "sources": [
+        { "name": "The Athletic", "url": "https://www.nytimes.com/athletic/7855589/2026/12/11/netflix-fifa-world-cup-2030-tv-rights-deal/" },
+        { "name": "OPB", "url": "https://www.opb.org/article/2026/12/11/netflix-wins-us-broadcast-rights-to-the-2030-and-2034-men-s-world-cups-ap-sources-say/" }
+      ]
+    },
+    {
+      "theme": "Teknik",
+      "title": "Sellafield: att stänga en kärnkraftsplats tar hundra år",
+      "what": "Inget tillverkas längre på Sellafield i nordvästra England. Guardian Long Read berättar om jobbet att göra platsen säker.",
+      "means": "Sellafield var navet i Storbritanniens kärnvapen- och kärnkraftsprogram. Kvar finns radioaktivt avfall i gamla bassänger och silor, som ingen byggde för att någon gång tömmas. Den brittiska riksrevisionen räknar med att städningen pågår till runt 2125 och kostar 136 miljarder pund. Ingen som jobbar där nu får se slutet.",
+      "timeline": [
+        { "d": "1950-talet", "t": "Plutonium för Storbritanniens atombomb" },
+        { "d": "1957", "t": "Branden i Windscale, värsta olyckan" },
+        { "d": "2125", "t": "Beräknat slut för städningen" }
+      ],
+      "img": "https://i.guim.co.uk/img/media/032236680ff28a433b3a553f56d2fe75cceb09e6/0_888_3189_2550/master/3189.jpg?width=140&quality=85&auto=format&fit=max&s=405e1ff5bd2d83f1d4da80be4b06bcda",
+      "sources": [
+        { "name": "The Guardian", "url": "https://www.theguardian.com/news/audio/2026/nov/25/from-the-archive-dismantling-sellafield-the-epic-task-of-shutting-down-a-nuclear-site-podcast" },
+        { "name": "National Audit Office", "url": "https://www.nao.org.uk/reports/decommissioning-sellafield/" }
+      ]
     }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-belgium-resign-bhjm/12int-belgium-resign-bhjm-mediumSquareAt3X.jpg",
-   "sources": [
+  ],
+  "quiz": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html"
+      "q": "Varför beslagtogs det ryska fartyget Professor Molchanov på Svalbard?",
+      "a": ["Det spionerade på norska kablar", "För att driva in Naftogaz krav för Krim", "Det fiskade olagligt"],
+      "r": 1
     },
     {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/sigrid-melchior-belgiens-regering-har-fallit-men-rakna-inte-ut-underbarnet-de-wever/"
+      "q": "Vad gör Geminiderna ovanliga bland stjärnfallsregn?",
+      "a": ["De kommer från en asteroid, inte komet", "De syns bara från södra halvklotet", "De kommer vart tionde år"],
+      "r": 0
     },
     {
-     "name": "The Brussels Times",
-     "url": "https://www.brusselstimes.com/belgium/2447161/de-wever-offers-resignation-to-king-in-the-afternoon"
+      "q": "Vad är nytt med Netflix VM-affär i USA?",
+      "a": ["Netflix sänder bara damernas VM", "Matcherna visas gratis på nätet", "VM visas bara via strömning"],
+      "r": 2
     }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Serbiens vapenindustri sålde till Ukraina i flera år",
-   "what": "En granskning visar att serbiska vapentillverkare sålt till Ukrainas armé via mellanhänder. Det kommer dagen efter explosionerna vid sprängämnesfabriken utanför Belgrad.",
-   "means": "Serbien står traditionellt nära Ryssland och säger sig vara neutralt. Uppgifterna gör att frågan om sabotage väcks igen: fabriken i Barič har kopplats till bolag som Ryssland anklagat för att beväpna Ukraina. Minst elva människor dog och över 1 600 sökte vård. Orsaken är fortfarande okänd.",
-   "timeline": [
-    {
-     "d": "Maj 2025",
-     "t": "Ryssland anklagar Serbien för vapen till Ukraina"
-    },
-    {
-     "d": "I går",
-     "t": "Explosioner i fabriken i Barič"
-    },
-    {
-     "d": "I går",
-     "t": "Granskning visar försäljning till Ukraina"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/12/multimedia/12serbia-explosion-ukraine-topart-kfmc/12serbia-explosion-ukraine-topart-kfmc-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html"
-    },
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/michael-winiarski-ett-ryskt-spar-kan-inte-uteslutas/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2025/5/30/serbia-probes-arms-to-ukraine-after-russia-alleges-stab-in-the-back"
-    }
-   ]
-  },
-  {
-   "theme": "Teknik",
-   "title": "Ny våg av dataintrång i svenska företag, AI kan ligga bakom",
-   "what": "Flera svenska företag har drabbats av intrång där kunders personuppgifter läckt, senast Akademibokhandeln och Bokus. DN:s Linus Larsson tror att AI-agenter hjälper hackarna.",
-   "means": "AI-agenter är program som själva kan utföra många steg, till exempel leta efter svagheter i system. Experter har länge varnat för att det skulle göra intrång billigare och snabbare. Då kan fler och mindre bolag bli måltavlor. Läckta mejladresser används ofta för bedrägerier, så var vaksam på mejl som ser ut att komma från butiker.",
-   "timeline": [
-    {
-     "d": "Dec 2026",
-     "t": "Ryanair, Norwegian och Wizz Air läcker"
-    },
-    {
-     "d": "I går",
-     "t": "Intrång hos Akademibokhandeln och Bokus"
-    },
-    {
-     "d": "I går",
-     "t": "DN: kan vara AI-hackvågen"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/20f52960-a535-4682-85e3-e68f3f646619.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/linus-larsson-detta-kan-vara-den-fruktade-vagen-av-ai-hack-vi-vantat-pa/"
-    },
-    {
-     "name": "GP",
-     "url": "https://www.gp.se/ekonomi/dataintrang-mot-akademibokhandeln-och-bokus.79dce645-94a5-54e7-9fd9-6298a3c5cc32"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "FT: Trump höjde rösten och ville att Zelenskyj reser till Moskva",
-   "what": "Trump pressade Zelenskyj att åka till Moskva och förhandla med Putin, enligt Financial Times. Samtalet i fredags ska ha varit hetsigt och pågick i 50 minuter.",
-   "means": "Samtidigt har USA ännu inte godkänt luftvärn som Ukraina väntat på i månader, och enligt FT nekade Trump till Patriotrobotar. Att resa till Moskva vore en stor eftergift för Ukrainas president. Samtalet kom samma dag som Trump och Putin meddelade en vapenvila över helgerna och en stor fångväxling.",
-   "timeline": [
-    {
-     "d": "Feb 2025",
-     "t": "Grälet i Ovala rummet"
-    },
-    {
-     "d": "11 dec",
-     "t": "Trump och Putin enas om vapenvila"
-    },
-    {
-     "d": "11 dec",
-     "t": "Hetsigt samtal med Zelenskyj"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/1e717134-ff62-4692-ad51-00e27b6f59c8.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/uppgifter-hetsigt-samtal-mellan-trump-och-zelenskyj/"
-    },
-    {
-     "name": "The New Voice of Ukraine",
-     "url": "https://english.nv.ua/nation/trump-told-zelenskyy-to-go-to-moscow-refused-patriot-missiles-ft-says-50667573.html"
-    }
-   ]
-  },
-  {
-   "theme": "Ekonomi",
-   "title": "Kanada och Indien har kommit överens om ett stort handelsavtal",
-   "what": "Tullarna ska sänkas eller tas bort på 95 procent av handeln mellan länderna. Avtalet blev klart när Indiens premiärminister Narendra Modi besökte Ottawa.",
-   "means": "Relationen var nära att brista. Kanada anklagade 2023 Indien för inblandning i mordet på en sikhisk aktivist i Kanada, och länderna utvisade diplomater. Mark Carney har sedan han blev premiärminister sökt nya handelspartner, eftersom Trumps tullar slår hårt mot Kanada. Länderna skrev också under ett försvarsavtal.",
-   "timeline": [
-    {
-     "d": "Sep 2023",
-     "t": "Kanada pekar ut Indien för mord"
-    },
-    {
-     "d": "Mars 2026",
-     "t": "Carney besöker Indien, relationen lagas"
-    },
-    {
-     "d": "I går",
-     "t": "Handelsavtalet är klart"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-Canada-Modi-bjhl/12int-Canada-Modi-bjhl-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html"
-    },
-    {
-     "name": "CTV News",
-     "url": "https://www.ctvnews.ca/politics/article/canada-india-conclude-trade-talks-ink-defence-deal-as-narendra-modi-visits-ottawa/"
-    }
-   ]
-  },
-  {
-   "theme": "USA",
-   "title": "Mellanårsvalet är över, och kampen om Vita huset är vidöppen",
-   "what": "Republikanerna vann de två sista platserna i representanthuset i omval i Louisiana. Därmed är 2026 års mellanårsval avgjort.",
-   "means": "Gabe Firment och Blake Miguez vann i distrikt där Republikanerna är starka. Totalt gick valet bra för Demokraterna, som vann senaten. Enligt New York Times är loppet om presidentposten 2028 det mest öppna på flera generationer. Trump kan inte ställa upp igen, och båda partierna letar efter vad de ska vara efter honom.",
-   "timeline": [
-    {
-     "d": "3 nov",
-     "t": "Demokraterna vinner senaten"
-    },
-    {
-     "d": "Nov 2026",
-     "t": "Två distrikt i Louisiana går till omval"
-    },
-    {
-     "d": "I går",
-     "t": "Republikanerna vinner båda"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/12/multimedia/12dc-transition-02-pvcm/12dc-transition-02-pvcm-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/"
-    }
-   ]
-  },
-  {
-   "theme": "Böcker",
-   "title": "Ny biografi plockar isär myterna om Cormac McCarthy",
-   "what": "En ny biografi går igenom livet bakom författaren till Vägen och Blood Meridian. Steve Sem-Sandberg har läst den för DN.",
-   "means": "McCarthy, som dog 2023, gav nästan inga intervjuer. Därför har bilden av honom ofta byggt på rykten och myter. Han skrev om våld och överlevnad, och fick Pulitzerpriset för Vägen. En biografi kan visa hur mycket av bilden han själv skapade genom att tiga.",
-   "timeline": [
-    {
-     "d": "1985",
-     "t": "Blood Meridian ges ut"
-    },
-    {
-     "d": "2006",
-     "t": "Vägen ges ut, Pulitzerpris året efter"
-    },
-    {
-     "d": "2023",
-     "t": "McCarthy dör, 89 år gammal"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/acb7cc14-0da7-446e-86e1-a33e352a1884.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/kultur/ny-biografi-rojer-upp-i-mytbildningen-kring-cormac-mccarthys-liv-och-forfattarskap/"
-    }
-   ]
-  },
-  {
-   "theme": "Politik",
-   "title": "Netanyahus anhängare blockerade motorväg i Tel Aviv i fem timmar",
-   "what": "Tusentals demonstrerade mot Israels nya regering efter en uppmaning från Benjamin Netanyahu. Det blev bråk med polisen, och omkring 30 greps.",
-   "means": "Demonstranter ropade anti-arabiska slagord, skriver New York Times. Gadi Eisenkots minoritetsregering tog över i veckan och har lovat att ta itu med våldet från extrema bosättare. Netanyahu sa efteråt att de bara har börjat. Han har kommit tillbaka efter förluster förr, senast 2022.",
-   "timeline": [
-    {
-     "d": "2021",
-     "t": "Netanyahu förlorar makten första gången"
-    },
-    {
-     "d": "2022",
-     "t": "Han vinner tillbaka den"
-    },
-    {
-     "d": "I går",
-     "t": "Massprotest mot Eisenkot"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-israel-protest-topart-01-lqvp/12int-israel-protest-topart-01-lqvp-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://www.timesofisrael.com/30-arrested-as-right-wing-protest-blocks-tel-aviv-highway-for-5-hours-netanyahu-were-just-getting-started/"
-    }
-   ]
-  },
-  {
-   "theme": "Sverige",
-   "title": "Rysk propaganda använder Sveriges långa regeringsbildning",
-   "what": "Rysk propaganda till den egna befolkningen pekar på Sveriges utdragna regeringsbildning. Sverige visas som ett avskräckande exempel och bevis på att demokrati är ett skådespel.",
-   "means": "Det tog 78 dagar efter valet innan Ulf Kristersson kunde väljas om som statsminister. Per Enerud på Myndigheten för psykologiskt försvar säger att Ryssland egentligen inte bryr sig om Sverige. Syftet är att få ryssar att se västerländsk demokrati som rörig och svag. Myndigheten bildades 2022 för att upptäcka sådan påverkan.",
-   "timeline": [
-    {
-     "d": "13 sep",
-     "t": "Riksdagsval"
-    },
-    {
-     "d": "30 nov",
-     "t": "Kristersson vald, 78 dagar efter valet"
-    },
-    {
-     "d": "I går",
-     "t": "DN: rysk propaganda tar upp det"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/9d6dbd38-83ca-4516-a433-19ed03da98eb.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/regeringsbildningen-anvands-i-rysk-propaganda/"
-    }
-   ]
-  },
-  {
-   "theme": "Sport",
-   "title": "Linn Svahn passerade Stina Nilsson med segern i Davos",
-   "what": "Linn Svahn vann sprinten i Davos. Det var hennes 24:e individuella seger i världscupen, fler än Stina Nilsson har.",
-   "means": "Svahn är 27 år och en av världens bästa sprinters. Nu närmar hon sig Gunde Svans svenska rekord för flest individuella segrar i världscupen. Svan var 1980-talets stora svenska skidstjärna och slutade 1991, så rekordet har stått sig länge. Svahn är bäst i sprint, där loppen är korta och avgörs i heat.",
-   "timeline": [
-    {
-     "d": "1980-talet",
-     "t": "Gunde Svan vinner lopp efter lopp"
-    },
-    {
-     "d": "1991",
-     "t": "Svan slutar, rekordet står kvar"
-    },
-    {
-     "d": "I går",
-     "t": "Svahns seger nummer 24"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/11c2975e-3072-4166-b19e-14e47d2db65e.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sport/linn-svahn-historisk-passerade-stina-nilsson/"
-    }
-   ]
-  },
-  {
-   "theme": "Fotboll",
-   "title": "City och Chelsea 3–3 efter VAR-drama i slutet",
-   "what": "Manchester City och Chelsea spelade 3–3 på Etihad. Två VAR-beslut i slutminuterna skapade kaos, och Cole Palmer gjorde ett av Chelseas mål.",
-   "means": "För Citys tränare Enzo Maresca var det en match mot hans gamla klubb, och segern försvann i slutet. Chelsea, under Xabi Alonso, har problem i anfallet: Emegha skadade sig och man saknar Joao Pedro. I samma omgång spelade Liverpool 0–0 mot Leeds på Anfield.",
-   "timeline": [
-    {
-     "d": "2025",
-     "t": "Maresca vinner klubb-VM med Chelsea"
-    },
-    {
-     "d": "I går",
-     "t": "Liverpool 0–0 Leeds"
-    },
-    {
-     "d": "I går",
-     "t": "City 3–3 Chelsea"
-    }
-   ],
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/12143830/GettyImages-2309537059-scaled.jpg",
-   "sources": [
-    {
-     "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7852857/2026/12/12/man-city-chelsea-result-var-palmer-rogers-draw/"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/manchester-city-vs-chelsea/report/559592"
-    }
-   ]
-  },
-  {
-   "theme": "Samhälle",
-   "title": "Japan har över 100 000 hundraåringar, DN frågade två om hemligheten",
-   "what": "DN har träffat 101-årige Tadashi Masuda, som misslyckades med sitt uppdrag som kamikazepilot, och den 104-åriga musikern Yuko Tamagawa. Båda är pigga och aktiva.",
-   "means": "I september gick antalet hundraåringar i Japan över 100 000 för första gången. När landet började räkna 1963 fanns 153. Forskare pekar på kost med mycket fisk och grönsaker, mindre övervikt, sjukvård för alla och att äldre ofta förblir aktiva i sina byar. De flesta hundraåringarna är kvinnor.",
-   "timeline": [
-    {
-     "d": "1963",
-     "t": "Japan har 153 hundraåringar"
-    },
-    {
-     "d": "1998",
-     "t": "Fler än 10 000"
-    },
-    {
-     "d": "Sep 2026",
-     "t": "Fler än 100 000"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/2e4337d3-6ef3-421a-aabd-7d701b0fd23d.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/japan-svammar-over-av-100-aringar-tidigare-kamikazepilot-berattar-hemligheten/"
-    },
-    {
-     "name": "The Japan Times",
-     "url": "https://www.japantimes.co.jp/news/2026/09/15/japan/japan-centenarians-top-100000/"
-    }
-   ]
-  }
- ],
- "quiz": [
-  {
-   "q": "Varför väcker uppgifterna om Serbiens vapenförsäljning frågan om sabotage?",
-   "a": [
-    "Fabriken ägs av Ukraina",
-    "Ryssland säger att de beväpnat Ukraina",
-    "Serbien är medlem i Nato"
-   ],
-   "r": 1
-  },
-  {
-   "q": "Vad fick Kanadas och Indiens relation att nästan brista 2023?",
-   "a": [
-    "En tvist om tullar på whisky",
-    "Ett mord på en sikhisk aktivist i Kanada",
-    "Ett spionflyg över Ottawa"
-   ],
-   "r": 1
-  },
-  {
-   "q": "Vilket svenskt rekord jagar Linn Svahn nu?",
-   "a": [
-    "Stina Nilssons rekord i sprint-VM",
-    "Charlotte Kallas antal OS-guld",
-    "Gunde Svans antal världscupsegrar"
-   ],
-   "r": 2
-  }
- ]
+  ]
 }
