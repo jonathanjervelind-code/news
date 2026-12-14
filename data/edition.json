@@ -1,397 +1,393 @@
 {
   "date": "2026-12-14",
-  "slot": "lunch",
+  "slot": "kvall",
   "items": [
     {
       "theme": "Världen",
-      "title": "G20 börjar i Miami, utan Sydafrika men med Ryssland",
-      "what": "Ledarna för världens största ekonomier samlas i dag på Trumps golfanläggning i Miami. Sydafrika har stängts ute och Polen bjudits in i dess ställe.",
-      "means": "G20 brukar fatta sina beslut i samförstånd, men i år styr värden ovanligt hårt. Putin är bjuden, inte Zelenskyj. Mötet väntas domineras av oron för nya amerikanska tullar mot Kina, Kanada och EU. Enligt DN är det fortfarande oklart vad länderna alls kommer att kunna enas om.",
+      "title": "Israel tillsätter statlig granskning av 7 oktober",
+      "what": "Eisenkots regering röstade i dag enhälligt för en statlig undersökningskommission om Hamas attack 2023. Den ska också granska Netanyahus agerande före attacken.",
+      "means": "Netanyahu vägrade i tre år att tillsätta en sådan kommission, den starkaste formen av granskning i Israel. Ledamöterna utses av Högsta domstolens ordförande, inte av regeringen. Att granskningen kom så snabbt var ett av Eisenkots viktigaste vallöften och kan leda till att ansvar utkrävs av både politiker och militärer.",
       "timeline": [
         {
-          "d": "Nov 2025",
-          "t": "USA bojkottar G20-mötet i Johannesburg"
+          "d": "Okt 2023",
+          "t": "Hamas attack dödar omkring 1 200 i Israel"
         },
         {
           "d": "Dec 2025",
-          "t": "USA stänger ute Sydafrika, bjuder in Polen"
+          "t": "Netanyahu föreslår egen granskning, kritiseras"
         },
         {
           "d": "I dag",
-          "t": "Tvådagarsmötet öppnar i Miami"
+          "t": "Eisenkots regering beslutar om kommissionen"
         }
       ],
-      "img": "https://static.bonniernews.se/ba/d245b555-652f-4b1d-a183-2ae54a71e726.jpeg?io=1&width=1000",
+      "img": "https://static01.nyt.com/images/2026/12/14/multimedia/14israel-enquiry-swap-vqtk/14israel-enquiry-swap-vqtk-mediumSquareAt3X.jpg",
       "sources": [
         {
-          "name": "DN",
-          "url": "https://www.dn.se/varlden/sydafrika-portas-nar-trump-stoper-om-g20/"
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html"
         },
         {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html"
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre"
         },
         {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures"
         }
       ]
     },
     {
       "theme": "Sverige",
-      "title": "Svenska kraftnät bromsar nya datacenter, oro för elpriset",
-      "what": "Svenska kraftnät ger inga nya besked om stora anslutningar till stamnätet förrän i juni 2027. Det gäller förbrukare på 50 megawatt eller mer, främst datacenter.",
-      "means": "Myndigheten talar om ett historiskt tryck av ansökningar. Ett enda stort datacenter kan dra lika mycket el som en mellanstor stad. Ju fler som ansluts, desto större risk att elpriset stiger för alla. Pausen kan försena flera planerade AI-satsningar, bland annat i Norrland.",
+      "title": "Polisen slår till mot Akira, gruppen bakom Tietoattacken",
+      "what": "Polis i tolv länder har slagit till mot hackergruppen Akira. Runt 200 svenska bolag och myndigheter tros ha drabbats av gruppens utpressning.",
+      "means": "Akira tar sig in i nätverk, låser data och kräver betalt för att lämna tillbaka den. Totalt tros gruppen ha pressat offer på 355 miljoner euro. Över 300 servrar och domäner har nu stängts. Det slår mot gruppens verktyg, men liknande grupper brukar kunna bygga upp verksamheten igen.",
       "timeline": [
         {
-          "d": "2010-talet",
-          "t": "Sverige lockar datacenter med billig el"
+          "d": "Mars 2023",
+          "t": "Akira börjar angripa företag"
         },
         {
-          "d": "3 dec",
-          "t": "Svenska kraftnät pausar stora anslutningar"
-        },
-        {
-          "d": "I går",
-          "t": "Protester i Jokkmokk mot nytt datacenter"
-        }
-      ],
-      "img": "https://static.bonniernews.se/ba/c82428f0-fe68-484a-a53a-2a9af5519013.jpeg?io=1&width=1000",
-      "sources": [
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/ekonomi/svenska-kraftnat-drar-i-handbromsen-risk-for-hoga-elpriser-vid-ai-etableringar/"
-        },
-        {
-          "name": "Datacenter Dynamics",
-          "url": "https://www.datacenterdynamics.com/en/news/swedens-grid-operator-pauses-large-load-connection-decisions-as-data-center-demand-surges/"
-        }
-      ]
-    },
-    {
-      "theme": "Världen",
-      "title": "Jordskalv i nordvästra Kina, minst 62 döda",
-      "what": "En jordbävning med magnituden 5,4 drabbade den avlägsna provinsen Gansu. Minst 62 personer har dött och tusentals hus har skadats.",
-      "means": "Skalvet var inte särskilt kraftigt, men husen i regionen är ofta byggda av lera och tegel och rasar lätt. Snö och minusgrader gör räddningsarbetet svårare, och de som blivit hemlösa måste klara kylan. Gansu ligger vid kanten av Tibetanska högplatån, där jordskorpan pressas ihop.",
-      "timeline": [
-        {
-          "d": "2008",
-          "t": "Sichuanskalvet dödar nära 70 000"
-        },
-        {
-          "d": "Dec 2023",
-          "t": "Skalv i Gansu dödar över 140 personer"
-        },
-        {
-          "d": "I går",
-          "t": "Nytt skalv slår till i Gansu"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-china-quake-zkgm/14int-china-quake-zkgm-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html"
-        },
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/varlden/over-60-doda-i-kinesiskt-jordskalv/"
-        },
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
-        }
-      ]
-    },
-    {
-      "theme": "Ekonomi",
-      "title": "Pommes, kistor, bilar: en andra Kinachock skrämmer Europa",
-      "what": "Billig kinesisk import slår allt hårdare mot europeisk industri. Xi Jinping säger att svaret är mer handel, medan EU vill stoppa exporten av metallskrot.",
-      "means": "EU:s underskott i handeln med Kina är nu över en miljard dollar om dagen. Bryssel försöker hinna skydda industrin innan den slås ut. Metallerna i gamla telefoner och elbilsbatterier ska stanna i Europa, så att EU blir mindre beroende av Kina. ”Vi har en guldgruva”, säger EU-kommissionären Jessika Roswall.",
-      "timeline": [
-        {
-          "d": "2001",
-          "t": "Kina går med i WTO, första Kinachocken"
-        },
-        {
-          "d": "2024",
-          "t": "EU inför tullar på kinesiska elbilar"
+          "d": "Jan 2024",
+          "t": "Attack mot Tietoevry slår ut myndigheter"
         },
         {
           "d": "I dag",
-          "t": "EU vill hålla kvar metallskrot i Europa"
+          "t": "Tillslag i tolv länder, Sverige med"
         }
       ],
-      "img": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-europe-china-01-qtwc/11int-europe-china-01-qtwc-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html"
-        },
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/varlden/eu-vill-stoppa-export-av-metallskrot-for-att-minska-sitt-kina-beroende/"
-        },
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html"
-        }
-      ]
-    },
-    {
-      "theme": "Vetenskap",
-      "title": "Varför drömmer vi? Forskarna vet fortfarande inte",
-      "what": "Alla drömmer, men ingen vet säkert varför hjärnan började göra det. NYT går igenom vad forskningen om drömmarnas ursprung säger i dag.",
-      "means": "Frågan är inte vad en dröm betyder, utan vilken nytta den gjort under evolutionen. En idé är att drömmar låter hjärnan öva på hot utan fara. En annan är att de hjälper minnet att sortera intryck. Att även andra däggdjur har REM-sömn talar för att drömmandet är mycket gammalt.",
-      "timeline": [
-        {
-          "d": "1899",
-          "t": "Freud ger ut Drömtydning"
-        },
-        {
-          "d": "1953",
-          "t": "REM-sömnen upptäcks i ett sömnlabb"
-        },
-        {
-          "d": "2000",
-          "t": "Teorin om drömmar som hotträning läggs fram"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/14/science/14SCI-UNKNOWNS-DREAMS-promo-still/14SCI-UNKNOWNS-DREAMS-promo-still-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html"
-        }
-      ]
-    },
-    {
-      "theme": "Världen",
-      "title": "Eisenkot kan öppna för diplomati med Iran",
-      "what": "Israels nye premiärminister lovar fortfarande att stoppa ett iranskt kärnvapen. Men han har visat att han kan tänka sig förhandlingar, inte bara våld.",
-      "means": "Under Netanyahu var linjen att Iran främst skulle stoppas med militär makt. Eisenkot, tidigare arméchef, har sagt att Iran inte är ett omedelbart hot som kräver anfall. Det kan ändra relationen till USA, som självt är i krig med Iran. Netanyahus anhängare protesterar mot den nya regeringen.",
-      "timeline": [
-        {
-          "d": "Juni 2025",
-          "t": "Israel och Iran i tolv dagars krig"
-        },
-        {
-          "d": "10 dec",
-          "t": "Eisenkot blir premiärminister"
-        },
-        {
-          "d": "I dag",
-          "t": "Analytiker väntar sig ny linje mot Iran"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-israel-eisenkot-iran-mtzg/14int-israel-eisenkot-iran-mtzg-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran"
-        }
-      ]
-    },
-    {
-      "theme": "Kultur",
-      "title": "Tv-pionjären Karin Falck är död, 94 år gammal",
-      "what": "Karin Falck var en av Sveriges första kvinnliga tv-producenter. Hon ledde Eurovision Song Contest när tävlingen hölls i Stockholm 1975.",
-      "means": "Falck började på tv när mediet var nytt i Sverige och nästan alla producenter var män. Eurovision 1975 kom till Stockholm sedan Abba vunnit med Waterloo året innan, och Falck var programledare. Det var första gången Sverige stod värd, och samma år infördes poängsystemet med tolv poäng som högsta betyg.",
-      "timeline": [
-        {
-          "d": "1956",
-          "t": "Svensk tv börjar sända reguljärt"
-        },
-        {
-          "d": "1975",
-          "t": "Falck leder Eurovision i Stockholm"
-        },
-        {
-          "d": "I dag",
-          "t": "Beskedet att Karin Falck är död"
-        }
-      ],
-      "img": "https://static.bonniernews.se/ba/55cb2af0-4ec3-4806-8397-2c9cfb43f76f.jpeg?io=1&width=1000",
+      "img": "https://static.bonniernews.se/ba/1366fffe-c8a4-42cc-88c8-579cadc6adec.jpeg?io=1&width=1000",
       "sources": [
         {
           "name": "DN",
-          "url": "https://www.dn.se/kultur/tv-pionjaren-karin-falck-ar-dod/"
+          "url": "https://www.dn.se/sverige/stort-tillslag-mot-hackergruppen-akira-misstanks-ha-utpressat-hundratals-svenska-mal/"
+        },
+        {
+          "name": "Computer Sweden",
+          "url": "https://computersweden.se/article/4260454/stort-polistillslag-mot-tieto-hackarna.html"
         }
       ]
     },
     {
       "theme": "USA",
-      "title": "Bränder i två moskéer i Texas, muslimer ber i varandras hem",
-      "what": "Två moskéer i Rio Grande Valley i södra Texas förstördes av bränder i början av december. FBI utreder misstänkt mordbrand.",
-      "means": "Medan moskéerna byggs upp igen ber församlingarna i hem och på ett college. Bränderna kom samma år som tonen mot muslimer hårdnat i amerikansk politik. I fredags dödades en volontärvakt vid en moské i Milwaukee, och muslimska ledare där ser ett samband med retoriken.",
+      "title": "Tio Guds bud får sitta kvar i klassrummen i Texas och Louisiana",
+      "what": "Högsta domstolen vägrar pröva lagarna som kräver att Tio Guds bud sätts upp i skolor. Domarna i lägre instans, som godkände lagarna, står sig därmed.",
+      "means": "År 1980 slog samma domstol fast att en liknande lag i Kentucky bröt mot skiljelinjen mellan stat och kyrka. Sedan dess har domstolen blivit mer konservativ och övergett det test den länge använde i religionsfrågor. Beslutet är inget prejudikat, men andra delstater kan se det som grönt ljus.",
       "timeline": [
         {
-          "d": "Början dec",
-          "t": "Bränder i moskéer i Edinburg och Weslaco"
+          "d": "1980",
+          "t": "Högsta domstolen stoppar Kentuckys lag"
         },
         {
-          "d": "Fredag",
-          "t": "Vakt skjuts ihjäl vid moské i Milwaukee"
+          "d": "Juni 2024",
+          "t": "Louisiana först med nytt krav på budorden"
         },
         {
           "d": "I dag",
-          "t": "Församlingarna planerar att bygga upp igen"
+          "t": "Domstolen låter lagarna stå"
         }
       ],
-      "img": "https://static01.nyt.com/images/2026/12/12/multimedia/12nat-tx-mosques-1-hczp/12nat-tx-mosques-1-hczp-mediumSquareAt3X.jpg",
+      "img": "https://static01.nyt.com/images/2026/12/14/multimedia/14dc-scotus-zpbf/14dc-scotus-zpbf-mediumSquareAt3X.jpg",
       "sources": [
         {
           "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/us/south-texas-mosque-fires-anti-muslim-rhetoric.html"
+          "url": "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html"
         },
         {
-          "name": "Texas Tribune",
-          "url": "https://www.texastribune.org/2026/12/07/south-texas-mosque-fires-muslim-community/"
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-texas-louisiana-laws-ten-commandments-public-schools-rcna614509"
         }
       ]
     },
     {
-      "theme": "Sverige",
-      "title": "Pliktrådet: värnpliktiga får kollektiva straff, trots förbud",
-      "what": "Officerare straffar hela grupper av värnpliktiga, fast det är förbjudet, enligt de värnpliktigas eget råd. En pluton fick göra 120 armhävningar när några kom sent.",
-      "means": "Kollektiva straff innebär att alla straffas för vad några få gjort. Pliktrådet anser att Försvarsmakten bryter mot lagen. Värnplikten har byggts ut kraftigt sedan den återinfördes. Liknande kritik har tidigare riktats mot bland annat regementet P18 på Gotland.",
+      "theme": "Böcker",
+      "title": "Dag Solstads sista bok handlar om pojken som blev kommunist",
+      "what": "Den norske författaren Dag Solstads memoarbok har kommit på svenska. Den utgår från när han som elvaåring förstår att han är kommunist.",
+      "means": "Solstad dog 2025, 83 år gammal, och räknas som en av Norges största författare efter kriget. På 1970-talet var han maoist och skrev politiska romaner, senare mer ironiska böcker om medelålders män. DN:s Rebecka Kärde kallar avskedsboken både hjärtskärande och ljus.",
       "timeline": [
         {
-          "d": "2010",
-          "t": "Värnplikten vilande i fredstid"
+          "d": "1941",
+          "t": "Född i Sandefjord"
         },
         {
-          "d": "2017",
-          "t": "Värnplikten återinförs"
+          "d": "1994",
+          "t": "Romanen Genanse og verdighet"
         },
         {
-          "d": "I dag",
-          "t": "Pliktrådet larmar om förbjudna straff"
+          "d": "2025",
+          "t": "Dör, 83 år gammal"
         }
       ],
-      "img": "https://static.bonniernews.se/ba/4dd40c50-d629-4add-b00b-0ef04f8bb2fd.jpeg?io=1&width=1000",
+      "img": "https://static.bonniernews.se/ba/1bae2ec3-736e-4cb1-8f99-d8d88a98d340.jpeg?io=1&width=1000",
       "sources": [
         {
           "name": "DN",
-          "url": "https://www.dn.se/sverige/larmar-om-varnpliktiga-forbjudna-straff-lever-kvar/"
+          "url": "https://www.dn.se/kultur/dag-solstads-sista-bok-ar-bade-hjartskarande-och-ljus/"
         }
       ]
     },
     {
-      "theme": "Samhälle",
-      "title": "Björnar söker sig in i japanska städer, rädslan sprider sig",
-      "what": "I norra Japan dödades en man av en björn medan han sopade löv utanför sitt jobb. Björnar ses allt oftare i städer och byar.",
-      "means": "Förra året dödade björnar fler människor i Japan än något år tidigare. När landsbygden avfolkas och åkrar växer igen kommer skogen närmare bebyggelsen. Dåliga år för ollon och nötter driver hungriga björnar mot människor. DN har besökt Kitakami, där skräcken för ”stadsbjörnar” nu präglar vardagen.",
+      "theme": "Världen",
+      "title": "Storbritannien: ryska FSB låg bakom attack mot energisektorn",
+      "what": "Den brittiska regeringen pekar ut Rysslands säkerhetstjänst FSB för en cyberattack mot energisektorn i somras. Det är första kända statliga attacken mot sektorn.",
+      "means": "Att peka ut en annan stat offentligt är ett sätt att visa att man vet vem som ligger bakom, och kan följas av sanktioner. Beskedet kommer samtidigt som brittiska försvarschefer varnar för att Ryssland trappar upp sabotage och andra så kallade hybridattacker mot Europa under 2027.",
       "timeline": [
         {
-          "d": "Okt 2025",
-          "t": "Rekordmånga dödas av björnar i Japan"
+          "d": "Feb 2018",
+          "t": "London pekar ut Ryssland för NotPetya"
         },
         {
-          "d": "Maj 2026",
-          "t": "Årets första dödliga björnattack"
+          "d": "I somras",
+          "t": "Attack mot brittisk energisektor"
         },
         {
           "d": "I dag",
-          "t": "DN rapporterar från Kitakami"
+          "t": "Regeringen namnger FSB"
         }
       ],
-      "img": "https://static.bonniernews.se/ba/b5cff956-95f7-4754-8bd2-39bc52a94486.jpeg?io=1&width=1000",
+      "img": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-uk-russia-01-vglt/13int-uk-russia-01-vglt-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/14/uk-blames-russias-fsb-for-first-known-state-cyberattack-on-its-energy-sector"
+        }
+      ]
+    },
+    {
+      "theme": "Ekonomi",
+      "title": "Volvo Cars krismöte gav inga nya varsel",
+      "what": "Ledningen för Volvo Cars samlade de anställda i dag efter förra veckans kursras. Något nytt varsel kom inte, enligt presschefen.",
+      "means": "Mötet var väntat med oro, eftersom bolaget redan varslat tusentals tjänstemän 2025. Att inga nya varsel kom betyder inte att krisen är över. Anställda kritiserade efteråt ledningen för att inte ta något eget ansvar, enligt TV4. Volvo Cars är en av Västsveriges största arbetsgivare.",
+      "timeline": [
+        {
+          "d": "Maj 2025",
+          "t": "Volvo Cars varslar 3 000 tjänster"
+        },
+        {
+          "d": "I torsdags",
+          "t": "Krismöte utlyses, aktien rasar"
+        },
+        {
+          "d": "I dag",
+          "t": "Inga nya varsel på mötet"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/c144deaa-56e9-4c31-9f19-42d55915c537.jpeg?io=1&width=1000",
       "sources": [
         {
           "name": "DN",
-          "url": "https://www.dn.se/varlden/en-av-hans-anstallda-dodades-i-japan-sprider-sig-skracken-for-stadsbjornar/"
+          "url": "https://www.dn.se/ekonomi/inget-nytt-fran-volvo-cars-under-odesmotet/"
+        },
+        {
+          "name": "TV4",
+          "url": "https://www.tv4.se/artikel/2EcAZoebhJNcQwMzFe9q7O/anstaelldas-kritik-efter-moetet-ledningen-tar-noll-eget-ansvar"
+        }
+      ]
+    },
+    {
+      "theme": "Teknik",
+      "title": "Bolagen som hyr ut AI-datorkraft har svårt att låna pengar",
+      "what": "Unga AI-molnbolag, så kallade neoclouds, ser allt mer utsatta ut. Oron gäller hur de ska finansiera sina dyra datacenter.",
+      "means": "Bolag som Coreweave och Nebius köper Nvidias chip med lånade pengar och hyr ut kraften till AI-företag. Affären bygger på att efterfrågan fortsätter växa. I torsdags varnade Nvidia för att finansieringen av sådana bolag dröjer, och aktierna har fallit. Spricker modellen kan det slå mot hela AI-utbyggnaden.",
+      "timeline": [
+        {
+          "d": "2022",
+          "t": "ChatGPT gör AI-chip eftertraktade"
+        },
+        {
+          "d": "Mars 2025",
+          "t": "Coreweave går till börsen"
+        },
+        {
+          "d": "10 dec",
+          "t": "Nvidia varnar för finansieringsproblem"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/11/multimedia/11BIZ-Neoclouds-mzpt/11BIZ-Neoclouds-mzpt-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html"
+        }
+      ]
+    },
+    {
+      "theme": "Politik",
+      "title": "Peter Hultqvist slutar som S försvarspolitiska talesperson",
+      "what": "Förre försvarsministern Peter Hultqvist lämnar uppdraget som Socialdemokraternas försvarspolitiska talesperson. Han säger att han går vidare till andra uppdrag.",
+      "means": "Hultqvist var försvarsminister i åtta år och den som ledde Sveriges upprustning efter Rysslands annektering av Krim. Han var länge skeptisk till Natomedlemskap men skrev under ansökan 2022. Avgången sker när S, efter valet i höstas, diskuterar hur partiet ska förnya sig.",
+      "timeline": [
+        {
+          "d": "2014",
+          "t": "Blir försvarsminister"
+        },
+        {
+          "d": "Maj 2022",
+          "t": "Sverige söker Natomedlemskap"
+        },
+        {
+          "d": "I dag",
+          "t": "Lämnar uppdraget som talesperson"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/445fda78-87f7-4acb-a9b8-77ba0a39656f.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sverige/peter-hultqvist-s-darfor-lamnar-jag-mitt-uppdrag/"
+        },
+        {
+          "name": "Altinget",
+          "url": "https://www.altinget.se/artikel/hultqvist-lamnar-sitt-uppdrag"
+        }
+      ]
+    },
+    {
+      "theme": "Sport",
+      "title": "EU-sanktioner stänger Ryssland ute från hockey-VM i Tyskland",
+      "what": "EU:s nya sanktioner förbjuder lag och idrottare att tävla under rysk flagga i EU. Därmed kan Ryssland inte spela hockey-VM i Tyskland 2027.",
+      "means": "Det internationella förbundet hade redan hållit Ryssland utanför, men frågan blev het i höstas när flera länder vägrade möta ryska lag och Tyskland övervägde att lämna värdskapet. Nu avgör EU i stället för idrottsförbunden. Det kan också försvåra Münchens försök att få olympiska spel.",
+      "timeline": [
+        {
+          "d": "Feb 2022",
+          "t": "Ryssland stängs av efter invasionen"
+        },
+        {
+          "d": "Nov 2026",
+          "t": "Tyskland hotar lämna VM-värdskapet"
+        },
+        {
+          "d": "I dag",
+          "t": "EU förbjuder rysk flagga vid tävlingar"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/a25a4cb2-4caa-474f-be3e-8f6865e4404b.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sport/klart-i-eu-ryssland-stoppas-fran-ishockey-vm/"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/11/04/hockey-nations-refuse-to-play-russia-as-germany-weighs-pulling-out-as-host"
+        }
+      ]
+    },
+    {
+      "theme": "Kultur",
+      "title": "De Geer får köpa tillbaka Skända flaggan för fem kronor",
+      "what": "Polisen beslagtog Carl Johan De Geers verk med svenska flaggan 1967. De skulle förstöras men har hittats i Polismuseets samlingar.",
+      "means": "Elva verk ur serien Skända flaggan lämnas nu tillbaka till konstnären vid en ceremoni i veckan. Beslaget var en av 1960-talets stora strider om konstens frihet i Sverige. De Geer, som blev känd som konstnär, filmare och författare, säger att han reagerar med förvåning och glädje.",
+      "timeline": [
+        {
+          "d": "1967",
+          "t": "Polisen beslagtar verken"
+        },
+        {
+          "d": "Nyligen",
+          "t": "Verken hittas på Polismuseet"
+        },
+        {
+          "d": "I veckan",
+          "t": "Lämnas tillbaka vid en ceremoni"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/77604267-1d32-4324-8d60-7ddf528f70e5.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/kultur/carl-johan-de-geer-far-kopa-tillbaka-beslagtagna-skanda-flaggan-fran-polisen/"
+        },
+        {
+          "name": "Privata Affärer",
+          "url": "https://www.privataaffarer.se/privatekonomi/hushallsekonomi/de-geer-koper-tillbaka-skanda-flaggan-for-fem-kronor/"
         }
       ]
     },
     {
       "theme": "Fotboll",
-      "title": "Manchester Citys överklagande börjar, domen väntas först 2027",
-      "what": "City överklagar beslutet att klubben brutit mot Premier Leagues ekonomiska regler under nio år. Förhandlingarna börjar den här veckan.",
-      "means": "En oberoende kommission fällde City i september. I den fullständiga domen på 958 sidor står att klubbchefer ljugit för kommissionen. Straffet är ännu inte bestämt och kan i teorin gå från böter till uteslutning ur ligan. Utfallet påverkar hela Premier League, där Arsenal just nu leder med sex poäng.",
+      "title": "Majoriteten av United-fansen säger nej till ny arena",
+      "what": "53 procent av över 10 000 svarande i supporterföreningens enkät är emot Manchester Uniteds nya arena. Bara 24 procent stöder planen.",
+      "means": "Klubben vill bygga en arena för 100 000 åskådare intill Old Trafford, till en kostnad av omkring två miljarder pund. Stödet bland fansen har ungefär halverats sedan förra enkäten. Det kommer när United ligger delat sist i Premier League.",
       "timeline": [
         {
-          "d": "Feb 2023",
-          "t": "Premier League anmäler City för 115 brott"
+          "d": "1910",
+          "t": "Old Trafford invigs"
         },
         {
-          "d": "Sep 2026",
-          "t": "Kommissionen fäller City"
+          "d": "Mars 2025",
+          "t": "Klubben visar planer på ny arena"
         },
         {
           "d": "I dag",
-          "t": "Överklagandet börjar prövas"
+          "t": "Enkät: fansen vänder sig emot"
         }
       ],
-      "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/14050638/khaldoon-soriano-dec-26-scaled.jpg",
+      "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/14085933/P_P18296_Manchester_United_DC09-1.jpg",
       "sources": [
         {
           "name": "The Athletic",
-          "url": "https://www.nytimes.com/athletic/7859295/2026/12/14/manchester-city-appeal-when-sanctions-decision/"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/7/full-verdict-on-man-city-financial-rule-breaches-all-you-need-to-know"
+          "url": "https://www.nytimes.com/athletic/7862938/2026/12/14/manchester-united-new-stadium-opposition/"
         }
       ]
     },
     {
       "theme": "Vetenskap",
-      "title": "Mannen som räddade en fågel som ansågs utdöd i 300 år",
-      "what": "David Wingate från Bermuda har dött, 91 år gammal. Han ägnade livet åt att rädda bermudapetrellen, en havsfågel som kallas cahow.",
-      "means": "Fågeln troddes utrotad sedan 1600-talet, när nybyggare, råttor och grisar tog över öarna. 1951 hittades 18 häckande par, och Wingate, då 15 år, var med. Han förvandlade sedan den kala ön Nonsuch till ett skogsparadis som fåglarna kunde återvända till. I dag häckar över hundra par.",
+      "title": "Proteinforskaren som såg AI ta över sitt fält har råd till matematiker",
+      "what": "Mohammed AlQuraishi forskar om proteiner vid Columbia. I Quanta berättar han hur det var när AI på några år löste hans fälts största problem.",
+      "means": "I femtio år försökte forskare förutsäga hur proteiner veckar sig. Sedan kom Deepminds AlphaFold, som gav Nobelpriset i kemi 2024. AlQuraishi byggde OpenFold, en öppen kopia som alla kan använda. Nu när AI löser det ena matteproblemet efter det andra menar han att biologernas erfarenhet kan lära matematikerna något om vad som händer sedan.",
       "timeline": [
         {
-          "d": "1620-talet",
-          "t": "Cahow anses utrotad på Bermuda"
+          "d": "1972",
+          "t": "Anfinsen får Nobelpris för proteinveckning"
         },
         {
-          "d": "1951",
-          "t": "18 par hittas, Wingate är med"
+          "d": "2020",
+          "t": "AlphaFold 2 löser veckningsproblemet"
         },
         {
-          "d": "I går",
-          "t": "David Wingate dör, 91 år gammal"
+          "d": "2024",
+          "t": "Nobelpriset i kemi till AlphaFold"
         }
       ],
-      "img": "https://static01.nyt.com/images/2026/12/10/obituaries/00wingate-cahow-clip-still/00wingate-cahow-clip-still-mediumSquareAt3X.jpg",
+      "img": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Default.webp",
       "sources": [
         {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/science/david-wingate-dead.html"
+          "name": "Quanta Magazine",
+          "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
         }
       ]
     }
   ],
   "quiz": [
     {
-      "q": "Varför pausar Svenska kraftnät stora anslutningar till elnätet?",
+      "q": "Vilken rysk myndighet pekar Storbritannien ut för attacken mot energisektorn?",
       "a": [
-        "Stamnätet ska byggas om för vindkraft",
-        "Trycket från datacenter kan höja elpriset",
-        "Regeringen har förbjudit nya datacenter"
-      ],
-      "r": 1
-    },
-    {
-      "q": "Vad vill EU göra för att bli mindre beroende av Kina?",
-      "a": [
-        "Stoppa exporten av metallskrot",
-        "Stänga gränsen för kinesiska bilar",
-        "Lämna G20"
+        "Säkerhetstjänsten FSB",
+        "Militära underrättelsetjänsten GRU",
+        "Utrikesunderrättelsetjänsten SVR"
       ],
       "r": 0
     },
     {
-      "q": "Varför kom björnarna närmare människorna i Japan?",
+      "q": "Vad gör att Ryssland nu inte kan spela hockey-VM i Tyskland 2027?",
       "a": [
-        "Jakt på björn förbjöds helt",
-        "Städerna har byggts ut i skogen",
-        "Landsbygden avfolkas och växer igen"
+        "Tyskland lämnade värdskapet",
+        "EU:s nya sanktioner",
+        "En omröstning i IIHF"
+      ],
+      "r": 1
+    },
+    {
+      "q": "Vad är AlQuraishi känd för inom proteinforskningen?",
+      "a": [
+        "Han ledde arbetet med AlphaFold",
+        "Han fick Nobelpriset 2024",
+        "Han byggde den öppna kopian OpenFold"
       ],
       "r": 2
     }
