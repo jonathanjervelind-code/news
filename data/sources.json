@@ -1,15 +1,65 @@
 {
- "fetched": "2026-12-15T16:43:11Z",
+ "fetched": "2026-12-15T17:36:15Z",
  "report": {
-  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 14,
+  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 13,
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 56,
-  "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 27,
+  "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 28,
   "https://www.dn.se/rss/": 121,
-  "https://www.nytimes.com/athletic/rss/news/": 20,
+  "https://www.nytimes.com/athletic/rss/news/": 19,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
  "items": [
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates",
+   "link": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
+   "desc": "A G20 snubbing of President Volodymyr Zelensky and a holiday truce announced without Ukrainian input were taken as indicating that Ukraine came second to Russia.",
+   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-ukraine-pressure-wbml/15int-ukraine-pressure-wbml-mediumSquareAt3X.jpg",
+   "t": 1797354763000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "How Russian Operators Used AI to Lure Foreigners Into War in Ukraine",
+   "link": "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html",
+   "desc": "Anthropic, OpenAI and Meta said recruiters in Russia were using their platforms to trick young men in Africa and elsewhere to fight in Ukraine.",
+   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-ai-gfbw/15dc-ai-gfbw-mediumSquareAt3X.jpg",
+   "t": 1797354005000,
+   "theme": "Politik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "The U.S. Has the Chips but China Controls the Robots",
+   "link": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
+   "desc": "In a world in which supply chains are being weaponized, countries are looking for the next technological choke points that they can control.",
+   "img": "https://static01.nyt.com/images/2026/12/16/multimedia/16Biz-China-Tech-Controls-01-tqfz/16Biz-China-Tech-Controls-01-tqfz-mediumSquareAt3X.jpg",
+   "t": 1797349078000,
+   "theme": "Ekonomi"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "F.D.A. Approves Blood Test to Detect a Range of Cancers",
+   "link": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
+   "desc": "The test, Galleri, is already sold in the United States, but the approval could open the door for wider use and insurance coverage.",
+   "img": "https://static01.nyt.com/images/2026/10/19/multimedia/SCI-CANCER-TEST-HFO-stillpromo/SCI-CANCER-TEST-HFO-stillpromo-mediumSquareAt3X.jpg",
+   "t": 1797355421000,
+   "theme": "Ekonomi"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "The Breakout Stars of 2026: Ella Langley, Inde Navarrette, Connor Storrie and More",
+   "link": "https://www.nytimes.com/2026/12/15/arts/breakout-stars-2026-music-tv-movies.html",
+   "desc": "Unfiltered, self-made, impossible to ignore: the artists who reshaped the conversation this year.",
+   "img": "https://static01.nyt.com/images/2026/12/15/arts/15cul-best-breakoutstars-promo/15cul-best-breakoutstars-promo-mediumSquareAt3X.jpg",
+   "t": 1797328817000,
+   "theme": "Kultur"
+  },
   {
    "feed": "nyt",
    "source": "New York Times",
@@ -23,12 +73,12 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
-   "link": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html",
-   "desc": "Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.",
-   "img": "https://static01.nyt.com/images/2026/12/14/multimedia/14dc-G20-jtgm/14dc-G20-jtgm-mediumSquareAt3X.jpg",
-   "t": 1797289619000,
-   "theme": "Politik"
+   "title": "From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban",
+   "link": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
+   "desc": "Illegal drug makers, cut off from some of the ingredients needed to produce their deadly wares, have come up with a solution: manufacturing their own.",
+   "img": "https://static01.nyt.com/images/2026/12/11/multimedia/int-thailand-drugs-promo/int-thailand-drugs-tbwm-mediumSquareAt3X.jpg",
+   "t": 1797355930000,
+   "theme": "Världen"
   },
   {
    "feed": "nyt",
@@ -43,61 +93,11 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "‘The Holiday’ Is 20 Years Old. Let’s Chat About It.",
-   "link": "https://www.nytimes.com/2026/12/11/movies/the-holiday-movie-watch-party.html",
-   "desc": "Revisit Nancy Meyers’s rom-com for its 20th anniversary and join us in the comments.",
-   "img": "",
-   "t": 1797261711000,
-   "theme": "Film"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "‘The Holiday’ at 20 Years: Cameron Diaz and Nancy Meyers on the Film",
-   "link": "https://www.nytimes.com/2026/12/08/style/the-holiday-nancy-meyers-christmas.html",
-   "desc": "Two decades after the film’s release, Cameron Diaz, Kate Winslet, Jude Law and Nancy Meyers reflected on their favorite moments.",
-   "img": "",
-   "t": 1796762952000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban",
-   "link": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
-   "desc": "Illegal drug makers, cut off from some of the ingredients needed to produce their deadly wares, have come up with a solution: manufacturing their own.",
-   "img": "https://static01.nyt.com/images/2026/12/11/multimedia/int-thailand-drugs-promo/int-thailand-drugs-tbwm-mediumSquareAt3X.jpg",
-   "t": 1797303619000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Universal Child Care in New York May Depend on a ‘Volatile Source of Money’",
-   "link": "https://www.nytimes.com/2026/12/15/nyregion/salt-tax-workaround.html",
-   "desc": "New York Gov. Kathy Hochul’s latest plan for raising state revenue relies on businesses using a tax maneuver that Washington has tolerated but may aim to close.",
-   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-ny-tax-01-tzkh/15dc-ny-tax-01-tzkh-mediumSquareAt3X-v2.jpg",
-   "t": 1797345496000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
-   "link": "https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html",
-   "desc": "Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.",
-   "img": "https://static01.nyt.com/images/2026/12/14/multimedia/14biz-buffett-will-wmct/14biz-buffett-will-wmct-mediumSquareAt3X-v3.jpg",
-   "t": 1797305554000,
-   "theme": "Ekonomi"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
    "title": "Plane Collision at JFK Airport Leaves at Least 3 Injured",
    "link": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
    "desc": "The tails of two planes struck each other on a terminal ramp at John F. Kennedy International Airport on Tuesday, officials said. The injuries were not life-threatening.",
    "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15xp-plane-collision-handout/15xp-plane-collision-handout-mediumSquareAt3X-v2.jpg",
-   "t": 1797349636000,
+   "t": 1797355726000,
    "theme": ""
   },
   {
@@ -133,16 +133,6 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Seth Meyers Slams Trump for Hosting the G20 Summit So Close to Home",
-   "link": "https://www.nytimes.com/2026/12/15/arts/television/late-night-seth-meyers-trump-g20.html",
-   "desc": "The meeting kicked off in Miami, “where all great diplomacy occurs,” Meyers said. “At a golf course.”",
-   "img": "",
-   "t": 1797318295000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
    "title": "California Supreme Court Poised to Block Newsom’s Death Row Commutations",
    "link": "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html",
    "desc": "Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. The state Supreme Court indicated it was prepared to reject his request to commute death sentences for more than half of them.",
@@ -157,7 +147,7 @@
    "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
    "desc": "Some officials at the summit have expressed concerns about the conflict in the Middle East and its effect on fuel prices. President Trump is set to end the two-day event by dining with China’s leader, Xi Jinping.",
    "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15g20-live-promo-1030am-jwvf/15g20-live-promo-1030am-jwvf-mediumSquareAt3X.jpg",
-   "t": 1797349470000,
+   "t": 1797355586000,
    "theme": "USA"
   },
   {
@@ -168,6 +158,16 @@
    "desc": "More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.",
    "img": "https://static01.nyt.com/images/2026/12/15/world/15int-cuba-food/15int-cuba-food-mediumSquareAt3X.jpg",
    "t": 1797352147000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea",
+   "link": "https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html",
+   "desc": "A 26-year-old Pentecostal carpenter is an example of how people deported by the Trump administration to third countries face forcible returns despite U.S. court orders.",
+   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-eritrea-deportation-1-ltwq/15int-eritrea-deportation-1-ltwq-mediumSquareAt3X.jpg",
+   "t": 1797353307000,
    "theme": "Världen"
   },
   {
@@ -263,22 +263,12 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
-   "link": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
-   "desc": "The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.",
-   "img": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-israel-eisenkot-iran-mtzg/14int-israel-eisenkot-iran-mtzg-mediumSquareAt3X.jpg",
-   "t": 1797243899000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
-   "link": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
-   "desc": "Russia has stolen billions from Ukraine. To recoup a small part of that, and make a big point, the Ukrainians set a trap at the top of the world.",
-   "img": "https://static01.nyt.com/images/2026/12/13/multimedia/13arctic-ship-01-lcjq/13arctic-ship-01-lcjq-mediumSquareAt3X.jpg",
-   "t": 1797249959000,
-   "theme": "Världen"
+   "title": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
+   "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
+   "desc": "Russian officials circulated photos of Marco Rubio, JD Vance, Elon Musk and others partying with Sergey V. Lavrov at a Group of 20 dinner hosted by President Trump.",
+   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15g20-live-russia-rubio-hvtz/15g20-live-russia-rubio-hvtz-mediumSquareAt3X.jpg",
+   "t": 1797355376000,
+   "theme": "Politik"
   },
   {
    "feed": "nyt",
@@ -286,7 +276,7 @@
    "title": "A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went.",
    "link": "https://www.nytimes.com/2026/12/15/travel/ai-booking.html",
    "desc": "Travel companies are pouring hundreds of millions of dollars into A.I. booking platforms. But can the agents overcome CAPTCHA requests and liability waivers?",
-   "img": "",
+   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15trav-ai-booking-mgvj/15trav-ai-booking-mgvj-mediumSquareAt3X-v2.jpg",
    "t": 1797328852000,
    "theme": ""
   },
@@ -349,6 +339,16 @@
    "img": "https://static01.nyt.com/images/2026/12/14/multimedia/14xp-microsoft-azure-indogo/14xp-microsoft-azure-indogo-mediumSquareAt3X.jpg",
    "t": 1797343160000,
    "theme": "Teknik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
+   "link": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+   "desc": "The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.",
+   "img": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-israel-eisenkot-iran-mtzg/14int-israel-eisenkot-iran-mtzg-mediumSquareAt3X.jpg",
+   "t": 1797243899000,
+   "theme": "Världen"
   },
   {
    "feed": "nyt",
@@ -489,6 +489,16 @@
    "img": "https://static01.nyt.com/images/2026/12/13/multimedia/13gettleman-times-insider-bqfl/13gettleman-times-insider-bqfl-mediumSquareAt3X.jpg",
    "t": 1797350503000,
    "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
+   "link": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
+   "desc": "Russia has stolen billions from Ukraine. To recoup a small part of that, and make a big point, the Ukrainians set a trap at the top of the world.",
+   "img": "https://static01.nyt.com/images/2026/12/13/multimedia/13arctic-ship-01-lcjq/13arctic-ship-01-lcjq-mediumSquareAt3X.jpg",
+   "t": 1797249959000,
+   "theme": "Världen"
   },
   {
    "feed": "nyt",
@@ -661,36 +671,6 @@
    "theme": "Världen"
   },
   {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
-   "link": "https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html",
-   "desc": "Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.",
-   "img": "https://static01.nyt.com/images/2026/12/11/science/11sci-pigeon-drones/11sci-pigeon-drones-mediumSquareAt3X.jpg",
-   "t": 1797069693000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Here’s the latest.",
-   "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest",
-   "desc": "",
-   "img": "",
-   "t": 1797100488000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Marks & Spencer Executive Kathryn Turner Is Britain’s New TikTok Queen of Food",
-   "link": "https://www.nytimes.com/2026/12/12/world/europe/kathryn-turner-marks-spencer-food-tiktok-uk.html",
-   "desc": "Kathryn Turner, a veteran employee of the upmarket British grocer Marks & Spencer, has posted effusively about the company’s latest products. Her rise has coincided with new U.K. restrictions on junk food advertising.",
-   "img": "https://static01.nyt.com/images/2026/12/03/multimedia/00xp-marksandspencer-grabs-promo/00xp-marksandspencer-grabs-promo-mediumSquareAt3X.jpg",
-   "t": 1797263775000,
-   "theme": "Världen"
-  },
-  {
    "feed": "nyt-sci",
    "source": "New York Times",
    "title": "How Bird Flu on a Utah Mink Farm Could Turn Into a Deadly ‘Experiment’",
@@ -707,7 +687,7 @@
    "link": "https://www.nytimes.com/2026/12/15/science/ai-science-fraud-errors.html",
    "desc": "Researchers once feared A.I. would enable greater deception in research. Now it is helping to ferret out inaccuracies and raising concerns about the quality of published findings.",
    "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15SCI-AI-FRAUD-DISCOVERY-01-bhzf/15SCI-AI-FRAUD-DISCOVERY-01-bhzf-mediumSquareAt3X.jpg",
-   "t": 1797328994000,
+   "t": 1797354368000,
    "theme": "Vetenskap"
   },
   {
@@ -729,6 +709,16 @@
    "img": "https://static01.nyt.com/images/2026/12/01/science/00SCI-LUNAR-SCIENCE-promo/00SCI-LUNAR-SCIENCE-promo-mediumSquareAt3X-v2.jpg",
    "t": 1797156005000,
    "theme": "Vetenskap"
+  },
+  {
+   "feed": "nyt-sci",
+   "source": "New York Times",
+   "title": "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
+   "link": "https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html",
+   "desc": "Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.",
+   "img": "https://static01.nyt.com/images/2026/12/11/science/11sci-pigeon-drones/11sci-pigeon-drones-mediumSquareAt3X.jpg",
+   "t": 1797069693000,
+   "theme": "Världen"
   },
   {
    "feed": "nyt-sci",
@@ -919,6 +909,66 @@
    "img": "https://static01.nyt.com/images/2026/01/07/multimedia/07cli-newsletter-shopping-01-kbzg/07cli-newsletter-shopping-01-kbzg-mediumSquareAt3X.jpg",
    "t": 1796759676000,
    "theme": "Klimat"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Ministern kräver omtag: ”Jämna Sis med marken”",
+   "link": "https://www.dn.se/sverige/ministern-kraver-omtag-jamna-sis-med-marken/",
+   "desc": "Barn och unga vårdades på Gudhemsgården av män kopplade till Dödspatrullen. Socialminister Lina Nordquist (L) vill se ett omtag av hela Sis. – Att man jämnar nuvarande Sis med marken, säger hon.",
+   "img": "https://static.bonniernews.se/ba/92a2ec46-1561-44ae-8c2b-845ea37cd118.jpeg?io=1&width=1000",
+   "t": 1797355873000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Officer blir försvarspolitisk talesperson för S",
+   "link": "https://www.dn.se/sverige/officer-blir-forsvarspolitisk-talesperson-for-s/",
+   "desc": "Yrkesofficeren Erik Ezelius blir ny försvarspolitisk talesperson för S efter veteranen Peter Hultqvist. Han kommer fortsätta driva att Kiruna får ett nytt regemente, vilket varken regeringen eller Försvarsmakten vill ha.",
+   "img": "https://static.bonniernews.se/ba/219acc5f-9237-4bb3-b259-798ed22bc392.jpeg?io=1&width=1000",
+   "t": 1797355823000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Dataintrång hos privatpersoner skjuter i höjden",
+   "link": "https://www.dn.se/sverige/dataintrang-hos-privatpersoner-skjuter-i-hojden/",
+   "desc": "Allt fler utsätts för dataintrång, varnar Integrationsmyndigheten. I december fick de in 16 anmälningar per dag som handlade om att någon kommit över partens personuppgifter. Det beskriver myndigheten som en ”exceptionell” siffra.",
+   "img": "https://static.bonniernews.se/ba/229642bb-fc45-4fb5-8651-1bb645057e69.jpeg?io=1&width=1000",
+   "t": 1797355786000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Isak Gröndahl: Danska TV2:s kontor borde bli ett monument över kollektiv skuld",
+   "link": "https://www.dn.se/kultur/isak-grondahl-danska-tv2s-kontor-borde-bli-ett-monument-over-kollektiv-skuld/",
+   "desc": "Danska TV2 lurade en komiker att tro att han var i färd med att uppfylla sin dröm att spela in en långfilm. Författaren Isak Gröndahl påminns om när han själv skulle ge ut en bok – och ställs öga mot öga med ondskans banalitet.",
+   "img": "https://static.bonniernews.se/ba/7a497000-c4e4-43a9-87f3-ba7ba5b4c070.jpeg?io=1&width=1000",
+   "t": 1797354299000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "”Barnsjukdomar” sänkte intresset för idrottsvärnplikten: ”Fick knappt träna”",
+   "link": "https://www.dn.se/sport/barnsjukdomar-sankte-intresset-for-idrottsvarnplikten-fick-knappt-trana/",
+   "desc": "Sommaren 2025 startade Dalregementet ett pilotprojekt där elitsatsande ungdomar skulle få göra lumpen och fokusera på sin idrott. Men bland de inkallade grodde ett missnöje och intresset för upplägget har svalnat. – Jag tror att ryktet gick om att det inte var så bra som folk trodde, säger Alexander Engström Bjuredal, som var med första året.",
+   "img": "https://static.bonniernews.se/ba/25fd7813-7be8-4f10-9111-c6e12017146e.jpeg?io=1&width=1000",
+   "t": 1797354003000,
+   "theme": "Sport"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Stipendiatutställning präglad av återbruk och esprit",
+   "link": "https://www.dn.se/kultur/stipendiatutstallning-praglad-av-aterbruk-och-esprit/",
+   "desc": "Maria Bonnier Dahlins stiftelse firar 40-årsjubileum på Bonniers konsthall i Stockholm. Årets stipendiatutställning tillhör de bästa och mest livade genom tiderna, tycker Birgitta Rubin.",
+   "img": "https://static.bonniernews.se/ba/abbe147e-01cf-436b-a4a9-635771504d2f.jpeg?io=1&width=1000",
+   "t": 1797353308000,
+   "theme": "Kultur"
   },
   {
    "feed": "dn",
@@ -1973,61 +2023,11 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Dartspelaren kan kolla på hus till familjen tack vare VM-platsen",
-   "link": "https://www.dn.se/sport/dartspelaren-kan-kolla-pa-hus-till-familjen-tack-vare-vm-platsen/",
-   "desc": "Svenske Anton Östlund har under hösten tagit sig till två av dartvärldens största turneringar. Prispengarna tar honom närmare att kunna köpa ett eget hus. – Det skulle jag verkligen vilja göra för min familjs skull och speciellt för min son, säger han.",
-   "img": "https://static.bonniernews.se/ba/11220d9d-f83b-4877-a667-98201451e144.jpeg?io=1&width=1000",
-   "t": 1797184203000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Svensk förlust i VM-finalen: ”Tungt”",
-   "link": "https://www.dn.se/sport/svensk-forlust-i-vm-finalen-tungt/",
-   "desc": "De svenska innebandyherrarna förlorade VM-finalen mot Tjeckien med 1–2. Det är första gången ett annat land än Sverige eller Finland vinner VM. – Det är tungt, Tjeckien var det bättre laget, säger Malte Lundmark i SVT.",
-   "img": "https://static.bonniernews.se/ba/61950ac2-c52c-435a-858e-f35468a4296d.jpeg?io=1&width=1000",
-   "t": 1797184114000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Japan satsar miljarder på försvaret – kan slå tillbaka",
-   "link": "https://www.dn.se/varlden/japan-satsar-miljarder-pa-forsvaret-kan-sla-tillbaka/",
-   "desc": "Japan miljardsatsar på försvaret. Runtomkring ligger Kina, Ryssland och Nordkorea – och säkerhetshoten uppges öka. Men att rusta kan ge motsatt effekt. – Det försämrade säkerhetsläget i regionen bidrar även Japan till, säger statsvetaren Linus Hagström.",
-   "img": "https://static.bonniernews.se/ba/9f4dfc1a-e769-4059-bea9-59cd506f0d84.jpeg?io=1&width=1000",
-   "t": 1797180011000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Internatskolan döljer mäktiga mäns fetischer – tills Medusa kliver in",
    "link": "https://www.dn.se/kultur/internatskolan-doljer-maktiga-mans-fetischer-tills-medusa-kliver-in/",
    "desc": "I Martine Desjardins ”Medusa” tvingas en ensam flicka förhålla sig till sin namnes mytologiska öde. Johanna Käck läser en utmärkt allegori med stilistiska krumbukter.",
    "img": "https://static.bonniernews.se/ba/8b53dffe-7190-41a1-93d3-30eb11b45153.jpeg?io=1&width=1000",
    "t": 1797177600000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Roam säkrar finansieringen för 226 000 stycken elmotorcyklar",
-   "link": "https://www.dn.se/motor/roam-sakrar-finansieringen-for-226-000-stycken-elmotorcyklar/",
-   "desc": "Det svenska startupbolaget Roam, som tillverkar elmotorcyklar i Kenya, har tecknat ett banbrytande klimatavtal med Schweiz som säkrar finansiering för 226 000 elmotorcyklar.",
-   "img": "https://static.bonniernews.se/ba/810db8ff-4611-409b-bff5-a17dd6df7da6.jpeg?io=1&width=1000",
-   "t": 1797177218000,
-   "theme": ""
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "DN:s kritiker väljer egna barn- och ungdomsfavoriter 2026",
-   "link": "https://www.dn.se/kultur/dns-kritiker-valjer-egna-barn-och-ungdomsfavoriter-2026/",
-   "desc": "DN:s kritiker väljer sina personliga favoriter ur barn- och ungdomsbokåret 2026",
-   "img": "https://static.bonniernews.se/ba/d42b646e-a526-4d0e-ab85-3d6dc897d0a8.jpeg?io=1&width=1000",
-   "t": 1797177170000,
    "theme": "Kultur"
   },
   {
@@ -2108,16 +2108,6 @@
    "desc": "Frigruppen Kamraterna ger Hilding Rosenbergs sällan spelade opera ”Porträttet” en samtida tappning om konstnärens ekonomiska villkor. Johanna Paulsson ser den egendomliga historien på Moment Teater.",
    "img": "https://static.bonniernews.se/ba/0fb17821-4653-4c5f-bf6f-56057db6c846.jpeg?io=1&width=1000",
    "t": 1797071774000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Marie-Louise Ekmans fåniga ”Stilleben” lyckas med en stor bedrift",
-   "link": "https://www.dn.se/kultur/marie-louise-ekmans-faniga-stilleben-lyckas-med-en-stor-bedrift/",
-   "desc": "Marie-Louise Ekmans absurdism i ”Stilleben” blottlägger en skarp iakttagelse av mänskligt beteende. Med en åldrad ensemble och ett helgjutet Ekmanskt universum blir scenversionen nästan bättre än originalet, skriver Valerie Kyeyune Backström.",
-   "img": "https://static.bonniernews.se/ba/a6ffd1bc-ab27-4307-99ea-175edace64db.jpeg?io=1&width=1000",
-   "t": 1797065531000,
    "theme": "Kultur"
   },
   {
@@ -2228,16 +2218,6 @@
    "desc": "They have been their own worst enemies this season - it has to stop if they are to move clear of the relegation places",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/14121030/GettyImages-2309718352-1-scaled.jpg",
    "t": 1797336043000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "The Steelers had three chances to beat a playoff team on the road. They struck out",
-   "link": "https://www.nytimes.com/athletic/7864847/2026/12/15/steelers-loss-jaguars-monday-night-football/",
-   "desc": "Pittsburgh's strategy of relying on its defense and running game failed in another primetime road loss to a team poised for the postseason.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/15025932/GettyImages-2309942101-scaled-e1797321592855.jpg",
-   "t": 1797334220000,
    "theme": "Fotboll"
   },
   {
