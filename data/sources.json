@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-15T11:13:08Z",
+ "fetched": "2026-12-15T11:47:17Z",
  "report": {
-  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 13,
+  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 14,
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 57,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 29,
   "https://www.dn.se/rss/": 126,
-  "https://www.nytimes.com/athletic/rss/news/": 19,
+  "https://www.nytimes.com/athletic/rss/news/": 21,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
@@ -123,6 +123,16 @@
   {
    "feed": "nyt",
    "source": "New York Times",
+   "title": "Media Matters",
+   "link": "https://www.nytimes.com/2026/12/15/briefing/media-matters.html",
+   "desc": "Meet our new media columnist.",
+   "img": "https://static01.nyt.com/images/2026/12/11/business/15themorning-nl-top/00biz-mediated-mediumSquareAt3X.jpg",
+   "t": 1797334514000,
+   "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
    "title": "Seth Meyers Slams Trump for Hosting the G20 Summit So Close to Home",
    "link": "https://www.nytimes.com/2026/12/15/arts/television/late-night-seth-meyers-trump-g20.html",
    "desc": "The meeting kicked off in Miami, “where all great diplomacy occurs,” Meyers said. “At a golf course.”",
@@ -137,7 +147,7 @@
    "link": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
    "desc": "One plane appeared to back into another and their tails made contact on a terminal ramp at Kennedy International Airport, officials said.",
    "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15xp-plane-collision-handout/15xp-plane-collision-handout-mediumSquareAt3X-v2.jpg",
-   "t": 1797325177000,
+   "t": 1797335002000,
    "theme": ""
   },
   {
@@ -287,7 +297,7 @@
    "link": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
    "desc": "Locally developed A.I. agents are the latest in South Korea’s yearslong push to compete with industry leaders like the United States and China.",
    "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15xp-skorea-ai-kwzp/15xp-skorea-ai-kwzp-mediumSquareAt3X.jpg",
-   "t": 1797325760000,
+   "t": 1797325761000,
    "theme": "Världen"
   },
   {
@@ -943,9 +953,29 @@
   {
    "feed": "dn",
    "source": "DN",
+   "title": "Stockholms stad tog ut överhyror av nyanlända",
+   "link": "https://www.dn.se/ekonomi/stockholms-stad-tog-ut-overhyror-av-nyanlanda/",
+   "desc": "Över 250 krav på återbetalning av överhyror har riktats mot SHIS, Stockholms bostadssociala stiftelse. De har redan behövt betala tillbaka miljonbelopp till hyresgäster som haft för hög hyra. Nu ska staden se över hyressättningen på drygt 3 000 lägenheter.",
+   "img": "https://static.bonniernews.se/ba/698109b5-e1c6-41ea-a858-1566c06bb002.jpeg?io=1&width=1000",
+   "t": 1797334305000,
+   "theme": "Ekonomi"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Man döms efter dödskrasch på Östermalm",
+   "link": "https://www.dn.se/sverige/man-doms-efter-dodskrasch-pa-ostermalm/",
+   "desc": "I höstas körde en ung man i 160 kilometer i timmen på en 30-väg på Östermalm i centrala Stockholm. Under den vådliga färden körde han ihjäl en 57-årig kvinna. Nu döms han till rättspsykiatrisk vård.",
+   "img": "https://static.bonniernews.se/ba/e8ecf118-0a7a-4912-8325-af7b21d41cc2.jpeg?io=1&width=1000",
+   "t": 1797333546000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
    "title": "Chatta med experten om elpriserna",
    "link": "https://www.dn.se/ekonomi/chatta-med-experten-om-elpriserna/",
-   "desc": "Hur höga blir elpriserna i vinter? Hur fungerar elstödet? Varför skiljer sig priserna mellan norra och södra Sverige? Elmarknadsexperten Mia Bodin chattar med läsarna från klockan 13.00 men ställ dina frågor redan nu.",
+   "desc": "Hur höga blir elpriserna i vinter? Hur fungerar elstödet? Varför skiljer sig priserna mellan norra och södra Sverige? Elmarknadsexperten Mia Bodin chattar med er läsare från klockan 13.00, men ställ dina frågor redan nu.",
    "img": "https://static.bonniernews.se/ba/fcbc64bc-ca64-4f9a-9b32-2388d3ccb366.jpeg?io=1&width=1000",
    "t": 1797332392000,
    "theme": "Ekonomi"
@@ -993,7 +1023,7 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Benny Andersson överklagar Kungens chockhöjning",
+   "title": "Benny Andersson överklagar kungens chockhöjning",
    "link": "https://www.dn.se/sverige/benny-andersson-overklagar-kungens-chockhojning/",
    "desc": "Kungliga Djurgårdens Förvaltning har höjt Benny Anderssons hyra med 221 procent. Nu överklagar Abba-legendaren och ett 70-tal andra boende på Djurgården i Stockholm de saftiga höjningarna av bostadsarrendena till Högsta domstolen.",
    "img": "https://static.bonniernews.se/ba/14b58d30-5669-47e3-a90c-b5c180c3e949.jpeg?io=1&width=1000",
@@ -2063,26 +2093,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Sara Öhrvall om ungas användning av AI: ”Kan leda till en kognitiv tillbakagång”",
-   "link": "https://www.dn.se/kultur/sara-ohrvall-om-ungas-anvandning-av-ai-kan-leda-till-en-kognitiv-tillbakagang/",
-   "desc": "Hur lär man egentligen barnen att använda AI på ett sunt sätt? Sara Öhrvall är experten som följt frågan om AI i decennier. I DN:s serie Specialisten! pratar hon om kunskapsinhämtning, mänskliga förmågor och vikten av att komma ut i verkligheten.",
-   "img": "https://static.bonniernews.se/ba/b21b8821-7d7f-4fc4-8ea3-6059ce1efd62.jpeg?io=1&width=1000",
-   "t": 1797152937000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Han vill ta efter Sveriges friskolesystem – stiger i franska mätningar",
-   "link": "https://www.dn.se/varlden/han-vill-ta-efter-sveriges-friskolesystem-stiger-i-franska-matningar/",
-   "desc": "PARIS. Han vill göra drastiska nedskärningar, privatisera delar av Frankrikes statsapparat och införa ett nytt friskolesystem, som det i Sverige. David Lisnard stiger just nu som en raket i mätningarna inför presidentvalet nästa år. Håller han hela vägen – eller går luften ur när väljarna förstår vad han faktiskt vill göra?",
-   "img": "https://static.bonniernews.se/ba/3312f0cd-b977-44bc-ba45-1fba5d993e3e.jpeg?io=1&width=1000",
-   "t": 1797149224000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "127 människor klev ombord – 44 kom i land",
    "link": "https://www.dn.se/varlden/127-manniskor-klev-ombord-44-kom-i-land/",
    "desc": "En träbåt hittas utanför Kanarieöarna. Den har inte sjunkit. Inte kantrat. Ändå saknas de flesta av passagerarna. Vad var det egentligen som hände där ute?",
@@ -2203,6 +2213,36 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
+   "title": "The Steelers had three chances to beat a playoff team on the road. They struck out",
+   "link": "https://www.nytimes.com/athletic/7864847/2026/12/15/steelers-loss-jaguars-monday-night-football/",
+   "desc": "Pittsburgh's strategy of relying on its defense and running game failed in another primetime road loss to a team poised for the postseason.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/15025932/GettyImages-2309942101-scaled-e1797321592855.jpg",
+   "t": 1797334220000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Tennessee football is boring, and that’s glorious after 'unbearable' era of embarrassment",
+   "link": "https://www.nytimes.com/athletic/7863854/2026/12/15/tennessee-football-college-football-playoff-josh-heupel/",
+   "desc": "For a long stretch after Philip Fulmer's dismissal, Tennessee was known for colorful, headline-grabbing, embarrassing, losing football.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/14164949/2020-10-03T232212Z_1264653278_MT1USATODAY15016976_RTRMADP_3_TENNESSEE-HEAD-COACH-JEREMY-PRUITT-IS-SEEN-DURING-THE-THIRD-scaled.jpg",
+   "t": 1797333275000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "College Football Playoff: Ten what-ifs that shaped the bracket from Kansas-BYU to Wake-Purdue",
+   "link": "https://www.nytimes.com/athletic/7864091/2026/12/15/college-football-playoff-bracket-what-ifs/",
+   "desc": "Every college football season is shaped by close calls and bad bounces. These moments loomed large in shaping the CFP field.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/14183115/GettyImages-2306236950-scaled.jpg",
+   "t": 1797333192000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
    "title": "College football bowl games to watch: Best mascot, funniest matchup and strangest venue",
    "link": "https://www.nytimes.com/athletic/7856182/2026/12/15/college-football-weird-bowl-games-tv-streaming/",
    "desc": "Non-College Football Playoff bowls are still worth watching for their novelty and spirit. We give out awards for 10 of the most unique ones.",
@@ -2258,16 +2298,6 @@
    "desc": "The United legend called players out by name, including captain Bruno Fernandes and his former team-mate Luke Shaw.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/15045553/GettyImages-2303360256-scaled.jpg",
    "t": 1797330386000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "What would happen if each of the 12 College Football Playoff teams won the national title?",
-   "link": "https://www.nytimes.com/athletic/7863806/2026/12/15/cfb-playoff-national-championship-teams/",
-   "desc": "What’s the world look like if each team wins the national title? Consider these 12 alternative realities.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/14171822/GettyImages-2308468463-scaled.jpg",
-   "t": 1797329565000,
    "theme": "Fotboll"
   },
   {
