@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-15T05:13:21Z",
+ "fetched": "2026-12-15T05:51:27Z",
  "report": {
   "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 15,
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 57,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 30,
-  "https://www.dn.se/rss/": 124,
-  "https://www.nytimes.com/athletic/rss/news/": 26,
+  "https://www.dn.se/rss/": 125,
+  "https://www.nytimes.com/athletic/rss/news/": 24,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
@@ -163,11 +163,11 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
+   "title": "Divisions Over War in Ukraine Show as Putin Addresses G20 Summit",
    "link": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
    "desc": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.",
    "img": "https://static01.nyt.com/images/2026/12/14/multimedia/14g20-live-promo8p-ghfk/14g20-live-promo8p-ghfk-mediumSquareAt3X.jpg",
-   "t": 1797310549000,
+   "t": 1797312543000,
    "theme": "USA"
   },
   {
@@ -979,6 +979,46 @@
    "img": "",
    "t": 1796766053000,
    "theme": "Vetenskap"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Johan Croneman: Ert fjäskande på Nobelfesten fyller mig med vämjelse, SVT",
+   "link": "https://www.dn.se/kultur/johan-croneman-ert-fjaskande-pa-nobelfesten-fyller-mig-med-vamjelse-svt/",
+   "desc": "SVT:s bevakning av Nobelfesten består av motbjudande veckotidningstjafs om klänningar, blomsterarrangemang, prinsessor och deras diadem. Vad är det ni gör med er själva – med er trovärdighet och ert journalistiska ansvar? skriver Johan Croneman.",
+   "img": "https://static.bonniernews.se/ba/b41da42b-121c-40b4-93ae-827aeddba6df.jpeg?io=1&width=1000",
+   "t": 1797313563000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Så avslöjades gängmännen som jobbade på Sis",
+   "link": "https://www.dn.se/sverige/sa-avslojades-gangmannen-som-jobbade-pa-sis/",
+   "desc": "De uppfyllde inte kraven. Ljög om sina meriter. Och kopplades till Dödspatrullen. Ändå anställdes 16 män som behandlingsassistenter på Sis-hemmet. Infiltrationen avslöjades av en ren slump, kan DN rapportera. – Det blir farligt för våra barn. Nästa gång kan de vilja ta någon av ungdomarna av daga, säger Martin Valfridsson, generaldirektör för Statens institutionsstyrelse.",
+   "img": "https://static.bonniernews.se/ba/905c6398-5378-43c2-9c6d-79065d3813f1.jpeg?io=1&width=1000",
+   "t": 1797313349000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Ledare: Mötet i Miami kan bli en överraskande vändpunkt",
+   "link": "https://www.dn.se/ledare/motet-i-miami-kan-bli-en-overraskande-vandpunkt/",
+   "desc": "Vladimir Putin förlitar sig på att Donald Trump ska göra jobbet åt honom. Men tiden är inte på hans sida – inte heller i Washington.",
+   "img": "https://static.bonniernews.se/ba/d616cbb8-6e78-4723-abc9-994252c3de34.jpeg?io=1&width=1000",
+   "t": 1797312403000,
+   "theme": "Analys"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Gratis AI för hela folket i Sydkorea",
+   "link": "https://www.dn.se/varlden/gratis-ai-for-hela-folket-i-sydkorea/",
+   "desc": "PEKING. Sydkorea har lanserat en statlig AI-tjänst som är gratis för hela landets befolkning på 51 miljoner invånare. Tjänsten som kallas ”AI för alla” bygger på inhemska AI-modeller och har presenterats som ett alternativ till ChatGPT och OpenAI.",
+   "img": "https://static.bonniernews.se/ba/ae6accb0-496d-4c54-acac-98af7e695688.jpeg?io=1&width=1000",
+   "t": 1797311813000,
+   "theme": "Världen"
   },
   {
    "feed": "dn",
@@ -2113,36 +2153,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Uppgifter: Hetsigt samtal mellan Trump och Zelenskyj",
-   "link": "https://www.dn.se/varlden/uppgifter-hetsigt-samtal-mellan-trump-och-zelenskyj/",
-   "desc": "Stämningen var stundtals hetsig när Trump och Zelenskyj talades vid i fredags, enligt uppgifter till Financial Times. Trump ska ha pressat Ukrainas president att resa till Moskva för samtal med Putin – samtidigt som USA fortfarande inte har godkänt de luftvärn som borde ha skickats för flera månader sedan.",
-   "img": "https://static.bonniernews.se/ba/1e717134-ff62-4692-ad51-00e27b6f59c8.jpeg?io=1&width=1000",
-   "t": 1797099660000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Michael Winiarski: Ett ryskt spår kan inte uteslutas",
-   "link": "https://www.dn.se/varlden/michael-winiarski-ett-ryskt-spar-kan-inte-uteslutas/",
-   "desc": "Olycksfall eller sabotage? Ännu finns inget svar på orsaken till katastrofen i en sprängämnesfabrik utanför Belgrad. Men det finns en aktör med motiv: ryska talesmän har anklagat Serbien för att förse Ukraina med vapen, och de har antytt att leverantörer av vapen till Ukraina är legitima militära mål.",
-   "img": "https://static.bonniernews.se/ba/88d92033-7a7c-4bef-a551-f7dbabe4cd7e.jpeg?io=1&width=1000",
-   "t": 1797098465000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Linn Svahn historisk – passerade Stina Nilsson",
-   "link": "https://www.dn.se/sport/linn-svahn-historisk-passerade-stina-nilsson/",
-   "desc": "Linn Svahn har skrivit svensk skidhistoria. Sprintsegern i Davos var 27-åringens 24:e världscupseger individuellt och tog henne förbi Stina Nilsson – och närmare Gunde Svans rekord.",
-   "img": "https://static.bonniernews.se/ba/11c2975e-3072-4166-b19e-14e47d2db65e.jpeg?io=1&width=1000",
-   "t": 1797097120000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Ny biografi röjer upp i mytbildningen kring Cormac McCarthys liv och författarskap",
    "link": "https://www.dn.se/kultur/ny-biografi-rojer-upp-i-mytbildningen-kring-cormac-mccarthys-liv-och-forfattarskap/",
    "desc": "Han var den skygge skildraren av människans grymma kamp för överlevnad. Steve Sem-Sandberg har läst en ny biografi över Cormac McCarthy.",
@@ -2227,7 +2237,27 @@
    "link": "https://www.nytimes.com/athletic/live-blogs/steelers-vs-jaguars-live-score-updates-nfl-mnf-result/Ii46d6BNj3uP/",
    "desc": "Jacksonville tightened its grip on the AFC South with a dominant victory over Pittsburgh.",
    "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/Ii46d6BNj3uP_63hvK2NDYpbc_1440x960.jpg",
-   "t": 1797311424000,
+   "t": 1797313549000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Should Liverpool gamble and give Will Wright a first-team chance?",
+   "link": "https://www.nytimes.com/athletic/7863373/2026/12/15/will-wright-liverpool-first-team/",
+   "desc": "The 18-year-old has dazzled in the youth team and some have suggested him as an answer to the first team's creative problems",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/14123631/GettyImages-2308484151-scaled-e1797269831318.jpg",
+   "t": 1797312659000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "The Newcastle land dispute: A 'ransom strip' of tarmac, a burger van and a fence",
+   "link": "https://www.nytimes.com/athletic/7860736/2026/12/15/newcastle-land-dispute-st-james-sjtll-leazes-terrace/",
+   "desc": "The club were in court this month over a strip of land on Leazes Terrace outside turnstiles 42 and 43 of St James' Park's East Stand",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/14120550/GettyImages-2308504886-scaled.jpg",
+   "t": 1797312484000,
    "theme": "Fotboll"
   },
   {
@@ -2245,7 +2275,7 @@
    "source": "The Athletic",
    "title": "Curt Cignetti blames ESPN for Indiana hitting road in CFP opener: 'It's a business'",
    "link": "https://www.nytimes.com/athletic/7864727/2026/12/15/indiana-curt-cignetti-espn-college-football-playoff-committee/",
-   "desc": "Hoosiers coach also defended his team's schedule. “Who determines strength of schedule? USC ... would be the second-best team in the SEC.\"",
+   "desc": "The Hoosiers coach also defended his team's schedule. \"Who determines strength of schedule? USC … would be the second-best team in the SEC.\"",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/14235456/GettyImages-2306706968-scaled.jpg",
    "t": 1797311199000,
    "theme": "Fotboll"
@@ -2383,51 +2413,11 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "College Football Playoff pressure gauge: Which coaches need to deliver a deep run?",
-   "link": "https://www.nytimes.com/athletic/7862722/2026/12/14/college-football-playoff-coaches-rankings-steve-sarkisian/",
-   "desc": "The 12 coaches leading teams into this year’s CFP all have the same goal: a championship. In reality, they have different bars for success.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/14070454/GettyImages-2307190795-scaled-e1797249917826.jpg",
-   "t": 1797259720000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Submit your Ohio State football questions for Cameron Teague Robinson’s mailbag",
-   "link": "https://www.nytimes.com/athletic/7863000/2026/12/14/submit-your-ohio-state-football-questions-for-cameron-teague-robinsons-mailbag-3/",
-   "desc": "Ohio State's offseason is underway earlier than expected. What's on your mind about the Buckeyes?",
-   "img": "",
-   "t": 1797258723000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Fantasy blip or breakout? Justin Herbert, Chase Brown finally awaken",
-   "link": "https://www.nytimes.com/athletic/7861887/2026/12/14/fantasy-football-roundup-blip-breakout-herbert-brown/",
-   "desc": "Andy Behrens discusses the reawakening of Justin Herbert and Chase Brown in Week 14 and thinks Pat Bryant might be a burgeoning star.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/13214841/GettyImages-2309179758.jpg",
-   "t": 1797257442000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
    "title": "Majority of Manchester United fans oppose club's new stadium plans, survey finds",
    "link": "https://www.nytimes.com/athletic/7862938/2026/12/14/manchester-united-new-stadium-opposition/",
    "desc": "Over 10,000 fans responded to a survey from the Manchester United Supporters’ Trust, showing 53 per cent opposition to a new stadium.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/14085933/P_P18296_Manchester_United_DC09-1.jpg",
    "t": 1797257287000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Who makes more: Footballers or NFL and NBA stars? The Soccer Weekender",
-   "link": "https://www.nytimes.com/athletic/7862136/2026/12/14/who-makes-more-soccer-nfl-nba/",
-   "desc": "While the top echelon of soccer stars may earn the most, American sports tend to pay better as a collective",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/14052442/GettyImages-2309733002-scaled-e1797243923259.jpg",
-   "t": 1797256837000,
    "theme": "Fotboll"
   },
   {
