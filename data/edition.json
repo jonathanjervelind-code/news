@@ -1,395 +1,401 @@
 {
-  "date": "2026-12-14",
-  "slot": "kvall",
-  "items": [
+ "date": "2026-12-15",
+ "slot": "morgon",
+ "items": [
+  {
+   "theme": "Världen",
+   "title": "Putin talade på G20 via länk, Europa svarade med hård kritik",
+   "what": "Putin deltog i G20-mötet i Miami på länk och hävdade att Ryssland aldrig invaderat Ukraina. Europeiska ledare svarade att bara han kan stoppa kriget.",
+   "means": "Mötet hålls på Trumps golfanläggning. Trump bjöd in Putin men inte Zelenskyj, och Sydafrika fick inte komma. Mötet visade hur delad västvärlden är: USA vill förhandla med Ryssland, Europa vill öka trycket. Trump ska också träffa Kinas ledare Xi Jinping under mötet.",
+   "timeline": [
     {
-      "theme": "Världen",
-      "title": "Israel tillsätter statlig granskning av 7 oktober",
-      "what": "Eisenkots regering röstade i dag enhälligt för en statlig undersökningskommission om Hamas attack 2023. Den ska också granska Netanyahus agerande före attacken.",
-      "means": "Netanyahu vägrade i tre år att tillsätta en sådan kommission, den starkaste formen av granskning i Israel. Ledamöterna utses av Högsta domstolens ordförande, inte av regeringen. Att granskningen kom så snabbt var ett av Eisenkots viktigaste vallöften och kan leda till att ansvar utkrävs av både politiker och militärer.",
-      "timeline": [
-        {
-          "d": "Okt 2023",
-          "t": "Hamas attack dödar omkring 1 200 i Israel"
-        },
-        {
-          "d": "Dec 2025",
-          "t": "Netanyahu föreslår egen granskning, kritiseras"
-        },
-        {
-          "d": "I dag",
-          "t": "Eisenkots regering beslutar om kommissionen"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/14/multimedia/14israel-enquiry-swap-vqtk/14israel-enquiry-swap-vqtk-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html"
-        },
-        {
-          "name": "Times of Israel",
-          "url": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures"
-        }
-      ]
+     "d": "Feb 2022",
+     "t": "Ryssland invaderar hela Ukraina"
     },
     {
-      "theme": "Sverige",
-      "title": "Polisen slår till mot Akira, gruppen bakom Tietoattacken",
-      "what": "Polis i tolv länder har slagit till mot hackergruppen Akira. Runt 200 svenska bolag och myndigheter tros ha drabbats av gruppens utpressning.",
-      "means": "Akira tar sig in i nätverk, låser data och kräver betalt för att lämna tillbaka den. Totalt tros gruppen ha pressat offer på 355 miljoner euro. Över 300 servrar och domäner har nu stängts. Det slår mot gruppens verktyg, men liknande grupper brukar kunna bygga upp verksamheten igen.",
-      "timeline": [
-        {
-          "d": "Mars 2023",
-          "t": "Akira börjar angripa företag"
-        },
-        {
-          "d": "Jan 2024",
-          "t": "Attack mot Tietoevry slår ut myndigheter"
-        },
-        {
-          "d": "I dag",
-          "t": "Tillslag i tolv länder, Sverige med"
-        }
-      ],
-      "img": "https://static.bonniernews.se/ba/1366fffe-c8a4-42cc-88c8-579cadc6adec.jpeg?io=1&width=1000",
-      "sources": [
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/sverige/stort-tillslag-mot-hackergruppen-akira-misstanks-ha-utpressat-hundratals-svenska-mal/"
-        },
-        {
-          "name": "Computer Sweden",
-          "url": "https://computersweden.se/article/4260454/stort-polistillslag-mot-tieto-hackarna.html"
-        }
-      ]
+     "d": "Sep 2026",
+     "t": "USA bjuder in Putin till G20 i Miami"
     },
     {
-      "theme": "USA",
-      "title": "Tio Guds bud får sitta kvar i klassrummen i Texas och Louisiana",
-      "what": "Högsta domstolen vägrar pröva lagarna som kräver att Tio Guds bud sätts upp i skolor. Domarna i lägre instans, som godkände lagarna, står sig därmed.",
-      "means": "År 1980 slog samma domstol fast att en liknande lag i Kentucky bröt mot skiljelinjen mellan stat och kyrka. Sedan dess har domstolen blivit mer konservativ och övergett det test den länge använde i religionsfrågor. Beslutet är inget prejudikat, men andra delstater kan se det som grönt ljus.",
-      "timeline": [
-        {
-          "d": "1980",
-          "t": "Högsta domstolen stoppar Kentuckys lag"
-        },
-        {
-          "d": "Juni 2024",
-          "t": "Louisiana först med nytt krav på budorden"
-        },
-        {
-          "d": "I dag",
-          "t": "Domstolen låter lagarna stå"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/14/multimedia/14dc-scotus-zpbf/14dc-scotus-zpbf-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html"
-        },
-        {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-texas-louisiana-laws-ten-commandments-public-schools-rcna614509"
-        }
-      ]
-    },
-    {
-      "theme": "Böcker",
-      "title": "Dag Solstads sista bok handlar om pojken som blev kommunist",
-      "what": "Den norske författaren Dag Solstads memoarbok har kommit på svenska. Den utgår från när han som elvaåring förstår att han är kommunist.",
-      "means": "Solstad dog 2025, 83 år gammal, och räknas som en av Norges största författare efter kriget. På 1970-talet var han maoist och skrev politiska romaner, senare mer ironiska böcker om medelålders män. DN:s Rebecka Kärde kallar avskedsboken både hjärtskärande och ljus.",
-      "timeline": [
-        {
-          "d": "1941",
-          "t": "Född i Sandefjord"
-        },
-        {
-          "d": "1994",
-          "t": "Romanen Genanse og verdighet"
-        },
-        {
-          "d": "2025",
-          "t": "Dör, 83 år gammal"
-        }
-      ],
-      "img": "https://static.bonniernews.se/ba/1bae2ec3-736e-4cb1-8f99-d8d88a98d340.jpeg?io=1&width=1000",
-      "sources": [
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/kultur/dag-solstads-sista-bok-ar-bade-hjartskarande-och-ljus/"
-        }
-      ]
-    },
-    {
-      "theme": "Världen",
-      "title": "Storbritannien: ryska FSB låg bakom attack mot energisektorn",
-      "what": "Den brittiska regeringen pekar ut Rysslands säkerhetstjänst FSB för en cyberattack mot energisektorn i somras. Det är första kända statliga attacken mot sektorn.",
-      "means": "Att peka ut en annan stat offentligt är ett sätt att visa att man vet vem som ligger bakom, och kan följas av sanktioner. Beskedet kommer samtidigt som brittiska försvarschefer varnar för att Ryssland trappar upp sabotage och andra så kallade hybridattacker mot Europa under 2027.",
-      "timeline": [
-        {
-          "d": "Feb 2018",
-          "t": "London pekar ut Ryssland för NotPetya"
-        },
-        {
-          "d": "I somras",
-          "t": "Attack mot brittisk energisektor"
-        },
-        {
-          "d": "I dag",
-          "t": "Regeringen namnger FSB"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-uk-russia-01-vglt/13int-uk-russia-01-vglt-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html"
-        },
-        {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/14/uk-blames-russias-fsb-for-first-known-state-cyberattack-on-its-energy-sector"
-        }
-      ]
-    },
-    {
-      "theme": "Ekonomi",
-      "title": "Volvo Cars krismöte gav inga nya varsel",
-      "what": "Ledningen för Volvo Cars samlade de anställda i dag efter förra veckans kursras. Något nytt varsel kom inte, enligt presschefen.",
-      "means": "Mötet var väntat med oro, eftersom bolaget redan varslat tusentals tjänstemän 2025. Att inga nya varsel kom betyder inte att krisen är över. Anställda kritiserade efteråt ledningen för att inte ta något eget ansvar, enligt TV4. Volvo Cars är en av Västsveriges största arbetsgivare.",
-      "timeline": [
-        {
-          "d": "Maj 2025",
-          "t": "Volvo Cars varslar 3 000 tjänster"
-        },
-        {
-          "d": "I torsdags",
-          "t": "Krismöte utlyses, aktien rasar"
-        },
-        {
-          "d": "I dag",
-          "t": "Inga nya varsel på mötet"
-        }
-      ],
-      "img": "https://static.bonniernews.se/ba/c144deaa-56e9-4c31-9f19-42d55915c537.jpeg?io=1&width=1000",
-      "sources": [
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/ekonomi/inget-nytt-fran-volvo-cars-under-odesmotet/"
-        },
-        {
-          "name": "TV4",
-          "url": "https://www.tv4.se/artikel/2EcAZoebhJNcQwMzFe9q7O/anstaelldas-kritik-efter-moetet-ledningen-tar-noll-eget-ansvar"
-        }
-      ]
-    },
-    {
-      "theme": "Teknik",
-      "title": "Bolagen som hyr ut AI-datorkraft har svårt att låna pengar",
-      "what": "Unga AI-molnbolag, så kallade neoclouds, ser allt mer utsatta ut. Oron gäller hur de ska finansiera sina dyra datacenter.",
-      "means": "Bolag som Coreweave och Nebius köper Nvidias chip med lånade pengar och hyr ut kraften till AI-företag. Affären bygger på att efterfrågan fortsätter växa. I torsdags varnade Nvidia för att finansieringen av sådana bolag dröjer, och aktierna har fallit. Spricker modellen kan det slå mot hela AI-utbyggnaden.",
-      "timeline": [
-        {
-          "d": "2022",
-          "t": "ChatGPT gör AI-chip eftertraktade"
-        },
-        {
-          "d": "Mars 2025",
-          "t": "Coreweave går till börsen"
-        },
-        {
-          "d": "10 dec",
-          "t": "Nvidia varnar för finansieringsproblem"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/11/multimedia/11BIZ-Neoclouds-mzpt/11BIZ-Neoclouds-mzpt-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html"
-        }
-      ]
-    },
-    {
-      "theme": "Politik",
-      "title": "Peter Hultqvist slutar som S försvarspolitiska talesperson",
-      "what": "Förre försvarsministern Peter Hultqvist lämnar uppdraget som Socialdemokraternas försvarspolitiska talesperson. Han säger att han går vidare till andra uppdrag.",
-      "means": "Hultqvist var försvarsminister i åtta år och den som ledde Sveriges upprustning efter Rysslands annektering av Krim. Han var länge skeptisk till Natomedlemskap men skrev under ansökan 2022. Avgången sker när S, efter valet i höstas, diskuterar hur partiet ska förnya sig.",
-      "timeline": [
-        {
-          "d": "2014",
-          "t": "Blir försvarsminister"
-        },
-        {
-          "d": "Maj 2022",
-          "t": "Sverige söker Natomedlemskap"
-        },
-        {
-          "d": "I dag",
-          "t": "Lämnar uppdraget som talesperson"
-        }
-      ],
-      "img": "https://static.bonniernews.se/ba/445fda78-87f7-4acb-a9b8-77ba0a39656f.jpeg?io=1&width=1000",
-      "sources": [
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/sverige/peter-hultqvist-s-darfor-lamnar-jag-mitt-uppdrag/"
-        },
-        {
-          "name": "Altinget",
-          "url": "https://www.altinget.se/artikel/hultqvist-lamnar-sitt-uppdrag"
-        }
-      ]
-    },
-    {
-      "theme": "Sport",
-      "title": "EU-sanktioner stänger Ryssland ute från hockey-VM i Tyskland",
-      "what": "EU:s nya sanktioner förbjuder lag och idrottare att tävla under rysk flagga i EU. Därmed kan Ryssland inte spela hockey-VM i Tyskland 2027.",
-      "means": "Det internationella förbundet hade redan hållit Ryssland utanför, men frågan blev het i höstas när flera länder vägrade möta ryska lag och Tyskland övervägde att lämna värdskapet. Nu avgör EU i stället för idrottsförbunden. Det kan också försvåra Münchens försök att få olympiska spel.",
-      "timeline": [
-        {
-          "d": "Feb 2022",
-          "t": "Ryssland stängs av efter invasionen"
-        },
-        {
-          "d": "Nov 2026",
-          "t": "Tyskland hotar lämna VM-värdskapet"
-        },
-        {
-          "d": "I dag",
-          "t": "EU förbjuder rysk flagga vid tävlingar"
-        }
-      ],
-      "img": "https://static.bonniernews.se/ba/a25a4cb2-4caa-474f-be3e-8f6865e4404b.jpeg?io=1&width=1000",
-      "sources": [
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/sport/klart-i-eu-ryssland-stoppas-fran-ishockey-vm/"
-        },
-        {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/11/04/hockey-nations-refuse-to-play-russia-as-germany-weighs-pulling-out-as-host"
-        }
-      ]
-    },
-    {
-      "theme": "Kultur",
-      "title": "De Geer får köpa tillbaka Skända flaggan för fem kronor",
-      "what": "Polisen beslagtog Carl Johan De Geers verk med svenska flaggan 1967. De skulle förstöras men har hittats i Polismuseets samlingar.",
-      "means": "Elva verk ur serien Skända flaggan lämnas nu tillbaka till konstnären vid en ceremoni i veckan. Beslaget var en av 1960-talets stora strider om konstens frihet i Sverige. De Geer, som blev känd som konstnär, filmare och författare, säger att han reagerar med förvåning och glädje.",
-      "timeline": [
-        {
-          "d": "1967",
-          "t": "Polisen beslagtar verken"
-        },
-        {
-          "d": "Nyligen",
-          "t": "Verken hittas på Polismuseet"
-        },
-        {
-          "d": "I veckan",
-          "t": "Lämnas tillbaka vid en ceremoni"
-        }
-      ],
-      "img": "https://static.bonniernews.se/ba/77604267-1d32-4324-8d60-7ddf528f70e5.jpeg?io=1&width=1000",
-      "sources": [
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/kultur/carl-johan-de-geer-far-kopa-tillbaka-beslagtagna-skanda-flaggan-fran-polisen/"
-        },
-        {
-          "name": "Privata Affärer",
-          "url": "https://www.privataaffarer.se/privatekonomi/hushallsekonomi/de-geer-koper-tillbaka-skanda-flaggan-for-fem-kronor/"
-        }
-      ]
-    },
-    {
-      "theme": "Fotboll",
-      "title": "Majoriteten av United-fansen säger nej till ny arena",
-      "what": "53 procent av över 10 000 svarande i supporterföreningens enkät är emot Manchester Uniteds nya arena. Bara 24 procent stöder planen.",
-      "means": "Klubben vill bygga en arena för 100 000 åskådare intill Old Trafford, till en kostnad av omkring två miljarder pund. Stödet bland fansen har ungefär halverats sedan förra enkäten. Det kommer när United ligger delat sist i Premier League.",
-      "timeline": [
-        {
-          "d": "1910",
-          "t": "Old Trafford invigs"
-        },
-        {
-          "d": "Mars 2025",
-          "t": "Klubben visar planer på ny arena"
-        },
-        {
-          "d": "I dag",
-          "t": "Enkät: fansen vänder sig emot"
-        }
-      ],
-      "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/14085933/P_P18296_Manchester_United_DC09-1.jpg",
-      "sources": [
-        {
-          "name": "The Athletic",
-          "url": "https://www.nytimes.com/athletic/7862938/2026/12/14/manchester-united-new-stadium-opposition/"
-        }
-      ]
-    },
-    {
-      "theme": "Vetenskap",
-      "title": "Proteinforskaren som såg AI ta över sitt fält har råd till matematiker",
-      "what": "Mohammed AlQuraishi forskar om proteiner vid Columbia. I Quanta berättar han hur det var när AI på några år löste hans fälts största problem.",
-      "means": "I femtio år försökte forskare förutsäga hur proteiner veckar sig. Sedan kom Deepminds AlphaFold, som gav Nobelpriset i kemi 2024. AlQuraishi byggde OpenFold, en öppen kopia som alla kan använda. Nu när AI löser det ena matteproblemet efter det andra menar han att biologernas erfarenhet kan lära matematikerna något om vad som händer sedan.",
-      "timeline": [
-        {
-          "d": "1972",
-          "t": "Anfinsen får Nobelpris för proteinveckning"
-        },
-        {
-          "d": "2020",
-          "t": "AlphaFold 2 löser veckningsproblemet"
-        },
-        {
-          "d": "2024",
-          "t": "Nobelpriset i kemi till AlphaFold"
-        }
-      ],
-      "img": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Default.webp",
-      "sources": [
-        {
-          "name": "Quanta Magazine",
-          "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
-        }
-      ]
+     "d": "I går",
+     "t": "Putin talar på länk, Europa protesterar"
     }
-  ],
-  "quiz": [
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/14/multimedia/14dc-G20-jtgm/14dc-G20-jtgm-mediumSquareAt3X.jpg",
+   "sources": [
     {
-      "q": "Vilken rysk myndighet pekar Storbritannien ut för attacken mot energisektorn?",
-      "a": [
-        "Säkerhetstjänsten FSB",
-        "Militära underrättelsetjänsten GRU",
-        "Utrikesunderrättelsetjänsten SVR"
-      ],
-      "r": 0
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html"
     },
     {
-      "q": "Vad gör att Ryssland nu inte kan spela hockey-VM i Tyskland 2027?",
-      "a": [
-        "Tyskland lämnade värdskapet",
-        "EU:s nya sanktioner",
-        "En omröstning i IIHF"
-      ],
-      "r": 1
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/europa-slar-tillbaka-bara-putin-kan-stoppa-kriget/"
     },
     {
-      "q": "Vad är AlQuraishi känd för inom proteinforskningen?",
-      "a": [
-        "Han ledde arbetet med AlphaFold",
-        "Han fick Nobelpriset 2024",
-        "Han byggde den öppna kopian OpenFold"
-      ],
-      "r": 2
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/14/putin-hits-out-at-western-sanctions-and-denies-invasion-of-ukraine-at-g20-summit"
     }
-  ]
+   ]
+  },
+  {
+   "theme": "Sverige",
+   "title": "Explosionen i Serbien oroar grannar till ny TNT-fabrik i Nor",
+   "what": "Efter explosionerna i Serbien kräver grannar att den planerade TNT-fabriken i Nor, norr om Örebro, flyttas. I Serbien har dödssiffran stigit till 13.",
+   "means": "Fabriken i Barič var en av Europas två största tillverkare av sprängämnen till ammunition, skriver DN:s Michael Winiarski. Utan den kan Ukraina få svårare att få granater. Bristen på TNT i Europa är också skälet till att bolaget Swebal vill bygga i Nor. Orsaken till explosionerna är fortfarande okänd.",
+   "timeline": [
+    {
+     "d": "Dec 2025",
+     "t": "Miljödomstolen ger tillstånd i Nor"
+    },
+    {
+     "d": "12 dec",
+     "t": "Sprängämnesfabriken i Barič exploderar"
+    },
+    {
+     "d": "I går",
+     "t": "Grannar i Nor: flytta fabriken"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/61d93c7f-a19d-4db7-b8c4-c3505c10fabd.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sverige/oro-i-nor-efter-explosionen-i-serbien-man-maste-flytta-pa-fabriken/"
+    },
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/michael-winiarski-katastrofen-slar-mot-ukrainas-forsvarsformaga/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html"
+    }
+   ]
+  },
+  {
+   "theme": "Hälsa",
+   "title": "EU kan förbjuda över 12 000 evighetskemikalier",
+   "what": "Ett förslag om att reglera mer än 12 000 PFAS-ämnen ligger nu hos EU-kommissionen. Det har tagit nästan sju år att ta fram och innehåller många undantag.",
+   "means": "PFAS bryts nästan inte ner i naturen och finns i allt från stekpannor och regnkläder till brandskum. Flera av ämnena kopplas till skador på hälsan. Förslaget kommer från fem länder, och Kemikalieinspektionen har lett den svenska delen. Nu ska kommissionen och medlemsländerna avgöra vad som blir lag.",
+   "timeline": [
+    {
+     "d": "Jan 2023",
+     "t": "Fem länder lämnar in förslaget"
+    },
+    {
+     "d": "2026",
+     "t": "EU:s kemikaliemyndighet Echa tycker till"
+    },
+    {
+     "d": "Nu",
+     "t": "Förslaget ligger hos EU-kommissionen"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/918bf53e-9cd7-419a-b964-ce17b45a298a.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/omfattande-forbud-mot-pfas-amnen-foreslas-anvands-nastan-overallt/"
+    },
+    {
+     "name": "ECHA",
+     "url": "https://www.echa.europa.eu/-/echa-s-risk-assessment-committee-adopts-its-opinion-on-pfas-restriction-proposal"
+    }
+   ]
+  },
+  {
+   "theme": "USA",
+   "title": "Domare stoppar tredje försöket att åtala James Comey",
+   "what": "En federal domare har avvisat justitiedepartementets mål mot förre FBI-chefen James Comey om läckta hemliga uppgifter. Domaren anser att brotten är preskriberade.",
+   "means": "Departementet hade väckt åtal på ett ovanligt sätt, och domaren Trevor McFadden, utsedd av Trump, underkände det. Comey är en av Trumps mest hatade motståndare. Ett tidigare åtal mot honom föll i november 2025, eftersom åklagaren som väckte det var olagligt tillsatt.",
+   "timeline": [
+    {
+     "d": "Maj 2017",
+     "t": "Trump sparkar Comey som FBI-chef"
+    },
+    {
+     "d": "Nov 2025",
+     "t": "Första åtalet mot Comey faller"
+    },
+    {
+     "d": "I går",
+     "t": "Läckmålet avvisas, brotten preskriberade"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/14/multimedia/14dc-comey-wcgp/14dc-comey-wcgp-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/6279817-comey-prosecution-attempt-leaks-statute-limitations/"
+    }
+   ]
+  },
+  {
+   "theme": "Ekonomi",
+   "title": "USA når handelsavtal med Indien och Vietnam under G20",
+   "what": "USA har nått preliminära handelsavtal med Indien och Vietnam. Länderna sänker tullarna på amerikanska varor, men avtalen måste fortfarande slutföras.",
+   "means": "Båda länderna har drabbats av höga amerikanska tullar sedan Trump började sitt handelskrig. Vietnam vill behålla sin roll som fabrik för varor som flyttat från Kina. För USA är avtalen ett sätt att stärka sin ställning i Asien. Indien slöt nyligen också ett stort handelsavtal med Kanada.",
+   "timeline": [
+    {
+     "d": "Apr 2025",
+     "t": "Trump inför tullar mot nästan alla länder"
+    },
+    {
+     "d": "Jul 2025",
+     "t": "Trump aviserar 20 procents tull på Vietnam"
+    },
+    {
+     "d": "I går",
+     "t": "Preliminära avtal klara i Miami"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/14/multimedia/14dc-trade-deals-qbft/14dc-trade-deals-qbft-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html"
+    },
+    {
+     "name": "The Washington Times",
+     "url": "https://www.washingtontimes.com/news/2026/dec/14/trump-delivers-trade-pacts-india-vietnam-first-day-g20-summit/"
+    }
+   ]
+  },
+  {
+   "theme": "Design",
+   "title": "Floder och fåglar pryder nästa generation eurosedlar",
+   "what": "Europeiska centralbanken har valt motiv för de nya eurosedlarna. Dagens broar och fönster byts mot floder, fåglar och EU:s institutioner.",
+   "means": "Över 1 200 förslag skickades in. Dagens sedlar visar påhittade byggnader i olika stilar, så att inget enskilt land skulle synas mer än andra. Floder och fåglar var ett av två teman som allmänheten fick tycka till om i en enkät. De nya sedlarna väntas komma runt 2030, och de gamla ska fortsätta att gälla.",
+   "timeline": [
+    {
+     "d": "2002",
+     "t": "Eurosedlarna införs"
+    },
+    {
+     "d": "2013",
+     "t": "Andra serien, Europaserien, börjar"
+    },
+    {
+     "d": "I går",
+     "t": "ECB visar de nya motiven"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/3c985a86-252a-4259-96e9-c5357031df3f.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/sa-ser-de-nya-eurosedlarna-ut/"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/14/ecb-unveils-new-euro-banknotes-featuring-rivers-and-birds-to-replace-bridges-and-windows"
+    }
+   ]
+  },
+  {
+   "theme": "Teknik",
+   "title": "Två Trump-rådgivare lugnade Nvidias styrelse om Jensen Huang",
+   "what": "Underrättelsechefen Jay Clayton och Vances säkerhetsrådgivare Cliff Sims talade med en advokat som gav råd till Nvidias styrelse. Det rapporterar New York Times.",
+   "means": "Enligt uppgifterna sa Sims att Huang inte var något säkerhetshot. Det var innan Huang fick tillbaka posten som vd, efter affären med en kvinna med kopplingar till Kinas underrättelsetjänst. Kongressen granskar samtidigt hur Nvidias AI-chip har kunnat smugglas till Kina.",
+   "timeline": [
+    {
+     "d": "1 dec",
+     "t": "Huang förhörs i kongressen om affären"
+    },
+    {
+     "d": "10 dec",
+     "t": "Hemligt förhör i underrättelseutskottet"
+    },
+    {
+     "d": "I går",
+     "t": "NYT: Vita huset lugnade styrelsen"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/11/multimedia/00biz-nvidia-board1-vwzl/00biz-nvidia-board1-vwzl-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Raoni är död, hövdingen som kämpade för Amazonas",
+   "what": "Kayapóhövdingen Raoni Metuktire är död, 94 år gammal. Han var en av världens mest kända försvarare av urfolkens rätt till sin mark.",
+   "means": "Han föddes innan kayapófolket hade regelbunden kontakt med omvärlden. Med sin läpptallrik blev han en symbol, och 1989 reste han runt i världen med Sting för regnskogen. Han kämpade mot dammbygget Belo Monte och mot skövlingen. I höstas fick han cancer och vårdades i livets slutskede.",
+   "timeline": [
+    {
+     "d": "1989",
+     "t": "Världsturné med Sting för regnskogen"
+    },
+    {
+     "d": "Sep 2026",
+     "t": "Får cancer, vårdas palliativt"
+    },
+    {
+     "d": "I går",
+     "t": "Raoni dör, 94 år gammal"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/09/24/multimedia/00obit-Metuktire-ADV-02-qlvh/00obit-Metuktire-ADV-02-qlvh-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/11/20/lula-visits-ailing-chief-raoni-as-brazil-recognises-indigenous-land"
+    }
+   ]
+  },
+  {
+   "theme": "Ekonomi",
+   "title": "Buffetts testamente: nästan allt går till välgörenhet",
+   "what": "Warren Buffett, som dog 1 december, ger bort nästan hela sin förmögenhet. Alla hans aktier i Berkshire Hathaway går till välgörenhet.",
+   "means": "DN skriver om runt 1 600 miljarder kronor. Enligt Buffetts tidigare besked ska pengarna gå till en stiftelse som hans tre barn leder. Testamentet nämner också anställda, journalister och en bridgepartner. Buffett byggde Berkshire till ett av världens största bolag.",
+   "timeline": [
+    {
+     "d": "1965",
+     "t": "Buffett tar kontroll över Berkshire"
+    },
+    {
+     "d": "2006",
+     "t": "Lovar bort förmögenheten"
+    },
+    {
+     "d": "1 dec",
+     "t": "Buffett dör, 96 år gammal"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/14/multimedia/14biz-buffett-will-wmct/14biz-buffett-will-wmct-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html"
+    },
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/buffet-skanker-1-600-000-000-till-valgorenhet/"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/01/warren-buffett-dies-berkshire-hathaway-obitutary"
+    }
+   ]
+  },
+  {
+   "theme": "Hälsa",
+   "title": "Årets influensavaccin skyddar sämre än väntat",
+   "what": "En brittisk rapport visar att årets influensavaccin ger sämre skydd än man hoppats. Det minskar ändå risken att hamna på sjukhus.",
+   "means": "Enligt brittiska UKHSA skyddade vaccinet omkring en fjärdedel av de vaccinerade över 65 år mot sjukhusvård. Viruset har förändrats sedan vaccinet togs fram. Det betyder inte att vaccinet är dåligt, säger infektionsläkaren Ulrika Marking till DN. I Sverige nästan fördubblades fallen på en vecka i december.",
+   "timeline": [
+    {
+     "d": "Okt 2026",
+     "t": "Influensan kommer tidigt till Europa"
+    },
+    {
+     "d": "10 dec",
+     "t": "Fallen i Sverige nästan fördubblade"
+    },
+    {
+     "d": "I går",
+     "t": "Brittisk rapport: sämre skydd"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/1ab88411-dbd5-4b60-89dd-3337128285b8.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sverige/rapport-arets-influensavaccin-ger-samre-skydd/"
+    },
+    {
+     "name": "Pulse",
+     "url": "https://www.pulsetoday.co.uk/news/clinical-areas/infectious-diseases-immunology-allergy/flu-vaccine-just-25-effective-against-hospitalisation-in-over-65s-ukhsa-finds/"
+    }
+   ]
+  },
+  {
+   "theme": "Fotboll",
+   "title": "Arsenal vill ha Nick Cushing som ny tränare för damlaget",
+   "what": "Arsenal har gjort Nick Cushing, tränare för Denver Summit i USA, till förstahandsval för damlaget. Klubben har också talat med Adrián González.",
+   "means": "Renée Slegers lämnade i slutet av november efter en svag start i WSL, trots att hon nyss fått kontrakt till 2029. Under henne vann Arsenal Champions League 2025. Cushing har tidigare lett Manchester Citys damlag. González fick sparken av Washington Spirit förra månaden.",
+   "timeline": [
+    {
+     "d": "Okt 2024",
+     "t": "Eidevall avgår, Slegers tar över"
+    },
+    {
+     "d": "Maj 2025",
+     "t": "Arsenal vinner Champions League"
+    },
+    {
+     "d": "Nov 2026",
+     "t": "Slegers lämnar efter svag start"
+    }
+   ],
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/14113347/nick-cushing-denver-scaled.jpg",
+   "sources": [
+    {
+     "name": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7862717/2026/12/14/nick-cushing-arsenal-women-gonzalez/"
+    },
+    {
+     "name": "ITV News",
+     "url": "https://www.itv.com/news/london/2026-11-27/renee-slegers-leaves-arsenal-after-poor-start-to-womens-super-league-season"
+    }
+   ]
+  },
+  {
+   "theme": "Samhälle",
+   "title": "Hon åkte på sorgläger med 140 barn för att sörja sin pappa",
+   "what": "En journalist vars pappa dog när hon var sju följer med på ett sommarläger för 140 barn som förlorat någon. Hon hoppas att barnen ska hjälpa henne att sörja.",
+   "means": "Pappan dog av en hjärtattack för över 21 år sedan. Familjen hade nyss flyttat från Bangladesh för att bo med honom i England. Hon reste över Atlanten med ett reportage som förevändning, men ville egentligen förstå sin egen sorg. Hon skriver om vad hon såg hos barnen och hos sig själv.",
+   "img": "https://i.guim.co.uk/img/media/279e158cf17c565ac4f1a15b47ee8d3c473155b4/0_2175_6299_5039/master/6299.jpg?width=140&quality=85&auto=format&fit=max&s=84b5c1bb86e3fa0cb5826a271c5e31ed",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/news/2026/dec/15/summer-at-grief-camp-could-140-bereaved-kids-help-me-to-finally-process-my-fathers-death"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Vad hävdade Putin i sitt tal till G20-mötet i Miami?",
+   "a": [
+    "Att kriget är nära ett slut",
+    "Att Ryssland aldrig invaderat Ukraina",
+    "Att Europa vill ta Kaliningrad"
+   ],
+   "r": 1
+  },
+  {
+   "q": "Varför avvisades det nya målet mot James Comey?",
+   "a": [
+    "Åklagaren var olagligt tillsatt",
+    "Brotten var preskriberade",
+    "Bevisen var hemligstämplade"
+   ],
+   "r": 1
+  },
+  {
+   "q": "Vart går Buffetts förmögenhet enligt hans tidigare besked?",
+   "a": [
+    "Till Gates-stiftelsen",
+    "Till Berkshire Hathaways anställda",
+    "Till en stiftelse som hans barn leder"
+   ],
+   "r": 2
+  }
+ ]
 }
