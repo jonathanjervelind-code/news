@@ -1,390 +1,415 @@
 {
- "date": "2026-12-15",
- "slot": "kvall",
+ "date": "2026-12-16",
+ "slot": "morgon",
  "items": [
   {
    "theme": "Världen",
-   "title": "Venezuela benådar över 1 000 fångar, bland dem politiska fångar",
-   "what": "Venezuelas regering har genom ett dekret benådat över 1 000 personer inför julen. Bland dem finns politiska fångar.",
-   "means": "Det är den största benådningen sedan USA grep Nicolás Maduro i januari. Hans förra vicepresident Delcy Rodríguez styr nu landet och har lovat benådningar före årets slut. Människorättsgrupper välkomnar beslutet men varnar för att det system som användes för att fängsla regimens kritiker finns kvar orört.",
+   "title": "Rekordstort fångutbyte, men Trump ger Zelenskyj skulden för kriget",
+   "what": "Ryssland och Ukraina har börjat byta över 3 000 krigsfångar, det största utbytet hittills. Samtidigt avslutade Trump G20 med att säga att Putin vill ha fred men inte Zelenskyj.",
+   "means": "Utbytet förhandlades fram av USA och är en del av uppgörelsen om vapenvila över helgerna. Men i Ukraina sjunker tron på samtalen. Zelenskyj fick inte vara med på G20, och vapenvilan meddelades utan att Kyiv tillfrågats. Även Trumps rådgivare är oense: Kushner och Witkoff säger att Ryssland vill ha fred, Rubio verkar mer tveksam.",
+   "timeline": [
+    {
+     "d": "Feb 2022",
+     "t": "Ryssland inleder fullskalig invasion"
+    },
+    {
+     "d": "11 dec",
+     "t": "Trump meddelar vapenvila och fångutbyte"
+    },
+    {
+     "d": "I går",
+     "t": "Utbytet börjar, Trump kritiserar Zelenskyj"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15Russia-ukraine-exchange-01-gtql/15Russia-ukraine-exchange-01-gtql-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6283582-g20-trump-russia-ukraine-zelensky/"
+    }
+   ]
+  },
+  {
+   "theme": "Sverige",
+   "title": "DN/Ipsos: Centerpartiet rasar och ligger nu vid riksdagsspärren",
+   "what": "Centerpartiet tappar stort i DN/Ipsos nya mätning och balanserar på fyraprocentsspärren. Raset kommer efter beslutet att gå in i en borgerlig regering.",
+   "means": "Enligt Ipsos har de väljare som ogillar C:s val gått till vänstersidan. Det visar priset för ett mittenparti som byter sida: de som röstade på C för att hålla avstånd till högern känner sig svikna. Hamnar ett parti under spärren i ett val åker det ur riksdagen, och då försvinner dess mandat från blocket.",
+   "timeline": [
+    {
+     "d": "Sept 2026",
+     "t": "Riksdagsval, lång regeringsbildning följer"
+    },
+    {
+     "d": "December",
+     "t": "C byter linje i regeringsfrågan"
+    },
+    {
+     "d": "I går",
+     "t": "Ipsos: C nere vid riksdagsspärren"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/19a63245-9bda-4a93-b596-49e7fca3cbe0.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sverige/dn-ipsos-centern-rasar-efter-omsvangningen-i-regeringsfragan/"
+    },
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sverige/sa-stort-stod-har-partierna-just-nu/"
+    }
+   ]
+  },
+  {
+   "theme": "USA",
+   "title": "Gränspolis åtalas för mord på sjuksköterskan Alex Pretti",
+   "what": "Åklagare i Minnesota har åtalat en agent från gränspolisen för mord efter att han sköt ihjäl Alex Pretti i januari. Pretti var amerikansk medborgare och sjuksköterska.",
+   "means": "Pretti dödades under den federala insatsen mot migranter i Minneapolis. Nu ställs delstaten mot den federala regeringen. Federala agenter kan hävda att de är skyddade mot åtal från en delstat när de utför sitt jobb, och Trumpadministrationen har ifrågasatt delstatens rätt. En annan agent som åtalades i maj vägrade lämna Texas.",
    "timeline": [
     {
      "d": "Jan 2026",
-     "t": "USA griper Maduro, Rodríguez tar över"
+     "t": "Alex Pretti skjuts ihjäl i Minneapolis"
     },
     {
-     "d": "Aug 2026",
-     "t": "Regeringen: 1 046 frigivna sedan januari"
+     "d": "Maj 2026",
+     "t": "En annan agent åtalas, stannar i Texas"
     },
     {
-     "d": "1 dec",
-     "t": "Rodríguez lovar benådningar i december"
+     "d": "I går",
+     "t": "Agenten som sköt Pretti åtalas för mord"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15venezuela-rights-01-gmqf/15venezuela-rights-01-gmqf-mediumSquareAt3X.jpg",
+   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-pretti-takeaways-1-qfhm/15nat-pretti-takeaways-1-qfhm-mediumSquareAt3X.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html"
+     "url": "https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/15/us/minnesota-ice-pretti-case-legal-challenges.html"
+    },
+    {
+     "name": "MPR News",
+     "url": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge"
     }
    ]
   },
   {
-   "theme": "Sverige",
-   "title": "Centerpartiet byter fot och säger ja till mer kärnkraft",
-   "what": "Centerpartiet ställer sig bakom förra regeringens politik för att bygga ut kärnkraften. Vad det betyder för havsvinden och andra kraftslag får partiet återkomma till.",
-   "means": "C har i decennier varit kritiskt till kärnkraft och drev nej-linjen i folkomröstningen 1980. Svängen kommer mitt i vinterns elpriskris, när energiminister Carl-Oskar Bohlin träffar oppositionen. Med C ombord blir det lättare att få en bred uppgörelse som håller över flera val, och det är vad den som ska investera i nya reaktorer vill ha.",
+   "theme": "Hälsa",
+   "title": "USA godkänner blodprov som letar efter över 50 cancerformer",
+   "what": "Läkemedelsmyndigheten FDA har godkänt Galleri, ett blodprov som söker spår av många cancerformer samtidigt. Det gäller vuxna från 50 år.",
+   "means": "Provet letar efter DNA från tumörer i blodet. Det säljs redan, men godkännandet kan göra att fler läkare och försäkringar använder det. Många cancerläkare varnar: det är inte visat att provet räddar liv, och ett positivt svar kan leda till långa och dyra jakter efter en cancer som ibland inte finns.",
    "timeline": [
-    {
-     "d": "1980",
-     "t": "Folkomröstning, C driver nej-linjen"
-    },
     {
      "d": "2016",
-     "t": "C med i breda energiöverenskommelsen"
+     "t": "Bolaget Grail grundas"
     },
     {
-     "d": "I dag",
-     "t": "C säger ja till utbyggd kärnkraft"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/d79d8a2e-12a7-47d8-a019-fce35e899f53.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/c-vander-gar-med-pa-att-bygga-ut-karnkraft/"
-    },
-    {
-     "name": "SVT",
-     "url": "https://www.svt.se/nyheter/inrikes/centerpartiet-svanger-om-karnkraft-ja-till-fler-reaktorer"
-    }
-   ]
-  },
-  {
-   "theme": "Böcker",
-   "title": "Meta planerade att köpa och förstöra miljontals böcker för sin AI",
-   "what": "Meta har planerat att köpa in och förstöra miljontals böcker för att träna sin AI, enligt domstolshandlingar. Techbolagen jagar ständigt mer text till sina språkmodeller.",
-   "means": "Tryckta böcker är värdefulla för AI-bolagen eftersom texten är lång och genomarbetad. Att köpa ett exemplar, skära upp det och skanna sidorna har en amerikansk domare bedömt som tillåtet, medan nedladdade piratkopior har lett till stämningar. Därför har flera bolag börjat köpa äldre böcker i stor skala.",
-   "timeline": [
-    {
-     "d": "2023",
-     "t": "Författare stämmer Meta för piratböcker"
-    },
-    {
-     "d": "Juni 2025",
-     "t": "Domare: Anthropic fick skanna köpta böcker"
-    },
-    {
-     "d": "I dag",
-     "t": "Metas bokplaner syns i domstolspapper"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/f788bd7a-a382-4c2a-aa2a-5e4aa4a477b6.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/kultur/meta-ville-forstora-miljontals-bocker-for-ai/"
-    }
-   ]
-  },
-  {
-   "theme": "Politik",
-   "title": "G20 avslutas med AI och energi, sedan middag med Xi",
-   "what": "G20-mötet i Miami avslutas i dag med samtal om energi och AI. Efteråt äter Trump middag med Kinas ledare Xi Jinping.",
-   "means": "EU och Storbritannien varnar mest för riskerna med AI, medan Trump hellre talar om amerikansk dominans. Flera deltagare oroar sig för hur konflikten i Mellanöstern driver upp bränslepriserna. Mötet visade också sprickorna i väst: Putin deltog via länk, och Tysklands förbundskansler Merz läxade upp Rysslands utrikesminister Lavrov.",
-   "timeline": [
-    {
-     "d": "2008",
-     "t": "Första G20-toppmötet med stats­ledare"
+     "d": "2021",
+     "t": "Galleri börjar säljas utan godkännande"
     },
     {
      "d": "I går",
-     "t": "Toppmötet i Miami öppnar, utan Sydafrika"
-    },
-    {
-     "d": "I kväll",
-     "t": "Trump och Xi äter middag"
+     "t": "FDA godkänner provet"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15g20-live-promo-1030am-jwvf/15g20-live-promo-1030am-jwvf-mediumSquareAt3X.jpg",
+   "img": "https://static01.nyt.com/images/2026/10/19/multimedia/SCI-CANCER-TEST-HFO-stillpromo/SCI-CANCER-TEST-HFO-stillpromo-mediumSquareAt3X.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit"
+     "url": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html"
     },
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/linus-larsson-varldsledare-varnar-for-ai-katastrof-men-rubbar-knappast-trump/"
-    },
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/anna-lena-lauren-snudd-pa-historisk-upplaxning-av-rysslands-utrikesminister/"
-    }
-   ]
-  },
-  {
-   "theme": "Sverige",
-   "title": "Skoldådet i Fagersta utreds nu som terroristbrott",
-   "what": "Svärdsattacken på Brinellskolan i Fagersta utreds som misstänkt terroristbrott. 18-årige Liam Nebel misstänks för terroristbrott genom mord och mordförsök.",
-   "means": "En 17-årig flicka dödades och flera skadades vid attacken i augusti. Terroristbrott betyder att åklagaren misstänker att syftet var att skrämma en befolkning eller grupp, inte bara att skada de som drabbades. Straffet kan bli livstid. Två personer är häktade, och skolan planerar att öppna igen efter nyår.",
-   "timeline": [
-    {
-     "d": "Aug 2026",
-     "t": "Svärdsattack på Brinellskolan, en dör"
-    },
-    {
-     "d": "Aug 2026",
-     "t": "18-åring häktas för mord"
-    },
-    {
-     "d": "I dag",
-     "t": "Dådet rubriceras som terroristbrott"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/1efd3025-00be-4183-a836-f6b8136af415.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/skoldadet-i-fagersta-utreds-som-misstankt-terroristbrott/"
-    }
-   ]
-  },
-  {
-   "theme": "Vetenskap",
-   "title": "Ny näbbmus i Colorado, USA:s första nya landdäggdjur på 80 år",
-   "what": "Forskare har hittat en ny art av näbbmus i Colorados bergsskogar. Det är det första nya landdäggdjuret i USA på åtta decennier, enligt University of Colorado.",
-   "means": "Näbbmöss är små insektsätare som ofta ser nästan likadana ut, så nya arter hittas ofta först när forskare jämför gener och skelett. Att ett däggdjur har kunnat gömma sig så länge i ett av världens mest utforskade länder visar att det finns mycket kvar att upptäcka, även bland vanliga djur.",
-   "timeline": [
-    {
-     "d": "1758",
-     "t": "Linné beskriver den vanliga näbbmusen"
-    },
-    {
-     "d": "1940-talet",
-     "t": "Förra nya landdäggdjuret i USA beskrivs"
-    },
-    {
-     "d": "I går",
-     "t": "Ny näbbmusart från Colorado presenteras"
-    }
-   ],
-   "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html"
+     "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html"
     },
     {
-     "name": "CU Boulder",
-     "url": "https://www.colorado.edu/today/2026/12/14/cu-scientists-discover-first-new-land-mammal-us-eight-decades"
+     "name": "The Washington Post",
+     "url": "https://www.washingtonpost.com/health/2026/12/15/fda-approves-galleri-blood-test-dozens-cancers/"
     }
    ]
   },
   {
    "theme": "Världen",
-   "title": "”Död åt araber” på fotbollsmatch visar Israels splittring",
-   "what": "Supportrar på en fotbollsarena i Jerusalem vrålade ”död åt araber” i veckan. Det skedde bara dagar efter att Gadi Eisenkot tagit över som premiärminister.",
-   "means": "Israels mest högerextrema regering någonsin har ersatts av en spretig koalition från höger till mitten, med den förre arméchefen Eisenkot i spetsen. Men regeringsskiftet tar inte bort motsättningarna i landet. Netanyahu har lovat att fälla den nya regeringen, och hans anhängare har redan blockerat motorvägar i protest.",
+   "title": "Brittiskt PM läckte: Trumps vänskap med Putin hindrar fred",
+   "what": "En promemoria från Storbritanniens ambassadör i USA, Christian Turner, har läckt. Han kallar Trumps vänskap med Putin ett hinder för fred i Ukraina.",
+   "means": "Turner skrev också att Trump är mer arg fågel än lam anka, alltså långt ifrån maktlös. Regeringen har startat en utredning om läckan. Trump svarade att relationen med Putin är något bra. Det är andra gången på sju år som en brittisk ambassadörs ord om Trump läcker, och relationen till Washington är redan känslig.",
    "timeline": [
     {
-     "d": "Dec 2022",
-     "t": "Netanyahu bildar högerextrem regering"
+     "d": "2019",
+     "t": "Kim Darroch avgår efter läckta telegram"
     },
     {
-     "d": "10 dec",
-     "t": "Knesset godkänner Eisenkots regering"
+     "d": "Sept 2025",
+     "t": "Mandelson sparkas som ambassadör"
     },
     {
-     "d": "I veckan",
-     "t": "Supportrar ropar ”död åt araber”"
+     "d": "I går",
+     "t": "Turners promemoria läcker"
     }
    ],
-   "img": "https://static.bonniernews.se/ba/a55346a3-f1af-4dcc-b590-490b21fc79a3.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/dod-at-araber-ropade-fotbollsfansen-i-jerusalem/"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html"
-    }
-   ]
-  },
-  {
-   "theme": "Teknik",
-   "title": "Nytt avbrott i Microsofts moln, en månad efter det förra",
-   "what": "Microsofts molntjänst Azure fick problem som var lösta först på måndagsmorgonen. Även Metas tjänster låg nere en kort stund.",
-   "means": "Azure driver allt från företags e-post till webbutiker och myndigheters system, så ett fel där sprider sig snabbt. Microsoft säger att det inte rör sig om ett intrång. Att två stora avbrott kommer så tätt visar hur beroende samhället har blivit av några få molnbolag, där ett enda fel kan slå ut tjänster över hela världen.",
-   "timeline": [
-    {
-     "d": "Okt 2025",
-     "t": "Stora avbrott hos Amazon och Azure"
-    },
-    {
-     "d": "Nov 2026",
-     "t": "Stort avbrott hos Microsoft"
-    },
-    {
-     "d": "I måndags",
-     "t": "Azure får problem igen"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/14/multimedia/14xp-microsoft-azure-indogo/14xp-microsoft-azure-indogo-mediumSquareAt3X.jpg",
+   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-uk-ambassador-1-qtvf/15int-uk-ambassador-1-qtvf-mediumSquareAt3X.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html"
+     "url": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/world/united-kingdom/trump-angry-bird-leaked-memo-uk-ambassador-christian-turner-says-putin-rcna614769"
     }
    ]
   },
   {
    "theme": "Samhälle",
-   "title": "Stockholms stad tog ut för höga hyror av nyanlända",
-   "what": "Över 250 krav på återbetalning av överhyror har riktats mot SHIS, Stockholms bostadssociala stiftelse. Den har redan betalat tillbaka miljonbelopp.",
-   "means": "SHIS hyr ut bostäder till nyanlända och andra som har svårt att få en lägenhet på egen hand. Den som betalat för hög hyra kan få pengarna tillbaka genom hyresnämnden. Att det är kommunens egen stiftelse som tagit för mycket gör saken känslig. Nu ska staden se över hyran för drygt 3 000 lägenheter.",
+   "title": "Ett år med förbud mot sociala medier för unga i Australien",
+   "what": "Australien förbjöd för ett år sedan sociala medier för barn under 16 år. Resultatet är blandat: många barn finns kvar på Instagram och Tiktok, men mobbningen på nätet har minskat något.",
+   "means": "Australien var först i världen, och flera länder, bland dem Danmark, vill göra något liknande. Därför följs resultatet noga. Ansvaret ligger på plattformarna, som riskerar höga böter om de inte stänger ute barnen. Erfarenheten hittills är att åldersgränser är lätta att besluta men svåra att upprätthålla.",
    "timeline": [
     {
-     "d": "Mars 2016",
-     "t": "Bosättningslagen: kommuner ska ordna boende"
+     "d": "Nov 2024",
+     "t": "Parlamentet antar lagen"
     },
     {
-     "d": "2026",
-     "t": "Över 250 krav på pengar tillbaka"
+     "d": "Dec 2025",
+     "t": "Förbudet börjar gälla"
     },
     {
-     "d": "I dag",
-     "t": "Staden ska se över 3 000 hyror"
+     "d": "I går",
+     "t": "DN: blandat resultat efter ett år"
     }
    ],
-   "img": "https://static.bonniernews.se/ba/698109b5-e1c6-41ea-a858-1566c06bb002.jpeg?io=1&width=1000",
+   "img": "https://static.bonniernews.se/ba/376bed46-c5bf-4888-9513-a733bcdbbd88.jpeg?io=1&width=1000",
    "sources": [
     {
      "name": "DN",
-     "url": "https://www.dn.se/ekonomi/stockholms-stad-tog-ut-overhyror-av-nyanlanda/"
+     "url": "https://www.dn.se/varlden/sa-gick-det-nar-sociala-medier-forbjods-for-unga/"
+    },
+    {
+     "name": "Crikey",
+     "url": "https://www.crikey.com.au/2026/12/09/teen-social-media-ban-australia-one-year-impact-online-safety/"
     }
    ]
   },
   {
-   "theme": "Kultur",
-   "title": "Strömningsjättarna gör allt färre nordiska dramaserier",
-   "what": "Antalet nordiska dramapremiärer på strömningstjänsterna har minskat med nästan 40 procent sedan toppåret 2022. Det visar ny statistik från Mediavision.",
-   "means": "Samtidigt tittar fler än förut på svenskt drama. Under några år satsade Netflix och andra globala bolag stort på nordiska serier för att vinna abonnenter här. Nu beställer de färre. Det slår mot produktionsbolag, manusförfattare och skådespelare i hela Norden, som får lita mer till public service och de nordiska tjänsterna.",
+   "theme": "Sverige",
+   "title": "Socialministern vill ”jämna Sis med marken” efter gängskandalen",
+   "what": "Socialminister Lina Nordquist (L) kräver ett omtag av hela Sis. Det sker efter att män kopplade till Dödspatrullen vårdat unga på Gudhemsgården.",
+   "means": "Sis ansvarar för unga som tvångsvårdas eller döms till sluten vård, ofta just de unga som gängen vill värva. Myndigheten har länge kritiserats för våld, rymningar och personal utan utbildning. Nordquists ord är ovanligt hårda om en myndighet under regeringen, men hur ett omtag skulle se ut har hon inte sagt.",
    "timeline": [
     {
-     "d": "2022",
-     "t": "Rekordår för nordiska dramapremiärer"
+     "d": "Tidigare",
+     "t": "16 män med gängkopplingar anställs"
     },
     {
-     "d": "Juni 2026",
-     "t": "Nordisk fiktion minskar med 30 procent"
+     "d": "15 dec",
+     "t": "DN berättar hur det avslöjades"
     },
     {
-     "d": "I dag",
-     "t": "Nästan 40 procent färre premiärer än 2022"
+     "d": "Nu",
+     "t": "Ministern kräver omtag av hela Sis"
     }
    ],
-   "img": "https://static.bonniernews.se/ba/946866e0-1254-459c-9d30-b7aec2ab1a7a.jpeg?io=1&width=1000",
+   "img": "https://static.bonniernews.se/ba/92a2ec46-1561-44ae-8c2b-845ea37cd118.jpeg?io=1&width=1000",
    "sources": [
     {
      "name": "DN",
-     "url": "https://www.dn.se/kultur/allt-farre-nordiska-dramaserier-pa-stromningstjansterna/"
+     "url": "https://www.dn.se/sverige/ministern-kraver-omtag-jamna-sis-med-marken/"
+    }
+   ]
+  },
+  {
+   "theme": "Teknik",
+   "title": "Timrå och Sundsvall säger ja till Googles AI-datacenter",
+   "what": "Kommunstyrelserna i Timrå och Sundsvall har sagt ja till Googles datacenter i Torsboda. Regionen räknar med att det kan ge omkring 500 jobb.",
+   "means": "Norrland lockar datacenter med billig el, kyla och plats. Men datacentren drar mycket el, och i vinter har elpriset blivit en stor politisk fråga. Svenska kraftnät har nyss bromsat nya etableringar av oro för priserna. Kommunerna ser jobb och skatteintäkter, kritikerna ser högre elräkningar för hushållen.",
+   "timeline": [
+    {
+     "d": "Juni 2026",
+     "t": "Planerna på datacenter i Torsboda blir kända"
+    },
+    {
+     "d": "I måndags",
+     "t": "Svenska kraftnät bromsar nya datacenter"
+    },
+    {
+     "d": "I går",
+     "t": "Kommunerna säger ja till Google"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/c8da42b0-a361-4d1d-a9fe-63108af06f06.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sverige/kommuner-sager-ja-till-googles-datacenter/"
+    },
+    {
+     "name": "Energinyheter",
+     "url": "https://www.energinyheter.se/20261215/35890/nya-klartecken-googles-datacenter-i-torsboda"
+    }
+   ]
+  },
+  {
+   "theme": "USA",
+   "title": "Soldat som vann miljoner på Maduros fall: trodde det var lagligt",
+   "what": "En amerikansk soldat satsade pengar på att Maduro skulle störtas, från ett fartyg på väg mot Venezuela. Han vann drygt fyra miljoner kronor och står nu åtalad.",
+   "means": "Spelet skedde på Polymarket, där man satsar på vad som ska hända i världen. Åklagarna menar att han använde hemlig kunskap om operationen. Fallet visar ett nytt problem: när det går att spela på krig och politik kan den som vet något i förväg tjäna pengar, och kanske röja hemligheter.",
+   "timeline": [
+    {
+     "d": "Jan 2026",
+     "t": "USA griper Maduro i en militär operation"
+    },
+    {
+     "d": "April 2026",
+     "t": "Soldaten grips och åtalas"
+    },
+    {
+     "d": "I går",
+     "t": "Han vittnar i rätten"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/8428ab1b-bde5-4434-9afa-658eba485414.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/soldat-spelade-pa-sitt-eget-uppdrag-vann-miljoner-nar-maduro-greps/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/soldier-charged-polymarket-bets-testifies-defense/story?id=138949848"
+    }
+   ]
+  },
+  {
+   "theme": "Musik",
+   "title": "Myten stämmer inte: det är sångarna i metalband som dör tidigast",
+   "what": "Forskare har undersökt om trummisar i metalband dör före sina bandkamrater. Svaret är nej. Det är sångarna som har högst risk att dö.",
+   "means": "Myten kommer från filmen This Is Spinal Tap, där bandets trummisar dör en efter en på märkliga sätt. Studien publicerades i december i BMJ, som då brukar ta upp udda frågor med seriösa metoder. Forskarna vid universitetet i Mannheim gick igenom data om ett mycket stort antal musiker.",
+   "timeline": [
+    {
+     "d": "1984",
+     "t": "This Is Spinal Tap har premiär"
+    },
+    {
+     "d": "Decennier",
+     "t": "Myten om de dödsdömda trummisarna lever"
+    },
+    {
+     "d": "Nu",
+     "t": "Studie i BMJ avfärdar myten"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/966ccf0d-a3af-4084-9a1b-d166471c8467.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/kultur/forskare-slar-hal-pa-rockmyt-trummisar-dor-inte-forst-i-bandet/"
+    },
+    {
+     "name": "Universität Mannheim",
+     "url": "https://www.uni-mannheim.de/en/news/heavy-metal-study-drummers-live-just-as-long-as-other-band-members/"
     }
    ]
   },
   {
    "theme": "Fotboll",
-   "title": "Europas fotboll enas om vila: tre veckors ledighet varje sommar",
-   "what": "Uefa, klubbarna, ligorna och spelarfacket Fifpro har enats om minsta vila för spelarna. Det blir tre veckors sommarledighet och minst två dagar mellan matcher.",
-   "means": "Spelare och fack har länge varnat för att schemat blivit för tätt, med en större Champions League och ett utökat klubb-VM. Överenskommelsen innehåller också en kortaste tillåtna försäsong. Men själva matchkalendern ändras inte, så det är oklart hur vilan ska få plats när säsongen redan är full.",
+   "title": "Prins William: fotbollens ekonomiska regler duger inte",
+   "what": "Prins William, beskyddare av engelska fotbollsförbundet och Aston Villa-supporter, kallar de ekonomiska reglerna olämpliga. De är ett gissel för klubbar som Villa, sa han i en podd.",
+   "means": "Reglerna ska hindra klubbar från att spendera mer än de har råd med. Kritiker menar att de i stället låser fast storklubbarna, som har störst intäkter, i toppen. Villa har fått sälja spelare och bötfälldes av Uefa 2025. Premier League har bytt till en ny modell där spelarkostnaderna knyts till intäkterna.",
    "timeline": [
     {
-     "d": "2024",
-     "t": "Champions League utökas till 36 lag"
+     "d": "Juli 2025",
+     "t": "Uefa bötfäller Villa för brutna regler"
     },
     {
-     "d": "2025",
-     "t": "Klubb-VM med 32 lag spelas i USA"
+     "d": "Nov 2025",
+     "t": "Premier League röstar för nya regler"
     },
     {
-     "d": "I dag",
-     "t": "Europa enas om regler för vila"
+     "d": "I går",
+     "t": "Prins William kritiserar reglerna"
     }
    ],
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/15070842/dortmund-injury-scaled.jpg",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/15143126/GettyImages-2308888625-scaled-e1797363100571.jpg",
    "sources": [
     {
      "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7865103/2026/12/15/european-football-player-workload/"
+     "url": "https://www.nytimes.com/athletic/7865469/2026/12/15/prince-william-premier-league-financial-rules/"
     },
     {
-     "name": "Fifpro",
-     "url": "https://www.fifpro.org/en/articles/2026/12/european-football-agrees-common-principles-on-player-rest-and-recovery"
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/11095/13473576/premier-league-clubs-approve-new-squad-cost-ratio-rules-to-replace-psr"
     }
    ]
   },
   {
-   "theme": "Historia",
-   "title": "Guinness rekordbok: från ett pubgräl till ett storföretag",
-   "what": "Ett hus lyftes av 609 ballonger och flög 13 mil över Kalifornien, i ett försök att slå ett Guinnessrekord. Guardian Long Read berättar hur rekordboken blev en affär.",
-   "means": "Idén föddes 1951 när Guinnessbryggeriets chef Hugh Beaver grälade om vilken jaktfågel som var snabbast och inte hittade svaret i någon bok. Första upplagan kom 1955. I dag tjänar Guinness World Records stora pengar på företag som betalar för att sätta rekord, och frågan är om det fortfarande handlar om kunskap.",
+   "theme": "Vetenskap",
+   "title": "Labbodlat kött skulle rädda världen, varför blev det inte så?",
+   "what": "Kött odlat av djurceller lovades bli lösningen för klimatet och matsystemet. Guardian Long Read undersöker varför nästan ingen äter det i dag.",
+   "means": "Tekniken fungerar, men det är svårt och dyrt att odla celler i stor skala. Det kräver sterila tankar och dyr näringslösning, mer som läkemedelsindustrin än ett slakteri. Samtidigt har Italien och flera amerikanska delstater förbjudit produkterna. Investerarna har tappat intresset, och löftet om billigt kött har inte infriats.",
    "timeline": [
     {
-     "d": "1951",
-     "t": "Hugh Beaver grälar om snabbaste fågeln"
+     "d": "2013",
+     "t": "Första labbodlade hamburgaren visas i London"
     },
     {
-     "d": "1955",
-     "t": "Första rekordboken ges ut"
+     "d": "2020",
+     "t": "Singapore först att tillåta försäljning"
     },
     {
-     "d": "Dec 2026",
-     "t": "Ballonghuset missar rekordet"
+     "d": "2023",
+     "t": "USA godkänner labbodlad kyckling"
     }
    ],
-   "img": "https://static.bonniernews.se/cfcdn-screen9/img/L/o/LoLxZddhJtWGv5G9xqAMGA_fg/image_4.jpg?io=1&width=1000",
+   "img": "https://i.guim.co.uk/img/media/a4094569651c841a925905e806a39ac2119ffeff/275_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=e560c59b330c8a086f9874fbb8e28eaf",
    "sources": [
     {
      "name": "The Guardian",
-     "url": "https://www.theguardian.com/news/audio/2026/dec/02/from-the-archive-the-strange-survival-of-guinness-world-records-podcast"
+     "url": "https://www.theguardian.com/news/audio/2026/nov/27/lab-grown-meat-was-supposed-to-save-the-world-what-happened-podcast"
     },
     {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/hus-fardades-13-mil-med-ballonger/"
+     "name": "Harper's Magazine",
+     "url": "https://harpers.org/archive/2026/09/wheres-the-beef-lab-grown-meat-erin-somers/"
     }
    ]
   }
  ],
  "quiz": [
   {
-   "q": "Vad är speciellt med den nya näbbmusen från Colorado?",
+   "q": "Vem i ett metalband löper störst risk att dö tidigt, enligt den nya studien?",
    "a": [
-    "Den hittades i ett museum",
-    "USA:s första nya landdäggdjur på 80 år",
-    "Den är världens minsta däggdjur"
+    "Trummisen",
+    "Sångaren",
+    "Basisten"
    ],
    "r": 1
   },
   {
-   "q": "Vad säger Centerpartiet nu ja till, mitt i vinterns elpriskris?",
+   "q": "Varför blir åtalet mot agenten som sköt Alex Pretti juridiskt svårt?",
    "a": [
-    "Mer havsvind",
-    "Sänkt elskatt",
-    "Utbyggd kärnkraft"
-   ],
-   "r": 2
-  },
-  {
-   "q": "Vad ändrar fotbollens nya överenskommelse om vila inte?",
-   "a": [
-    "Själva matchkalendern",
-    "Sommarledigheten",
-    "Försäsongens längd"
+    "Delstat åtalar federal agent",
+    "Ingen film finns av skjutningen",
+    "Pretti var inte medborgare"
    ],
    "r": 0
+  },
+  {
+   "q": "Vad kallade Storbritanniens ambassadör Trumps vänskap med Putin?",
+   "a": [
+    "En möjlighet till fred",
+    "En privatsak",
+    "Ett hinder för fred"
+   ],
+   "r": 2
   }
  ]
 }
