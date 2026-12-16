@@ -1,413 +1,400 @@
 {
  "date": "2026-12-16",
- "slot": "morgon",
+ "slot": "lunch",
  "items": [
   {
    "theme": "Världen",
-   "title": "Rekordstort fångutbyte, men Trump ger Zelenskyj skulden för kriget",
-   "what": "Ryssland och Ukraina har börjat byta över 3 000 krigsfångar, det största utbytet hittills. Samtidigt avslutade Trump G20 med att säga att Putin vill ha fred men inte Zelenskyj.",
-   "means": "Utbytet förhandlades fram av USA och är en del av uppgörelsen om vapenvila över helgerna. Men i Ukraina sjunker tron på samtalen. Zelenskyj fick inte vara med på G20, och vapenvilan meddelades utan att Kyiv tillfrågats. Även Trumps rådgivare är oense: Kushner och Witkoff säger att Ryssland vill ha fred, Rubio verkar mer tveksam.",
+   "title": "Lavrov minglade med Vance och Rubio, Trumps män oeniga om Ryssland",
+   "what": "Ryssland spred bilder på utrikesminister Lavrov när han umgicks med Vance, Rubio och Musk på Trumps G20-middag. Samtidigt syns en splittring i Trumps krets om vad Ryssland vill.",
+   "means": "Kushner och sändebudet Witkoff hävdar att Ryssland vill ha fred. Rubio ska tidigare i december ha sagt till Nato att Ryssland inte menar allvar. Bilderna gav Moskva en propagandaseger, samtidigt som Zelenskyj inte var bjuden och Europa stod vid sidan av. För Ukraina blir det svårare att lita på USA i fredssamtalen.",
    "timeline": [
     {
-     "d": "Feb 2022",
-     "t": "Ryssland inleder fullskalig invasion"
+     "d": "Sep 2026",
+     "t": "USA bjuder in Putin till G20 i Miami"
     },
     {
-     "d": "11 dec",
-     "t": "Trump meddelar vapenvila och fångutbyte"
+     "d": "Dec 2026",
+     "t": "Rubio: Ryssland menar inte allvar med fred"
     },
     {
      "d": "I går",
-     "t": "Utbytet börjar, Trump kritiserar Zelenskyj"
+     "t": "Ryssland sprider bilder från middagen"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15Russia-ukraine-exchange-01-gtql/15Russia-ukraine-exchange-01-gtql-mediumSquareAt3X.jpg",
+   "img": "https://static01.nyt.com/images/2026/12/15/us/15g20-live-russia-rubio/15g20-live-russia-rubio-mediumSquareAt3X.png",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html"
+     "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html"
     },
     {
      "name": "New York Times",
      "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html"
     },
     {
-     "name": "The Hill",
-     "url": "https://thehill.com/homenews/administration/6283582-g20-trump-russia-ukraine-zelensky/"
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/anna-lena-lauren-snudd-pa-historisk-upplaxning-av-rysslands-utrikesminister/"
     }
    ]
   },
   {
-   "theme": "Sverige",
-   "title": "DN/Ipsos: Centerpartiet rasar och ligger nu vid riksdagsspärren",
-   "what": "Centerpartiet tappar stort i DN/Ipsos nya mätning och balanserar på fyraprocentsspärren. Raset kommer efter beslutet att gå in i en borgerlig regering.",
-   "means": "Enligt Ipsos har de väljare som ogillar C:s val gått till vänstersidan. Det visar priset för ett mittenparti som byter sida: de som röstade på C för att hålla avstånd till högern känner sig svikna. Hamnar ett parti under spärren i ett val åker det ur riksdagen, och då försvinner dess mandat från blocket.",
+   "theme": "Ekonomi",
+   "title": "Riksbanken lämnar räntan på 2 procent, som väntat",
+   "what": "Riksbanken rör inte styrräntan i årets sista räntebesked. Den ligger kvar på 2 procent.",
+   "means": "I november höjde Riksbanken räntan för första gången på tre år, efter flera år av sänkningar. Att den nu står still ger bolånetagare lite andrum inför jul. Men bankernas ekonomer räknar med att räntan höjs igen under 2027, så den som har rörligt bolån kan få betala mer nästa år.",
    "timeline": [
     {
-     "d": "Sept 2026",
-     "t": "Riksdagsval, lång regeringsbildning följer"
+     "d": "2024–2025",
+     "t": "Riksbanken sänker räntan flera gånger"
     },
     {
-     "d": "December",
-     "t": "C byter linje i regeringsfrågan"
+     "d": "Nov 2026",
+     "t": "Första höjningen på tre år, till 2 %"
     },
     {
-     "d": "I går",
-     "t": "Ipsos: C nere vid riksdagsspärren"
+     "d": "I dag",
+     "t": "Räntan lämnas oförändrad"
     }
    ],
-   "img": "https://static.bonniernews.se/ba/19a63245-9bda-4a93-b596-49e7fca3cbe0.jpeg?io=1&width=1000",
+   "img": "https://static.bonniernews.se/ba/564432c4-1287-42ee-b7f6-37ca638d3c89.jpeg?io=1&width=1000",
    "sources": [
     {
      "name": "DN",
-     "url": "https://www.dn.se/sverige/dn-ipsos-centern-rasar-efter-omsvangningen-i-regeringsfragan/"
+     "url": "https://www.dn.se/ekonomi/hasse-eriksson-rantebeskedet-ljuv-musik-for-bolanetagare/"
     },
     {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/sa-stort-stod-har-partierna-just-nu/"
-    }
-   ]
-  },
-  {
-   "theme": "USA",
-   "title": "Gränspolis åtalas för mord på sjuksköterskan Alex Pretti",
-   "what": "Åklagare i Minnesota har åtalat en agent från gränspolisen för mord efter att han sköt ihjäl Alex Pretti i januari. Pretti var amerikansk medborgare och sjuksköterska.",
-   "means": "Pretti dödades under den federala insatsen mot migranter i Minneapolis. Nu ställs delstaten mot den federala regeringen. Federala agenter kan hävda att de är skyddade mot åtal från en delstat när de utför sitt jobb, och Trumpadministrationen har ifrågasatt delstatens rätt. En annan agent som åtalades i maj vägrade lämna Texas.",
-   "timeline": [
-    {
-     "d": "Jan 2026",
-     "t": "Alex Pretti skjuts ihjäl i Minneapolis"
-    },
-    {
-     "d": "Maj 2026",
-     "t": "En annan agent åtalas, stannar i Texas"
-    },
-    {
-     "d": "I går",
-     "t": "Agenten som sköt Pretti åtalas för mord"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-pretti-takeaways-1-qfhm/15nat-pretti-takeaways-1-qfhm-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/15/us/minnesota-ice-pretti-case-legal-challenges.html"
-    },
-    {
-     "name": "MPR News",
-     "url": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge"
-    }
-   ]
-  },
-  {
-   "theme": "Hälsa",
-   "title": "USA godkänner blodprov som letar efter över 50 cancerformer",
-   "what": "Läkemedelsmyndigheten FDA har godkänt Galleri, ett blodprov som söker spår av många cancerformer samtidigt. Det gäller vuxna från 50 år.",
-   "means": "Provet letar efter DNA från tumörer i blodet. Det säljs redan, men godkännandet kan göra att fler läkare och försäkringar använder det. Många cancerläkare varnar: det är inte visat att provet räddar liv, och ett positivt svar kan leda till långa och dyra jakter efter en cancer som ibland inte finns.",
-   "timeline": [
-    {
-     "d": "2016",
-     "t": "Bolaget Grail grundas"
-    },
-    {
-     "d": "2021",
-     "t": "Galleri börjar säljas utan godkännande"
-    },
-    {
-     "d": "I går",
-     "t": "FDA godkänner provet"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/10/19/multimedia/SCI-CANCER-TEST-HFO-stillpromo/SCI-CANCER-TEST-HFO-stillpromo-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html"
-    },
-    {
-     "name": "The Washington Post",
-     "url": "https://www.washingtonpost.com/health/2026/12/15/fda-approves-galleri-blood-test-dozens-cancers/"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Brittiskt PM läckte: Trumps vänskap med Putin hindrar fred",
-   "what": "En promemoria från Storbritanniens ambassadör i USA, Christian Turner, har läckt. Han kallar Trumps vänskap med Putin ett hinder för fred i Ukraina.",
-   "means": "Turner skrev också att Trump är mer arg fågel än lam anka, alltså långt ifrån maktlös. Regeringen har startat en utredning om läckan. Trump svarade att relationen med Putin är något bra. Det är andra gången på sju år som en brittisk ambassadörs ord om Trump läcker, och relationen till Washington är redan känslig.",
-   "timeline": [
-    {
-     "d": "2019",
-     "t": "Kim Darroch avgår efter läckta telegram"
-    },
-    {
-     "d": "Sept 2025",
-     "t": "Mandelson sparkas som ambassadör"
-    },
-    {
-     "d": "I går",
-     "t": "Turners promemoria läcker"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-uk-ambassador-1-qtvf/15int-uk-ambassador-1-qtvf-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/world/united-kingdom/trump-angry-bird-leaked-memo-uk-ambassador-christian-turner-says-putin-rcna614769"
-    }
-   ]
-  },
-  {
-   "theme": "Samhälle",
-   "title": "Ett år med förbud mot sociala medier för unga i Australien",
-   "what": "Australien förbjöd för ett år sedan sociala medier för barn under 16 år. Resultatet är blandat: många barn finns kvar på Instagram och Tiktok, men mobbningen på nätet har minskat något.",
-   "means": "Australien var först i världen, och flera länder, bland dem Danmark, vill göra något liknande. Därför följs resultatet noga. Ansvaret ligger på plattformarna, som riskerar höga böter om de inte stänger ute barnen. Erfarenheten hittills är att åldersgränser är lätta att besluta men svåra att upprätthålla.",
-   "timeline": [
-    {
-     "d": "Nov 2024",
-     "t": "Parlamentet antar lagen"
-    },
-    {
-     "d": "Dec 2025",
-     "t": "Förbudet börjar gälla"
-    },
-    {
-     "d": "I går",
-     "t": "DN: blandat resultat efter ett år"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/376bed46-c5bf-4888-9513-a733bcdbbd88.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/sa-gick-det-nar-sociala-medier-forbjods-for-unga/"
-    },
-    {
-     "name": "Crikey",
-     "url": "https://www.crikey.com.au/2026/12/09/teen-social-media-ban-australia-one-year-impact-online-safety/"
-    }
-   ]
-  },
-  {
-   "theme": "Sverige",
-   "title": "Socialministern vill ”jämna Sis med marken” efter gängskandalen",
-   "what": "Socialminister Lina Nordquist (L) kräver ett omtag av hela Sis. Det sker efter att män kopplade till Dödspatrullen vårdat unga på Gudhemsgården.",
-   "means": "Sis ansvarar för unga som tvångsvårdas eller döms till sluten vård, ofta just de unga som gängen vill värva. Myndigheten har länge kritiserats för våld, rymningar och personal utan utbildning. Nordquists ord är ovanligt hårda om en myndighet under regeringen, men hur ett omtag skulle se ut har hon inte sagt.",
-   "timeline": [
-    {
-     "d": "Tidigare",
-     "t": "16 män med gängkopplingar anställs"
-    },
-    {
-     "d": "15 dec",
-     "t": "DN berättar hur det avslöjades"
-    },
-    {
-     "d": "Nu",
-     "t": "Ministern kräver omtag av hela Sis"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/92a2ec46-1561-44ae-8c2b-845ea37cd118.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/ministern-kraver-omtag-jamna-sis-med-marken/"
+     "name": "Privata Affärer",
+     "url": "https://www.privataaffarer.se/placeringar/rantor/riksbanken-lamnar-styrrantan-oforandrad-nHhuP/"
     }
    ]
   },
   {
    "theme": "Teknik",
-   "title": "Timrå och Sundsvall säger ja till Googles AI-datacenter",
-   "what": "Kommunstyrelserna i Timrå och Sundsvall har sagt ja till Googles datacenter i Torsboda. Regionen räknar med att det kan ge omkring 500 jobb.",
-   "means": "Norrland lockar datacenter med billig el, kyla och plats. Men datacentren drar mycket el, och i vinter har elpriset blivit en stor politisk fråga. Svenska kraftnät har nyss bromsat nya etableringar av oro för priserna. Kommunerna ser jobb och skatteintäkter, kritikerna ser högre elräkningar för hushållen.",
+   "title": "Huang erkänner fler affärer, frågor om vad han sagt under ed",
+   "what": "Nvidias vd Jensen Huang har berättat för kongressen om sex med fler utländska kvinnor, bland dem en kvinna i Taiwan. Uppgifterna kom i slutna förhör förra veckan.",
+   "means": "Ledamöter undrar om det han sagt under ed går ihop. Granskningen började med en affär med en kvinna som misstänks ha kopplingar till kinesisk underrättelsetjänst. Nvidias chip är nyckeln i AI-kapplöpningen, eftersom de gör enorma mängder beräkningar samtidigt. Därför ses varje risk för läckor till Kina som en säkerhetsfråga.",
    "timeline": [
     {
-     "d": "Juni 2026",
-     "t": "Planerna på datacenter i Torsboda blir kända"
+     "d": "1 dec",
+     "t": "Huang förhörs i kongressen om affären"
     },
     {
-     "d": "I måndags",
-     "t": "Svenska kraftnät bromsar nya datacenter"
+     "d": "10 dec",
+     "t": "Slutet förhör i underrättelseutskottet"
     },
     {
      "d": "I går",
-     "t": "Kommunerna säger ja till Google"
+     "t": "NYT: Huang har erkänt fler affärer"
     }
    ],
-   "img": "https://static.bonniernews.se/ba/c8da42b0-a361-4d1d-a9fe-63108af06f06.jpeg?io=1&width=1000",
+   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-intel-nvidia-kbfg/15dc-intel-nvidia-kbfg-mediumSquareAt3X.jpg",
    "sources": [
     {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/kommuner-sager-ja-till-googles-datacenter/"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
     },
     {
-     "name": "Energinyheter",
-     "url": "https://www.energinyheter.se/20261215/35890/nya-klartecken-googles-datacenter-i-torsboda"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/16/science/nvidia-chips-ai-race.html"
+    },
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/jensen-huang-erkanner-fler-kvinnoaffarer-i-utlandet/"
     }
    ]
   },
   {
-   "theme": "USA",
-   "title": "Soldat som vann miljoner på Maduros fall: trodde det var lagligt",
-   "what": "En amerikansk soldat satsade pengar på att Maduro skulle störtas, från ett fartyg på väg mot Venezuela. Han vann drygt fyra miljoner kronor och står nu åtalad.",
-   "means": "Spelet skedde på Polymarket, där man satsar på vad som ska hända i världen. Åklagarna menar att han använde hemlig kunskap om operationen. Fallet visar ett nytt problem: när det går att spela på krig och politik kan den som vet något i förväg tjäna pengar, och kanske röja hemligheter.",
+   "theme": "Världen",
+   "title": "16 år efter gruvolyckan i Pike River åtalas en man för dråp",
+   "what": "Polisen i Nya Zeeland har gripit en man utomlands och åtalar honom för 29 fall av dråp. Han väntas lämnas ut för att ställas inför rätta.",
+   "means": "29 gruvarbetare dog när gruvan på Sydöns västkust exploderade 2010. Det är en av landets värsta katastrofer. Familjerna har i åratal kämpat för att någon ska ställas till svars och för att gruvan skulle undersökas igen. Tidigare åtal mot gruvans chef lades ner. Polisen har inte sagt vem mannen är.",
    "timeline": [
     {
-     "d": "Jan 2026",
-     "t": "USA griper Maduro i en militär operation"
+     "d": "Nov 2010",
+     "t": "Explosion i Pike River, 29 dör"
     },
     {
-     "d": "April 2026",
-     "t": "Soldaten grips och åtalas"
+     "d": "2013",
+     "t": "Åtal mot gruvchefen läggs ner"
     },
     {
-     "d": "I går",
-     "t": "Han vittnar i rätten"
+     "d": "I dag",
+     "t": "Man åtalas för 29 fall av dråp"
     }
    ],
-   "img": "https://static.bonniernews.se/ba/8428ab1b-bde5-4434-9afa-658eba485414.jpeg?io=1&width=1000",
+   "img": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-nz-mine-fmkp/16int-nz-mine-fmkp-mediumSquareAt3X.jpg",
    "sources": [
     {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/soldat-spelade-pa-sitt-eget-uppdrag-vann-miljoner-nar-maduro-greps/"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/soldier-charged-polymarket-bets-testifies-defense/story?id=138949848"
+     "name": "1News",
+     "url": "https://www.1news.co.nz/2026/12/16/watch-live-police-make-pike-river-mine-announcement/"
     }
    ]
   },
   {
-   "theme": "Musik",
-   "title": "Myten stämmer inte: det är sångarna i metalband som dör tidigast",
-   "what": "Forskare har undersökt om trummisar i metalband dör före sina bandkamrater. Svaret är nej. Det är sångarna som har högst risk att dö.",
-   "means": "Myten kommer från filmen This Is Spinal Tap, där bandets trummisar dör en efter en på märkliga sätt. Studien publicerades i december i BMJ, som då brukar ta upp udda frågor med seriösa metoder. Forskarna vid universitetet i Mannheim gick igenom data om ett mycket stort antal musiker.",
+   "theme": "Sverige",
+   "title": "Svenska Natostyrkan i Finland bor i byggbaracker",
+   "what": "Den svenska Natostyrkan FLF Finland ska kunna stoppa en rysk attack. Men basen i Rovaniemi består av byggbaracker och de utlovade allierade soldaterna har inte kommit.",
+   "means": "FLF Finland är Natos framskjutna markstyrka i Finland, med Sverige som ledande land. Den startade i juni och ska visa att alliansen försvarar sin gräns mot Ryssland. DN:s besök visar att planerna går långsammare än utlovat. Utan fler länders trupper blir styrkan mest svensk, och avskräckningen svagare.",
    "timeline": [
     {
-     "d": "1984",
-     "t": "This Is Spinal Tap har premiär"
+     "d": "2023",
+     "t": "Finland går med i Nato"
     },
     {
-     "d": "Decennier",
-     "t": "Myten om de dödsdömda trummisarna lever"
+     "d": "Jun 2026",
+     "t": "FLF Finland inleder verksamheten"
     },
     {
-     "d": "Nu",
-     "t": "Studie i BMJ avfärdar myten"
+     "d": "I dag",
+     "t": "DN: baracker och inga allierade"
     }
    ],
-   "img": "https://static.bonniernews.se/ba/966ccf0d-a3af-4084-9a1b-d166471c8467.jpeg?io=1&width=1000",
+   "img": "https://static.bonniernews.se/ba/581cdbee-874c-46c3-85f3-e336458612b0.jpeg?io=1&width=1000",
    "sources": [
     {
      "name": "DN",
-     "url": "https://www.dn.se/kultur/forskare-slar-hal-pa-rockmyt-trummisar-dor-inte-forst-i-bandet/"
+     "url": "https://www.dn.se/sverige/svenska-spetstruppens-bas-provisoriska-baracker/"
+    }
+   ]
+  },
+  {
+   "theme": "Samhälle",
+   "title": "Japansk domstol erkänner ett samkönat äktenskap från Frankrike",
+   "what": "En domstol i Japan har beordrat en stad att registrera ett samkönat par som gifte sig i Frankrike. Det är första gången en japansk domstol erkänner ett sådant äktenskap från utlandet.",
+   "means": "Japan är det enda G7-landet som inte erkänner samkönade par i lag. Flera domstolar har ändå sagt att förbudet mot samkönade äktenskap strider mot grundlagen. Domen gäller bara ett par, men den kan bli ett argument för fler. Paret ser fallet som en del av en bredare kamp.",
+   "timeline": [
+    {
+     "d": "2019",
+     "t": "Par stämmer staten för rätten att gifta sig"
     },
     {
-     "name": "Universität Mannheim",
-     "url": "https://www.uni-mannheim.de/en/news/heavy-metal-study-drummers-live-just-as-long-as-other-band-members/"
+     "d": "2025",
+     "t": "Högre domstolar: förbudet strider mot grundlag"
+    },
+    {
+     "d": "Dec 2026",
+     "t": "Domstol erkänner äktenskap från Frankrike"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/11/multimedia/11xp-japan-marriage/11xp-japan-marriage-mediumSquareAt3X-v2.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Iran har gas men inte el, nu väntar en svår vinter",
+   "what": "Iran, en av världens största gasproducenter, har stor brist på energi inför vintern. Myndigheterna förbereder strömavbrott i omgångar i Teheran.",
+   "means": "Iran har några av världens största gasreserver, men årtionden av låga priser, sanktioner och för lite investeringar har gjort att produktionen inte räcker. Kriget har förvärrat läget. När hushållen eldar mer på vintern måste fabriker och kraftverk stå tillbaka. Det slår mot en ekonomi som redan är hårt pressad.",
+   "timeline": [
+    {
+     "d": "2018",
+     "t": "USA återinför hårda sanktioner mot Iran"
+    },
+    {
+     "d": "Dec 2024",
+     "t": "Skolor och kontor stängs av gasbrist"
+    },
+    {
+     "d": "I vinter",
+     "t": "Bristen förvärras av kriget"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15iran-energy-01-cklf/15iran-energy-01-cklf-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/16/iran-braces-for-natural-gas-shortages-during-winter-energy-imbalance"
+    }
+   ]
+  },
+  {
+   "theme": "Hälsa",
+   "title": "Jay Cohn är död, han låg bakom det enda läkemedlet för en viss hudfärg",
+   "what": "Hjärtläkaren Jay N. Cohn har dött. Han kallades hjärtsviktens fader och låg bakom BiDil, det enda läkemedel som godkänts för en enda folkgrupp.",
+   "means": "Cohn ändrade synen på hjärtsvikt och hur den behandlas. BiDil godkändes i USA 2005 för svarta patienter med hjärtsvikt, efter en studie där dödligheten sjönk kraftigt. Beslutet blev omstritt. Kritiker menade att hudfärg är ett grovt mått på biologi, och läkemedlet sålde sämre än väntat.",
+   "timeline": [
+    {
+     "d": "1980-talet",
+     "t": "Cohn testar kombinationen av två mediciner"
+    },
+    {
+     "d": "2004",
+     "t": "Studie på svarta patienter visar lägre dödlighet"
+    },
+    {
+     "d": "2005",
+     "t": "BiDil godkänns i USA"
+    }
+   ],
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/16/well/jay-n-cohn-dead.html"
+    },
+    {
+     "name": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/milestones-in-the-development-of-bidil/"
+    }
+   ]
+  },
+  {
+   "theme": "Sverige",
+   "title": "Hovrätten dömer för våldtäkt trots att tingsrätten friade för sexsomni",
+   "what": "Tingsrätten friade en man eftersom kvinnan kan ha haft sex i sömnen, så kallad sexsomni. Nu dömer hovrätten honom för våldtäkt.",
+   "means": "Sedan 2018 har Sverige en samtyckeslag: sex utan att båda frivilligt deltar är våldtäkt. Den som sover kan inte delta frivilligt. Friande domar där sexsomni lyfts fram har kritiserats skarpt. Hovrättens dom visar att en sådan förklaring inte räcker för att fria den som har sex med en person som inte är vaken.",
+   "timeline": [
+    {
+     "d": "Jul 2018",
+     "t": "Samtyckeslagen börjar gälla"
+    },
+    {
+     "d": "2026",
+     "t": "Tingsrätten friar mannen"
+    },
+    {
+     "d": "I dag",
+     "t": "Hovrätten dömer för våldtäkt"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/47badd03-73e1-414e-b9cd-eeb4b3a37090.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sverige/hovratten-domer-man-for-valdtakt-i-sexsomni-fall/"
+    }
+   ]
+  },
+  {
+   "theme": "Film",
+   "title": "Dune och Avengers möts i biokampen före jul",
+   "what": "Sista delen av Denis Villeneuves Dune-trilogi har premiär i veckan, samtidigt som Marvels Avengers: Doomsday. Kritikerna är ljumma till båda.",
+   "means": "DN tycker att Dune: Part Three är rörig men visuellt lysande, med foto av svensken Linus Sandgren. Filmen bygger på Frank Herberts Dune Messiah från 1969, där hjälten Paul blivit en härskare med blod på händerna. NYT kallar Avengers ett två och en halv timme långt hopkok av krockande världar.",
+   "timeline": [
+    {
+     "d": "1969",
+     "t": "Frank Herbert ger ut Dune Messiah"
+    },
+    {
+     "d": "2021",
+     "t": "Villeneuves första Dune-film"
+    },
+    {
+     "d": "I veckan",
+     "t": "Dune och Avengers har premiär"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/4f7ef347-713f-4bfa-abc0-0c82522bc901.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/kultur/sa-bra-ar-det-avslutande-okenaventyret-dune-part-three/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html"
     }
    ]
   },
   {
    "theme": "Fotboll",
-   "title": "Prins William: fotbollens ekonomiska regler duger inte",
-   "what": "Prins William, beskyddare av engelska fotbollsförbundet och Aston Villa-supporter, kallar de ekonomiska reglerna olämpliga. De är ett gissel för klubbar som Villa, sa han i en podd.",
-   "means": "Reglerna ska hindra klubbar från att spendera mer än de har råd med. Kritiker menar att de i stället låser fast storklubbarna, som har störst intäkter, i toppen. Villa har fått sälja spelare och bötfälldes av Uefa 2025. Premier League har bytt till en ny modell där spelarkostnaderna knyts till intäkterna.",
+   "title": "Timber skriver nytt kontrakt med Arsenal till 2031",
+   "what": "Arsenal har förlängt med försvararen Jurriën Timber till 2031. Det följer på nya avtal för Declan Rice och tränaren Mikel Arteta.",
+   "means": "Timber kom från Ajax 2023 men skadade korsbandet i sin första ligamatch och missade nästan hela säsongen. Sedan dess har han blivit ordinarie högerback. Arsenal leder Premier League med sex poäng och knyter nu fast stommen i laget. Arteta säger att han är mer övertygad än någonsin om klubbens riktning.",
    "timeline": [
     {
-     "d": "Juli 2025",
-     "t": "Uefa bötfäller Villa för brutna regler"
+     "d": "Jul 2023",
+     "t": "Timber köps från Ajax"
     },
     {
-     "d": "Nov 2025",
-     "t": "Premier League röstar för nya regler"
+     "d": "Aug 2023",
+     "t": "Korsbandsskada i första ligamatchen"
     },
     {
-     "d": "I går",
-     "t": "Prins William kritiserar reglerna"
+     "d": "I dag",
+     "t": "Nytt kontrakt till 2031"
     }
    ],
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/15143126/GettyImages-2308888625-scaled-e1797363100571.jpg",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/16045422/timber-arsenal-oct-26-scaled-e1797414930100.jpg",
    "sources": [
     {
      "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7865469/2026/12/15/prince-william-premier-league-financial-rules/"
+     "url": "https://www.nytimes.com/athletic/7867507/2026/12/16/jurrien-timber-new-arsenal-contract/"
     },
     {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/11095/13473576/premier-league-clubs-approve-new-squad-cost-ratio-rules-to-replace-psr"
+     "name": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7864963/2026/12/16/arteta-arsenal-direction-means/"
     }
    ]
   },
   {
-   "theme": "Vetenskap",
-   "title": "Labbodlat kött skulle rädda världen, varför blev det inte så?",
-   "what": "Kött odlat av djurceller lovades bli lösningen för klimatet och matsystemet. Guardian Long Read undersöker varför nästan ingen äter det i dag.",
-   "means": "Tekniken fungerar, men det är svårt och dyrt att odla celler i stor skala. Det kräver sterila tankar och dyr näringslösning, mer som läkemedelsindustrin än ett slakteri. Samtidigt har Italien och flera amerikanska delstater förbjudit produkterna. Investerarna har tappat intresset, och löftet om billigt kött har inte infriats.",
+   "theme": "Historia",
+   "title": "Nazisterna stal New York Times bildarkiv i Paris",
+   "what": "När Tyskland ockuperade Paris tog nazisterna tidningens arkiv med tusentals fotografier för att använda i propaganda. Efter kriget hämtades bilderna hem av Monuments Men.",
+   "means": "Monuments Men var en allierad enhet av konsthistoriker och museifolk som letade upp konst och kulturskatter som nazisterna rövat. Bildarkivet från New York Times Parisredaktion, med bilder från 1900 till 1950, finns i dag i USA:s nationalarkiv. Men alla bilder kom inte tillbaka, och vad som hände med dem är fortfarande okänt.",
    "timeline": [
     {
-     "d": "2013",
-     "t": "Första labbodlade hamburgaren visas i London"
+     "d": "Jun 1940",
+     "t": "Tyskland ockuperar Paris"
     },
     {
-     "d": "2020",
-     "t": "Singapore först att tillåta försäljning"
+     "d": "1945",
+     "t": "De allierade hittar stöldgods i Tyskland"
     },
     {
-     "d": "2023",
-     "t": "USA godkänner labbodlad kyckling"
+     "d": "I dag",
+     "t": "Arkivet finns i USA:s nationalarkiv"
     }
    ],
-   "img": "https://i.guim.co.uk/img/media/a4094569651c841a925905e806a39ac2119ffeff/275_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=e560c59b330c8a086f9874fbb8e28eaf",
+   "img": "https://static01.nyt.com/images/2026/12/08/multimedia/00-PROJECTS-175-PARIS-ARCHIVES-BURGESS-11-bgcj/00-PROJECTS-175-PARIS-ARCHIVES-BURGESS-11-bgcj-mediumSquareAt3X.jpg",
    "sources": [
     {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/news/audio/2026/nov/27/lab-grown-meat-was-supposed-to-save-the-world-what-happened-podcast"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html"
     },
     {
-     "name": "Harper's Magazine",
-     "url": "https://harpers.org/archive/2026/09/wheres-the-beef-lab-grown-meat-erin-somers/"
+     "name": "National Archives",
+     "url": "https://unwritten-record.blogs.archives.gov/2023/01/03/306-nt-photographic-file-of-the-paris-bureau-of-the-new-york-times-ca-1900-ca-1950/"
     }
    ]
   }
  ],
  "quiz": [
   {
-   "q": "Vem i ett metalband löper störst risk att dö tidigt, enligt den nya studien?",
+   "q": "Hur många fall av dråp åtalas mannen för efter Pike River-olyckan?",
    "a": [
-    "Trummisen",
-    "Sångaren",
-    "Basisten"
+    "16",
+    "29",
+    "2010"
    ],
    "r": 1
   },
   {
-   "q": "Varför blir åtalet mot agenten som sköt Alex Pretti juridiskt svårt?",
+   "q": "Vem i Trumps krets hävdar att Ryssland vill ha fred?",
    "a": [
-    "Delstat åtalar federal agent",
-    "Ingen film finns av skjutningen",
-    "Pretti var inte medborgare"
+    "Kushner och Witkoff",
+    "Rubio och Vance",
+    "Musk och Lavrov"
    ],
    "r": 0
   },
   {
-   "q": "Vad kallade Storbritanniens ambassadör Trumps vänskap med Putin?",
+   "q": "Varför blev läkemedlet BiDil omstritt?",
    "a": [
-    "En möjlighet till fred",
-    "En privatsak",
-    "Ett hinder för fred"
+    "Det ökade dödligheten",
+    "Det var för dyrt att tillverka",
+    "Det godkändes för en enda folkgrupp"
    ],
    "r": 2
   }
