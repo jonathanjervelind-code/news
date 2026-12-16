@@ -4,7 +4,7 @@
 // GitHub sparar sidan i upp till tio minuter. Den här raden frågar alltid efter senaste versionen
 // och laddar om direkt om det finns en nyare.
 (function(){
-  var V = "6"
+  var V = "7"
   fetch("version.txt?t=" + Date.now(), { cache: "no-store" }).then(function(r){ return r.text() }).then(function(v){
     v = v.trim()
     if (v && v !== V && location.search.indexOf("v=" + v) < 0) location.replace(location.pathname + "?v=" + v)
@@ -39,19 +39,19 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 /* Ämne: liten etikett i versaler, som en tidning */
 .nsrc{font-size:12px;line-height:16px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--sub);flex:none}
 .td{display:inline-block;width:6px;height:6px;border-radius:50%;margin:0 8px 1px 0;vertical-align:middle}
-.nh{font-size:23px;line-height:1.17;font-weight:600;letter-spacing:-.01em;margin:8px 0 0;flex:none;text-wrap:pretty}
+.nh{font-size:23px;line-height:1.12;font-weight:600;letter-spacing:-.01em;margin:8px 0 0;flex:none;text-wrap:pretty}
 /* Bilden i 3:2, alltid med */
 .nimg{flex:none;aspect-ratio:3/2;margin-top:14px;background:var(--img) center/cover no-repeat}
 .gap{flex:1 1 0;min-height:0}
 /* Ingress och brödtext i samma storlek, brödtexten lite gråare */
-.tx{font-size:16px;line-height:1.4;margin:14px 0 0;flex:none;text-wrap:pretty}
+.tx{font-size:16px;line-height:1.3;margin:14px 0 0;flex:none;text-wrap:pretty}
 .tx.m{margin-top:8px;color:var(--body)}
 /* Tidslinjen: senaste överst, datum ovanför texten */
 .tl{margin-top:18px;padding-top:12px;border-top:1px solid var(--line);flex:none}
 .tl .r{margin-top:10px}
 .tl .r:first-child{margin-top:0}
 .tl .d{display:block;font-size:11px;line-height:14px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--sub);font-variant-numeric:tabular-nums lining-nums}
-.tl .t{display:block;font-size:15px;line-height:1.35;margin-top:2px}
+.tl .t{display:block;font-size:15px;line-height:1.25;margin-top:2px}
 /* Källorna: tryck för att läsa hela artikeln */
 .srcs{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:auto;padding-top:18px;flex:none}
 .srcs button{position:relative;padding:6px 14px 6px 0;font-size:13px;line-height:18px;font-weight:600;color:var(--fg)}
@@ -59,7 +59,7 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 
 /* Frågorna efter sista nyheten */
 .opts{margin-top:28px;flex:none}
-.opt{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:16px 0;border-top:1px solid var(--line);font-size:18px;line-height:1.3;transition:color .25s}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:16px 0;border-top:1px solid var(--line);font-size:18px;line-height:1.22;transition:color .25s}
 .opt:last-child{border-bottom:1px solid var(--line)}
 .opt .td{flex:none;margin:0;opacity:0;transform:scale(.4);transition:opacity .25s,transform .3s cubic-bezier(.2,.8,.2,1);background:var(--ok)}
 .opt.ok .td{opacity:1;transform:none}
