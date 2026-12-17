@@ -1,385 +1,393 @@
 {
- "date": "2026-12-16",
- "slot": "kvall",
+ "date": "2026-12-17",
+ "slot": "morgon",
  "items": [
   {
-   "theme": "USA",
-   "title": "Högsta domstolen prövar Trumps överklagande i Carroll-målet",
-   "what": "USA:s högsta domstol ska pröva domen där Trump ska betala 83,3 miljoner dollar till E. Jean Carroll för förtal. Det är justitiedepartementet som har överklagat.",
-   "means": "Trump förnekade 2019, när han var president, Carrolls anklagelse om övergrepp. Departementet vill att staten tar hans plats som svarande, eftersom han var president då. Lyckas det kan domen falla, och fallet blir ett test av hur mycket en president kan skyddas för det han gör i tjänsten.",
+   "theme": "Världen",
+   "title": "Israelisk granat dödade fyra FN-soldater i södra Syrien",
+   "what": "Fyra fredsbevarare dödades när en israelisk artillerigranat träffade en FN-anläggning i södra Syrien. Israels armé säger att det var ett misstag.",
+   "means": "FN-styrkan övervakar sedan 1974 gränsen mellan Israel och Syrien på Golanhöjderna. Israel har haft trupper i buffertzonen sedan Assad föll 2024. Premiärminister Gadi Eisenkot har beklagat dödsfallen och beställt en utredning. Det är ett tidigt test för hur hans regering hanterar kritik från FN.",
    "timeline": [
     {
-     "d": "2019",
-     "t": "Trump förnekar Carrolls anklagelse"
+     "d": "1974",
+     "t": "FN-styrkan UNDOF sätts in på Golan"
     },
     {
-     "d": "Jan 2024",
-     "t": "Jury: Trump ska betala 83,3 miljoner dollar"
+     "d": "Dec 2024",
+     "t": "Israel går in i buffertzonen när Assad faller"
     },
     {
-     "d": "I dag",
-     "t": "Högsta domstolen tar upp fallet"
+     "d": "I går",
+     "t": "Fyra fredsbevarare dödas av israelisk eld"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/16/multimedia/00dc-scotus-carroll-wfzb/00dc-scotus-carroll-wfzb-mediumSquareAt3X.jpg",
+   "img": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-Israel-Golan-jthl/16int-Israel-Golan-jthl-mediumSquareAt3X.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html"
+     "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html"
     },
     {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know"
     }
    ]
   },
   {
    "theme": "Sverige",
-   "title": "Uppgifter om 200 000 Coopkunder kan ha läckt i dataintrång",
-   "what": "Omkring 200 000 Coopkunder har drabbats av ett dataintrång. Intrånget skedde hos betalbolaget PayEx, och personuppgifter kan ha hamnat i orätta händer.",
-   "means": "Det är ännu ett intrång i en lång rad i december. Integritetsskyddsmyndigheten varnade i går för att allt fler dataintrång sker hos privata företag. Läckta uppgifter används ofta för bedrägerier, till exempel falska mejl och sms som ser ut att komma från ett bolag man är kund hos.",
+   "title": "Kristersson om Ungern: ”De kidnappar Ukraina”",
+   "what": "Statsministern är irriterad på de EU-länder, främst Ungern, som inte vill vara med på ett nytt lån till Ukraina. ”De kidnappar oss och de kidnappar Ukraina”, säger han.",
+   "means": "Stora beslut om stöd till Ukraina kräver ofta att alla 27 EU-länder säger ja, och Ungern har gång på gång bromsat. Ukraina behöver pengar för att hålla igång staten och försvaret. Frågan står högst upp när EU:s ledare möts i Bryssel denna vecka, med Zelenskyj som extra gäst.",
    "timeline": [
     {
-     "d": "13 dec",
-     "t": "Ny våg av intrång i svenska företag"
+     "d": "Feb 2022",
+     "t": "Ryssland invaderar Ukraina"
+    },
+    {
+     "d": "Mars 2026",
+     "t": "Orbán säger nej till ett EU-lån till Ukraina"
     },
     {
      "d": "I går",
-     "t": "IMY: dataintrången ökar kraftigt"
-    },
-    {
-     "d": "I dag",
-     "t": "Coop: 200 000 kunder drabbade"
+     "t": "Kristersson: ”De kidnappar Ukraina”"
     }
    ],
-   "img": "https://static.bonniernews.se/ba/d30d2234-22de-41d9-823f-37b646ed1edb.jpeg?io=1&width=1000",
+   "img": "https://static.bonniernews.se/ba/b7d27fac-1bc7-4298-8d64-86ffaa4b433f.jpeg?io=1&width=1000",
    "sources": [
     {
      "name": "DN",
-     "url": "https://www.dn.se/ekonomi/200-000-coopkunder-drabbade-av-dataintrang/"
+     "url": "https://www.dn.se/varlden/kristersson-de-kidnappar-ukraina/"
+    }
+   ]
+  },
+  {
+   "theme": "Teknik",
+   "title": "Fyra delstater stämmer AI-bolagen: lika farligt som kärnvapen",
+   "what": "Fyra delstater, ledda av New Mexico, stämmer OpenAI, Anthropic, Meta, Alphabet och SpaceX. De kallar utvecklingen av de mest avancerade AI-modellerna ”ultrafarlig verksamhet”.",
+   "means": "Begreppet kommer från skadeståndsrätten och används för till exempel sprängningar. Den som bedriver sådan verksamhet kan bli ansvarig för skador även utan att ha slarvat. Delstaterna vill att en domstol tvingar bolagen att utveckla tekniken säkrare. Det är ett nytt försök att styra AI via domstolarna.",
+   "timeline": [
+    {
+     "d": "Juni 2026",
+     "t": "Florida stämmer OpenAI och Sam Altman"
     },
     {
-     "name": "Dagligvarunytt",
-     "url": "https://www.dagligvarunytt.se/i-butik/sakerhet/200-000-coopkunder-drabbade-av-dataintrang/"
+     "d": "Okt 2026",
+     "t": "Åtta delstater stämmer OpenAI om barns säkerhet"
+    },
+    {
+     "d": "I går",
+     "t": "Fyra delstater stämmer fem AI-bolag"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15biz-AI-SUIT-jqpm/15biz-AI-SUIT-jqpm-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "AfD:s första stora beslut: säga upp avtalen om public service",
+   "what": "Delstatsparlamentet i Sachsen-Anhalt röstade för att säga upp avtalen med de offentliga tv- och radiobolagen. Det är AfD:s första stora beslut sedan partiet tog makten i delstaten.",
+   "means": "AfD har länge anklagat etablerade medier för att vara partiska. I Tyskland styrs public service av avtal mellan delstaterna, och Sachsen-Anhalt delar regionalkanalen MDR med Sachsen och Thüringen. Tyska jurister har påpekat att avtalen är svåra att bryta snabbt. Beslutet visar ändå vad partiet vill göra med makten.",
+   "timeline": [
+    {
+     "d": "Sept 2026",
+     "t": "AfD vinner valet i Sachsen-Anhalt"
+    },
+    {
+     "d": "Dec 2026",
+     "t": "AfD:s Ulrich Siegmund blir regeringschef"
+    },
+    {
+     "d": "I går",
+     "t": "Parlamentet röstar för att säga upp avtalen"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-Germany-AfD-kbmc/16int-Germany-AfD-kbmc-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html"
+    },
+    {
+     "name": "epd medien",
+     "url": "https://medien.epd.de/article/5717"
+    }
+   ]
+  },
+  {
+   "theme": "USA",
+   "title": "Representanthuset sa nej till försvarslagen igen",
+   "what": "Den årliga lagen om USA:s försvar föll på nytt i representanthuset. I stället enades kammaren om att förlänga en omstridd övervakningslag i tre månader.",
+   "means": "Försvarslagen har antagits varje år i 65 år och styr allt från löner till vapenköp. Den här gången har striden om kriget mot Iran splittrat kongressen. Senaten försöker nu hitta en kompromiss. Tiden är knapp: i januari tar demokraterna över representanthuset efter sin seger i mellanårsvalet.",
+   "timeline": [
+    {
+     "d": "1961",
+     "t": "Första året i en obruten rad av försvarslagar"
+    },
+    {
+     "d": "Juli 2026",
+     "t": "Kammaren antar sin version trots Irankriget"
+    },
+    {
+     "d": "I går",
+     "t": "Lagen faller igen i representanthuset"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-defensebill-ztck/16dc-defensebill-ztck-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html"
+    },
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2026/12/16/house-passes-three-month-fisa-extension"
+    }
+   ]
+  },
+  {
+   "theme": "Sport",
+   "title": "Gyökeres får Guldbollen för andra gången",
+   "what": "Viktor Gyökeres, 28, får Guldbollen 2026, priset till Sveriges bästa manliga fotbollsspelare. Han vann det också 2024.",
+   "means": "Det var hans mål som tog Sverige till VM. Valet var ändå inte självklart på papperet: i Arsenal har han inte gjort ett enda ligamål under hösten. DN:s Johanna Frändén menar att han ändå låg långt före konkurrenterna i år. I fjol gick priset till Alexander Isak.",
+   "timeline": [
+    {
+     "d": "Dec 2024",
+     "t": "Gyökeres får sin första Guldboll"
+    },
+    {
+     "d": "Dec 2025",
+     "t": "Alexander Isak får Guldbollen"
+    },
+    {
+     "d": "I går",
+     "t": "Gyökeres får priset igen"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/878ceab6-09e1-4302-bcbc-08cdfa3f011a.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sport/viktor-gyokeres-tilldelas-guldbollen/"
+    },
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sport/johanna-franden-trots-krisen-i-arsenal-ar-gyokeres-langt-fore-konkurrenterna-i-ar/"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Tusentals flyr Carrefour i Haiti sjövägen när offensiven går fel",
+   "what": "En stor offensiv mot gängen i Carrefour, utanför Port-au-Prince, har inte skyddat de omkring en halv miljon invånarna. Tusentals riskerar livet för att fly med båt.",
+   "means": "FN rapporterar nästan 300 döda under de första nio dagarna och över 30 000 människor på flykt på två veckor. Soldater från El Salvador deltar i offensiven, och tre av dem har dödats. Gängen har tagit kontroll över stora delar av huvudstadsområdet sedan presidenten mördades 2021.",
+   "timeline": [
+    {
+     "d": "Juli 2021",
+     "t": "President Jovenel Moïse mördas"
+    },
+    {
+     "d": "Sept 2025",
+     "t": "FN godkänner en styrka mot gängen"
+    },
+    {
+     "d": "Dec 2026",
+     "t": "Offensiv i Carrefour, tusentals flyr"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-haiti-flee-kfgp/16int-haiti-flee-kfgp-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html"
+    },
+    {
+     "name": "The Haitian Times",
+     "url": "https://haitiantimes.com/2026/12/15/un-reports-nearly-300-killed-anti-gang-operation-in-haiti-carrefour/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html"
     }
    ]
   },
   {
    "theme": "Ekonomi",
-   "title": "New Yorks justitieminister utreder Nvidias styrelse",
-   "what": "Letitia James har inlett en utredning av Nvidia. Hon vill veta vad styrelsen visste om vd:n Jensen Huangs relation med en affärskvinna med band till Kinas regering.",
-   "means": "Det är första gången en myndighet öppet utreder bolaget och inte bara Huang. Frågan är om styrelsen brustit i sitt ansvar mot aktieägarna. Enligt Wall Street Journal granskas också affärer med kunder. Nvidia är världens mest värdefulla bolag och dess chip är grunden för AI-utvecklingen.",
+   "title": "Arbetsförmedlingen: arbetslösheten börjar sjunka nästa år",
+   "what": "2026 blev ett svagt år på arbetsmarknaden. Men nästa år väntas arbetsgivarna anställa fler, enligt en ny rapport från Arbetsförmedlingen.",
+   "means": "Det är främst bygg- och industriföretag som planerar att anställa. Båda branscherna är känsliga för räntan och har haft det tungt. Riksbanken har sänkt styrräntan till 2 procent, vilket gör det billigare att låna och investera. Förbättringen på arbetsmarknaden har kommit senare än många väntade sig.",
    "timeline": [
     {
-     "d": "10 dec",
-     "t": "Huang förhörs i hemlighet i kongressen"
+     "d": "Dec 2025",
+     "t": "Arbetsförmedlingen spår starkare 2026"
+    },
+    {
+     "d": "2026",
+     "t": "Återhämtningen på jobbmarknaden dröjer"
     },
     {
      "d": "I går",
-     "t": "Huang erkänner fler affärer"
-    },
-    {
-     "d": "I dag",
-     "t": "Letitia James inleder utredning"
+     "t": "Ny prognos: fler anställs 2027"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/16/multimedia/16met-nvidia-lbvm/16met-nvidia-lbvm-mediumSquareAt3X.jpg",
+   "img": "https://static.bonniernews.se/ba/1daaf587-1f5f-40a4-9161-69f3d8777779.jpeg?io=1&width=1000",
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/16/science/nvidia-chips-ai-race.html"
-    }
-   ]
-  },
-  {
-   "theme": "Klimat",
-   "title": "USA lånar ut miljarder till geotermisk kraft i Utah",
-   "what": "USA:s energidepartement erbjuder bolaget Fervo Energy ett lån på upp till 4,3 miljarder dollar. Pengarna ska bygga ut kraftverket Cape Station i Utah till en gigawatt.",
-   "means": "Fervo borrar djupt ner i het berggrund och pumpar ner vatten som värms upp och driver turbiner. Tekniken är lånad från olje- och gasindustrin. Till skillnad från sol och vind ger den el dygnet runt utan utsläpp. Att Trumps regering satsar på den visar att geotermi har stöd i båda partierna.",
-   "timeline": [
-    {
-     "d": "2017",
-     "t": "Fervo Energy grundas"
-    },
-    {
-     "d": "2023",
-     "t": "Första testanläggningen i Nevada fungerar"
-    },
-    {
-     "d": "I dag",
-     "t": "Lånelöfte för utbyggnad i Utah"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2023/08/31/multimedia/16cli-geothermal/00cli-geothermal-01-ckth-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/16/climate/geothermal-fervo-energy-department-trump.html"
-    },
-    {
-     "name": "Axios",
-     "url": "https://www.axios.com/pro/climate-deals/2026/12/16/fervo-geothermal-doe-loan-cape-station"
+     "name": "DN",
+     "url": "https://www.dn.se/ekonomi/arbetslosheten-pa-vag-ner-behov-av-att-anstalla/"
     }
    ]
   },
   {
    "theme": "Politik",
-   "title": "S öppnar för att rösta ja till förslag från SD",
-   "what": "Socialdemokraterna kan rösta för förslag från Sverigedemokraterna om de gillar dem. Det säger gruppledaren Lena Hallengren om partiets nya roll i opposition.",
-   "means": "S har länge sagt nej till samarbete med SD. Nu när båda partierna sitter i opposition kan deras röster tillsammans fälla regeringens förslag. Hallengren säger att S väljare förväntar sig att partiet röstar för socialdemokratisk politik, oavsett vem som lagt fram den. Det kan göra den nya regeringens läge svårare.",
+   "title": "Senaten tar farväl av Mitch McConnell",
+   "what": "Senaten hyllade Mitch McConnell, som lämnar efter fyra decennier. Han ledde republikanerna i senaten längre än någon partiledare före honom.",
+   "means": "McConnell formade USA:s högsta domstol mer än de flesta presidenter. 2016 vägrade han pröva Obamas domarkandidat, och under Trumps första period fick tre nya domare plats. Han använde senatens regler skickligt för sitt parti. Kritiker menar att det gjorde senaten mer låst och partipolitisk.",
    "timeline": [
     {
-     "d": "2010",
-     "t": "SD kommer in i riksdagen"
+     "d": "1985",
+     "t": "McConnell tar plats i senaten"
     },
     {
-     "d": "Sep 2026",
-     "t": "Kristersson vinner valet igen"
+     "d": "2016",
+     "t": "Stoppar Obamas kandidat till högsta domstolen"
     },
     {
-     "d": "I dag",
-     "t": "S öppnar för att stödja SD-förslag"
+     "d": "I går",
+     "t": "Senaten tar farväl"
     }
    ],
-   "img": "https://static.bonniernews.se/ba/6502220c-38cd-4148-95af-631f96b84075.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/s-besked-kan-rosta-pa-forslag-fran-sd/"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Brasiliens högsta domstol lägger ner sin utredning om falska nyheter",
-   "what": "Brasiliens högsta domstol har avslutat den stora utredningen om nätattacker mot domstolen och dess domare. Den har pågått sedan 2019.",
-   "means": "Domstolen startade utredningen själv och gav sig stora befogenheter att stänga konton och sajter, främst på yttersta högern. Kritiker menade att domarna var åklagare och domare på samma gång. Nu är domstolen skakad av en skandal kring Banco Master, och domstolens ordförande Edson Fachin har lagt ner utredningen.",
-   "timeline": [
-    {
-     "d": "2019",
-     "t": "Domstolen startar utredningen själv"
-    },
-    {
-     "d": "Sep 2026",
-     "t": "Domaren Moraes tas bort från utredningen"
-    },
-    {
-     "d": "I dag",
-     "t": "Utredningen läggs ner"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/16/world/16int-brazil-court/16int-brazil-court-mediumSquareAt3X.jpg",
+   "img": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-mcconnell-kwvq/16dc-mcconnell-kwvq-mediumSquareAt3X.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html"
+     "url": "https://www.nytimes.com/2026/12/16/us/politics/mitch-mcconnell-retires-senate.html"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/16/opinion/mitch-mcconnell-senate.html"
     }
    ]
   },
   {
-   "theme": "Världen",
-   "title": "Två invånare kvar i sönderbombade Gammalsvenskby",
-   "what": "Gammalsvenskby i Ukraina är ödelagt, men Ryssland fortsätter att bomba ruinerna. Av 2 300 invånare bor bara Tetiana och Oleksandr kvar.",
-   "means": "Byn grundades av svenskar från Dagö i Estland som tvingades flytta dit på 1700-talet. Den ligger i Chersonregionen, nära fronten vid floden Dnipro. De två som är kvar flyttar mellan jordkällare och äter konserver de hittar, berättar Svenskbybornas ordförande Sofia Hoas.",
+   "theme": "Teknik",
+   "title": "Google betalar en miljard dollar och låter skolor stänga av AI",
+   "what": "Google ska låta elever söka på nätet utan bolagets AI-funktioner. Det ingår i en förlikning med konkurrensmyndigheten FTC, där Google också betalar en miljard dollar.",
+   "means": "Många amerikanska skolor använder Googles verktyg på elevernas datorer. Sedan 2024 visar Google AI-genererade svar överst i sökresultaten. Kritiker anklagade Google för att använda sin ställning för att tvinga på skolorna AI. Nu får skolorna själva välja om eleverna ska se AI-svaren när de söker.",
    "timeline": [
     {
-     "d": "1782",
-     "t": "Svenskar från Dagö grundar byn"
+     "d": "Maj 2024",
+     "t": "Google lägger AI-svar överst i sökningen"
     },
     {
-     "d": "2022",
-     "t": "Ryssland ockuperar området"
+     "d": "Nov 2026",
+     "t": "Kritik: Google tvingar AI på skolor"
     },
     {
-     "d": "2025",
-     "t": "Byn ödeläggs av bombningar"
+     "d": "I går",
+     "t": "Förlikning med FTC"
     }
    ],
-   "img": "https://static.bonniernews.se/ba/6fd93728-aa88-4705-9760-a990bdb7615a.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/tetiana-och-oleksandr-ensamma-kvar-i-gammalsvenskby/"
-    }
-   ]
-  },
-  {
-   "theme": "Samhälle",
-   "title": "Alla brittiska hushåll ska betala 150 pund om året till BBC",
-   "what": "Premiärminister Andy Burnham säger att tv-licensen ersätts av en avgift på omkring 150 pund som alla hushåll betalar. Den ska rädda BBC:s ekonomi.",
-   "means": "I dag betalar bara den som tittar på direktsänd tv. Allt fler tittar i stället på strömningstjänster, så intäkterna krymper. Med en avgift för alla liknar modellen den svenska public service-avgiften. Avgiften blir lägre per hushåll, men fler får betala. BBC:s nuvarande stadga löper ut i slutet av 2027.",
-   "timeline": [
-    {
-     "d": "1946",
-     "t": "Storbritannien inför tv-licensen"
-    },
-    {
-     "d": "2027",
-     "t": "BBC:s nuvarande stadga löper ut"
-    },
-    {
-     "d": "I dag",
-     "t": "Burnham presenterar hushållsavgift"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-UK-BBC-gtfj/16int-UK-BBC-gtfj-mediumSquareAt3X.jpg",
+   "img": "https://static01.nyt.com/images/2026/12/11/multimedia/HFO-GoogleAI-hcwj/HFO-GoogleAI-hcwj-mediumSquareAt3X.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html"
+     "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html"
     },
     {
-     "name": "ITV News",
-     "url": "https://www.itv.com/news/2026-12-16/every-household-to-pay-150-levy-to-replace-bbc-licence-fee-burnham-reveals"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Filippinernas senat röstar om riksrätt mot Sara Duterte",
-   "what": "Filippinernas senat väntas i morgon rösta om vicepresident Sara Duterte ska fällas i riksrätten. Fälls hon kan hon stängas av från politiska ämbeten på livstid.",
-   "means": "Duterte är dotter till förre presidenten Rodrigo Duterte och favorit inför presidentvalet 2028. Riksrätten är en del av en strid mellan hennes familj och president Ferdinand Marcos Jr. För att fälla henne krävs två tredjedelar av senatorerna, och utgången är osäker.",
-   "timeline": [
-    {
-     "d": "2022",
-     "t": "Marcos och Duterte vinner valet ihop"
-    },
-    {
-     "d": "2025",
-     "t": "Första riksrätten stoppas av domstol"
-    },
-    {
-     "d": "I morgon",
-     "t": "Senaten röstar"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-philippines-impeachment-01-htmb/16int-philippines-impeachment-01-htmb-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html"
-    },
-    {
-     "name": "Rappler",
-     "url": "https://www.rappler.com/philippines/sara-duterte-impeachment-vote-tentatively-december-17-2026/"
-    }
-   ]
-  },
-  {
-   "theme": "Film",
-   "title": "Schulmans Arkipelag är en av 15 filmer kvar i Oscarsracet",
-   "what": "Alex Schulmans film Arkipelag är en av femton filmer som kan nomineras till bästa internationella film på Oscarsgalan. Det är hans första film som regissör.",
-   "means": "Arkipelag är Sveriges Oscarsbidrag. Vägen dit gick via visningar i Los Angeles för en liten och äldre publik. Nomineringarna kommer i januari. Senast en svensk film vann priset var Bergmans Fanny och Alexander 1984. På hemmaplan är filmen nominerad till flera Guldbaggar.",
-   "timeline": [
-    {
-     "d": "1984",
-     "t": "Fanny och Alexander vinner Oscar"
-    },
-    {
-     "d": "2026",
-     "t": "Arkipelag blir Sveriges Oscarsbidrag"
-    },
-    {
-     "d": "I dag",
-     "t": "Filmen är kvar bland 15"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/cf503690-0604-427f-8d7a-175d66d42f99.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/kultur/alex-schulman-om-oscarschansen-en-drom-jag-haft-sedan-jag-var-15/"
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
     }
    ]
   },
   {
    "theme": "Fotboll",
-   "title": "Newcastle lämnar St James' Park för ny arena",
-   "what": "Newcastle United vill bygga en ny arena för 1,3 miljarder pund i staden. Klubben lämnar då St James' Park, där laget spelat sedan 1892.",
-   "means": "Klubben har länge vägt en utbyggnad av den gamla arenan mot ett nybygge. Den saudiska statsfonden PIF, som äger klubben, vill öka intäkterna för att kunna konkurrera med de största klubbarna. En större arena ger mer pengar från biljetter och evenemang, men många fans är fästa vid den gamla.",
+   "title": "Arsenal vann ligan trots 102 skador, flest i Europa",
+   "what": "Arsenal hade 102 skador under säsongen då laget vann Premier League. Det är flest av alla klubbar i Europas fem största ligor, enligt försäkringsbolaget Howdens årliga rapport.",
+   "means": "Titeln var Arsenals första ligaguld på 22 år. Skadorna har följt laget i flera säsonger, och tränaren Mikel Arteta har förnekat att spelarna tränar för hårt. I veckan enades Europas fotboll om tre veckors obligatorisk ledighet varje sommar, efter varningar om att schemat blivit för tätt.",
    "timeline": [
     {
-     "d": "1892",
-     "t": "Newcastle flyttar till St James' Park"
+     "d": "2004",
+     "t": "Arsenal vinner ligan obesegrade"
     },
     {
-     "d": "2021",
-     "t": "Saudiska PIF köper klubben"
+     "d": "Maj 2026",
+     "t": "Första ligatiteln på 22 år"
     },
     {
-     "d": "I dag",
-     "t": "Klubben väljer att bygga nytt"
+     "d": "I går",
+     "t": "Rapport: 102 skador under säsongen"
     }
    ],
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/16065735/st-james-park-2026-scaled.jpg",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/16092051/GettyImages-2276434866-scaled-e1797430887176.jpg",
    "sources": [
     {
      "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7866272/2026/12/16/newcastle-st-james-park-new-stadium/"
-    },
-    {
-     "name": "Irish Examiner",
-     "url": "https://www.irishexaminer.com/sport/soccer/arid-41951221.html"
+     "url": "https://www.nytimes.com/athletic/7867769/2026/12/16/injuries-arsenal-premier-league-real-madrid-psg/"
     }
    ]
   },
   {
-   "theme": "Vetenskap",
-   "title": "Asteroiderna som snurrar för fort för att hålla ihop",
-   "what": "Vera Rubin-observatoriet har hittat asteroider som roterar så snabbt att de borde slitas sönder. Forskarna försöker förstå varför de inte gör det.",
-   "means": "De flesta större asteroider tros vara lösa högar av grus och sten som bara hålls ihop av sin egen svaga tyngdkraft. Sådana högar kan inte snurra ett varv på mindre än ungefär två timmar utan att falla isär. De nya fynden tyder på att en del asteroider är fastare än man trott, vilket ändrar bilden av hur de bildas.",
+   "theme": "Kultur",
+   "title": "Varför tittar vi på människor som pratar i mikrofoner?",
+   "what": "Vi lever i en bildtid med Tiktok, Youtube och AI-video. Ändå är den vanligaste bilden i flödet två eller tre personer som sitter och pratar med var sin svart mikrofon.",
+   "means": "The Guardians Long Read undersöker hur samtalet blev vår tids största medieform. Poddar som började som ljud filmas nu och klipps upp i korta videor. Formatet är billigt att göra och känns personligt, som att sitta med vid bordet. Texten frågar vad det gör med hur vi tar till oss nyheter och kunskap.",
    "timeline": [
     {
-     "d": "2000-talet",
-     "t": "Forskare ser en gräns för asteroiders spinn"
+     "d": "2004",
+     "t": "Ordet podcast myntas i The Guardian"
     },
     {
-     "d": "2025",
-     "t": "Vera Rubin tar sina första bilder"
+     "d": "2005",
+     "t": "Youtube startar"
     },
     {
-     "d": "2026",
-     "t": "Snabba asteroider bryter gränsen"
+     "d": "I dag",
+     "t": "Filmade samtal dominerar flödena"
     }
    ],
-   "img": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Default.webp",
+   "img": "https://i.guim.co.uk/img/media/1517f6530275b50f14b9dd20bdad7762533e1efb/0_1316_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=8ff9958132ddd5b361afc112841b7bbe",
    "sources": [
     {
-     "name": "Quanta Magazine",
-     "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/"
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/news/2026/dec/01/the-rest-is-chat-how-we-became-obsessed-with-watching-people-talk"
     }
    ]
   }
  ],
  "quiz": [
   {
-   "q": "Varför kan Carroll-domen falla i Högsta domstolen?",
+   "q": "Vad kallar delstaterna utvecklingen av avancerad AI i sin stämning?",
    "a": [
-    "Carroll har tagit tillbaka sin anklagelse",
-    "Staten kan ta Trumps plats som svarande",
-    "Juryn valdes ut på fel sätt"
-   ],
-   "r": 1
-  },
-  {
-   "q": "Vad gör Fervo Energys teknik annorlunda än sol och vind?",
-   "a": [
-    "Den ger el dygnet runt",
-    "Den kräver inget vatten",
-    "Den är helt statligt ägd"
+    "Ultrafarlig verksamhet",
+    "Olagligt monopol",
+    "Brott mot upphovsrätten"
    ],
    "r": 0
   },
   {
-   "q": "Vem ska betala den nya avgiften till BBC?",
+   "q": "Vad röstade parlamentet i AfD-styrda Sachsen-Anhalt för?",
    "a": [
-    "Bara den som har tv",
-    "Bara den som strömmar",
-    "Alla brittiska hushåll"
+    "Att stänga gränsen mot Polen",
+    "Att säga upp avtalen om public service",
+    "Att lämna euron"
+   ],
+   "r": 1
+  },
+  {
+   "q": "Hur länge har USA:s försvarslag antagits utan avbrott?",
+   "a": [
+    "I 25 år",
+    "I 40 år",
+    "I 65 år"
    ],
    "r": 2
   }
