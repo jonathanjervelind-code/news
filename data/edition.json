@@ -1,361 +1,371 @@
 {
- "date": "2026-12-18",
- "slot": "lunch",
- "items": [
-  {
-   "theme": "USA",
-   "title": "Dan Bishop, som ledde Trumps jakt på valfusk, avgår",
-   "what": "Dan Bishop har lämnat uppdraget att utreda valfusk åt Trumps justitiedepartement. Skälet är oklart, men senator Thom Tillis säger att Bishop vägrade driva ett ärende han inte tyckte var befogat.",
-   "means": "Trump har länge hävdat att valet 2020 var riggat, och utredningen var tänkt att leta bevis inför framtida val. När den som ledde den går, och en republikansk senator antyder att han sa nej till ett ärende, väcker det frågor om vad han ombads göra. Det kommer samma vecka som partiet för första gången på allvar gått emot Trump.",
-   "timeline": [
+  "date": "2026-12-18",
+  "slot": "kvall",
+  "items": [
     {
-     "d": "Jan 2021",
-     "t": "Bishop röstar mot att godkänna Bidens seger"
+      "theme": "USA",
+      "title": "Skiljedomare ger läkare skyhöga priser för vård i USA",
+      "what": "Firmor som avgör tvister om vårdräkningar gynnar systematiskt läkarna, visar en granskning i New York Times. Ett fall gav 73 610 dollar för att läsa en röntgenbild av en fotled.",
+      "means": "Systemet infördes för att skydda patienter mot oväntade räkningar från vård utanför försäkringens nätverk. Tvisten flyttas då från patienten till försäkringsbolaget och vårdgivaren. Enligt Times tjänar firmorna miljarder och struntar i de federala reglerna. Höga priser kan till slut slå mot premierna.",
+      "timeline": [
+        {
+          "d": "2020",
+          "t": "Kongressen antar No Surprises Act"
+        },
+        {
+          "d": "2022",
+          "t": "Lagen börjar gälla, tvister går till skiljedom"
+        },
+        {
+          "d": "I dag",
+          "t": "Times: skiljedomarna gynnar läkarna"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/09/multimedia/00dc-arbitrators-top-gtlq/00dc-arbitrators-top-gtlq-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/18/us/medical-prices-arbitrators.html"
+        },
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html"
+        }
+      ]
     },
     {
-     "d": "Maj 2026",
-     "t": "Bishop leder jakten på valfusk"
+      "theme": "Ekonomi",
+      "title": "Volvo Cars säljer fabrik i Kina och lämnar Gent till Geely",
+      "what": "Volvo Cars får in drygt sex miljarder kronor när bolaget säljer en fabrik i Kina. Samtidigt tappar Volvo kontrollen över fabriken i belgiska Gent till ägaren Geely.",
+      "means": "Förra veckan kallade Volvo Cars till krismöte och aktien rasade. Affären ger pengar i kassan men flyttar makt till den kinesiska ägaren, och i Gent kan det byggas bilar åt andra märken inom Geely. DN:s Jonas Fröberg skriver att vd Håkan Samuelsson köper tid, men att Kina flyttar fram positionerna.",
+      "timeline": [
+        {
+          "d": "2010",
+          "t": "Kinesiska Geely köper Volvo Cars av Ford"
+        },
+        {
+          "d": "11 dec",
+          "t": "Krismöte på Volvo Cars, aktien rasar"
+        },
+        {
+          "d": "I dag",
+          "t": "Fabrik i Kina säljs, Gent går till Geely"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/15686ec3-e6c3-44b6-a676-5b14f8b7b635.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/ekonomi/jonas-froberg-volvo-koper-tid-kina-flyttar-fram-positionerna/"
+        }
+      ]
     },
     {
-     "d": "I går",
-     "t": "Bishop avgår, skälet är oklart"
+      "theme": "Världen",
+      "title": "Snart kan vi få veta varför Air India-planet störtade",
+      "what": "Slutrapporten om Air India 171, som störtade i Ahmedabad i juni 2025, kan komma snart. Myndigheterna har hittills förklarat väldigt lite.",
+      "means": "Planet, en Boeing 787, kraschade strax efter start och omkring 260 människor dog. En preliminär rapport visade att bränslet till båda motorerna stängdes av sekunder efter start, med reglage som flyttas för hand. Frågan är om det var ett misstag, ett avsiktligt val eller ett tekniskt fel.",
+      "timeline": [
+        {
+          "d": "Juni 2025",
+          "t": "Air India 171 störtar i Ahmedabad"
+        },
+        {
+          "d": "Juli 2025",
+          "t": "Rapport: bränslet stängdes av efter start"
+        },
+        {
+          "d": "I dag",
+          "t": "Slutrapporten kan komma snart"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-india-crash-wtk-cjlg/18int-india-crash-wtk-cjlg-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html"
+        }
+      ]
+    },
+    {
+      "theme": "Politik",
+      "title": "Andersson: Vänsterpartiets krav gav Sverige en högerregering",
+      "what": "Magdalena Andersson lägger stor skuld på Vänsterpartiet för att hon inte kunde bilda regering. V:s krav ledde till en högerregering, säger hon till DN.",
+      "means": "Efter valet krävde V ministerposter, ett kongressbeslut partiet inte ville backa från. Centerpartiet ville å sin sida hålla V utanför regeringen. I november gav Andersson upp, och Kristersson fortsatte som statsminister, nu med C i regeringen. Utspelet visar hur kylig relationen mellan S och V är inför nästa val.",
+      "timeline": [
+        {
+          "d": "Sep 2026",
+          "t": "Riksdagsval, lång regeringsbildning följer"
+        },
+        {
+          "d": "Nov 2026",
+          "t": "Andersson ger upp försöket att bilda regering"
+        },
+        {
+          "d": "I dag",
+          "t": "Andersson ger V skulden"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/70085903-5e59-4073-884b-620a5b5c5bed.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sverige/magdalena-andersson-v-ledningens-krav-gjorde-att-forhandlingarna-kraschade/"
+        }
+      ]
+    },
+    {
+      "theme": "Teknik",
+      "title": "CoreWeave bär upp AI-boomen, men vacklar under sina skulder",
+      "what": "CoreWeave driver datacenter som förser Microsoft, OpenAI och Nvidia med datorkraft. Nu balanserar bolaget på ett berg av skulder, skriver New York Times.",
+      "means": "AI-bolagen behöver enorma mängder grafikkort. CoreWeave köper korten med lånade pengar och hyr ut kraften. Om kunderna drar ner eller räntorna stiger blir lånen svåra att betala. Eftersom så många AI-jättar är beroende av samma bolag oroar sig investerare för att ett fall kan sprida sig.",
+      "timeline": [
+        {
+          "d": "2017",
+          "t": "Grundarna startar det som en ”hobby”"
+        },
+        {
+          "d": "Mars 2025",
+          "t": "CoreWeave börsnoteras i New York"
+        },
+        {
+          "d": "Okt 2026",
+          "t": "Skuldoro får aktien att rasa"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/20/business/20CoreWeave-illo/20CoreWeave-illo-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html"
+        }
+      ]
+    },
+    {
+      "theme": "Kultur",
+      "title": "Så hinner Michelin bedöma tusentals krogar med få inspektörer",
+      "what": "Kockar har länge undrat hur Michelinguiden egentligen arbetar. Nu berättar tidigare anställda för New York Times om guidens hemliga metoder.",
+      "means": "Guiden startade år 1900 som en broschyr från ett däckföretag, för att få fler att köra bil. I dag kan en stjärna förändra en restaurangs ekonomi, och inspektörerna äter anonymt. När så få ska hinna med så många väcks frågan hur noga varje krog egentligen bedöms.",
+      "timeline": [
+        {
+          "d": "1900",
+          "t": "Däckbolaget Michelin ger ut sin första guide"
+        },
+        {
+          "d": "1926",
+          "t": "Guiden börjar dela ut stjärnor"
+        },
+        {
+          "d": "I dag",
+          "t": "Tidigare anställda berättar om metoderna"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/16/multimedia/Michelin-inspectors-cover1-mwzb/Michelin-inspectors-cover1-mwzb-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/18/dining/michelin-stars-inspectors-restaurants.html"
+        }
+      ]
+    },
+    {
+      "theme": "Sverige",
+      "title": "Staten kan gå in som delägare i krisande Stegra",
+      "what": "Staten kan skjuta till pengar för att rädda stålbolaget Stegra, rapporterar Dagens Industri. SD förnekar att partiet gjort en uppgörelse med regeringen om saken.",
+      "means": "Stegra bygger ett stålverk i Boden som ska göra stål med vätgas i stället för kol. Bolaget har haft svårt att få ihop pengarna och räddades i våras av en grupp ledd av familjen Wallenberg. Statligt ägande vore en ny linje, och efter Northvolts konkurs finns en oro för att skattepengar går förlorade.",
+      "timeline": [
+        {
+          "d": "Mars 2025",
+          "t": "Northvolt går i konkurs"
+        },
+        {
+          "d": "April 2026",
+          "t": "Wallenberggrupp räddar Stegra"
+        },
+        {
+          "d": "I dag",
+          "t": "DI: staten kan bli delägare"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/1869bb1a-04e1-4a18-a068-bbe373c9aad3.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/ekonomi/uppgifter-staten-kan-bli-delagare-i-stegra/"
+        }
+      ]
+    },
+    {
+      "theme": "Hälsa",
+      "title": "Läkare på Södersjukhuset varnar för kaos på akuten i jul",
+      "what": "Läkare på akuten på Södersjukhuset i Stockholm varnar för en kaotisk julhelg. Samtidigt fortsätter influensa och covid-19 att öka i landet.",
+      "means": "Personalen har varit pressad hela hösten, och huvudskyddsombudet säger att det nu har gått för långt. Enligt Folkhälsomyndigheten märks de ökade fallen redan på intensivvårdsavdelningarna. Fler sjuka och trött personal under helgerna gör att marginalerna på akuten blir små.",
+      "timeline": [
+        {
+          "d": "Hösten",
+          "t": "Hög belastning på akuten"
+        },
+        {
+          "d": "15 dec",
+          "t": "Rapport: influensavaccinet skyddar sämre"
+        },
+        {
+          "d": "I dag",
+          "t": "Läkare larmar inför julhelgen"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/f0eee3fd-6b78-48a4-bd12-3d975859df51.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sverige/lakare-larmar-om-vardkaos-lagom-till-kalle-anka/"
+        },
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sverige/antalet-fall-av-influensa-och-covid-19-fortsatter-oka/"
+        }
+      ]
+    },
+    {
+      "theme": "Sverige",
+      "title": "Nya bussterminalen i Katarinaberget öppnar i helgen",
+      "what": "På lördag öppnar bussterminalen som sprängts in i berget vid Slussen. Den har kostat 6,3 miljarder kronor.",
+      "means": "Här ska bussarna till och från Nacka och Värmdö stanna. Terminalen blev försenad och skulle ha öppnat tidigare. Den är en del av den stora ombyggnaden av Slussen, som pågått sedan 2016 och ska ge Stockholm en ny knutpunkt mellan Södermalm, Gamla stan och sjön.",
+      "timeline": [
+        {
+          "d": "2016",
+          "t": "Ombyggnaden av Slussen börjar"
+        },
+        {
+          "d": "I dag",
+          "t": "DN tittar in i den färdiga terminalen"
+        },
+        {
+          "d": "I morgon",
+          "t": "Bussarna börjar gå från berget"
+        }
+      ],
+      "img": "https://static.bonniernews.se/cfcdn-screen9/img/2/S/2SdhvbYzk1YXYn3T_V9R_g_image/image.jpg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sverige/nu-kan-du-titta-in-i-den-nya-bussterminalen-vid-slussen/"
+        }
+      ]
+    },
+    {
+      "theme": "Sport",
+      "title": "Beau Greaves kan bli för bra för damernas darttävlingar",
+      "what": "Engelskan Beau Greaves klättrar på världsrankingen och vann nyligen en match i dart-VM. Framöver kan hon stängas ute från damtävlingarna.",
+      "means": "Dart är en av få sporter där kvinnor och män möts i samma turneringar. Greaves blev i våras första kvinna att vinna en rankingtävling hos PDC, och i VM slog hon James Wade. Damtouren finns för att ge kvinnor en väg in, och reglerna kan göra att den som blivit för bra inte får vara kvar.",
+      "timeline": [
+        {
+          "d": "Dec 2019",
+          "t": "Fallon Sherrock vinner första VM-matchen"
+        },
+        {
+          "d": "April 2026",
+          "t": "Greaves vinner en PDC-rankingtitel"
+        },
+        {
+          "d": "Förra helg",
+          "t": "Greaves slår James Wade i VM"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/1f5e213d-5ff9-4803-9ebd-b34c04069fe7.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sport/dominanten-kan-stangas-ute-fran-damtavlingar-pa-vag-att-bli-for-bra/"
+        }
+      ]
+    },
+    {
+      "theme": "Fotboll",
+      "title": "Arteta: Arsenal förhandlar om nytt kontrakt med Ødegaard",
+      "what": "Arsenal för samtal med kaptenen Martin Ødegaard om ett nytt kontrakt, säger Mikel Arteta. På söndag möter ligaledaren Manchester United.",
+      "means": "Ødegaard har gjort flera mål den senaste tiden, bland annat två mot Bournemouth. ”Han vet mycket väl vad jag och lagkamraterna tycker om honom”, säger Arteta. Söndagens match är tung för United: förlorar laget kan det ligga sist i Premier League över jul. Arsenal ledde med sex poäng efter förra omgången.",
+      "timeline": [
+        {
+          "d": "Juli 2022",
+          "t": "Ødegaard blir Arsenals kapten"
+        },
+        {
+          "d": "13 dec",
+          "t": "Två mål när Arsenal slår Bournemouth"
+        },
+        {
+          "d": "I dag",
+          "t": "Arteta bekräftar kontraktssamtal"
+        }
+      ],
+      "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/18090450/odegaard-arsenal-dec-26-scaled.jpg",
+      "sources": [
+        {
+          "name": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7872863/2026/12/18/martin-odegaard-arsenal-contract-arteta/"
+        },
+        {
+          "name": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7872551/2026/12/18/manchester-united-transfers-mauricio-pochettino/"
+        }
+      ]
+    },
+    {
+      "theme": "Vetenskap",
+      "title": "Varför liknar fysikens ekvationer varandra?",
+      "what": "Ekvationer från helt olika delar av fysiken kan se nästan likadana ut. Quanta Magazine undersöker varför naturen tycks rimma.",
+      "means": "Newtons gravitationslag och Coulombs lag för elektriska laddningar har samma form: kraften avtar med kvadraten på avståndet. Samma vågekvation beskriver ljud, ljus och vattenvågor. Enligt Quanta beror likheterna dels på slumpen, dels på djupa sanningar om naturen och dels på hur människor beskriver världen.",
+      "timeline": [
+        {
+          "d": "1687",
+          "t": "Newton publicerar gravitationslagen"
+        },
+        {
+          "d": "1785",
+          "t": "Coulomb mäter den elektriska kraften"
+        },
+        {
+          "d": "1865",
+          "t": "Maxwell: ljus är en elektromagnetisk våg"
+        }
+      ],
+      "img": "https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Default.webp",
+      "sources": [
+        {
+          "name": "Quanta",
+          "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/"
+        }
+      ]
     }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-bishop-gzjw/17dc-bishop-gzjw-mediumSquareAt3X.jpg",
-   "sources": [
+  ],
+  "quiz": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/17/us/dan-bishop-resigns-election-investigation-trump.html"
+      "q": "Vad visar New York Times granskning av skiljedomarna i vårdtvister?",
+      "a": [
+        "De sätter patienternas egenavgifter",
+        "De gynnar systematiskt läkarna",
+        "De gynnar försäkringsbolagen"
+      ],
+      "r": 1
+    },
+    {
+      "q": "Vad visade den preliminära rapporten om Air India 171?",
+      "a": [
+        "Ena motorn fattade eld",
+        "Fåglar flög in i motorerna",
+        "Bränslet till motorerna stängdes av"
+      ],
+      "r": 2
+    },
+    {
+      "q": "Varför kan Beau Greaves stängas ute från damernas darttävlingar?",
+      "a": [
+        "Hon är på väg att bli för bra",
+        "Hon har bytt till ett annat förbund",
+        "Hon har brutit mot tävlingsreglerna"
+      ],
+      "r": 0
     }
-   ]
-  },
-  {
-   "theme": "Klimat",
-   "title": "Expertråd: Sverige skyddar sig för långsamt mot extremväder",
-   "what": "Arbetet med att skydda befolkningen mot extremväder och andra följder av ett varmare klimat går alldeles för långsamt. Det skriver Nationella expertrådet för klimatanpassning i en ny rapport.",
-   "means": "Klimatanpassning handlar om att stå emot det som redan händer: skyfall, översvämningar, värmeböljor och ras. Mycket av ansvaret ligger på kommunerna, som har olika resurser. Klimatminister Emma Ytterell (C) lovar att frågan ska lyftas högt på dagordningen, men rådet efterlyser tydligare styrning och mer tempo.",
-   "timeline": [
-    {
-     "d": "2018",
-     "t": "Nationell strategi och expertråd inrättas"
-    },
-    {
-     "d": "Aug 2021",
-     "t": "Skyfall översvämmar stora delar av Gävle"
-    },
-    {
-     "d": "I dag",
-     "t": "Rådet: arbetet går alldeles för långsamt"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/7638e745-c8de-4628-aba2-c9336c0e8790.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/expertradet-skyddet-mot-extremvader-gar-for-langsamt/"
-    }
-   ]
-  },
-  {
-   "theme": "Vetenskap",
-   "title": "Granskning: bolaget bakom ”jättevargarna” överdrev",
-   "what": "Colossal Biosciences sa sig ha väckt liv i den utdöda jättevargen. En granskning i New York Times visar att djuren inte var vad bolaget påstod och att det tagit sig runt myndigheternas tillsyn.",
-   "means": "Colossal värderas till omkring 10 miljarder dollar och säger att det kan lösa utrotningskrisen. Vargarna var gråvargar med ett litet antal ändrade gener, något forskare påpekade redan 2025. Löften om återuppväckta arter kan locka bort pengar från skyddet av de arter som finns.",
-   "timeline": [
-    {
-     "d": "2021",
-     "t": "Colossal grundas, siktar på mammuten"
-    },
-    {
-     "d": "April 2025",
-     "t": "Bolaget visar upp tre ”jättevargar”"
-    },
-    {
-     "d": "I dag",
-     "t": "NYT: djuren var inte vad bolaget sa"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/04/climate/00cli-wolf-promo/00cli-wolf-promo-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Tyskland ger sina spioner stora nya befogenheter",
-   "what": "En ny lag ger Tysklands underrättelsetjänster betydligt mer makt, bland annat att ta sig in i datorer. Kritiker säger att den kränker medborgerliga fri- och rättigheter.",
-   "means": "Allierade har länge sett de tyska tjänsterna som svaga. Efter nazitiden och Stasi har Tyskland hållit hårt i vad spioner får göra, och därför delvis litat på andra länders underrättelser. Med ryska sabotage och it-attacker mot Europa vill regeringen ändra på det. Frågan är hur mycket integritet landet är berett att ge upp.",
-   "timeline": [
-    {
-     "d": "Aug 2026",
-     "t": "Regeringen lägger fram lagförslaget"
-    },
-    {
-     "d": "Nov 2026",
-     "t": "Förbundsdagen röstar ja"
-    },
-    {
-     "d": "I dag",
-     "t": "Lagen är på väg att börja gälla"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-germany-intel-vtbz/18int-germany-intel-vtbz-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/14/german-spies-granted-sweeping-new-powers"
-    }
-   ]
-  },
-  {
-   "theme": "Teknik",
-   "title": "IMY: känsliga uppgifter måste krypteras starkare till 2030",
-   "what": "Integritetsskyddsmyndigheten litar snart inte på dagens kryptering. Journalsystem och andra känsliga personuppgifter måste få starkare skydd senast 2030, annars räknas de inte som skyddade.",
-   "means": "Kvantdatorer kan i framtiden knäcka den kryptering som skyddar det mesta på nätet i dag. Därför oroar sig experter för att någon samlar in krypterade data nu för att läsa dem senare. AI gör också angrepp snabbare. För vården och andra som hanterar känsliga uppgifter betyder beskedet ett stort arbete med att byta system.",
-   "timeline": [
-    {
-     "d": "Aug 2024",
-     "t": "USA godkänner de första kvantsäkra standarderna"
-    },
-    {
-     "d": "2025",
-     "t": "EU: kritiska system ska bytas senast 2030"
-    },
-    {
-     "d": "I dag",
-     "t": "IMY ställer samma krav i Sverige"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/79cd70b5-6115-44a3-86cc-a737ea6b362e.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/efter-ai-larmen-krypteringen-i-sverige-ska-skarpas/"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Hizbollahs protester lamslår Beirut natt efter natt",
-   "what": "Hizbollahs anhängare har blockerat gator och protesterat i Libanon sedan början av december. Gruppen är svagare än på en generation men kan fortfarande stänga ner huvudstaden.",
-   "means": "Regeringen vill avväpna Hizbollah och tar en hårdare linje än tidigare. Protesterna är ett sätt för gruppen att visa att den fortfarande har makt på gatan, trots förlusterna i kriget mot Israel. Hur det slutar avgör om Libanons stat kan få ensam kontroll över vapnen i landet.",
-   "timeline": [
-    {
-     "d": "Nov 2024",
-     "t": "Vapenvila mellan Israel och Hizbollah"
-    },
-    {
-     "d": "Aug 2025",
-     "t": "Regeringen beslutar att avväpna Hizbollah"
-    },
-    {
-     "d": "December",
-     "t": "Protester stänger gator i Beirut"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/00int-Lebanon-Protest-qzjl/00int-Lebanon-Protest-qzjl-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/features/2026/12/9/lebanon-in-crisis-do-escalating-protests-mark-a-point-of-no-return"
-    }
-   ]
-  },
-  {
-   "theme": "Böcker",
-   "title": "Nya socialministern Lina Nordquist ger ut roman om svält",
-   "what": "Lina Nordquist (L) blev nyss socialminister. Samtidigt kommer hennes roman ”Rackarland”, om fattigdomen i Sverige i mitten av 1800-talet.",
-   "means": "Boken följer en ung kvinnas kamp för att överleva i ett Sverige där många levde på gränsen till svält. DN:s kritiker Kerstin Särneö, som följt författarskapet sedan debuten, kallar den djupt berörande. Det är ovanligt att en sittande minister också är aktiv romanförfattare.",
-   "timeline": [
-    {
-     "d": "2018",
-     "t": "Nordquist väljs in i riksdagen för L"
-    },
-    {
-     "d": "December",
-     "t": "Hon blir socialminister"
-    },
-    {
-     "d": "Nu",
-     "t": "Romanen ”Rackarland” kommer ut"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/d2995a6b-0ec1-494b-b256-46efbe0724b4.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/kultur/nya-socialministerns-roman-ar-djupt-berorande/"
-    }
-   ]
-  },
-  {
-   "theme": "USA",
-   "title": "Demokrater: Noems departement gav 1,4 miljarder till anhängare",
-   "what": "Enligt demokrater i representanthuset har en visselblåsare avslöjat favorisering. Kontrakt för begagnade jetplan och ”självdeportation” gick till en Noem-anhängares bolag.",
-   "means": "Kristi Noem ledde departementet under Trumps stora utvisningskampanj och har kritiserats för hur pengarna användes. Kontrakten gällde plan för utvisningar och program som betalar migranter för att lämna USA själva. Visselblåsaren beskriver både favorisering och inkompetens i hur kontrakten sköttes.",
-   "timeline": [
-    {
-     "d": "Feb 2026",
-     "t": "Uppgifter om lyxjet köpta med utvisningspengar"
-    },
-    {
-     "d": "Mars 2026",
-     "t": "Demokrater lovar att granska kontrakten"
-    },
-    {
-     "d": "I dag",
-     "t": "Visselblåsare: 1,4 miljarder dollar"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/17/multimedia/17DC-DHS-fjtv/17DC-DHS-fjtv-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/18/us/politics/dhs-deportations-contracts-whistleblower.html"
-    }
-   ]
-  },
-  {
-   "theme": "Samhälle",
-   "title": "Brandmän startade Chiles dödligaste brand, polisen frågar varför",
-   "what": "En skogsbrand i Chile dödade 138 människor för två år sedan. Utredarna kom fram till att den startades av människor vars jobb var att släcka bränder.",
-   "means": "Branden drabbade bostadsområden kring Viña del Mar och är en av de värsta i Chiles historia. En frivillig brandman och en tjänsteman på skogsmyndigheten greps 2024. Motivet är fortfarande oklart. Fallet har fått Chile att fråga sig hur de som ska skydda samhället kan bli ett hot mot det.",
-   "timeline": [
-    {
-     "d": "Feb 2024",
-     "t": "Bränder rasar kring Viña del Mar"
-    },
-    {
-     "d": "Maj 2024",
-     "t": "Brandman och skogstjänsteman grips"
-    },
-    {
-     "d": "I dag",
-     "t": "Motivet är fortfarande oklart"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-chile-firefighters-promo/18int-chile-firefighters-mlck-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2024/5/25/chile-arrests-firefighter-for-allegedly-starting-deadly-blaze-in-february"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Bondiutredningen: bristande kontroll gav skyttarna vapen",
-   "what": "Australiens granskningskommission har lagt fram sin slutrapport om attacken vid Bondi. Bristfälliga rutiner gav skyttarna vapen, men underrättelsetjänsten misslyckades inte.",
-   "means": "Attacken mot ett judiskt firande på Bondi Beach är den värsta terrorattacken i Australiens historia. Rapporten beskriver också hur utbredd antisemitismen är i landet. Slutsatsen att felet låg i vapenkontrollen, inte i övervakningen, pekar mot skärpta och mer enhetliga vapenlagar mellan delstaterna.",
-   "timeline": [
-    {
-     "d": "Dec 2025",
-     "t": "Skottlossning vid judiskt firande på Bondi"
-    },
-    {
-     "d": "April 2026",
-     "t": "Delrapport föreslår skärpta vapenlagar"
-    },
-    {
-     "d": "I dag",
-     "t": "Slutrapporten läggs fram"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-OZ-Royalcommission-jkcv/18int-OZ-Royalcommission-jkcv-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html"
-    }
-   ]
-  },
-  {
-   "theme": "Fotboll",
-   "title": "Tre av fyra Chelseafans är missnöjda med ägarna",
-   "what": "En enkät bland Chelseas supportrar visar att 75 procent har en negativ syn på ägarna BlueCo. 85 procent tycker inte att ägarna förstår klubbens kultur och traditioner.",
-   "means": "BlueCo, med Todd Boehly och fonden Clearlake, köpte Chelsea 2022 och har sedan dess lagt miljarder på unga spelare med långa kontrakt. Laget har vunnit titlar, men många fans känner sig främmande inför hur klubben styrs. Missnöjet har vuxit under året och syns allt oftare på läktarna.",
-   "timeline": [
-    {
-     "d": "Maj 2022",
-     "t": "BlueCo köper Chelsea av Abramovitj"
-    },
-    {
-     "d": "Jan 2026",
-     "t": "Enkät: 91 procent missnöjda"
-    },
-    {
-     "d": "I går",
-     "t": "Ny enkät: 75 procent negativa"
-    }
-   ],
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/17084542/GettyImages-2299670753-scaled.jpg",
-   "sources": [
-    {
-     "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7870055/2026/12/17/chelsea-fan-survey-owner-sentiment/"
-    }
-   ]
-  },
-  {
-   "theme": "Hälsa",
-   "title": "Kvinnan som opererade ögonlock billigt och utan tillstånd",
-   "what": "Luyen Vu erbjöd billiga ögonlocksoperationer i Storbritannien utan att vara kirurg. Guardian Long Read berättar hur hon blev en folkhjälte för sina kunder och ett larm för läkarna.",
-   "means": "En ögonlocksplastik innebär att man skär bort hud, ibland fett och muskel, vid ögat för att se yngre ut. På sjukhus kostar det tusentals pund. Läkare i nordvästra England började se patienter med dåligt sydda sår. Historien visar hur svårt det är att stoppa ingrepp som görs utanför vården.",
-   "img": "https://i.guim.co.uk/img/media/af1a6339beca7512c6d44946901f80cf192d1498/0_339_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=8e17e2a417e0d2b9cc1c19df12ca0741",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/news/2026/nov/26/the-bleph-lady-britains-backstreet-plastic-surgeon"
-    }
-   ]
-  }
- ],
- "quiz": [
-  {
-   "q": "Vad var Colossals ”jättevargar” enligt granskningen?",
-   "a": [
-    "Kloner av fossila jättevargar",
-    "Gråvargar med några ändrade gener",
-    "Hundar korsade med vargar"
-   ],
-   "r": 1
-  },
-  {
-   "q": "Varför kräver IMY starkare kryptering senast 2030?",
-   "a": [
-    "EU har förbjudit dagens kryptering",
-    "Journalsystemen har hackats",
-    "Kvantdatorer och AI hotar dagens skydd"
-   ],
-   "r": 2
-  },
-  {
-   "q": "Vad kom Bondiutredningen fram till om attacken?",
-   "a": [
-    "Bristande vapenkontroll, inte underrättelser",
-    "Underrättelsetjänsten missade varningar",
-    "Polisen kom för sent till platsen"
-   ],
-   "r": 0
-  }
- ]
+  ]
 }
