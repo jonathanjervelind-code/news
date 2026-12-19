@@ -1,391 +1,395 @@
 {
  "date": "2026-12-19",
- "slot": "lunch",
+ "slot": "kvall",
  "items": [
   {
    "theme": "Världen",
-   "title": "Frankrike får sin budget för valåret, Lecornu klarade misstroendet",
-   "what": "Premiärminister Sébastien Lecornu överlevde flera misstroendeomröstningar i fredags, och budgeten för 2027 gick igenom. Nya protester väntas i dag.",
-   "means": "Lecornu har drivit igenom budgeten utan omröstning, med paragraf 49.3 i grundlagen. Det öppnar för misstroende, men Nationell samling har valt att inte fälla regeringen. Budgeten minskar underskottet lite, trots stora skulder. I april 2027 väljer Frankrike ny president.",
+   "title": "Rysslands styrda drönare når nu centrala Charkiv",
+   "what": "FPV-drönarna, som styrs med handkontroll och är det mest fruktade vapnet vid fronten, har nått de centrala delarna av Charkiv. Det rapporterar DN från Ukrainas näst största stad.",
+   "means": "Drönarna är billiga och träffar exakt, och de som styrs via en tunn optisk fiberkabel går inte att störa ut med radiovågor. Charkiv ligger nära gränsen och har länge beskjutits med robotar. Nu kan även människor och bilar på gatan bli måltavlor, och staden måste skydda sig på nya sätt.",
    "timeline": [
+    {
+     "d": "2022",
+     "t": "Ryssland försöker ta Charkiv men drivs tillbaka"
+    },
     {
      "d": "Feb 2026",
-     "t": "Budgeten för 2026 klubbas efter månader"
-    },
-    {
-     "d": "Dec 2026",
-     "t": "Lecornu tar till 49.3 för 2027 års budget"
-    },
-    {
-     "d": "I går",
-     "t": "Misstroendet faller, budgeten antas"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-france-budget-01-vlbz/19int-france-budget-01-vlbz-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html"
-    },
-    {
-     "name": "ING Think",
-     "url": "https://think.ing.com/articles/frances-2027-budget-looks-set-to-pass-but-offers-no-fiscal-turnaround/"
-    }
-   ]
-  },
-  {
-   "theme": "Ekonomi",
-   "title": "Vinterns dyraste elmånad kan redan vara över i södra Sverige",
-   "what": "Elpriset i södra Sverige har hittills varit lägre i december än i november. Milt väder och julledighet brukar dessutom pressa priserna.",
-   "means": "Hösten har gett höga elpriser i södra Sverige och stor politisk strid, och många hushåll har fått spara in på julen. Grundproblemet finns kvar: det produceras för lite el i söder, och priset beror mycket på vind och väder. En kall och vindstilla vecka i januari kan snabbt vända läget igen.",
-   "timeline": [
-    {
-     "d": "Nov 2026",
-     "t": "Höga elpriser i södra Sverige"
-    },
-    {
-     "d": "12 dec",
-     "t": "Skåne pressar regeringen om elpriset"
+     "t": "Första fiberstyrda FPV-drönaren når Charkiv"
     },
     {
      "d": "I dag",
-     "t": "Decemberpriset ligger under novembers"
+     "t": "Drönarna når stadens centrum"
     }
    ],
-   "img": "https://static.bonniernews.se/ba/a2381aac-b05d-4212-8d7d-642f76edb3fa.jpeg?io=1&width=1000",
+   "img": "https://static.bonniernews.se/ba/8a7546aa-3467-47ae-8d19-4249f8ce1acb.jpeg?io=1&width=1000",
    "sources": [
     {
      "name": "DN",
-     "url": "https://www.dn.se/ekonomi/varsta-elpriset-kan-vara-bakom-oss/"
-    }
-   ]
-  },
-  {
-   "theme": "USA",
-   "title": "USA vill utvisa över 4 400 somaliska flyktingar utan green card",
-   "what": "Utrikesminister Marco Rubio har slagit fast att somaliska flyktingar utan permanent uppehållstillstånd kan utvisas. Det gäller över 4 400 personer.",
-   "means": "Regeringen kallar dem ett hot och säger att de inte har integrerats. Beslutet bygger på en regel om att utlänningar kan utvisas om de anses skada USA:s utrikespolitik. Trump har länge riktat in sig på somalier, särskilt i Minnesota där många bor. Somalia är ett av världens farligaste länder.",
-   "timeline": [
-    {
-     "d": "Nov 2025",
-     "t": "Trump vill ta bort somaliers skydd"
+     "url": "https://www.dn.se/varlden/nu-nar-frontens-mest-fruktade-vapen-ukrainas-nast-storsta-stad/"
     },
     {
-     "d": "Jan 2026",
-     "t": "Tillfälligt skydd för somalier upphör"
-    },
-    {
-     "d": "I går",
-     "t": "Rubio öppnar för att utvisa flyktingar"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-somalis-wkzp/18dc-somalis-wkzp-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html"
-    },
-    {
-     "name": "PBS News",
-     "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines"
-    }
-   ]
-  },
-  {
-   "theme": "Vetenskap",
-   "title": "Tvättbjörnar har blivit husdjur, men de är fortfarande vilda",
-   "what": "En tvättbjörn som hölls som husdjur dödade en fyra månader gammal bebis på ett hemdagis i Florida. Forskare varnar nu för trenden.",
-   "means": "Tvättbjörnar har blivit populära i sociala medier. Forskning visar att de som lever nära människor i städer börjat förändras, med bland annat kortare nos, ett tidigt tecken på domesticering. Men det tar många generationer att tämja en art, och en tvättbjörn kan bita hårt.",
-   "timeline": [
-    {
-     "d": "Nov 2025",
-     "t": "Studie: stadstvättbjörnar får kortare nos"
-    },
-    {
-     "d": "Dec 2026",
-     "t": "Tvättbjörn dödar bebis i Florida"
-    },
-    {
-     "d": "15 dec",
-     "t": "En polis och hans fru grips för dråp"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/19/multimedia/19sci-killer-raccoon-stillpromo/19sci-killer-raccoon-stillpromo-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/19/science/raccoons-pet-baby-killed-genetics.html"
-    },
-    {
-     "name": "WUSF",
-     "url": "https://wusf.org/text/courts-law/2026-12-15/two-people-arrested-after-pet-raccoon-kills-infant-at-avon-park-home-daycare-sheriff-says"
-    }
-   ]
-  },
-  {
-   "theme": "USA",
-   "title": "Trump går förbi kongressen med vapen för 7 miljarder till Israel",
-   "what": "Utrikesdepartementet driver igenom vapenaffärer med Israel för nästan 7 miljarder dollar, trots demokraternas protester. Kongressen hinner knappt agera.",
-   "means": "Stora vapenaffärer brukar granskas av kongressens utrikesutskott innan de godkänns, och demokraterna där har invänt. Nu hinner de knappt ingripa innan den nya kongressen samlas i januari, då demokraterna tar över representanthuset. Israels nye premiärminister Gadi Eisenkot möter Trump på tisdag.",
-   "timeline": [
-    {
-     "d": "Feb 2025",
-     "t": "USA säljer vapen till Israel för 7 miljarder"
-    },
-    {
-     "d": "Nov 2026",
-     "t": "Demokraterna vinner representanthuset"
-    },
-    {
-     "d": "I går",
-     "t": "UD driver igenom nya affärer"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-cong-arms-gwcl/18dc-cong-arms-gwcl-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html"
-    },
-    {
-     "name": "The Irish Times",
-     "url": "https://www.irishtimes.com/world/us/2026/12/19/trump-administration-bypasses-congress-to-send-7-billion-in-arms-to-israel/"
-    }
-   ]
-  },
-  {
-   "theme": "Historia",
-   "title": "Nagafolket har begravt 39 förfäder som legat på museum i Oxford",
-   "what": "Kvarlevor efter 39 förfäder till nagafolket i Indien har lämnats tillbaka från Pitt Rivers museum i Oxford och begravts. Det är första gången för nagafolket.",
-   "means": "Kvarlevorna fördes till Storbritannien under kolonialtiden, då brittiska tjänstemän och forskare samlade på människoben. Nagafolket i nordöstra Indien är splittrat i många stammar. Arbetet med att få hem förfäderna förde dem samman, och begravningen blev en uppvisning i enighet.",
-   "timeline": [
-    {
-     "d": "Förr",
-     "t": "Kvarlevorna förs till Oxford under kolonialtid"
-    },
-    {
-     "d": "Sept 2026",
-     "t": "Museet tillkännager återlämnandet"
-    },
-    {
-     "d": "Nov 2026",
-     "t": "Förfäderna begravs i Nagaland"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-india-remains-01-btfj/17int-india-remains-01-btfj-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html"
-    },
-    {
-     "name": "The Washington Post",
-     "url": "https://www.washingtonpost.com/world/2026/11/30/nagas-india-remains-burial-uk-oxford-colonialism/cd5b3f2a-ece7-11f1-9a60-dca748881cec_story.html"
+     "name": "The Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-killer-drones-now-haunt-the-streets-of-ukraines-second-largest-city/"
     }
    ]
   },
   {
    "theme": "Sverige",
-   "title": "Intern kritik mot civilförsvarets miljonavtal med hockeyligan",
-   "what": "Myndigheten för civilt försvar betalar miljoner till Svenska hockeyligan för att stärka krigsberedskapen med hjälp av ishockey. Nu växer kritiken, även inom myndigheten.",
-   "means": "Myndigheten ska stärka Sveriges beredskap för kris och krig, och kritikerna ifrågasätter om hockeyavtalet är ett bra sätt att använda pengarna. I dag släpper generaldirektören Mikael Frisell själv ned pucken på en match. Myndigheten hette tidigare MSB och bytte namn vid årsskiftet.",
+   "title": "Pourmokhtari byter fot, vill förbjuda slöja i skolan för de yngsta",
+   "what": "Integrationsminister Romina Pourmokhtari (L) vill nu förbjuda slöja i skolan för flickor under 14 år. En majoritet av riksdagspartierna är positiva till att utreda någon form av förbud.",
+   "means": "Pourmokhtari har tidigare varit emot ett sådant förbud, så det är en tydlig vändning. Hur förbudet skulle se ut i praktiken vet hon inte än, skriver hon till DN. Österrike röstade igenom ett liknande förbud för ett år sedan. Frågan väcker både religionsfrihet och barns rätt att slippa tvång.",
    "timeline": [
     {
-     "d": "2025",
-     "t": "Beslut att MSB ska byta namn"
+     "d": "2004",
+     "t": "Frankrike förbjuder religiösa symboler i skolan"
     },
     {
-     "d": "Jan 2026",
-     "t": "Myndigheten för civilt försvar bildas"
+     "d": "Dec 2025",
+     "t": "Österrike förbjuder slöja för flickor under 14"
     },
     {
      "d": "I dag",
-     "t": "Frisell släpper ned pucken på match"
+     "t": "L-ministern vill ha förbud även i Sverige"
     }
    ],
-   "img": "https://static.bonniernews.se/ba/ac5a8bc5-f148-4604-a268-635f8fd744f0.jpeg?io=1&width=1000",
+   "img": "https://static.bonniernews.se/ba/4aedec38-77e1-42b8-8237-090ee5cd15bc.jpeg?io=1&width=1000",
    "sources": [
     {
      "name": "DN",
-     "url": "https://www.dn.se/sverige/intern-ilska-mot-generaldirektorens-hockeysatsning/"
+     "url": "https://www.dn.se/sverige/efter-l-utspelet-om-slojforbud-sa-ser-stodet-i-riksdagen-ut/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2025/12/11/austrian-lawmakers-pass-headscarf-ban-for-under-14s-in"
+    }
+   ]
+  },
+  {
+   "theme": "USA",
+   "title": "Högsta domstolen i strid med Trumps justitiedepartement om läckan",
+   "what": "Ett internt pm visar att Högsta domstolen försökt begränsa åklagarnas frågor i utredningen av Dobbsläckan. Domstolen har också anlitat en egen advokat utifrån.",
+   "means": "Utkastet till domen som avskaffade rätten till abort läckte 2022. Domstolens egen utredning hittade aldrig läckan. Nu utreder Trumps justitiedepartement saken som brott. Konflikten handlar om hur långt regeringen får gå när den granskar en annan statsmakt, och vad domare och medarbetare måste svara på.",
+   "timeline": [
+    {
+     "d": "Maj 2022",
+     "t": "Utkastet till Dobbsdomen läcker ut"
+    },
+    {
+     "d": "Jan 2023",
+     "t": "Domstolens utredning hittar ingen läcka"
+    },
+    {
+     "d": "Nov 2026",
+     "t": "Justitiedepartementet inleder brottsutredning"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/17/us/00dc-scotus-justice-promo/00dc-scotus-justice-promo-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html"
+    },
+    {
+     "name": "SCOTUSblog",
+     "url": "https://scotusblog.com/2026/11/doj-steps-up-its-investigation-into-the-dobbs-leak/"
+    }
+   ]
+  },
+  {
+   "theme": "Teknik",
+   "title": "Robotforskarna oeniga om hur maskiner ska lära sig världen",
+   "what": "I två laboratorier försöker forskare bygga robotar som klarar vardagliga uppgifter. De har olika svar på hur robotarna ska tränas.",
+   "means": "Språkmodeller lärde sig av enorma mängder text från nätet. För robotar finns ingen sådan mängd data om rörelser och grepp. Ett läger samlar data från riktiga robotar i verkligheten, ett annat tränar dem i datorsimuleringar. Vilket som fungerar bäst avgör hur snart robotar kan göra nytta i hem och fabriker.",
+   "timeline": [
+    {
+     "d": "2022",
+     "t": "Chatbotarna slår igenom, tränade på text"
+    },
+    {
+     "d": "2025",
+     "t": "Miljarder satsas på robotar med AI"
+    },
+    {
+     "d": "I veckan",
+     "t": "NYT besöker två labb med olika metoder"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/16/multimedia/16SCI-ROBOTIC-REVOLUTION-still-promo/16SCI-ROBOTIC-REVOLUTION-still-promo-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Tysk expert: Europa bör svara Ryssland med samma medel",
+   "what": "Försvarsforskaren Carlo Masala säger till DN att väst ska svara på Rysslands skuggkrig genom att till exempel slå ut bankomater och hissar i Moskva. Annars eskalerar Kreml, menar han.",
+   "means": "Med skuggkrig menas sabotage, dataintrång och påverkan som ligger under gränsen för krig. Västliga tjänstemän räknar med att attackerna ökar 2027, när AI gör dem mer avancerade. Masala vill att priset för Kreml ska bli högre. Motattacker av det slaget kan också trappa upp konflikten.",
+   "timeline": [
+    {
+     "d": "2022",
+     "t": "Sabotaget mot Europa ökar efter invasionen"
+    },
+    {
+     "d": "14 dec",
+     "t": "London pekar ut FSB för attack mot energin"
+    },
+    {
+     "d": "I dag",
+     "t": "Masala vill att Europa slår tillbaka"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/27f14b30-b352-4a77-962d-d636af5f71b1.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/forsvarsexpertens-uppmaning-till-europeerna-sla-ut-bankomater-och-hissar-i-moskva/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html"
+    }
+   ]
+  },
+  {
+   "theme": "Sverige",
+   "title": "Svensk som dömdes till 28 år i Kambodja benådas",
+   "what": "Regeringen har benådat Christoffer Ekelund, som dömdes till 28 års fängelse för narkotikabrott i Kambodja. Han fördes över till Sverige för några år sedan.",
+   "means": "Ekelund har suttit frihetsberövad i omkring 15 år. Han får nu komma hem till jul, enligt Sveriges Radio. Benådning är regeringens sätt att häva eller korta ett straff, och beslutet går inte att överklaga. Hans mamma Ingela kritiserar hur Sverige har skött fallet.",
+   "timeline": [
+    {
+     "d": "2012",
+     "t": "Döms till 28 års fängelse i Kambodja"
+    },
+    {
+     "d": "2020-talet",
+     "t": "Förs över till fängelse i Sverige"
+    },
+    {
+     "d": "I dag",
+     "t": "Regeringen benådar honom"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/6c9c7137-86da-449d-8627-2d4003ffc05d.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sverige/christoffer-domdes-till-28-ars-fangelse-benadas-av-regeringen/"
+    },
+    {
+     "name": "Sveriges Radio",
+     "url": "https://www.sverigesradio.se/artikel/christoffer-far-komma-hem-till-jul-benadas-av-regeringen"
     }
    ]
   },
   {
    "theme": "Politik",
-   "title": "Domare tvingar Trump att ge tillbaka bidrag till blå delstater",
-   "what": "En federal domare har beordrat Trumpadministrationen att återställa energibidrag på över 7 miljarder dollar till delstater som röstade demokratiskt.",
-   "means": "Energidepartementet har i domstol sagt att bidragen drogs in för att de gick till delstater som inte röstade på Trump. Domaren ansåg att det bröt mot grundlagen. Domen är en del av en större strid om presidentens makt över pengar som kongressen redan har beslutat om.",
+   "title": "Progressiv demokrat vann republikanskt distrikt, nu förklarar han hur",
+   "what": "Randy Villegas tog en kongressplats i Kaliforniens Central Valley, ett distrikt som länge haft en republikan. Han har egna teorier om vad som fungerade.",
+   "means": "Villegas slog den sittande republikanen David Valadao i november. Han hör till Demokraternas vänsterflygel och säger själv att han gick emot partiets vanliga recept för att vinna sådana distrikt. Segern används nu i striden om vilken väg partiet ska ta inför presidentvalet 2028.",
    "timeline": [
     {
-     "d": "Jan 2025",
-     "t": "Trump tillträder för andra gången"
+     "d": "2012",
+     "t": "Republikanen Valadao väljs in i kongressen"
     },
     {
-     "d": "Dec 2026",
-     "t": "Katastrofstöd till Minnesota stoppas"
+     "d": "Juni 2026",
+     "t": "Villegas går vidare i primärvalet"
     },
     {
-     "d": "I går",
-     "t": "Domaren kräver att bidragen återställs"
+     "d": "Nov 2026",
+     "t": "Villegas slår Valadao"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/18/multimedia/18xp-grants-bzfl/18xp-grants-bzfl-mediumSquareAt3X.jpg",
+   "img": "https://static01.nyt.com/images/2026/12/19/multimedia/19pol-villegas-vftc/19pol-villegas-vftc-mediumSquareAt3X-v2.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html"
+     "url": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html"
     },
     {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437"
+     "name": "KQED",
+     "url": "https://www.kqed.org/news/12108542/randy-villegas-flips-highly-contested-central-valley-congressional-seat"
     }
    ]
   },
   {
-   "theme": "Sverige",
-   "title": "Region Stockholm vill ha nya samtal om Arlanda och tågavgiften",
-   "what": "Styret i Region Stockholm vill bjuda in till nya samtal om hur det ska bli lättare att ta sig till Arlanda. Ett förslag är att slopa extraavgiften.",
-   "means": "Den som tar pendeltåg till Arlanda betalar en extra avgift för att passera stationen. Avgiften går till bolaget som byggde och driver Arlandabanan, enligt ett gammalt avtal med staten. Det gör resan dyrare och har länge kritiserats. En statlig utredning har kallat Arlanda viktig för hela landets välstånd.",
+   "theme": "Film",
+   "title": "Andrew Garfield spelar Sam Altman och känner allt på en gång",
+   "what": "Skådespelaren Andrew Garfield gör OpenAI-chefen Sam Altman i Luca Guadagninos film Artificial. I en stor intervju säger han att han är äcklad, överväldigad och full av tacksamhet.",
+   "means": "Artificial handlar om striderna inne i OpenAI, bolaget bakom Chat GPT, och om hur AI-eran föddes. Filmen hade premiär på New York Film Festival i höstas. Att Hollywood gör drama av en teknikhistoria som pågår, med levande huvudpersoner, är ovanligt. Garfield spelade även Facebooks medgrundare i The Social Network.",
    "timeline": [
     {
-     "d": "1999",
-     "t": "Arlandabanan öppnar"
+     "d": "Nov 2023",
+     "t": "Altman får sparken och kommer tillbaka"
     },
     {
-     "d": "2025",
-     "t": "Utredning om Arlandas framtid"
+     "d": "Juni 2026",
+     "t": "Bolaget Neon tar över filmen"
     },
     {
-     "d": "I dag",
-     "t": "Regionen vill ha nya samtal"
+     "d": "Hösten",
+     "t": "Premiär på New York Film Festival"
     }
    ],
-   "img": "https://static.bonniernews.se/ba/fa27fb99-08b2-4d29-9518-6ef9d54ac251.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/ekonomi/regionen-vill-ha-nya-samtal-om-arlanda-avgiften-pa-bordet/"
-    }
-   ]
-  },
-  {
-   "theme": "Klimat",
-   "title": "USA luckrar upp kraven på avgaser från lastbilar",
-   "what": "USA:s miljömyndighet EPA har försvagat reglerna för giftiga avgaser från tunga lastbilar. Gaserna kan orsaka astma och andra hälsoproblem.",
-   "means": "Reglerna gäller kväveoxider. De skärptes under Biden och skulle gälla lastbilar från årsmodell 2027. Lastbilsbranschen har sagt att de är för dyra och svåra att klara. Flera delstater och miljögrupper protesterade mot förslaget. Det är en av många miljöregler som Trumpadministrationen har rullat tillbaka.",
-   "timeline": [
-    {
-     "d": "Dec 2022",
-     "t": "EPA skärper kraven för lastbilar"
-    },
-    {
-     "d": "Juli 2026",
-     "t": "EPA föreslår mildare regler"
-    },
-    {
-     "d": "I går",
-     "t": "De nya reglerna är klara"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/18/multimedia/18cli-truck-rollback-jvgw/18cli-truck-rollback-jvgw-mediumSquareAt3X.jpg",
+   "img": "https://static01.nyt.com/images/2027/01/03/magazine/03mag-interview-garfield-04/03mag-interview-garfield-04-mediumSquareAt3X.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html"
+     "url": "https://www.nytimes.com/2026/12/19/magazine/andrew-garfield-interview.html"
     },
     {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/07/09/nx-s1-5886354/epa-heavy-duty-truck-emissions"
+     "name": "TheWrap",
+     "url": "https://www.thewrap.com/culture-lifestyle/culture/artificial-sam-altman-andrew-garfield-movie-premiere-nyff-2026/"
     }
    ]
   },
   {
-   "theme": "Fotboll",
-   "title": "Arteta möter sin gamle vän Pochettino när Arsenal ställs mot United",
-   "what": "Arsenal möter Manchester United i helgen. Tränarna Mikel Arteta och Mauricio Pochettino har varit vänner i 25 år, sedan de spelade ihop i PSG.",
-   "means": "Arsenal leder Premier League, medan United ligger i botten efter förlusten mot Crystal Palace. Arteta säger ändå att United är för bra för att åka ur. Pochettino var den äldre lagkamraten när en ung Arteta kom till PSG, och vännerna beskrevs som bröder. Nu kan en Arsenalseger fördjupa Uniteds kris.",
+   "theme": "Samhälle",
+   "title": "Väskhanterare satte resenärers namn på väskor med narkotika",
+   "what": "Kanada inför åtgärder mot ett bedrägeri på Torontos flygplats som pågått i flera år. Bagagehanterare satte vanliga resenärers namnlappar på väskor fulla med narkotika.",
+   "means": "Oskyldiga resenärer har gripits och suttit fängslade utomlands, några var fast i Nya Zeeland i 14 månader. Vissa flyg gick till länder där smuggling kan ge dödsstraff. Avslöjandet kom genom en granskning i kanadensisk tv. Nu ska flygplatserna testa namnlappar som visar om någon har mixtrat med dem.",
    "timeline": [
     {
-     "d": "2001",
-     "t": "Arteta och Pochettino lagkamrater i PSG"
-    },
-    {
-     "d": "Dec 2019",
-     "t": "Arteta blir Arsenals tränare"
+     "d": "Juli 2025",
+     "t": "Bagagehanterare i Toronto grips för smuggling"
     },
     {
      "d": "Maj 2026",
-     "t": "Arsenal vinner Premier League"
-    }
-   ],
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/18135517/GettyImages-1749008338-e1797620236760.jpg",
-   "sources": [
-    {
-     "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7872470/2026/12/19/mauricio-pochettino-mikel-arteta-manchester-united-arsenal-psg/"
+     "t": "CTV avslöjar systemet med bytta lappar"
     },
     {
-     "name": "The Irish Times",
-     "url": "https://www.irishtimes.com/sport/soccer/2026/12/18/manchester-united-are-too-good-to-go-down-says-mikel-arteta/"
+     "d": "Dec 2026",
+     "t": "Regeringen tillsätter arbetsgrupp"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15xp-canada-bags-qjwm/15xp-canada-bags-qjwm-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/canada/article/exclusive-innocent-canadians-are-being-detained-after-their-bag-tags-are-switched-in-a-drug-smuggling-scheme-this-may-just-be-the-tip-of-the-iceberg/"
     }
    ]
   },
   {
    "theme": "Böcker",
-   "title": "I dag för 183 år sedan kom En julsaga, skriven på sex veckor",
-   "what": "Den 19 december 1843 gavs Charles Dickens En julsaga ut. Han var skuldsatt och skrev den på sex febriga veckor.",
-   "means": "Dickens var pressad av pengabrist och hade sett fattigdomen och barnarbetet i industrins England. Berättelsen om den snåle Scrooge och de tre andarna blev en succé direkt, och första upplagan sålde slut före jul. Boken bidrog till bilden av julen som en högtid för familj, mat och generositet.",
+   "title": "Klas Östergren samlar sju decennier i en ny bok",
+   "what": "I Sju decennier blandar Klas Östergren personliga texter, essäer och porträtt av konstnärer. DN:s recensent Johan Svedjedal kallar den en läsfest.",
+   "means": "Östergren slog igenom 1980 med romanen Gentlemen, en skildring av Stockholm som blivit en klassiker. Han satt i Svenska Akademien men lämnade den under krisen 2018. Den nya boken visar honom som iakttagare av sin tid, och enligt recensionen är han på sitt bästa humör.",
    "timeline": [
     {
-     "d": "1812",
-     "t": "Charles Dickens föds i Portsmouth"
+     "d": "1980",
+     "t": "Gentlemen kommer ut"
     },
     {
-     "d": "1843",
-     "t": "En julsaga ges ut 19 december"
+     "d": "2018",
+     "t": "Lämnar Svenska Akademien under krisen"
     },
     {
-     "d": "1992",
-     "t": "Mupparna gör sin version av sagan"
+     "d": "I dag",
+     "t": "DN recenserar Sju decennier"
     }
    ],
-   "img": "https://static.bonniernews.se/ba/48402d82-33ff-4fd0-a8c2-7d7828f754ac.jpeg?io=1&width=1000",
+   "img": "https://static.bonniernews.se/ba/c2e2969c-75db-4c8c-a84f-cff2d3dc0e66.jpeg?io=1&width=1000",
    "sources": [
     {
      "name": "DN",
-     "url": "https://www.dn.se/kultur/sa-raddade-charles-dickens-julen-och-sig-sjalv/"
+     "url": "https://www.dn.se/kultur/klas-ostergrens-sju-decennier-ar-rena-lasfesten/"
+    }
+   ]
+  },
+  {
+   "theme": "Fotboll",
+   "title": "Newcastle vann med 4–1 mot Brentford, ligans bästa bortalag",
+   "what": "Newcastle krossade Brentford med 4–1 i London, sedan hemmalaget fått en man utvisad. Harvey Barnes glänste.",
+   "means": "Under Matthias Jaissle har Newcastle blivit det lag som tar flest poäng på bortaplan i Premier League. Det är en vändning: förra säsongen var bortamatcherna lagets svaga sida. Jaissle tog över efter Eddie Howe i somras. Nästa test är om formen håller genom den täta julperioden.",
+   "timeline": [
+    {
+     "d": "Nov 2025",
+     "t": "Brentford slår Newcastle med 3–1"
+    },
+    {
+     "d": "Aug 2026",
+     "t": "Jaissle ersätter Eddie Howe"
+    },
+    {
+     "d": "I dag",
+     "t": "Newcastle vinner med 4–1 i London"
+    }
+   ],
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/19091207/harvey-barnes-scaled.jpg",
+   "sources": [
+    {
+     "name": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7865720/2026/12/19/brentford-1-newcastle-4-barnes-jaissle-fernandez-pardo-away/"
+    }
+   ]
+  },
+  {
+   "theme": "Samhälle",
+   "title": "Kvinnan som blev yakuza, den enda någonsin",
+   "what": "Guardian Long Read berättar om Mako Nishimura, den enda kvinna som tagits in i Japans maffia yakuza. I dag hjälper hon andra att lämna den undre världen.",
+   "means": "Yakuza har länge varit helt slutet för kvinnor, som bara kunnat vara fruar eller döttrar. Hon säger att hon aldrig förlorade ett slagsmål mot en man. Hennes liv visar hur yakuza fungerar, och hur den har krympt sedan staten började slå mot den. Guardian lyfter nu texten bland årets bästa.",
+   "timeline": [
+    {
+     "d": "1992",
+     "t": "Japan inför lag mot organiserad brottslighet"
+    },
+    {
+     "d": "Okt 2025",
+     "t": "Hennes väg ut ur gänget uppmärksammas"
+    },
+    {
+     "d": "Maj 2026",
+     "t": "Guardian publicerar ”The devil’s child”"
+    }
+   ],
+   "img": "https://i.guim.co.uk/img/media/cd8e115cc6b2871fec7f8d165b7258bf13428952/665_0_3335_2668/master/3335.jpg?width=140&quality=85&auto=format&fit=max&s=5b0cfe2b0d2545c69757ef7c41af5636",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/news/audio/2026/dec/18/best-of-2026-the-devils-child-the-rise-and-fall-of-the-only-female-yakuza-podcast"
+    },
+    {
+     "name": "The Conversation",
+     "url": "https://theconversation.edu.au/i-never-lost-a-fight-against-a-man-the-story-of-the-only-woman-to-join-japans-notorious-yakuza-220792"
     }
    ]
   }
  ],
  "quiz": [
   {
-   "q": "Hur fick Lecornu igenom Frankrikes budget för 2027?",
+   "q": "Varför är fiberstyrda FPV-drönare svåra att stoppa?",
    "a": [
-    "Genom en folkomröstning",
-    "Med paragraf 49.3, utan omröstning",
-    "Med stöd av vänstern"
+    "De flyger högre än robotar",
+    "De går inte att störa ut med radio",
+    "De är osynliga på radar och syns ej"
    ],
    "r": 1
   },
   {
-   "q": "Varför drogs energibidragen in, enligt Energidepartementet självt?",
+   "q": "Vad gäller striden mellan Högsta domstolen och justitiedepartementet?",
    "a": [
-    "De var för dyra",
-    "Pengarna gick till kolkraft",
-    "Delstaterna röstade inte på Trump"
-   ],
-   "r": 2
-  },
-  {
-   "q": "Vilket tecken på domesticering har setts hos tvättbjörnar i städer?",
-   "a": [
-    "Kortare nos",
-    "Längre svans",
-    "Ljusare päls"
+    "Utredningen av Dobbsläckan",
+    "Trumps tullar",
+    "Valet av en ny domare"
    ],
    "r": 0
+  },
+  {
+   "q": "Hur fick oskyldiga resenärer i Kanada skulden för smuggling?",
+   "a": [
+    "Deras pass förfalskades",
+    "De lurades att bära väskor",
+    "Deras namnlappar sattes på narkotikaväskor"
+   ],
+   "r": 2
   }
  ]
 }
