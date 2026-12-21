@@ -1,384 +1,395 @@
 {
   "date": "2026-12-21",
-  "slot": "morgon",
+  "slot": "lunch",
   "items": [
     {
       "theme": "Världen",
-      "title": "Japan höjer försvarsbudgeten med 54 procent, Kina pekas ut",
-      "what": "Japans regering har antagit en ny säkerhetsstrategi. Försvaret ska få 66,3 biljoner yen, omkring 410 miljarder dollar, under fem år.",
-      "means": "Det är 54 procent mer än i den förra femårsplanen. Premiärminister Sanae Takaichi pekar ut Kinas militära upprustning som den största utmaningen. Planen öppnar också för att utreda atomdrivna ubåtar, ett beslut som väntas under 2027. Kina har svarat med varningar om att Japan rör sig mot kärnvapen.",
+      "title": "Irans militär tog över oljepengarna och byggde upp en egen ekonomi",
+      "what": "En granskning i New York Times av flera års statsbudgetar visar att Irans militär har tagit en allt större del av landets oljeintäkter. Pengarna har gått till vapen.",
+      "means": "Enligt granskningen har försvaret byggt ett system som kan bära sig självt. Det förklarar hur Iran har kunnat fylla på sina vapenlager och stå emot i kriget mot USA och Israel. Generalerna har prioriterat sin egen överlevnad. Notan har vanliga iranier betalat, med inflation, elbrist och sämre service.",
       "timeline": [
         {
-          "d": "1947",
-          "t": "Fredsgrundlagen avsäger sig krig"
+          "d": "1979",
+          "t": "Revolutionsgardet bildas efter revolutionen"
         },
         {
-          "d": "2022",
-          "t": "Japan lovar försvar på 2 procent av BNP"
+          "d": "28 feb",
+          "t": "USA och Israel anfaller Iran"
         },
         {
-          "d": "18 dec",
-          "t": "Rekordplanen antas av regeringen"
+          "d": "I dag",
+          "t": "NYT granskar militärens budget"
         }
       ],
-      "img": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-japan-security-zkvq/18int-japan-security-zkvq-mediumSquareAt3X.jpg",
+      "img": "https://static01.nyt.com/images/2026/11/11/multimedia/00int-Iran-Budget-mfqz/00int-Iran-Budget-mfqz-mediumSquareAt3X.jpg",
       "sources": [
         {
           "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html"
+          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html"
         },
         {
-          "name": "The Defense Post",
-          "url": "https://thedefensepost.com/2026/12/18/japan-new-defense-strategy/"
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html"
+        }
+      ]
+    },
+    {
+      "theme": "Sverige",
+      "title": "Lönerörelsen börjar: facken kräver 3,9 procent, arbetsgivarna nej",
+      "what": "Industrifacken har lämnat över sina krav på 3,9 procent i löneökning. Teknikföretagen avvisar kravet och vill i stället ha mer flexibla arbetstider och mer övertid.",
+      "means": "Industrins avtal sätter det så kallade märket, den nivå som resten av arbetsmarknaden brukar följa. Därför påverkar förhandlingen lönen för de flesta i Sverige. Nuvarande avtal löper ut den 31 mars. Facken vill också korta arbetstiden, medan arbetsgivarna tidigare har hotat att ta bort den arbetstidsförkortning som redan finns.",
+      "timeline": [
+        {
+          "d": "1997",
+          "t": "Industriavtalet skrivs under"
+        },
+        {
+          "d": "Nov 2026",
+          "t": "Facken presenterar kravet på 3,9 procent"
+        },
+        {
+          "d": "I dag",
+          "t": "Kraven lämnas över, förhandlingar börjar"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/1fe0223e-0e7a-4a25-8283-4e0ac7ec587b.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/ekonomi/arbetsgivarna-mer-flexibilitet-kring-arbetstid/"
+        },
+        {
+          "name": "Arbetet",
+          "url": "https://arbetet.se/2026/12/21/idag-borjar-fajten-om-din-nya-lon-det-har-behover-du-ha-koll-pa/"
+        },
+        {
+          "name": "Affärsvärlden",
+          "url": "https://www.affarsvarlden.se/artikel/industrifacken-overlamnar-avtalskrav-lonekrav-pa-3-9-star-fast"
         }
       ]
     },
     {
       "theme": "Hälsa",
-      "title": "Rekordmånga barn får läkemedel mot obesitas",
-      "what": "Allt fler barn i Sverige behandlas med läkemedel mot obesitas, visar en ny rapport. Medlen väntas sälja för 4,6 miljarder kronor i år.",
-      "means": "Medlen, som Wegovy, efterliknar ett hormon som ger mättnad. I de flesta fall betalar patienterna själva. Rapporten visar också att användningen rusar i vissa områden men inte i andra. Det väcker frågor om vem som får behandling: de som behöver den mest eller de som har råd.",
+      "title": "Kina har fått sina första fall av MERS på över tio år",
+      "what": "Tre personer i Urumqi i Xinjiang har smittats av luftvägsviruset MERS. En av dem, en 79-årig kvinna, har dött.",
+      "means": "MERS är ett coronavirus som upptäcktes i Saudiarabien 2012 och sprids främst från kameler till människor. Ungefär en av tre som får bekräftad sjukdom dör. Viruset smittar sällan mellan människor, utom på sjukhus. Det senaste fallet i Kina var 2015, då en sydkoreansk man reste dit under utbrottet i Sydkorea.",
       "timeline": [
         {
-          "d": "2021",
-          "t": "Wegovy godkänns för viktnedgång i USA"
+          "d": "2012",
+          "t": "MERS upptäcks i Saudiarabien"
         },
         {
-          "d": "2024",
-          "t": "Kraftig ökning av fetmamedicin till barn"
+          "d": "2015",
+          "t": "Utbrott i Sydkorea, ett fall i Kina"
+        },
+        {
+          "d": "I veckan",
+          "t": "Tre fall bekräftas i Xinjiang"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/21/multimedia/21xp-china-mers-kwfv/21xp-china-mers-kwfv-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html"
+        },
+        {
+          "name": "The Standard",
+          "url": "https://www.thestandard.com.hk/china/article/351803/Three-MERS-cases-confirmed-in-Urumqi-leaving-one-dead"
+        }
+      ]
+    },
+    {
+      "theme": "Ekonomi",
+      "title": "FT: Abramovitj hjälpte Kreml bygga bolag som kringgår sanktioner",
+      "what": "Roman Abramovitj, tidigare ägare av Chelsea, ska ha hjälpt till att bygga upp betalbolaget A7. Det uppger källor för Financial Times.",
+      "means": "A7 används av Ryssland för att betala utrikeshandel trots sanktionerna, bland annat med kryptovalutor. Enligt FT har bolaget flyttat motsvarande över tio miljarder dollar. Abramovitj ska också ha sett till att bolaget fick Putins stöd. Bolaget har tidigare kopplats till den moldaviske oligarken Ilan Shor.",
+      "timeline": [
+        {
+          "d": "2022",
+          "t": "Abramovitj sanktioneras och säljer Chelsea"
+        },
+        {
+          "d": "4 dec",
+          "t": "FT: A7 flyttade över 10 miljarder dollar"
         },
         {
           "d": "I dag",
-          "t": "Ny rapport: rekordmånga barn"
+          "t": "FT kopplar Abramovitj till bolaget"
         }
       ],
-      "img": "https://static.bonniernews.se/ba/9a956992-0a6b-4b1a-90c7-dab775b730c8.jpeg?io=1&width=1000",
+      "img": "https://static.bonniernews.se/ba/f694d0a0-2391-4494-97e0-e3f1964a6040.jpeg?io=1&width=1000",
       "sources": [
         {
           "name": "DN",
-          "url": "https://www.dn.se/sverige/rekordmanga-barn-far-obesitaslakemedel/"
+          "url": "https://www.dn.se/ekonomi/abramovitj-kopplas-till-putins-penningtvattsbolag/"
+        },
+        {
+          "name": "Novaja Gazeta Europe",
+          "url": "https://novayagazeta.eu/articles/2026/12/21/abramovich-pokrovitelstvoval-platezhnoi-platforme-a7-dlia-obkhoda-sanktsii-i-dobilsia-ee-podderzhki-so-storony-putina-ft-news"
         }
       ]
     },
     {
-      "theme": "USA",
-      "title": "USA tar bort skyddet för sudaneser mitt under inbördeskriget",
-      "what": "Trumpregeringen avslutar det tillfälliga skyddet mot utvisning för sudaneser i USA. Skyddet har funnits sedan 1997 och upphör i februari.",
-      "means": "Omkring 2 000 personer berörs. Samtidigt beskriver andra delar av regeringen kriget i Sudan som ett av världens värsta, med massakrer och svält. Enligt New York Times följer beslutet ett mönster: skyddet har tagits bort för land efter land, och bara två länders program finns kvar.",
+      "theme": "Musik",
+      "title": "Frankie Valli är död, falsettrösten i The Four Seasons",
+      "what": "Frankie Valli, sångare i The Four Seasons, har dött. Han blev 92 år.",
+      "means": "Valli hade ett register på tre oktaver och en falsett som blev gruppens kännetecken, i låtar som Sherry och Big Girls Don’t Cry. Som soloartist sjöng han Can’t Take My Eyes Off You. Gruppens historia blev musikalen Jersey Boys, som vann en Tony. Han ställde in sin avskedsturné några månader före sin död.",
       "timeline": [
         {
-          "d": "1997",
-          "t": "Sudan får tillfälligt skydd i USA"
+          "d": "1962",
+          "t": "Sherry blir gruppens första etta"
         },
         {
-          "d": "April 2023",
-          "t": "Inbördeskriget i Sudan bryter ut"
+          "d": "1967",
+          "t": "Can’t Take My Eyes Off You"
         },
         {
-          "d": "16 dec",
-          "t": "Skyddet upphör den 15 februari"
+          "d": "2005",
+          "t": "Jersey Boys har premiär på Broadway"
         }
       ],
-      "img": "https://static01.nyt.com/images/2026/12/20/multimedia/20dc-immig-qhbt/20dc-immig-qhbt-mediumSquareAt3X-v2.jpg",
+      "img": "https://static01.nyt.com/images/2026/06/01/multimedia/00Valli-ADV-zhml/00Valli-ADV-zhml-mediumSquareAt3X.jpg",
       "sources": [
         {
           "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html"
+          "url": "https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-dead.html"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster"
-        }
-      ]
-    },
-    {
-      "theme": "Kultur",
-      "title": "Iran förbjuder GTA VI, trots 30 miljoner spelare",
-      "what": "Irans myndigheter har förbjudit tv-spelet Grand Theft Auto VI med hänvisning till våld, nakenhet och brott. Spelet kom ut i november.",
-      "means": "Iran har omkring 30 miljoner som spelar tv-spel, och tidigare delar av serien har varit populära trots förbud och sanktioner. Irak förbjöd spelet tidigare i december. Bedömare tror att förbudet blir svårt att genomdriva, eftersom spelet redan sprids och säljs inofficiellt.",
-      "timeline": [
-        {
-          "d": "2013",
-          "t": "GTA V blir ett av tidernas mest sålda spel"
-        },
-        {
-          "d": "19 nov",
-          "t": "GTA VI släpps efter lång väntan"
-        },
-        {
-          "d": "10 dec",
-          "t": "Irak förbjuder spelet"
-        }
-      ],
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html"
-        },
-        {
-          "name": "The Times of Israel",
-          "url": "https://www.timesofisrael.com/iran-bans-latest-grand-theft-auto-video-game-over-violence-nudity/"
-        }
-      ]
-    },
-    {
-      "theme": "Samhälle",
-      "title": "Brittisk polis: nätverk som drogar och våldtar finns över hela världen",
-      "what": "Brittisk polis varnar för nätverk där män drogar och våldtar kvinnor och delar det på nätet. I dag väntas en man som drogade sin fru i 13 år dömas.",
-      "means": "Fallet med Gisèle Pelicot i Frankrike sågs först som unikt. Nu säger brittiska myndigheter att brotten är vanligare än man trott. Efter fallet med Joanne Young, vars man erkände 48 sexbrott och bjöd in andra män, har brottsbyrån NCA hittat hundratals grupper på nätet där män diskuterar att droga kvinnor.",
-      "timeline": [
-        {
-          "d": "Dec 2024",
-          "t": "Pelicots man döms i Frankrike"
-        },
-        {
-          "d": "Jan 2026",
-          "t": "Philip Young erkänner"
-        },
-        {
-          "d": "I dag",
-          "t": "Young och fler män döms"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-uk-drug-rape-01-wgmf/21int-uk-drug-rape-01-wgmf-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html"
-        },
-        {
-          "name": "CNN",
-          "url": "https://www.cnn.com/2026/11/19/uk/uk-drug-rape-case-young-intl-hnk"
-        }
-      ]
-    },
-    {
-      "theme": "Teknik",
-      "title": "Indiens nya regler fick Meta att blockera 5,4 miljoner inlägg",
-      "what": "Nya regler i Indien har lett till att Meta i år blockerat 5,4 miljoner inlägg och konton. Det har väckt protester och stämningar.",
-      "means": "Myndigheterna kan nu skicka krav på att ta bort innehåll via en statlig portal, Sahyog, som är kopplad direkt till plattformarna. Kritiker säger att besluten fattas utan prövning eller förklaring. Oppositionspartiet Kongresspartiet har protesterat mot Meta. Indien är Metas största marknad räknat i antal användare.",
-      "timeline": [
-        {
-          "d": "2021",
-          "t": "Indien skärper reglerna för sociala medier"
-        },
-        {
-          "d": "2026",
-          "t": "Nya regler, blockeringarna rusar"
-        },
-        {
-          "d": "Nov 2026",
-          "t": "Kongresspartiet protesterar mot Meta"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-india-censorship-photo2-flpk/21int-india-censorship-photo2-flpk-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/amp/news/2026/11/29/why-is-indias-main-opposition-party-protesting-against-meta"
-        }
-      ]
-    },
-    {
-      "theme": "Politik",
-      "title": "SD räknar med ännu större inflytande än under Tidöåren",
-      "what": "Sverigedemokraterna räknar med att få stort inflytande över regeringens politik de kommande fyra åren. Det säger Henrik Vinge (SD) till DN.",
-      "means": "– Min ambition är att vi ska få ännu större inflytande den här mandatperioden än vi fick den förra, säger Vinge. Under förra mandatperioden styrde Tidöavtalet regeringens politik. Uttalandet kommer när migrationsminister Benjamin Dousa (M) anklagas av SD för en mjukare migrationspolitik.",
-      "timeline": [
-        {
-          "d": "Okt 2022",
-          "t": "Tidöavtalet skrivs under"
-        },
-        {
-          "d": "Sept 2026",
-          "t": "Valet ger en ny regering"
-        },
-        {
-          "d": "I helgen",
-          "t": "Vinge: vi ska få mer inflytande"
-        }
-      ],
-      "img": "https://static.bonniernews.se/ba/8cc930a4-cf4d-4486-91ee-1de70311c7aa.jpeg?io=1&width=1000",
-      "sources": [
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/sverige/henrik-vinge-vi-raknar-med-att-sd-far-stort-inflytande-over-regeringen/"
+          "name": "Billboard",
+          "url": "https://www.billboard.com/music/pop/frankie-valli-death-four-seasons-leader-1236406870/"
         }
       ]
     },
     {
       "theme": "Världen",
-      "title": "Sydafrikas ambassadör i USA: tal om vitt folkmord är nonsens",
-      "what": "Roelf Meyer, Sydafrikas ambassadör i Washington, avfärdar Trumps påståenden om folkmord på vita sydafrikaner. Det säger han i intervjuer med New York Times.",
-      "means": "Meyer är själv afrikaan och förhandlade för den vita regeringen när apartheid avvecklades. Hans motpart var Cyril Ramaphosa, i dag president. Han utsågs i april, efter att USA utvisat den förre ambassadören. USA har tagit emot vita sydafrikaner som flyktingar och stängt landet ute från G20.",
+      "title": "Oro för att Kinas jätteambassad i London ska bli spioncentral",
+      "what": "Kina har fått bygga en av världens största ambassader mitt i London. Exilaktivister från Hongkong varnar för att den kan användas för spionage och övervakning.",
+      "means": "Ambassaden ska ligga vid Royal Mint Court, nära Towern och finanskvarteren. Regeringen godkände bygget i januari, trots varningar om säkerheten. Grannar har överklagat i domstol. För dissidenter som Chloe Cheung, som Hongkongs polis har satt ett pris på, handlar det om att Kina får en större bas nära dem som flytt.",
       "timeline": [
         {
-          "d": "1990-talet",
-          "t": "Meyer förhandlar fram slutet på apartheid"
+          "d": "2018",
+          "t": "Kina köper tomten vid Royal Mint Court"
         },
         {
-          "d": "Mars 2025",
-          "t": "USA utvisar Sydafrikas ambassadör"
+          "d": "Jan 2026",
+          "t": "Regeringen godkänner bygget"
         },
         {
-          "d": "April 2026",
-          "t": "Ramaphosa utser Meyer"
+          "d": "Juli 2026",
+          "t": "Grannar tar beslutet till domstol"
         }
       ],
-      "img": "https://static01.nyt.com/images/2026/12/14/multimedia/00dc-safrica-ambassador-promo-hzbw/00dc-safrica-ambassador-promo-hzbw-mediumSquareAt3X.jpg",
+      "img": "https://static.bonniernews.se/ba/ff825b33-8784-478c-a30c-4ffde9797497.jpeg?io=1&width=1000",
       "sources": [
         {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/20/us/politics/south-africa-us-ambassador-trump.html"
+          "name": "DN",
+          "url": "https://www.dn.se/varlden/kinesiska-megaambassaden-kan-bli-en-spioncentral-i-hjartat-av-london/"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/amp/news/2026/4/16/who-is-roelf-meyer-south-africas-new-ambassador-to-the-us-2"
+          "url": "https://www.aljazeera.com/news/2026/1/20/uk-approves-chinese-embassy-in-london-despite-fears-over-security-protests"
         }
       ]
     },
     {
-      "theme": "Politik",
-      "title": "USA kräver svar av EU om hur unionen stoppar migration",
-      "what": "USA:s ambassad har skickat ett frågeformulär till EU. Där ska unionen förklara hur den slår ner på migrationen, enligt New York Times.",
-      "means": "Dokumentet visar hur Trumpregeringen försöker påverka migrationspolitiken även i andra länder. USA har tidigare sagt att invandringen hotar Europas framtid, och amerikanska diplomater har fått i uppdrag att följa frågan i europeiska länder. För EU blir det en fråga om hur mycket en allierad ska få lägga sig i.",
+      "theme": "Vetenskap",
+      "title": "Astronomen som tvivlar på att mörk materia finns",
+      "what": "De flesta forskare ser mörk materia som ett faktum. Astronomen Stacy McGaugh tror i stället att det är vår förståelse av gravitationen som brister.",
+      "means": "Galaxer roterar för snabbt för att hållas ihop av den materia vi ser. Den vanliga förklaringen är osynlig mörk materia, som ingen har hittat trots decennier av letande. McGaugh förespråkar MOND, en teori om att gravitationen fungerar annorlunda när den är mycket svag. Den förutsäger galaxers rörelser väl men klarar inte universum i stort.",
       "timeline": [
         {
-          "d": "Dec 2025",
-          "t": "USA:s strategi varnar för Europas invandring"
+          "d": "1933",
+          "t": "Zwicky anar osynlig massa i galaxhopar"
         },
         {
-          "d": "2026",
-          "t": "Diplomater ska bevaka migration i Europa"
+          "d": "1970-talet",
+          "t": "Vera Rubin mäter galaxernas rotation"
         },
         {
-          "d": "I dag",
-          "t": "Frågeformuläret blir känt"
+          "d": "1983",
+          "t": "Milgrom föreslår teorin MOND"
         }
       ],
-      "img": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-europe-us-migrants-photo1-tbhc/21int-europe-us-migrants-photo1-tbhc-mediumSquareAt3X.jpg",
+      "img": "https://static01.nyt.com/images/2026/12/21/multimedia/21SCI-UNKNOWNS-MOND-02-zklh/21SCI-UNKNOWNS-MOND-03-zklh-mediumSquareAt3X.jpg",
       "sources": [
         {
           "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html"
-        }
-      ]
-    },
-    {
-      "theme": "USA",
-      "title": "USA:s valmyndighet kan arbeta igen efter 19 månaders stopp",
-      "what": "Senaten har godkänt två nya ledamöter i valmyndigheten FEC. Därmed kan den fatta beslut igen, för första gången på 19 månader.",
-      "means": "FEC övervakar reglerna för hur pengar samlas in och används i amerikanska val. Utan minst fyra ledamöter kan myndigheten inte utreda överträdelser, utfärda böter eller ge vägledning. Den kan ändå fastna igen: beslut kräver fyra röster, och högst tre ledamöter får komma från samma parti.",
-      "timeline": [
-        {
-          "d": "1975",
-          "t": "FEC börjar övervaka valfinansiering"
+          "url": "https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html"
         },
-        {
-          "d": "2025",
-          "t": "Myndigheten tappar sin beslutsförmåga"
-        },
-        {
-          "d": "I helgen",
-          "t": "Senaten godkänner två ledamöter"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/20/us/20pol-fec/20pol-fec-mediumSquareAt3X.jpg",
-      "sources": [
         {
           "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html"
-        },
-        {
-          "name": "Campaign Legal Center",
-          "url": "https://campaignlegal.org/press-releases/former-fec-chair-trevor-potter-restoration-fecs-quorum"
+          "url": "https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html"
         }
       ]
     },
     {
-      "theme": "Fotboll",
-      "title": "Arsenal höll undan, United jumbo i ligan till jul",
-      "what": "Arsenal vann med 3–2 hemma mot Manchester United och leder ligan med sex poäng. Kai Havertz gjorde det avgörande målet.",
-      "means": "United var bättre under stora delar av andra halvlek och fick en straff efter en situation med Harry Maguire. Arteta säger att han varnat sina spelare för just det. United ligger sist i Premier League vid jul, något som enligt LBC inte hänt på 90 år. Tränaren Pochettino kallar läget en katastrof.",
+      "theme": "Kultur",
+      "title": "Tunna blå linjen tillbaka som SVT:s julserie, sista gången",
+      "what": "SVT:s stora julsatsning är en fjärde säsong av polisserien Tunna blå linjen. Den utspelar sig i Malmö under dagarna kring jul.",
+      "means": "Serien av Cilla Jackert följer en grupp poliser i Malmö i vardagen och har blivit en av SVT:s mest hyllade dramaserier. Den tredje säsongen sades vara den sista, men nu kommer fyra nya avsnitt med premiär på julafton. Skådespelarna beskriver det som att stänga dörren för gott.",
       "timeline": [
         {
-          "d": "1999",
-          "t": "United vinner trippeln"
+          "d": "2021",
+          "t": "Första säsongen sänds i SVT"
         },
         {
-          "d": "Maj 2026",
-          "t": "Arsenal vinner ligan"
+          "d": "2024",
+          "t": "Tredje säsongen, sägs bli den sista"
         },
         {
-          "d": "I går",
-          "t": "United jumbo efter förlust"
+          "d": "24 dec",
+          "t": "Fyra avsnitt i jul blir avslutningen"
         }
       ],
-      "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/20132350/GettyImages-2310876298-scaled-e1797791053338.jpg",
+      "img": "https://static.bonniernews.se/ba/f6553a04-b43a-4634-b525-8df1111c6aca.jpeg?io=1&width=1000",
       "sources": [
         {
-          "name": "The Athletic",
-          "url": "https://www.nytimes.com/athletic/7872702/2026/12/20/arsenal-man-utd-result-score-analysis-premier-league/"
+          "name": "DN",
+          "url": "https://www.dn.se/kultur/tunna-bla-linjen-ar-svts-julspecial-kanns-som-att-vi-stanger-dorren/"
         },
         {
-          "name": "The Athletic",
-          "url": "https://www.nytimes.com/athletic/7878392/2026/12/20/mikel-arteta-arsenal-penalty-manchester-united-harry-maguire/"
-        },
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/news/13626285/arsenal-3-2-man-utd-mauricio-pochettino-says-being-in-bottom-three-at-christmas-a-disaster-as-mikel-arteta-fumes-at-penalty"
+          "name": "Moviezine",
+          "url": "https://www.moviezine.se/nyheter/tunna-bla-linjen-slapper-4-nya-avsnitt-i-jul-har-ar-trailern"
         }
       ]
     },
     {
       "theme": "Historia",
-      "title": "Årets längsta natt: därför har mörkret varit så farligt",
-      "what": "I dag är det vintersolstånd, årets kortaste dag. I Stockholm är solen uppe drygt sex timmar, sedan vänder det.",
-      "means": "Solståndet inträffar när jordens nordpol lutar som mest bort från solen. Länge var de mörkaste nätterna också de farligaste i folktron. Religionsvetaren Per Faxneld skriver i DN om väsen som troddes röra sig i mörkret, och om hur människor skyddade sig med ljus, eld och ritualer. Mycket av det lever kvar i julen.",
-      "img": "https://static.bonniernews.se/ba/ee196306-bf7b-44d7-97aa-32500a1dd50c.jpeg?io=1&width=1000",
+      "title": "NYT:s man i Kina skrev 1 000 artiklar och överlevde bomber och kupper",
+      "what": "Hallett Abend var New York Times korrespondent i Kina före revolutionen. Tidningen berättar nu hans historia.",
+      "means": "Abend skickade hem över tusen artiklar från ett land i inbördeskrig och under japansk ockupation. Han blev misshandlad, bombad och hamnade mitt i kupper. Hans texter är i dag ett vittnesmål om Kina under åren innan kommunisterna tog makten, skrivet av någon som var på plats.",
+      "timeline": [
+        {
+          "d": "1912",
+          "t": "Kejsardömet faller, Kina blir republik"
+        },
+        {
+          "d": "1937",
+          "t": "Japan inleder fullskaligt krig mot Kina"
+        },
+        {
+          "d": "1949",
+          "t": "Kommunisterna tar makten"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/18/multimedia/18PROJECTS-175-KAHN-02-hmjl/18PROJECTS-175-KAHN-02-hmjl-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html"
+        }
+      ]
+    },
+    {
+      "theme": "Sport",
+      "title": "Okände Fabian Ax Swartz är tvåa i slalomcupen inför julveckan",
+      "what": "22-årige Fabian Ax Swartz ligger tvåa i världscupens slalomcup. Han har redan nått sitt mål för säsongen och sätter nu nya.",
+      "means": "Han kom fyra i slalomen i Levi i november, hans bästa resultat i världscupen, och sexa i Gurgl. Jämna resultat har tagit honom upp bland de bästa i cupen. Nu väntar en intensiv vecka med flera lopp före jul. ”Man kommer få se lite mer show av mig nu”, säger han till DN.",
+      "timeline": [
+        {
+          "d": "15 nov",
+          "t": "Fyra i Levi, hans bästa hittills"
+        },
+        {
+          "d": "Nov",
+          "t": "Sexa i slalomen i Gurgl"
+        },
+        {
+          "d": "I dag",
+          "t": "Tvåa i slalomcupen före julveckan"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/6ec13d2d-f8b5-4633-a03e-1078c9444274.jpeg?io=1&width=1000",
       "sources": [
         {
           "name": "DN",
-          "url": "https://www.dn.se/kultur/per-faxneld-arets-farligaste-natt-ar-har-sa-besvarjer-vi-morkret/"
+          "url": "https://www.dn.se/sport/svensken-ovantad-tvaa-i-slalomcupen-kommer-fa-se-mer-show/"
+        }
+      ]
+    },
+    {
+      "theme": "Fotboll",
+      "title": "Trabzonspor och Tottenham överens om Richarlison",
+      "what": "Trabzonspor har kommit överens med Tottenham om att köpa Richarlison för 12 miljoner euro. Spelaren själv har ännu inte sagt ja.",
+      "means": "Brasilianaren är inte registrerad för spel i Premier League den här säsongen, och hans kontrakt går ut i juni. Utan en försäljning nu kan Tottenham förlora honom gratis i sommar. Trabzonspor försökte redan i september, då han lämnades utanför ligatruppen. Tottenham köpte honom från Everton 2022 för över 50 miljoner pund.",
+      "timeline": [
+        {
+          "d": "2022",
+          "t": "Tottenham köper Richarlison från Everton"
         },
         {
-          "name": "Royal Museums Greenwich",
-          "url": "https://www.rmg.co.uk/stories/time/when-winter-solstice-shortest-day"
+          "d": "Sep 2026",
+          "t": "Utanför ligatruppen, flytt stoppas"
+        },
+        {
+          "d": "I dag",
+          "t": "Klubbarna överens om 12 miljoner euro"
+        }
+      ],
+      "img": "https://static01.nyt.com/athletic/uploads/wp/2026/09/13061742/GettyImages-2288143374-scaled.jpg",
+      "sources": [
+        {
+          "name": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7589166/2026/12/21/tottenham-transfer-news-richarlison-trabzonspor/"
+        }
+      ]
+    },
+    {
+      "theme": "Vetenskap",
+      "title": "Asteroiderna som snurrar för fort för att hålla ihop",
+      "what": "Det nya Rubinobservatoriet har hittat dussintals asteroider som snurrar ett varv på mindre än 2,2 timmar. Enligt teorin borde de ha slitits sönder.",
+      "means": "De flesta asteroider tros vara lösa högar av grus och sten, som hålls ihop av sin svaga gravitation. Går ett varv fortare än 2,2 timmar borde de flyga isär. Att så många ändå håller tyder på att de är fastare än man trott, eller att något annat binder ihop dem. Det spelar roll för hur vi skulle kunna avleda en asteroid på väg mot jorden.",
+      "timeline": [
+        {
+          "d": "Juni 2025",
+          "t": "Rubinobservatoriet visar sina första bilder"
+        },
+        {
+          "d": "2026",
+          "t": "66 snabba asteroider hittas"
+        },
+        {
+          "d": "16 dec",
+          "t": "Quanta: forskarna söker förklaringen"
+        }
+      ],
+      "img": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Default.webp",
+      "sources": [
+        {
+          "name": "Quanta Magazine",
+          "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/"
         }
       ]
     }
   ],
   "quiz": [
     {
-      "q": "Hur mycket ökar Japan försvarsbudgeten jämfört med förra femårsplanen?",
+      "q": "Vad vill Teknikföretagen ha i stället för fackens lönekrav?",
       "a": [
-        "Med 20 procent",
-        "Med 54 procent",
-        "Den fördubblas"
+        "Längre semester",
+        "Flexiblare arbetstid och mer övertid",
+        "Lägre pensionsavgifter"
       ],
       "r": 1
     },
     {
-      "q": "Vilken roll hade Roelf Meyer när apartheid avvecklades?",
+      "q": "Vad föreslår Stacy McGaugh i stället för mörk materia?",
       "a": [
-        "Han ledde ANC:s förhandlare",
-        "Han var FN:s medlare",
-        "Han förhandlade för regeringen"
-      ],
-      "r": 2
-    },
-    {
-      "q": "Varför har USA:s valmyndighet FEC inte kunnat fatta beslut?",
-      "a": [
-        "Den hade för få ledamöter",
-        "Den saknade pengar",
-        "En domstol stoppade den"
+        "Att gravitationen beter sig annorlunda",
+        "Att galaxerna är yngre än vi tror",
+        "Att svarta hål förklarar allt"
       ],
       "r": 0
+    },
+    {
+      "q": "Varför borde de snabba asteroiderna ha slitits sönder?",
+      "a": [
+        "De består av is som smälter",
+        "De krockar ofta med varandra",
+        "De tros vara lösa högar av grus och sten"
+      ],
+      "r": 2
     }
   ]
 }
