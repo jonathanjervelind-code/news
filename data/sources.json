@@ -1,9 +1,9 @@
 {
- "fetched": "2026-12-22T16:43:06Z",
+ "fetched": "2026-12-22T16:56:19Z",
  "report": {
   "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 19,
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 57,
-  "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 27,
+  "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 26,
   "https://www.dn.se/rss/": 122,
   "https://www.nytimes.com/athletic/rss/news/": 26,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
@@ -175,9 +175,9 @@
    "source": "New York Times",
    "title": "Sometimes President Trump Tells the Truth",
    "link": "https://www.nytimes.com/2026/12/22/opinion/trump-crypto-corruption.html",
-   "desc": "Sometimes President Trump tells the truth.",
+   "desc": "The president “likes deals where he can’t lose.”",
    "img": "https://static01.nyt.com/images/2026/12/22/multimedia/22edsall-qtpc/22edsall-qtpc-mediumSquareAt3X.jpg",
-   "t": 1797955208000,
+   "t": 1797958080000,
    "theme": ""
   },
   {
@@ -218,6 +218,16 @@
    "desc": "The new rules, which also cover speech, strikes and other activities, come months after youth-led protests challenged the governing party’s grip on power.",
    "img": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-india-foreigners-gbzl/22int-india-foreigners-gbzl-mediumSquareAt3X.jpg",
    "t": 1797954520000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Icelandic Police Kill Polar Bears That Came Ashore",
+   "link": "https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html",
+   "desc": "Polar bears are not native to Iceland, and sightings are rare. A conservation group said this pair may have drifted south from Greenland on an ice floe.",
+   "img": "",
+   "t": 1797957982000,
    "theme": "Världen"
   },
   {
@@ -288,16 +298,6 @@
    "desc": "The selection process for a secretary general to lead the world body has been long and fraught, prompting the Security Council to recommend an interim chief.",
    "img": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-un-interim-1-lhtv/21int-un-interim-1-lhtv-mediumSquareAt3X.jpg",
    "t": 1797893463000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "What We Know About Iran’s Military Budget",
-   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-   "desc": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
-   "img": "https://static01.nyt.com/images/2026/12/17/multimedia/00int-iran-budget-takeaways-kvfp/00int-iran-budget-takeaways-kvfp-mediumSquareAt3X.jpg",
-   "t": 1797929207000,
    "theme": "Världen"
   },
   {
@@ -378,6 +378,16 @@
    "desc": "Yair Golan, the new police minister, faces “credible threats” of assassination, his office said. Benjamin Netanyahu has called demonstrations against the new Israeli government, and they have turned violent.",
    "img": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-israel-protests-001-bzfk/21int-israel-protests-001-bzfk-mediumSquareAt3X.jpg",
    "t": 1797884777000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "What We Know About Iran’s Military Budget",
+   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+   "desc": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
+   "img": "https://static01.nyt.com/images/2026/12/17/multimedia/00int-iran-budget-takeaways-kvfp/00int-iran-budget-takeaways-kvfp-mediumSquareAt3X.jpg",
+   "t": 1797929207000,
    "theme": "Världen"
   },
   {
@@ -721,16 +731,6 @@
    "theme": "Världen"
   },
   {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
-   "link": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
-   "desc": "Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.",
-   "img": "https://static01.nyt.com/images/2026/12/04/climate/00cli-colossal-promo/00cli-colossal-promo-mediumSquareAt3X.jpg",
-   "t": 1797608107000,
-   "theme": "Klimat"
-  },
-  {
    "feed": "nyt-sci",
    "source": "New York Times",
    "title": "The 26 Coolest Scientific Achievements of 2026",
@@ -769,6 +769,16 @@
    "img": "https://static01.nyt.com/images/2026/12/19/multimedia/19sci-killer-raccoon-stillpromo/19sci-killer-raccoon-stillpromo-mediumSquareAt3X.jpg",
    "t": 1797674504000,
    "theme": "Vetenskap"
+  },
+  {
+   "feed": "nyt-sci",
+   "source": "New York Times",
+   "title": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
+   "link": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
+   "desc": "Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.",
+   "img": "https://static01.nyt.com/images/2026/12/04/climate/00cli-colossal-promo/00cli-colossal-promo-mediumSquareAt3X.jpg",
+   "t": 1797608107000,
+   "theme": "Klimat"
   },
   {
    "feed": "nyt-sci",
@@ -941,14 +951,14 @@
    "theme": "Vetenskap"
   },
   {
-   "feed": "nyt-sci",
-   "source": "New York Times",
-   "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
-   "link": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
-   "desc": "The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been proven to benefit patients.",
-   "img": "https://static01.nyt.com/images/2026/10/19/multimedia/SCI-CANCER-TEST-HFO-stillpromo/SCI-CANCER-TEST-HFO-stillpromo-mediumSquareAt3X.jpg",
-   "t": 1797450817000,
-   "theme": "Ekonomi"
+   "feed": "dn",
+   "source": "DN",
+   "title": "EU stryper bidrag till antirasister – anklagas för politisk press",
+   "link": "https://www.dn.se/varlden/eu-stryper-bidrag-till-antirasister-anklagas-for-politisk-press/",
+   "desc": "BRYSSEL. Det finns inte längre någon europeisk antirasistisk röst i de rum där EU utformar nya lagar. Det står klart sedan miljonbidrag till nätverket Enar dragits in. Enars förespråkare tror att organisationen straffas för sin kritik mot Israel, medan dess kritiker talar om islamistisk infiltration.",
+   "img": "https://static.bonniernews.se/ba/86bde7e4-23dc-4cc7-824b-0a2c9cee6c6a.jpeg?io=1&width=1000",
+   "t": 1797957886000,
+   "theme": "Världen"
   },
   {
    "feed": "dn",
@@ -1006,7 +1016,7 @@
    "title": "SD-topp ifrågasätter att landsbygdsministern sitter kvar: ”Gränslöst”",
    "link": "https://www.dn.se/sverige/sd-topp-ifragasatter-att-landsbygdsministern-sitter-kvar-granslost/",
    "desc": "Landsbygdsminister Hanna Mattson Wagenius (C) får kritik från oppositionen för tidigare kontroversiella blogginlägg, som hon nu tar avstånd från. Även hennes nuvarande åsikter om cannabis, sexköp och månggifte väcker reaktioner. – Det här är extrema idéer, säger SD-toppen Martin Kinnunen.",
-   "img": "https://static.bonniernews.se/ba/8a6f3261-8275-4ae8-a4e6-520db86b7c06.jpeg?io=1&width=1000",
+   "img": "https://static.bonniernews.se/ba/c713f690-bb16-4cea-bfec-50d08dc6f425.jpeg?io=1&width=1000",
    "t": 1797949706000,
    "theme": "Sverige"
   },
@@ -2093,16 +2103,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Här är DN-kritikernas egna favoritföreställningar från 2026",
-   "link": "https://www.dn.se/kultur/har-ar-dn-kritikernas-egna-favoritforestallningar-fran-2026/",
-   "desc": "När DN:s kritiker väljer sina favoriter bland årets scenpremiärer blir det Max Martin-musikal, stämsång med tortyr och en sylvass Molière.",
-   "img": "https://static.bonniernews.se/ba/6a50e29e-0c57-4d85-bb91-9b099987b047.jpeg?io=1&width=1000",
-   "t": 1797742939000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Magen fylls sakta av julstämning när två stjärnor strålar samman",
    "link": "https://www.dn.se/kultur/magen-fylls-sakta-av-julstamning-nar-tva-stjarnor-stralar-samman/",
    "desc": "Oskar Kroon och Lisen Adbåge är två av den svenska barnlitteraturens klart lysande stjärnor. Lydia Wistisen har läst deras gemensamma julbok ”Glitterkalendern”.",
@@ -2169,6 +2169,16 @@
    "img": "https://static.bonniernews.se/ba/a430fdb2-e959-48d8-8d86-a6cfc7878513.jpeg?io=1&width=1000",
    "t": 1797589800000,
    "theme": "Kultur"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Diego Maradona: Six medical staff found guilty of negligent homicide in ex-soccer star’s death",
+   "link": "https://www.nytimes.com/athletic/7883668/2026/12/22/diego-maradona-death-trial-guilty-verdict/",
+   "desc": "The defendants were each handed prison sentences between 10 and three years, and banned from medical practices for between 10 and five years",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/22110330/GettyImages-2270819440-1024x683-1.jpg",
+   "t": 1797958548000,
+   "theme": "Fotboll"
   },
   {
    "feed": "athletic",
@@ -2418,16 +2428,6 @@
    "desc": "The Hungary international’s form has been heavily scrutinised since his £40million move to Anfield from Bournemouth 18 months ago.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/21063843/GettyImages-2310834828-scaled-e1797853178820.jpg",
    "t": 1797854422000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Women's football calendar risks 'significant player burden', warns FIFPro",
-   "link": "https://www.nytimes.com/athletic/7880440/2026/12/21/womens-world-cup-football-soccer/",
-   "desc": "The volume of competitions means some players could be involved in up to 54 matches in a 12-month period, the report said.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/21065359/GettyImages-2278021032-scaled.jpg",
-   "t": 1797854151000,
    "theme": "Fotboll"
   },
   {
