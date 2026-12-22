@@ -1,402 +1,395 @@
 {
  "date": "2026-12-22",
- "slot": "morgon",
+ "slot": "lunch",
  "items": [
   {
    "theme": "Världen",
-   "title": "FN får en tillfällig chef när ingen kan enas om Guterres efterträdare",
-   "what": "Säkerhetsrådet föreslår Catherine Pollard från Guyana som tillfällig generalsekreterare. António Guterres mandat går ut vid nyår och stormakterna har inte enats om någon efterträdare.",
-   "means": "Generalsekreteraren utses av generalförsamlingen, men först efter förslag från säkerhetsrådet, där USA, Kina, Ryssland, Storbritannien och Frankrike har veto. Bland kandidaterna fanns Rebeca Grynspan och Lana Nusseibeh. En tillfällig chef har svagare ställning när FN ska medla. Pollard blir den första kvinnan att leda FN.",
+   "title": "Iran ger efter: kvinnor får körkort för motorcykel",
+   "what": "Kvinnor i Iran har länge kört motorcykel trots att de inte fick ta körkort. Nu börjar staten dela ut körkorten, men bara till kvinnor som bär slöja när de kör.",
+   "means": "Det är ännu en seger för iranier som kräver mer frihet i vardagen. Förbudet gick inte längre att upprätthålla när allt fler kvinnor körde ändå, med eller utan körkort. Kravet på slöja visar att regimen vill behålla kontrollen, även när den ger med sig på en punkt.",
    "timeline": [
     {
-     "d": "1961",
-     "t": "Hammarskjöld dör, U Thant blir tillförordnad"
+     "d": "Feb 2026",
+     "t": "Regeringen säger ja till kvinnor på motorcykel"
     },
     {
-     "d": "2017",
-     "t": "Guterres blir generalsekreterare"
+     "d": "6 dec",
+     "t": "Första kvinnan får körkort i Teheran"
     },
     {
-     "d": "I går",
-     "t": "Säkerhetsrådet föreslår Pollard"
+     "d": "I dag",
+     "t": "Körkorten ska nu bli tillgängliga för fler"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-un-interim-1-lhtv/21int-un-interim-1-lhtv-mediumSquareAt3X.jpg",
+   "img": "https://static01.nyt.com/images/2026/12/13/13vid-iran-motorcycles-63902-cover/13vid-iran-motorcycles-63902-cover-mediumSquareAt3X-v2.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html"
-    },
-    {
-     "name": "UN News",
-     "url": "https://news.un.org/en/story/2026/12/1169042"
+     "url": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
+     "url": "https://aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab"
     }
    ]
   },
   {
    "theme": "Sverige",
-   "title": "Sture Bergwall är död, mannen som erkände mord han inte begått",
-   "what": "Sture Bergwall, som under namnet Thomas Quick dömdes för åtta mord, har dött, 76 år gammal. Alla domarna mot honom revs senare upp.",
-   "means": "På 1990-talet erkände Bergwall ett trettiotal mord medan han vårdades på Säters sjukhus, ofta kraftigt medicinerad. Tekniska bevis saknades. 2008 tog han tillbaka allt i SVT-journalisten Hannes Råstams dokumentär. Fallet blev en av Sveriges största rättsskandaler och ledde till granskning av polis, åklagare och psykiatri.",
+   "title": "Rekordmånga svenska företag har drabbats av dataintrång i höst",
+   "what": "Fler svenska företag än någonsin måste berätta för sina kunder att deras uppgifter har läckt. DN har listat de större bolagen som drabbats.",
+   "means": "Bakom vågen tros finnas nya AI-verktyg som gör det lättare och billigare att bryta sig in. Integritetsskyddsmyndigheten har rapporterat en kraftig ökning av intrång i privata företag under hösten. För den som är kund innebär det fler bedrägeriförsök med hjälp av läckta uppgifter.",
    "timeline": [
     {
-     "d": "1994",
-     "t": "Döms för det första mordet"
+     "d": "2025",
+     "t": "Rekordmånga anmälda dataläckor i Sverige"
     },
     {
-     "d": "2008",
-     "t": "Tar tillbaka alla sina erkännanden"
+     "d": "16 dec",
+     "t": "IMY: kraftig ökning av intrång i höst"
     },
     {
-     "d": "2013",
-     "t": "Den sista morddomen rivs upp"
+     "d": "I dag",
+     "t": "DN listar de drabbade företagen"
     }
    ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html"
-    },
-    {
-     "name": "TV4",
-     "url": "https://www.tv4.se/artikel/4S1n6ldZOF8sBfRiu2bkGo/sture-bergwall-aer-doed"
-    }
-   ]
-  },
-  {
-   "theme": "Teknik",
-   "title": "Googles AI-forskare slutar: tekniken går för fort för säkerheten",
-   "what": "Neel Nanda, som ledde Google DeepMinds forskning om hur AI-modeller fungerar inuti, har sagt upp sig. Han kallar AI-kapplöpningen ett vansinnigt hasardspel.",
-   "means": "Nandas fält heter tolkningsbarhet: att se vad som händer inne i en AI-modell, inte bara vilka svar den ger. Han menar att modellerna blir bättre fortare än forskarna hinner förstå dem. Nu går han till METR, en oberoende organisation som testar AI-modeller. Han är en av två på Google som nyligen slutat öppet av oro för AI.",
-   "timeline": [
-    {
-     "d": "Nov 2022",
-     "t": "ChatGPT sätter fart på AI-kapplöpningen"
-    },
-    {
-     "d": "Dec 2026",
-     "t": "Nanda säger upp sig från Google DeepMind"
-    },
-    {
-     "d": "I går",
-     "t": "Berättar för NYT varför han slutade"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/21/multimedia/21SCI-AI-NANDA-stillpromo/21SCI-AI-NANDA-stillpromo-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html"
-    },
-    {
-     "name": "ITV News",
-     "url": "https://www.itv.com/news/2026-12-19/ai-safety-fears-prompt-second-public-google-engineer-resignation"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Zaluzjnyj lämnar London, Zelenskyjs främste rival kan komma hem",
-   "what": "Ukrainas förre överbefälhavare Valerij Zaluzjnyj har sagt upp sig som ambassadör i Storbritannien. Han väntas återvända till Kyiv, där han har starkt stöd.",
-   "means": "Zaluzjnyj är populär och ses som den som kan utmana Zelenskyj i ett presidentval. Enligt uppgifter sa han upp sig utan att först tala med presidenten, som måste godkänna avgången. Hans rådgivare säger att Storbritannien har uppgifter om hot mot honom och familjen. Vilka politiska planer han har har han inte sagt.",
-   "timeline": [
-    {
-     "d": "Feb 2022",
-     "t": "Leder armén när Ryssland invaderar"
-    },
-    {
-     "d": "Feb 2024",
-     "t": "Avsätts och skickas till London"
-    },
-    {
-     "d": "Dec 2026",
-     "t": "Säger upp sig som ambassadör"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/4ce8f8a2-a5c3-4080-bf9a-ff8b6a89c6e2.jpeg?io=1&width=1000",
+   "img": "https://static.bonniernews.se/ba/bd39247f-519d-4549-bf69-eb09e16353f4.jpeg?io=1&width=1000",
    "sources": [
     {
      "name": "DN",
-     "url": "https://www.dn.se/varlden/hamilton-steiner-rivalens-aterkomst-ar-ett-problem-for-zelenskyj/"
+     "url": "https://www.dn.se/ekonomi/omansklig-intrangsvag-har-ar-de-drabbade-foretagen-i-ai-hackarattackerna/"
     },
     {
-     "name": "Ukrainska Pravda",
-     "url": "https://www.pravda.com.ua/eng/news/2026/12/21/8068694/"
-    }
-   ]
-  },
-  {
-   "theme": "Teknik",
-   "title": "Kongressen helt enig: hårdare regler för AI-chip till Kina",
-   "what": "Representanthuset röstade 331–0 för en lag som skärper exportreglerna för avancerade datorchip. Senaten har redan sagt ja, så lagen går nu till Trump.",
-   "means": "Kinesiska företag har tagit sig runt USA:s exportförbud, bland annat genom smuggling, för att få de chip som behövs för att träna AI. Lagen kommer efter kongressens förhör om Nvidia, vars chip är de mest eftertraktade. Att ingen röstade emot är ovanligt och visar att oron finns i båda partierna.",
-   "timeline": [
-    {
-     "d": "Okt 2022",
-     "t": "USA stoppar export av AI-chip till Kina"
-    },
-    {
-     "d": "Dec 2026",
-     "t": "Kongressen håller förhör om Nvidia"
-    },
-    {
-     "d": "I går",
-     "t": "Representanthuset röstar 331–0"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-chips-tvjf/21dc-chips-tvjf-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill"
-    }
-   ]
-  },
-  {
-   "theme": "Samhälle",
-   "title": "Hampshire College stänger, högskolan utan betyg",
-   "what": "Hampshire College i Massachusetts har haft sin sista examen och stänger. Skolan startade 1970 som ett experiment där studenterna själva formade sin utbildning.",
-   "means": "På Hampshire fanns inga vanliga betyg. Lärarna skrev omdömen, och studenterna byggde egna program i stället för att välja huvudämne. Skolan hade länge för få studenter och för lite pengar, som många små amerikanska högskolor. Filmaren Ken Burns, som gått där, talade vid den sista examen.",
-   "timeline": [
-    {
-     "d": "1970",
-     "t": "Hampshire tar emot sina första studenter"
-    },
-    {
-     "d": "2019",
-     "t": "Ekonomisk kris, nästan inga nya antas"
-    },
-    {
-     "d": "I fredags",
-     "t": "Den sista examen hålls"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/21/multimedia/21nat-hampshire-college-qfzg/21nat-hampshire-college-qfzg-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/21/us/hampshire-college-graduation-closes.html"
-    },
-    {
-     "name": "Boston Globe",
-     "url": "https://www.bostonglobe.com/2026/12/18/metro/hampshire-college-ken-burns-commencement/"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Tolv dagar gammal pojke dog av kölden i Gaza",
-   "what": "En tolv dagar gammal pojke dog i Gaza i går. Han är det femte barnet som dött av kyla sedan mitten av november.",
-   "means": "Många familjer bor fortfarande i tält och skadade hus efter kriget. Vinterstormar har översvämmat tältläger, och det saknas värme, filtar och bränsle. Spädbarn tappar lätt värme och är mest utsatta. Återuppbyggnaden i fredsplanen har inte kommit i gång, bland annat för att Hamas inte har avväpnats.",
-   "timeline": [
-    {
-     "d": "Okt 2025",
-     "t": "Vapenvila i Gaza"
-    },
-    {
-     "d": "Nov 2026",
-     "t": "Första spädbarnet dör av kyla i vinter"
-    },
-    {
-     "d": "I går",
-     "t": "Det femte barnet dör av kylan"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/0a716675-15cf-4af6-b5cc-2ac6100a14d6.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/spadbarn-dor-i-kallt-och-regnigt-gaza-orolig-hela-natterna/"
-    },
-    {
-     "name": "Haaretz",
-     "url": "https://www.haaretz.com/gaza/2026-12-20/ty-article/.premium/gaza-health-ministry-fourth-baby-dies-of-cold-in-gaza-since-start-of-winter/000001a2-9506-d5b3-a5af-955721d40000"
-    }
-   ]
-  },
-  {
-   "theme": "Sverige",
-   "title": "Nytt dna-spår kan fria den dömde för Brattåsmorden",
-   "what": "Ett nytt dna-spår kan leda till att 45-åringen som dömts för medhjälp till dubbelmordet i Brattås frias i hovrätten. Polisen tror att det blir svårt att komma vidare.",
-   "means": "Tor och Gerd mördades 2005, och först 21 år senare kom en dom. Den byggde på kontakt-dna, spår som kan ha förts över indirekt, och forskare har varnat för att döma på sådant. Det nya spåret ska enligt TV4 tillhöra en annan dömd brottsling. Dna från platsen kan ha varit sista chansen att hitta mördaren.",
-   "timeline": [
-    {
-     "d": "2005",
-     "t": "Tor och Gerd mördas i Brattås"
-    },
-    {
-     "d": "2026",
-     "t": "45-åring döms för medhjälp till mord"
-    },
-    {
-     "d": "Nu",
-     "t": "Nytt dna-spår lämnas till hovrätten"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/5b829ed8-78c3-4285-81f9-b2ae55ea2b90.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/polischefen-om-brattasmorden-svart-att-komma-vidare/"
-    },
-    {
-     "name": "SVT",
-     "url": "https://www.svt.se/nyheter/lokalt/vasternorrland/ny-bevisning-i-brattasmalet-inlamnad-till-hovratten"
-    }
-   ]
-  },
-  {
-   "theme": "Kultur",
-   "title": "Konst för 2 000 kronor visade sig vara naziplundrad och värd miljoner",
-   "what": "Två konstverk skulle auktioneras ut för omkring 2 000 kronor. Försäljningen stoppades när det visade sig att nazisterna stulit dem och att de var värda miljoner.",
-   "means": "Verken uppges vara två paneler målade i Siena på 1300-talet, och de kan nu säljas för runt en miljon dollar. Nazisterna tog hundratusentals konstverk, många från judiska familjer. En del av dem finns fortfarande hos museer, samlare och auktionshus utan att någon vet varifrån de kommer.",
-   "timeline": [
-    {
-     "d": "1933–45",
-     "t": "Nazisterna plundrar konst i Europa"
-    },
-    {
-     "d": "1998",
-     "t": "44 länder enas om Washingtonprinciperna"
-    },
-    {
-     "d": "Dec 2026",
-     "t": "Auktionen stoppas"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/6614299b-8dd3-462c-a35f-e042223b0d67.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/kultur/naziplundrad-konst-stoppades-fran-auktion/"
+     "name": "Placera",
+     "url": "https://www.placera.se/telegram/kraftig-okning-av-dataintrang-i-privat-sektor-imy-20261216"
     }
    ]
   },
   {
    "theme": "USA",
-   "title": "Senaten godkände 103 av Trumps kandidater på en gång",
-   "what": "Republikanerna i senaten har godkänt 103 av Trumps nomineringar i ett enda paket. Det var en av de sista sakerna de gjorde innan demokraterna tar över majoriteten.",
-   "means": "Många höga poster i administrationen måste godkännas av senaten. Från januari har demokraterna majoritet där och kan stoppa eller fördröja Trumps val, därför har republikanerna skyndat på. Förra året ändrade de reglerna så att kandidater kan godkännas i grupp i stället för en och en.",
+   "title": "Röda korset kräver möte om försäljningen av sitt huvudkontor",
+   "what": "Enligt uppgifter ska Röda korsets huvudkontor i Washington säljas till Trumps biblioteksstiftelse för 25 miljoner dollar. Organisationens chef säger att ingen frågat dem.",
+   "means": "Byggnaden ligger granne med Vita huset och kongressen gav den till Röda korset för över hundra år sedan. Trump har sagt att Röda korset knappt använder huset och att det kan bli museum eller kontor. Juridiskt är det oklart om staten alls får sälja huset utan Röda korsets ja.",
    "timeline": [
     {
-     "d": "Sep 2025",
-     "t": "Senaten tillåter godkännande i grupp"
+     "d": "1913",
+     "t": "Kongressen ger Röda korset huset i Washington"
     },
     {
-     "d": "Nov 2026",
-     "t": "Demokraterna vinner senaten i mellanvalet"
+     "d": "1 dec",
+     "t": "Trumps stiftelse uppges vilja köpa huset"
     },
     {
-     "d": "I helgen",
-     "t": "103 kandidater godkänns"
+     "d": "I går",
+     "t": "Röda korset begär möte med Vita huset"
     }
    ],
-   "img": "https://static.bonniernews.se/ba/6f99d1af-a21a-455e-945a-5630df278d0d.jpeg?io=1&width=1000",
+   "img": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-RedCross-jbqz/21dc-RedCross-jbqz-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html"
+    },
+    {
+     "name": "NBC Washington",
+     "url": "https://www.nbcwashington.com/news/local/trump-library-foundation-red-cross-hq-white-house-post-reports/4190839/"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Ryska anfall slår ut stålverket i Zelenskyjs hemstad",
+   "what": "Kryvyj Rih, Ukrainas stålstad, förbereder sig på att tusentals jobb försvinner. Ryssland har anfallit stålverket gång på gång, och invånarna fryser.",
+   "means": "Stålverket ägs av ArcelorMittal och är Ukrainas största. Ryssland försöker knäcka Ukrainas ekonomi, inte bara armén, och industrin är ett mål. Produktionen stoppades i september och 11 000 anställda skickades hem. Ett slutligt stopp hotar en hel stad som lever på stålet.",
+   "timeline": [
+    {
+     "d": "2005",
+     "t": "ArcelorMittal köper stålverket"
+    },
+    {
+     "d": "Sep 2026",
+     "t": "Anfall stoppar produktionen, 11 000 hem"
+    },
+    {
+     "d": "I dag",
+     "t": "Staden väntar på varsel och kall vinter"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/22/multimedia/22ukraine-steel-01-jczq/22ukraine-steel-01-jczq-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html"
+    },
+    {
+     "name": "Ukrainska Pravda",
+     "url": "https://pravda.com.ua/eng/news/2026/09/25/8055006"
+    }
+   ]
+  },
+  {
+   "theme": "Politik",
+   "title": "Landsbygdsministern tar avstånd från gamla blogginlägg",
+   "what": "Landsbygdsminister Hanna Mattsson Wagenius (C) säger att hon inte längre står för flera åsikter hon skrev på sin blogg för 15 år sedan. Några inlägg handlade om incest.",
+   "means": "Wagenius blev minister i den nya regeringen i december. Bloggen skrevs i slutet av 2000-talet och början av 2010-talet. Som statsråd granskas hon nu hårdare än tidigare. Frågan är nu hur tungt gamla åsikter ska väga när en politiker säger att hon har ändrat sig.",
+   "timeline": [
+    {
+     "d": "2000-talet",
+     "t": "Bloggar om bland annat incest"
+    },
+    {
+     "d": "Dec 2026",
+     "t": "Blir landsbygdsminister för C"
+    },
+    {
+     "d": "I dag",
+     "t": "Tar avstånd från inläggen i DN"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/524a961a-bfb2-466c-a1e8-00f19935897e.jpeg?io=1&width=1000",
    "sources": [
     {
      "name": "DN",
-     "url": "https://www.dn.se/varlden/trump-skyndar-pa-nomineringar-innan-demokraterna-tar-over/"
+     "url": "https://www.dn.se/sverige/minister-angrar-gamla-incest-inlagg-acklad/"
+    }
+   ]
+  },
+  {
+   "theme": "Klimat",
+   "title": "Oljebolagen använder AI för att pumpa upp mer olja",
+   "what": "Teknikbolagen lovade att AI skulle hjälpa klimatet. Nu använder oljebolagen tekniken för att hitta och ta upp olja snabbare och billigare.",
+   "means": "När olja blir billigare att utvinna lönar det sig att ta upp mer, och då kan utsläppen öka. AI används bland annat för att hitta nya fyndigheter och borra effektivare. Samma teknik kan också hjälpa elnät och förnybar energi, så frågan är vilken användning som väger tyngst.",
+   "timeline": [
+    {
+     "d": "Aug 2026",
+     "t": "Chefer: AI gör olja snabbare och billigare"
     },
     {
-     "name": "PBS",
-     "url": "https://www.pbs.org/newshour/politics/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts"
+     "d": "Sep 2026",
+     "t": "AI används för att hitta mer olja och gas"
+    },
+    {
+     "d": "I dag",
+     "t": "NYT: oljan kan vinna på AI-boomen"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/18/climate/00cli-ai-oil-new/00cli-ai-oil-new-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html"
+    },
+    {
+     "name": "Axios",
+     "url": "https://axios.com/2026/08/11/ai-oil-gas-emissions-increase"
+    }
+   ]
+  },
+  {
+   "theme": "Samhälle",
+   "title": "Lägre socialbidrag för stora familjer, nya lagar från nyår",
+   "what": "Den 1 januari börjar flera nya lagar gälla. Socialbidraget minskar för stora familjer, och det blir lättare att få ersättning om en app eller ett AI-program orsakar skada.",
+   "means": "Bidragstaket är en del av den förra regeringens bidragsreform och ska enligt TV4 ge omkring 150 000 personer lägre bidrag. Reglerna om ersättning kommer från EU, som har uppdaterat produktansvaret så att det också gäller programvara. Det spelar roll när allt fler tjänster bygger på AI och programvara kan orsaka verklig skada.",
+   "timeline": [
+    {
+     "d": "2024",
+     "t": "EU antar nya regler om produktansvar"
+    },
+    {
+     "d": "Jun 2026",
+     "t": "Regeringen lägger fram bidragstaket"
+    },
+    {
+     "d": "1 jan",
+     "t": "Lagarna börjar gälla"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/bbf8b448-52dc-4624-b581-84a18a9a1baa.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sverige/nya-lagar-2027-sa-paverkar-de-dig/"
+    },
+    {
+     "name": "Socialstyrelsen",
+     "url": "https://www.socialstyrelsen.se/sv/aktuellt/fler-forandringar-inom-ekonomiskt-bistand-borjar-galla-1-januari-2027/"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Costa Rica, Latinamerikas äldsta demokrati, sätts på prov",
+   "what": "Costa Ricas högerledare har försökt försvaga domare, åklagare och journalister. Det sätter press på det som gjort landet till ett av regionens stabilaste.",
+   "means": "Costa Rica har haft fria val i över 70 år och avskaffade sin armé 1948. President Laura Fernández har lovat hårdare tag mot knarkvåldet, som ökat kraftigt, och har krockat med domstolarna. Mönstret liknar det i andra länder där ledare vill ha mer makt för att bekämpa brott.",
+   "timeline": [
+    {
+     "d": "1948",
+     "t": "Inbördeskrig, armén avskaffas"
+    },
+    {
+     "d": "Maj 2026",
+     "t": "Laura Fernández blir president"
+    },
+    {
+     "d": "Sep 2026",
+     "t": "Protester mot presidenten"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/16/multimedia/00int-costa-rica-democracy-01-htpw/00int-costa-rica-democracy-01-htpw-mediumSquareAt3X-v3.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html"
+    },
+    {
+     "name": "The Star",
+     "url": "https://www.thestar.com.my/news/world/2026/07/10/costa-rica039s-new-president-clashes-with-judiciary-over-tackling-drug-violence"
+    }
+   ]
+  },
+  {
+   "theme": "Kultur",
+   "title": "Fredsmonumentet av 9 000 smälta gevär i Bogotá kan stänga",
+   "what": "Fragmentos, Doris Salcedos verk av vapen från gerillan Farc, kan behöva stänga. Konstnären anklagar regeringen för att kväva det.",
+   "means": "Golvet i Fragmentos är gjutet av gevär som Farc lämnade ifrån sig efter fredsavtalet 2016. Det är både minnesplats och konsthall. Kulturministeriet säger att det inte är skyldigt att driva stället. Striden handlar också om hur Colombia ska minnas ett krig som varade i över 50 år.",
+   "timeline": [
+    {
+     "d": "2016",
+     "t": "Fredsavtal mellan Colombia och Farc"
+    },
+    {
+     "d": "2018",
+     "t": "Fragmentos öppnar i Bogotá"
+    },
+    {
+     "d": "Dec 2026",
+     "t": "Salcedo anklagar regeringen"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/16/us/00int-colombia-gun-monument-cover/00int-colombia-gun-monument-cover-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html"
+    },
+    {
+     "name": "Hyperallergic",
+     "url": "https://hyperallergic.com/artist-doris-salcedo-accuses-colombian-government-of-suffocating-her-installation/"
+    }
+   ]
+  },
+  {
+   "theme": "Hälsa",
+   "title": "Tusentals invandrare med uppehållstillstånd förlorar sjukförsäkringen",
+   "what": "Nya regler från Trumpregeringen och kongressen stänger ute många lagliga invandrare från Medicare och Medicaid. Även personer som haft försäkringen länge förlorar den.",
+   "means": "Ändringarna kom med den stora budgetlagen 2025. Flyktingar och personer som fått asyl är bland dem som drabbas. Forskningsinstitutet KFF räknar med att 1,4 miljoner lagligt bosatta invandrare förlorar sin sjukförsäkring. Utan försäkring blir vård mycket dyr i USA, och många väntar då med att söka hjälp.",
+   "timeline": [
+    {
+     "d": "Jul 2025",
+     "t": "Trump skriver under budgetlagen"
+    },
+    {
+     "d": "Okt 2026",
+     "t": "Medicaid börjar stänga ute flyktingar"
+    },
+    {
+     "d": "I dag",
+     "t": "Tusentals har förlorat sitt skydd"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/17/multimedia/00biz-immigration-qklc/00biz-immigration-qklc-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html"
+    },
+    {
+     "name": "KFF",
+     "url": "https://www.kff.org/immigrant-health/1-4-million-lawfully-present-immigrants-are-expected-to-lose-health-coverage-due-to-the-2025-tax-and-budget-law/"
     }
    ]
   },
   {
    "theme": "Fotboll",
-   "title": "Tiomannalaget Aston Villa vann mot Chelsea, Alysson gjorde båda",
-   "what": "Aston Villa vann med 2–0 borta mot Chelsea trots att Joao Gomes blev utvisad. Alysson gjorde båda målen i den sista ligamatchen före jul.",
-   "means": "Segern lyfte Villa till sjunde plats. Matchen präglades av flera ingripanden från VAR, och The Athletic går igenom om de var rätt. Unai Emery blev arg på Gomes vid utvisningen men bad om ursäkt i omklädningsrummet när han sett reprisen. ”Det är inte rättvist mot honom”, sa han.",
+   "title": "Ellen Wangerheim kan lämna Manchester United efter ett år",
+   "what": "Svenska anfallaren Ellen Wangerheim och tyska Lea Schüller funderar på att lämna Manchester United i januari. Båda kom till klubben för ett år sedan.",
+   "means": "Wangerheim kom från Hammarby och var en av flera svenska spelare som lockades till engelska WSL. Transferfönstret öppnar den 1 januari. För unga spelare är speltid viktigt, särskilt inför VM 2027. Samtidigt varnar spelarfacket Fifpro för att damernas schema blir så tätt att vissa kan spela 54 matcher på ett år.",
    "timeline": [
     {
-     "d": "Okt 2022",
-     "t": "Unai Emery tar över Aston Villa"
-    },
-    {
-     "d": "2024",
-     "t": "Villa når Champions League"
+     "d": "Jan 2026",
+     "t": "Går från Hammarby till Manchester United"
     },
     {
      "d": "I går",
-     "t": "Vinner med 2–0 på Stamford Bridge"
+     "t": "Uppgifter: kan lämna redan i januari"
+    },
+    {
+     "d": "1 jan",
+     "t": "Transferfönstret öppnar"
     }
    ],
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/21152709/GettyImages-2311080058-e1797884984249.jpg",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/21081452/WangerheimSchuller.jpg",
    "sources": [
     {
      "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7872703/2026/12/21/chelsea-aston-villa-result-analysis/"
-    },
-    {
-     "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7882147/2026/12/21/joao-gomes-red-card-unai-emery-aston-villa/"
+     "url": "https://www.nytimes.com/athletic/7880588/2026/12/21/manchester-united-women-transfers-wangerheim-schuller/"
     }
    ]
   },
   {
-   "theme": "Historia",
-   "title": "Flickan i lådan: brottet som fortfarande delar Tyskland",
-   "what": "Den 15 september 1981 cyklade tioåriga Ursula Herrmann hem från sin kusin i Bayern. Hon kom aldrig fram. Guardian Long Read berättar om fallet.",
-   "means": "Ursula hade förts bort och stängts in i en låda som grävts ner i skogen. Kidnapparna krävde lösen, men luften i lådan räckte inte och hon kvävdes. Först 2010 dömdes en man, Werner Mazurek, till livstid. Domen vilar på indicier, och Ursulas bror tvivlar på att rätt man dömdes.",
+   "theme": "Vetenskap",
+   "title": "Proteinforskaren som redan levt med AI har råd till matematikerna",
+   "what": "Mohammed AlQuraishi forskar om hur proteiner veckas. Hans fält ändrades i grunden av AI, och nu ger han råd till matematiker som är på väg in i samma sak.",
+   "means": "När AlphaFold kunde förutsäga proteiners form blev ett problem som forskare arbetat med i 50 år i stort sett löst. AlQuraishi berättar hur det var att se sitt fält förändras, och vad det betyder att forska i den nya världen. Matematiken står nu där biologin stod, när AI-modeller löser öppna problem en efter en.",
    "timeline": [
     {
-     "d": "1981",
-     "t": "Ursula förs bort och hittas död"
+     "d": "2020",
+     "t": "AlphaFold 2 förutsäger proteiners form"
     },
     {
-     "d": "2010",
-     "t": "Werner Mazurek döms till livstid"
+     "d": "2024",
+     "t": "Nobelpris i kemi för AlphaFold"
     },
     {
-     "d": "2019",
-     "t": "Guardian publicerar reportaget"
+     "d": "Dec 2026",
+     "t": "AI löser stora problem i matematiken"
     }
    ],
-   "img": "https://i.guim.co.uk/img/media/443665628ff68f53c575a75847d60c18cdda0a9d/1400_0_5904_4724/master/5904.jpg?width=140&quality=85&auto=format&fit=max&s=7a7b9428b3ddf887c5ba5c1dd52531ad",
+   "img": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Default.webp",
    "sources": [
     {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/news/audio/2026/dec/21/best-of-2026-the-girl-in-the-box-the-mysterious-that-shocked-germany-podcast"
+     "name": "Quanta Magazine",
+     "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
     }
    ]
   }
  ],
  "quiz": [
   {
-   "q": "Varför får FN en tillfällig generalsekreterare?",
+   "q": "Vad kräver Iran av kvinnor som får körkort för motorcykel?",
    "a": [
-    "Guterres har avgått i protest",
-    "Säkerhetsrådet kan inte enas om någon",
-    "Generalförsamlingen bojkottar valet"
+    "Att de har en manlig följeslagare",
+    "Att de bär slöja när de kör",
+    "Att de bara kör i Teheran"
    ],
    "r": 1
   },
   {
-   "q": "Vad gjorde Sture Bergwall 2008?",
+   "q": "Varför kan AI öka utsläppen, enligt NYT:s granskning?",
    "a": [
-    "Rymde från Säters sjukhus",
-    "Erkände ännu fler mord",
-    "Tog tillbaka sina erkännanden"
+    "AI-datacenter drivs med olja",
+    "Olja blir billigare att ta upp",
+    "Elnäten blir sämre"
    ],
-   "r": 2
+   "r": 1
   },
   {
-   "q": "Vad forskar Neel Nanda om?",
+   "q": "Vad är golvet i Fragmentos i Bogotá gjutet av?",
    "a": [
-    "Vad som händer inne i AI-modeller",
-    "Hur man bygger snabbare chip",
-    "Robotar som lär sig gå"
+    "Rester av bombade hus",
+    "Kulor från armén",
+    "Gevär som Farc lämnade ifrån sig"
    ],
-   "r": 0
+   "r": 2
   }
  ]
 }
