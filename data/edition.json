@@ -1,356 +1,368 @@
 {
- "date": "2026-12-25",
- "slot": "lunch",
- "items": [
-  {
-   "theme": "Världen",
-   "title": "Drönare bakom Serbiens explosioner, Rysslands gamla vänner oroas",
-   "what": "Västliga underrättelsetjänster tror att drönare på rysk order startade explosionerna vid vapenfabriken nära Belgrad. Minst 20 dog och över 1 700 skadades.",
-   "means": "Serbien har stått Ryssland nära, men serbisk ammunition har via mellanhänder nått Ukraina. Enligt New York Times ställs Serbien nu inför samma obekväma frågor som Armenien och Moldavien om hotet från en gammal partner. Ryssland förnekar. DN:s Sanna Torén Björling skriver att skuggkriget allt oftare riktas mot Europas försvarsindustri.",
-   "timeline": [
+  "date": "2026-12-25",
+  "slot": "kvall",
+  "items": [
     {
-     "d": "12 dec",
-     "t": "Explosioner vid fabriken i Barič"
+      "theme": "Världen",
+      "title": "Finland: nedskjutna farkosten var troligen en rysk kryssningsrobot",
+      "what": "President Alexander Stubb säger att föremålet som sköts ned i onsdags troligen var en rysk kryssningsrobot med sprängladdning. Han tror inte att det var en avsiktlig attack.",
+      "means": "Finland har 130 mil gräns mot Ryssland och gick med i Nato 2023. Utrikesministern har kallat upp Rysslands ambassadör. Stubb väljer en försiktig ton, men enligt New York Times är det inte första gången kriget i Ukraina spiller över på andra länder. Ryssland har inte kommenterat.",
+      "timeline": [
+        {
+          "d": "April 2023",
+          "t": "Finland går med i Nato"
+        },
+        {
+          "d": "Onsdag",
+          "t": "Jaktplan skjuter ned farkosten"
+        },
+        {
+          "d": "I dag",
+          "t": "Stubb: troligen rysk robot"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-finland-missile-01-fbhc/25int-finland-missile-01-fbhc-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+        },
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/varlden/finlands-president-nedskjutna-foremalet-troligen-en-rysk-robot/"
+        },
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/varlden/michael-winiarski-nedskjutna-roboten-var-rysk-men-stubb-ar-forsiktig/"
+        }
+      ]
     },
     {
-     "d": "20 dec",
-     "t": "USA pekar ut ryska spioner"
+      "theme": "Sverige",
+      "title": "Kungen i jultalet: ”Bli mer spontana”",
+      "what": "I årets jultal såg kung Carl XVI Gustaf tillbaka på valåret, sina besök i Ukraina och förlusten av en syster. Han uppmanade svenskarna till omtanke och mer spontanitet.",
+      "means": "Jultalet är ett av få tillfällen då kungen talar till hela landet med egna ord. Han har inga politiska befogenheter, så talet handlar ofta om sammanhållning. I år fyllde han 80 och Sverige valde ny riksdag. Uppmaningen att vara spontan handlar om att höra av sig och bry sig om andra, inte bara planera.",
+      "timeline": [
+        {
+          "d": "April 2026",
+          "t": "Kungen fyller 80 år"
+        },
+        {
+          "d": "Sept 2026",
+          "t": "Riksdagsval i Sverige"
+        },
+        {
+          "d": "I dag",
+          "t": "Jultalet sänds"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/365c6008-c0e4-4531-955a-194873502c85.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sverige/kungens-uppmaning-i-jultalet-bli-mer-spontana/"
+        }
+      ]
     },
     {
-     "d": "22 dec",
-     "t": "Uppgifter: drönare startade branden"
+      "theme": "Vetenskap",
+      "title": "Rekord i rymden och ett cancervaccin: årets coolaste forskning",
+      "what": "New York Times har valt ut årets 26 coolaste vetenskapliga framsteg. Listan rymmer allt från ett rekord i rymden till ett cancervaccin och en ny katt.",
+      "means": "Listan är ett sätt att se vad forskningen åstadkom under ett år då amerikansk forskning samtidigt fick stora nedskärningar. Tidskriften Science utsåg tidigare i december AI:s intåg i matematiken till årets genombrott. Strax före jul fångade SpaceX både Starship och boostern på startplattan.",
+      "timeline": [
+        {
+          "d": "18 dec",
+          "t": "Science: AI förändrar matematiken"
+        },
+        {
+          "d": "22 dec",
+          "t": "NYT listar årets 26 framsteg"
+        },
+        {
+          "d": "23 dec",
+          "t": "Starship fångas två gånger"
+        }
+      ],
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html"
+        }
+      ]
+    },
+    {
+      "theme": "Världen",
+      "title": "Påven på juldagen: ”Upptäck livets mening igen”",
+      "what": "Under juldagens mässa och efteråt talade påven Leo XIV om barn i krigsområden. Han varnade också för riskerna med artificiell intelligens.",
+      "means": "Juldagens tal från Peterskyrkans balkong, Urbi et Orbi, brukar vara påvens genomgång av världens konflikter. Leo XIV, den förste amerikanske påven, har gjort AI till en återkommande fråga. På julaftonen hoppades han att julens frid skulle nå fram till alla. Det här var hans andra jul som påve.",
+      "timeline": [
+        {
+          "d": "Maj 2025",
+          "t": "Leo XIV väljs till påve"
+        },
+        {
+          "d": "Julafton",
+          "t": "Julnattsmässa i Peterskyrkan"
+        },
+        {
+          "d": "I dag",
+          "t": "Juldagsmässa och tal"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-pope-xmas-qhbv/25int-pope-xmas-qhbv-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html"
+        }
+      ]
+    },
+    {
+      "theme": "USA",
+      "title": "Båda partierna i södern vill ta bort skatten på mat",
+      "what": "I flera delstater i södra USA betalar man fortfarande skatt på matvaror. Nu vill både republikaner och demokrater ta bort den.",
+      "means": "De flesta amerikanska delstater har slutat beskatta mat, men några i södern har kvar det. Skatten slår hårdast mot hushåll med låga inkomster, som lägger en stor del av pengarna på mat. Efter ett år då höga priser dominerade valrörelsen söker politiker i båda partierna snabba segrar på hushållens ekonomi.",
+      "timeline": [
+        {
+          "d": "2023",
+          "t": "Alabama börjar sänka matskatten"
+        },
+        {
+          "d": "2025",
+          "t": "Mississippi sänker sin matskatt"
+        },
+        {
+          "d": "Dec 2026",
+          "t": "Nytt förslag i Tennessee"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/23/multimedia/00nat-grocery-tax-vthk/00nat-grocery-tax-vthk-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/us/tennessee-alabama-mississippi-georgia-grocery-taxes.html"
+        }
+      ]
+    },
+    {
+      "theme": "Samhälle",
+      "title": "Komikern som lurades av 149 personer i dansk dokusåpa",
+      "what": "I fyra månader trodde komikern Rasmus Wallbridge att han gjorde en film med en vän. Allt var iscensatt för TV 2-serien Alle elsker Rasmus, med dolda kameror.",
+      "means": "Alla runt honom, även vännen, spelade med. När serien visades kom en storm av kritik, och TV 2 stoppade den. Två chefer fick lämna. En utredning har sedan visat att Wallbridge pressades under inspelningen. Fallet har blivit en fråga om var gränsen går för vad tv får göra med en människa. DN:s podd Spotlight berättar historien.",
+      "timeline": [
+        {
+          "d": "Nov 2026",
+          "t": "Serien visas, kritiken växer"
+        },
+        {
+          "d": "Nov 2026",
+          "t": "TV 2 stoppar serien"
+        },
+        {
+          "d": "Dec 2026",
+          "t": "Utredning: Wallbridge pressades"
+        }
+      ],
+      "img": "https://static.bonniernews.se/gcs/bilder/podspace/ur5isq5lypgculgwviytscfgcnrpxsithcq5yrvoctkm2va5b67a.jpg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/podd/spotlight/blasningen-som-skakade-danmark-verklighetens-truman-show/"
+        },
+        {
+          "name": "The Week",
+          "url": "https://theweek.com/culture-life/tv-radio/denmarks-real-life-truman-show-backfires"
+        }
+      ]
+    },
+    {
+      "theme": "Världen",
+      "title": "Ukraina har träffat Ryssland med en egen ballistisk robot",
+      "what": "Ukraina säger att landet för första gången lyckats anfalla ett ryskt mål med sin egenutvecklade robot FP-7. Vad som träffades har inte avslöjats.",
+      "means": "Hittills har Ukraina varit beroende av västländer för robotar med lång räckvidd, och de har ofta satt villkor för användningen. En egen robot ger Kiev större frihet. Beskedet säger lite i sak, men enligt försvarsexperten Hans Liwång skapar det osäkerhet på ryska sidan om vad som kan nås.",
+      "timeline": [
+        {
+          "d": "Feb 2026",
+          "t": "Fire Point visar uppskjutningar"
+        },
+        {
+          "d": "Okt 2026",
+          "t": "FP-7 används i strid första gången"
+        },
+        {
+          "d": "22 dec",
+          "t": "Zelenskyj: första lyckade anfallet"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/19c76d76-6dec-4d61-92c5-8ab99fd5cc24.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/varlden/forsvarsexpert-om-ukrainas-missil-skapar-rysk-osakerhet/"
+        },
+        {
+          "name": "Janes",
+          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/fire-point-confirms-ukraine-hit-russian-target-with-fp-7-tactical-ballistic-missile"
+        }
+      ]
+    },
+    {
+      "theme": "Sverige",
+      "title": "Hundratals fick avslag på jobb de aldrig sökt",
+      "what": "På julafton skickade rekryteringsföretaget Wise ut hundratals avslagsmejl till personer som inte sökt tjänsten. Många misstänkte en hackerattack.",
+      "means": "Enligt företaget var det inget intrång, utan den mänskliga faktorn. Misstanken var inte konstig: Sverige har haft en lång rad dataintrång i höst, och mejl som ser äkta ut används ofta för bedrägerier. Händelsen visar hur lätt ett fel i ett utskick når många.",
+      "timeline": [
+        {
+          "d": "Hösten",
+          "t": "Våg av dataintrång i Sverige"
+        },
+        {
+          "d": "Julafton",
+          "t": "Avslagsmejlen skickas ut"
+        },
+        {
+          "d": "I dag",
+          "t": "Wise: ett mänskligt misstag"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/8984d352-fafd-4f07-bbe5-93e6e3a9baf5.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sverige/hundratals-fick-avslag-pa-jobbansokan-till-jobb-de-inte-sokt/"
+        }
+      ]
+    },
+    {
+      "theme": "Politik",
+      "title": "Kampanjer vill locka demokrater att ställa upp 2028",
+      "what": "Grupper med namn som Draft Beshear och Run Ro! uppmanar möjliga demokratiska kandidater att gå in i presidentvalet 2028. Om det behövs är en annan fråga.",
+      "means": "Draftkampanjer ska visa att det finns stöd och pengar för en kandidat. Men flera av de tänkta kandidaterna förbereder sig redan. Kentuckys guvernör Andy Beshear har enligt Axios börjat anställa personal. Kampanjerna visar att striden om vem som ska leda partiet efter Trump redan har börjat.",
+      "timeline": [
+        {
+          "d": "Nov 2024",
+          "t": "Trump vinner presidentvalet"
+        },
+        {
+          "d": "Nov 2026",
+          "t": "Mellanårsval i USA"
+        },
+        {
+          "d": "13 dec",
+          "t": "Beshear börjar anställa stab"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/21/multimedia/00pol-draft-2028-02-zjvp/00pol-draft-2028-02-zjvp-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/us/politics/democratic-candidates-2028-draft-campaigns.html"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/13/beshear-hiring-staff-2028-campaign"
+        }
+      ]
+    },
+    {
+      "theme": "Historia",
+      "title": "Grottan där Jesus sägs vara född restaureras, första gången på 600 år",
+      "what": "Grottan under Födelsekyrkan i Betlehem renoveras. Pilgrimer som kommer i jul ser därför mindre av platsen än vanligt.",
+      "means": "Kyrkan delas av flera kristna samfund, och de har länge haft svårt att enas om vem som får röra vad. Därför har grottan stått orörd i århundraden. Kyrkan ovanför har redan renoverats och är världsarv. Arbetet i grottan leds av franciskanerna, som tar hand om flera heliga platser i området.",
+      "timeline": [
+        {
+          "d": "2012",
+          "t": "Födelsekyrkan blir världsarv"
+        },
+        {
+          "d": "2013",
+          "t": "Renoveringen av kyrkan börjar"
+        },
+        {
+          "d": "Feb 2026",
+          "t": "Arbetet i grottan inleds"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/f6204f05-d617-443a-b19e-651d142c37d7.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/varlden/jesus-utpekade-fodelseplats-restaureras/"
+        },
+        {
+          "name": "Vatican News",
+          "url": "https://www.vaticannews.va/en/church/news/2026-01/grotto-nativity-bethlehem-restoration-christ-birth-holy-land.print.html"
+        }
+      ]
+    },
+    {
+      "theme": "Fotboll",
+      "title": "Sporting säger nej till Evertons bud på Luis Suárez",
+      "what": "Everton har fått nej på ett bud på Sportings colombianske anfallare Luis Suárez. Samtidigt har David Moyes rett ut saken med sin egen anfallare Thierno Barry.",
+      "means": "Everton letar efter mål inför januarifönstret. I söndags sa Moyes offentligt att Barry skulle sluta falla och stå kvar på benen, som en anfallare på 193 centimeter. Nu säger han att de har pratat ut. Enligt portugisiska A Bola var budet på 45 miljoner, men Sporting sa nej.",
+      "timeline": [
+        {
+          "d": "Söndag",
+          "t": "Moyes kritiserar Barry"
+        },
+        {
+          "d": "23 dec",
+          "t": "Sporting säger nej till budet"
+        },
+        {
+          "d": "I går",
+          "t": "Moyes: vi har pratat ut"
+        }
+      ],
+      "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/24062947/GettyImages-2289948824-scaled.jpg",
+      "sources": [
+        {
+          "name": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7887370/2026/12/24/everton-transfer-news-striker-luis-suarez/"
+        }
+      ]
+    },
+    {
+      "theme": "Kultur",
+      "title": "Därför tittar vi på människor som pratar i mikrofoner",
+      "what": "Det mest återkommande i dagens videoflöden är två eller tre personer vid ett bord med var sin mikrofon. Guardian Long Read undersöker varför pratet tagit över.",
+      "means": "Vi lever i en tid av bilder, med Tiktok, Youtube och AI-video. Ändå är den vanligaste bilden en vanlig poddinspelning, som dyker upp om och om igen i flödena. Texten frågar varför just det formatet har tagit över så mycket av det vi tittar på, och vad det säger om oss som publik.",
+      "img": "https://i.guim.co.uk/img/media/1517f6530275b50f14b9dd20bdad7762533e1efb/0_1316_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=8ff9958132ddd5b361afc112841b7bbe",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/news/2026/dec/01/the-rest-is-chat-how-we-became-obsessed-with-watching-people-talk"
+        }
+      ]
     }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/25/multimedia/25in-russia-new-cpzh/25in-russia-new-cpzh-mediumSquareAt3X.jpg",
-   "sources": [
+  ],
+  "quiz": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html"
+      "q": "Vad sa Finlands president om farkosten som sköts ned?",
+      "a": [
+        "Troligen rysk, men inte avsiktlig attack",
+        "En ukrainsk robot som kommit ur kurs",
+        "En rysk drönare utan sprängladdning"
+      ],
+      "r": 0
     },
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html"
+      "q": "Varför ser pilgrimer i Betlehem mindre av grottan i år?",
+      "a": [
+        "Den är stängd på grund av kriget",
+        "Kyrkan har sålts till en stiftelse",
+        "Den restaureras för första gången på 600 år"
+      ],
+      "r": 2
     },
     {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/sanna-toren-bjorling-skuggkriget-har-blivit-dodligt/"
+      "q": "Vad hade TV 2 gjort mot komikern Rasmus Wallbridge?",
+      "a": [
+        "Sparkat honom mitt i en inspelning",
+        "Låtit 149 personer lura honom i månader",
+        "Klippt bort honom ur en julshow"
+      ],
+      "r": 1
     }
-   ]
-  },
-  {
-   "theme": "Sverige",
-   "title": "Skjutningarna har halverats för andra året i rad",
-   "what": "Antalet skottlossningar i Sverige har halverats igen, visar DN:s genomgång. Kriminologen Manne Gerell är förvånad över hur snabbt det gått.",
-   "means": "År 2022 var rekordåret med 391 skjutningar och 62 döda enligt polisen. Sedan dess har politiken svarat med hårdare straff, fler poliser och nya verktyg som hemliga tvångsmedel. Leif GW Persson säger till DN att priset blir högt: en nattväktarstat där polis, kriminalvård och militär prioriteras före allt annat.",
-   "timeline": [
-    {
-     "d": "2022",
-     "t": "Rekord: 391 skjutningar, 62 döda"
-    },
-    {
-     "d": "2025",
-     "t": "Skjutningarna minskar kraftigt"
-    },
-    {
-     "d": "2026",
-     "t": "Halverat igen"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/890324e3-6c3c-4676-8a9e-54b84aa3f191.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/skjutningarna-rasar-det-har-gatt-snabbt/"
-    },
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/leif-gw-persson-det-kommer-att-bli-en-nattvaktarstat-allt-annat-skiter-vi-i/"
-    }
-   ]
-  },
-  {
-   "theme": "Samhälle",
-   "title": "I dag stänger London all kollektivtrafik, som varje juldag",
-   "what": "Tunnelbana, bussar och tåg står still i London hela juldagen. New York och Paris kör i stället med helgtidtabell.",
-   "means": "Avstängningen är en gammal tradition och används ofta för underhåll när ingen reser. Men staden stannar inte helt. Sjuksköterskor, poliser och andra som arbetar måste ta sig fram på egen hand, med cykel, taxi eller till fots. New York Times har följt några av dem genom en tyst stad.",
-   "timeline": [
-    {
-     "d": "1863",
-     "t": "Världens första tunnelbana öppnar i London"
-    },
-    {
-     "d": "I går",
-     "t": "Trafiken trappas ned under kvällen"
-    },
-    {
-     "d": "I dag",
-     "t": "Ingen kollektivtrafik alls"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-london-xmas-qtfp/25xp-london-xmas-qtfp-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html"
-    }
-   ]
-  },
-  {
-   "theme": "Teknik",
-   "title": "Kina jagar Taiwans chip med spioner, bulvanbolag och smuggling",
-   "what": "Kina lockar Taiwans ingenjörer och försöker komma åt landets chip genom värvning, smuggling och spionage. Det visar en granskning i New York Times.",
-   "means": "Taiwan tillverkar de mest avancerade chipen i världen, och USA:s exportregler stänger Kina ute från dem. Kina försöker ta sig runt reglerna. Kinesiska bolag har gömt sig bakom taiwanesiska fasader för att anställa ingenjörer, och Taiwan har inlett över 160 utredningar sedan 2020. I går sa Trump att han skriver under en ny lag om AI-chip.",
-   "timeline": [
-    {
-     "d": "2020",
-     "t": "Taiwan börjar utreda dolda kinesiska bolag"
-    },
-    {
-     "d": "Mars 2025",
-     "t": "Taiwan utreder bolag som värvat ingenjörer"
-    },
-    {
-     "d": "I går",
-     "t": "Trump lovar skriva under chiplagen"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-china-taiwan-chips-01-kczm/25int-china-taiwan-chips-01-kczm-mediumSquareAt3X-v2.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html"
-    }
-   ]
-  },
-  {
-   "theme": "Film",
-   "title": "Harry Potter har premiär som tv-serie, DN:s recensent är förtjust",
-   "what": "HBO:s Harry Potter-serie har premiär i dag. DN:s Helena Lindblad har sett två avsnitt och tycker att förtrollningen håller.",
-   "means": "Serien är mörkare, mer detaljrik och närmare boken än filmerna, skriver Lindblad. Planen är en säsong per bok, och den första bygger på De vises sten. Inför premiären har fansen varit kluvna, bland annat på grund av JK Rowlings uttalanden om transpersoner. Rowling är med som producent.",
-   "timeline": [
-    {
-     "d": "2001",
-     "t": "Första filmen har premiär"
-    },
-    {
-     "d": "Mars 2026",
-     "t": "Första trailern, juldagen blir premiär"
-    },
-    {
-     "d": "I dag",
-     "t": "Serien har premiär på HBO Max"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/b644591e-8072-4e19-a5b1-774e1f69d303.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/kultur/sa-bra-ar-nya-harry-potter-serien/"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Japan betalar 50 procent mer för USA:s soldater",
-   "what": "Japan lovar en rekordhöjning av vad landet betalar för de amerikanska trupperna, under fem år framåt. Beskedet kommer efter hårt tryck från Trumpregeringen.",
-   "means": "Omkring 55 000 amerikanska soldater finns i Japan, fler än i något annat land. Trump har krävt att Japan betalar betydligt mer, och höjningen kommer trots att landet har en av världens största statsskulder. Nyligen beslutade Japan också om en kraftigt höjd försvarsbudget, med Kina som främsta skäl.",
-   "timeline": [
-    {
-     "d": "1960",
-     "t": "Säkerhetsavtalet med USA skrivs"
-    },
-    {
-     "d": "2022",
-     "t": "Nuvarande avtal om kostnaderna"
-    },
-    {
-     "d": "I dag",
-     "t": "Japan lovar betala 50 procent mer"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-japan-us-troops-bmlz/25int-japan-us-troops-bmlz-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html"
-    }
-   ]
-  },
-  {
-   "theme": "Vetenskap",
-   "title": "Russell Targ är död, laserfysikern som letade efter tankeseende",
-   "what": "Fysikern Russell Targ har dött, 92 år gammal. Han forskade på laser men blev känd för försök med ”remote viewing”, att se på avstånd med tanken.",
-   "means": "På 1970-talet ledde Targ och Harold Puthoff försök vid Stanford Research Institute med pengar från CIA. Han hävdade att metoden hjälpte till att hitta en dold sovjetisk anläggning och Patty Hearsts kidnappare. Programmet fortsatte i olika former tills det lades ned 1995, då en utvärdering inte fann att det gav användbar information.",
-   "timeline": [
-    {
-     "d": "1972",
-     "t": "Försöken börjar vid SRI"
-    },
-    {
-     "d": "1995",
-     "t": "Programmet läggs ned"
-    },
-    {
-     "d": "2026",
-     "t": "Targ dör, 92 år"
-    }
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/25/us/russell-targ-dead.html"
-    }
-   ]
-  },
-  {
-   "theme": "Ekonomi",
-   "title": "Volvo Cars: Kinas förluster får betalas i Kina",
-   "what": "Volvo Cars har inte råd att täcka förlusterna i Kina med vinster från Europa, säger vd Håkan Samuelsson till DN. Besparingarna blir dessutom större än utlovat.",
-   "means": "Förlusterna ska i stället täckas lokalt av den kinesiske huvudägaren Geely, som köpte Volvo Cars av Ford 2010. Bolaget pressas av USA:s tullar och av billigare kinesiska elbilar. Samuelsson kom tillbaka som vd 2025 och har sedan dess skurit ned kraftigt, bland annat på kontoren.",
-   "timeline": [
-    {
-     "d": "2010",
-     "t": "Geely köper Volvo Cars av Ford"
-    },
-    {
-     "d": "2025",
-     "t": "Samuelsson tillbaka som vd"
-    },
-    {
-     "d": "Dec 2026",
-     "t": "Större sparpaket än aviserat"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/5ac1d544-8539-416b-897d-38ab8dd2f729.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/ekonomi/volvo-cars-vd-om-forlusterna-i-kina-maste-losas-lokalt/"
-    }
-   ]
-  },
-  {
-   "theme": "Musik",
-   "title": "All I want for Christmas is you har dragit in över en miljard kronor",
-   "what": "Mariah Careys jullåt från 1994 har gett minst 103 miljoner dollar. Varje år ger den henne 2,7 till 3,3 miljoner dollar, enligt branschanalytiker.",
-   "means": "Låten är ett exempel på hur strömning har ändrat musikekonomin. Varje december spelas samma låtar miljontals gånger, och pengarna kommer tillbaka år efter år. Careys låt nådde första plats på Billboardlistan först 2019, 25 år efter att den släpptes. Exakt hur mycket hon själv tjänar går inte att fastställa.",
-   "timeline": [
-    {
-     "d": "1994",
-     "t": "Låten släpps"
-    },
-    {
-     "d": "2019",
-     "t": "Etta på Billboard för första gången"
-    },
-    {
-     "d": "2026",
-     "t": "Totalt över en miljard kronor"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/7e0fe620-1835-48c5-b50c-1f45be8cfdb3.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/over-en-miljard-pa-32-ar-sa-blev-mariah-careys-jullat-en-evig-kassako/"
-    }
-   ]
-  },
-  {
-   "theme": "Ekonomi",
-   "title": "Pommes frites-arvtagerska stämmer familjen bakom McCain",
-   "what": "Eleanor McCain vill sälja sin andel i McCain Foods, världens största tillverkare av pommes frites, och har gått till domstol. Familjen motsätter sig det.",
-   "means": "Hennes andel på knappt nio procent värderas till över en miljard dollar. McCain grundades 1957 i New Brunswick i Kanada av bröderna McCain, bland dem Harrison och Wallace. Eleanor är Harrisons dotter. Bolaget ägs fortfarande av familjen, och striden visar hur svårt det kan vara att lämna ett familjeföretag.",
-   "timeline": [
-    {
-     "d": "1957",
-     "t": "Bröderna McCain startar bolaget"
-    },
-    {
-     "d": "1990-tal",
-     "t": "Bröderna grälar om vem som ska leda"
-    },
-    {
-     "d": "Dec 2026",
-     "t": "Eleanor McCain går till domstol"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/25/world/25int-canada-mccain/25int-canada-mccain-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html"
-    }
-   ]
-  },
-  {
-   "theme": "Fotboll",
-   "title": "Liverpool vill hämta Betis sportchef Manu Fajardo",
-   "what": "Liverpool arbetar på att anställa Manu Fajardo från Real Betis som teknisk direktör. Klubben vill vara klar före sommarens transferfönster 2027.",
-   "means": "Fajardo är högt värderad för sitt arbete med Betis trupp, och både Rangers och AC Milan har tidigare visat intresse. Som teknisk direktör skulle han arbeta med värvningar och scouting. Han har kontrakt med Betis till 2030, så en övergång kräver att klubbarna kommer överens.",
-   "timeline": [
-    {
-     "d": "2024",
-     "t": "Richard Hughes blir Liverpools sportchef"
-    },
-    {
-     "d": "Tidigare",
-     "t": "Betis förlänger med Fajardo till 2030"
-    },
-    {
-     "d": "I går",
-     "t": "Liverpool vill anställa honom"
-    }
-   ],
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/23100342/GettyImages-2293208450-scaled.jpg",
-   "sources": [
-    {
-     "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7885813/2026/12/24/liverpool-technical-director-manu-fajardo-betis/"
-    }
-   ]
-  },
-  {
-   "theme": "Vetenskap",
-   "title": "Varför liknar fysikens ekvationer varandra?",
-   "what": "Samma slags ekvationer dyker upp i helt olika delar av fysiken. Quanta Magazine undersöker varför naturen tycks rimma.",
-   "means": "Gravitationen och den elektriska kraften avtar båda med kvadraten på avståndet. Ljud, ljus och vattenvågor beskrivs av nästan samma vågekvation. Ibland är likheten en slump, ibland pekar den på en djupare sanning. Och ibland beror den på oss själva: vi väljer enkla förenklingar, och de enklaste ser ofta likadana ut.",
-   "img": "https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Default.webp",
-   "sources": [
-    {
-     "name": "Quanta Magazine",
-     "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/"
-    }
-   ]
-  }
- ],
- "quiz": [
-  {
-   "q": "Varför stänger London kollektivtrafiken på juldagen, till skillnad från Paris?",
-   "a": [
-    "En strejk bland förarna",
-    "En gammal tradition, tid för underhåll",
-    "Ett nytt sparbeslut"
-   ],
-   "r": 1
-  },
-  {
-   "q": "Vem ska enligt Volvo Cars vd täcka bolagets förluster i Kina?",
-   "a": [
-    "Vinsterna i Europa",
-    "Svenska staten",
-    "Kinesiske huvudägaren Geely"
-   ],
-   "r": 2
-  },
-  {
-   "q": "Vilka länder nämns som Serbiens föregångare i oron över Ryssland?",
-   "a": [
-    "Armenien och Moldavien",
-    "Ungern och Slovakien",
-    "Georgien och Vitryssland"
-   ],
-   "r": 0
-  }
- ]
+  ]
 }
