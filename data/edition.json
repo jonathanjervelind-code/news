@@ -1,394 +1,395 @@
 {
- "date": "2026-12-26",
- "slot": "lunch",
- "items": [
-  {
-   "theme": "Världen",
-   "title": "Rysslands krigsdöda kommer från byar långt från Moskva",
-   "what": "Tusentals ryska soldater som dött i Ukraina kommer från fattiga och avlägsna delar av landet. NYT har besökt byar där förlusterna har satt djupa spår.",
-   "means": "I Moskva och S:t Petersburg märks kriget lite i vardagen. Rekryteringen sker i stället där lönerna är låga och värvningspengarna lockar. Minoritetsfolk i Sibirien har drabbats hårt. Det gör kriget lättare att hålla igång för Kreml, eftersom de som betalar priset har lite inflytande.",
-   "timeline": [
+  "date": "2026-12-26",
+  "slot": "kvall",
+  "items": [
     {
-     "d": "Feb 2022",
-     "t": "Ryssland inleder den fullskaliga invasionen"
+      "theme": "Världen",
+      "title": "Netanyahu kallar till ny protest mot Eisenkots regering",
+      "what": "Tusentals anhängare till Benjamin Netanyahu väntas demonstrera i Tel Aviv i kväll. Förra lördagens protest slutade i kravaller, och polisen har fördubblat styrkorna.",
+      "means": "Netanyahu förlorade makten för drygt två veckor sedan och har lovat att fälla den nya regeringen. Protesterna har flera gånger riktats mot den arabiska minoriteten och blivit våldsamma. Netanyahu säger att den som använder våld inte är en av dem. Frågan är hur långt han kan driva gatan utan att förlora kontrollen över den.",
+      "timeline": [
+        {
+          "d": "10 dec",
+          "t": "Eisenkots regering godkänns i Knesset"
+        },
+        {
+          "d": "19 dec",
+          "t": "Protest i Tel Aviv blir kravaller, 45 gripna"
+        },
+        {
+          "d": "I kväll",
+          "t": "Ny protest, polisen fördubblar styrkorna"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-jbcm/26int-israel-protests-jbcm-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
+        },
+        {
+          "name": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/tens-of-thousands-rally-against-government-in-tel-aviv-29-cops-hurt-over-20-protesters-arrested/"
+        }
+      ]
     },
     {
-     "d": "Sep 2022",
-     "t": "Delvis mobilisering, tusentals flyr landet"
+      "theme": "Sverige",
+      "title": "Centerkvinnorna trappar upp motståndet mot partiets högersväng",
+      "what": "Centerkvinnorna har blivit en symbol för dem i C som är emot regeringssamarbetet. Nu tänker de sätta hård press på partiledningen.",
+      "means": "Centern gick i november in i Kristerssons regering, som är beroende av SD. ”Partiets beslut har gjort mig till en lögnare”, säger en lokal företrädare till DN. Fyra av tio C-väljare ångrar sin röst, enligt DN/Ipsos. När kvinnoförbundet går emot ledningen blir det svårare för Elisabeth Thand Ringqvist att hålla ihop partiet.",
+      "timeline": [
+        {
+          "d": "13 sep",
+          "t": "Riksdagsval utan tydlig vinnare"
+        },
+        {
+          "d": "30 nov",
+          "t": "C släpper fram Kristersson, sju säger nej"
+        },
+        {
+          "d": "I dag",
+          "t": "Centerkvinnorna växlar upp protesterna"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/c7ed5c6a-db75-4623-b743-79e821a6a470.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sverige/oro-i-c-over-framtiden-partiets-beslut-har-gjort-mig-till-en-lognare/"
+        }
+      ]
     },
     {
-     "d": "I går",
-     "t": "Anfall mot Kiev direkt när julvapenvilan slutar"
+      "theme": "Klimat",
+      "title": "Trump höll kolkraftverk öppet, grannarna oroar sig för sina brunnar",
+      "what": "En damm med kolaska vid ett kraftverk har i åratal läckt metaller till grundvattnet. Eftersom Trump tvingat verket att fortsätta kan stängningen av dammen dröja till 2031.",
+      "means": "Kolaska är det som blir kvar när kol bränns. Den innehåller tungmetaller som arsenik och bly, och förvaras ofta i öppna dammar. Trumpregeringen har med nödbeslut tvingat flera kolkraftverk att drivas vidare, med hänvisning till elbehovet. För grannar som tar sitt dricksvatten ur egna brunnar betyder det fler år med risk.",
+      "timeline": [
+        {
+          "d": "2015",
+          "t": "USA inför regler för kolaska"
+        },
+        {
+          "d": "Maj 2025",
+          "t": "Första nödbeslutet håller ett kolverk öppet"
+        },
+        {
+          "d": "I dag",
+          "t": "Grannar fruktar för grundvattnet"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/23/multimedia/23CLI-POLLUTION-COAL-ASH-stillpromo-hgwv/23CLI-POLLUTION-COAL-ASH-stillpromo-hgwv-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/climate/trump-kept-a-coal-plant-open-now-its-neighbors-fear-for-their-wells.html"
+        },
+        {
+          "name": "Canary Media",
+          "url": "https://www.canarymedia.com/articles/fossil-fuels/trump-coal-plant-orders-retiring-map"
+        }
+      ]
+    },
+    {
+      "theme": "USA",
+      "title": "Rekordmånga gånger tvingade kongressledamöter fram omröstningar",
+      "what": "Med namninsamlingar bland ledamöterna har demokrater och utbrytande republikaner tagit över representanthusets dagordning. Det har hänt fler gånger än någonsin under en mandatperiod.",
+      "means": "Talmannen styr normalt vad som röstas om. Men om 218 ledamöter skriver under en så kallad discharge petition måste förslaget upp ändå. Metoden gav sällan något förr. Nu har den tvingat fram omröstningar om Epsteinakterna, sjukvårdsstöd och skydd för haitier. Det visar hur svag talman Mike Johnsons grepp om sin knappa majoritet är.",
+      "timeline": [
+        {
+          "d": "Jan 2025",
+          "t": "Republikanerna får knapp majoritet"
+        },
+        {
+          "d": "Nov 2025",
+          "t": "Omröstning om Epsteinakterna tvingas fram"
+        },
+        {
+          "d": "2026",
+          "t": "Rekordmånga omröstningar mot ledningens vilja"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/24/multimedia/00dc-petitions-zkbg/00dc-petitions-zkbg-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.kunc.org/npr-news/2026-01-05/a-once-rare-legislative-tool-is-causing-headaches-for-mike-johnson"
+        }
+      ]
+    },
+    {
+      "theme": "Vetenskap",
+      "title": "Kan maten påverka den psykiska hälsan? Forskarna vet inte än",
+      "what": "Psykiatriker blir allt mer intresserade av om kosten kan försämra eller förbättra psykisk hälsa. Men beläggen är långt ifrån säkra, skriver NYT.",
+      "means": "Fältet kallas nutritionspsykiatri. Små studier har antytt att medelhavskost kan lindra depression och att ketogen kost kan hjälpa vid svåra psykiska sjukdomar. Men studierna är få och ofta korta, och det är svårt att skilja kostens effekt från resten av livet. Därför varnar forskare för att lova för mycket innan större försök är gjorda.",
+      "timeline": [
+        {
+          "d": "2017",
+          "t": "Studie: medelhavskost lindrar depression"
+        },
+        {
+          "d": "2020-talet",
+          "t": "Försök med ketogen kost inom psykiatrin"
+        },
+        {
+          "d": "I dag",
+          "t": "NYT: lovande men inte bevisat"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/29/science/22SCI-Aftab-Metabolism/22SCI-Aftab-Metabolism-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/science/can-diet-weaken-or-strengthen-mental-health.html"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nutritional_psychiatry"
+        }
+      ]
+    },
+    {
+      "theme": "Analys",
+      "title": "Skyddet för civila i krig urholkas när fler mål kallas ”dubbla”",
+      "what": "Krigförande länder kallar allt fler civila mål för ”dubbla”, eftersom de också kan ha militär nytta. Därmed kringgås regler som skyddat civila i decennier.",
+      "means": "Krigets lagar tillåter bara anfall mot militära mål. Ett elnät eller en bro kan ofta användas av både civila och militärer. Ju bredare den kategorin blir, desto mer kan bombas lagligt på papperet. FN:s kommission har kallat Rysslands drönaranfall mot Ukrainas energi för krigsbrott, men liknande argument används i flera krig.",
+      "timeline": [
+        {
+          "d": "1949",
+          "t": "Genèvekonventionerna skyddar civila"
+        },
+        {
+          "d": "1977",
+          "t": "Tilläggsprotokoll definierar militära mål"
+        },
+        {
+          "d": "Nov 2026",
+          "t": "FN: ryska anfall mot elnätet är krigsbrott"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/06/multimedia/00IRAN-DUALUSETARGETS-01-wgzj/00IRAN-DUALUSETARGETS-01-wgzj-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html"
+        },
+        {
+          "name": "Yale Law Journal",
+          "url": "https://yalelawjournal.org/article/the-dangerous-rise-of-dual-use-objects-in-war"
+        }
+      ]
+    },
+    {
+      "theme": "Världen",
+      "title": "Norska kungahusets svåra år: våldtäktsdom, Epstein och kungens död",
+      "what": "2026 blev ett mardrömsår för Norges kungahus, skriver DN. Det började med Epsteinfilerna och rättegången mot kronprinsessans son och följdes av sjukdom och dödsfall.",
+      "means": "Marius Borg Høiby dömdes i juni till fyra års fängelse för bland annat våldtäkt. Kronprinsessan Mette-Marits kontakter med Jeffrey Epstein kom fram i amerikanska dokument. I augusti dog kung Harald, 89 år, och Haakon blev kung. Kungahuset har länge haft starkt stöd i Norge, men året har prövat det.",
+      "timeline": [
+        {
+          "d": "Jan 2026",
+          "t": "Epsteinfilerna når kronprinsessan"
+        },
+        {
+          "d": "15 juni",
+          "t": "Høiby döms till fyra års fängelse"
+        },
+        {
+          "d": "28 aug",
+          "t": "Kung Harald dör, Haakon blir kung"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/67a2c0da-e158-4c04-a31d-4e3aed763f5e.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/varlden/norska-kungahusets-mardromsar-valdtaktsdom-och-dodsfall/"
+        },
+        {
+          "name": "NPR",
+          "url": "https://npr.org/2026/08/28/nx-s1-5947778/norways-king-harald-v-dies-king-haakon-viii"
+        }
+      ]
+    },
+    {
+      "theme": "Samhälle",
+      "title": "Byarna i Frankrike förlorar sina barer, en by vill öppna igen",
+      "what": "Nästan 20 000 barer och tabacs stängde i Frankrike mellan 2002 och 2022. En by i västra Frankrike försöker få tillbaka sin.",
+      "means": "Byns bar har länge varit platsen där man träffas, köper tidningen och hör vad som hänt. När den stänger försvinner en mötesplats, särskilt för äldre som bor ensamma. En orsak är att landsbygden förlorar invånare. Sedan 2019 har ett franskt projekt hjälpt byar att öppna nya kaféer.",
+      "timeline": [
+        {
+          "d": "2002–2022",
+          "t": "Nästan 20 000 barer och tabacs stänger"
+        },
+        {
+          "d": "2019",
+          "t": "Projekt ska öppna kaféer på landsbygden"
+        },
+        {
+          "d": "I dag",
+          "t": "Byn som vill ha tillbaka sin bar"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-france-bars-dispatch-01-cvbl/26int-france-bars-dispatch-01-cvbl-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html"
+        }
+      ]
+    },
+    {
+      "theme": "Film",
+      "title": "Johnny Flynn, den blyge skådespelaren som spelar skurkar",
+      "what": "Johnny Flynn beskrivs som stillsam och vänlig. Ändå har han slagit igenom som skurk i Mobland och som Lucius Malfoy i nya Harry Potter-serien.",
+      "means": "Flynn är också musiker och har länge varit mer känd i Storbritannien än utanför. Rollen som Lucius Malfoy, Dracos kalle far, spelades i filmerna av Jason Isaacs, som har gett Flynn sitt gillande. Serien följer böckerna närmare än filmerna, och Flynn har sagt att den ger Malfoy en ny bakgrund.",
+      "timeline": [
+        {
+          "d": "2001",
+          "t": "Första Harry Potter-filmen har premiär"
+        },
+        {
+          "d": "2025",
+          "t": "Flynn spelar i Mobland"
+        },
+        {
+          "d": "25 dec",
+          "t": "Harry Potter-serien har premiär på HBO"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/27/multimedia/26ST-JOHNNY-FLYNN-promo-tvkj/26ST-JOHNNY-FLYNN-promo-tvkj-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html"
+        },
+        {
+          "name": "Slashfilm",
+          "url": "https://slashfilm.com/2355788/johnny-flynn-lucius-malfoy-harry-potter-hbo-tv-series-first-look"
+        }
+      ]
+    },
+    {
+      "theme": "Sport",
+      "title": "Dart-VM lockar allt fler tittare, med nya stjärnor på scenen",
+      "what": "Intresset för dart-VM i London växer snabbt i många länder. DN:s Johan Croneman kallar det den ultimata tv-sporten.",
+      "means": "VM spelas i Alexandra Palace kring jul och nyår, med en publik som klär ut sig och sjunger. I år har 22-åriga Beau Greaves vunnit med en stor vändning mot en man, och 17-åriga Archie Self har gått vidare. Sporten har blivit större sedan Luke Littler slog igenom som tonåring och drog in nya, unga tittare.",
+      "timeline": [
+        {
+          "d": "2008",
+          "t": "PDC:s VM flyttar till Alexandra Palace"
+        },
+        {
+          "d": "Jan 2024",
+          "t": "16-årige Littler når VM-finalen"
+        },
+        {
+          "d": "20 dec",
+          "t": "Beau Greaves vinner i VM"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/743370f0-7042-4d13-9d39-436d7531462f.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sport/johan-croneman-damstjarnan-lyfter-taket-och-japanen-storgrater-dart-vm-ar-den-ultimata-tv-sporten/"
+        },
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/darts/news/13626166/world-darts-championship-beau-greaves-delivers-epic-comeback-win-as-luke-littler-breezes-through-at-alexandra-palace"
+        }
+      ]
+    },
+    {
+      "theme": "Fotboll",
+      "title": "Villa slog Leeds efter självmål, Garnacho vill lämna klubben",
+      "what": "Aston Villa vann med 2–0 mot Leeds på annandagen, det första målet ett självmål av Ilia Gruev. Efter matchen sa Unai Emery att Alejandro Garnacho bett att få lämna.",
+      "means": "Det var Villas tredje raka seger. Garnacho är utlånad från Chelsea men har inte varit med i matchtruppen de senaste åtta matcherna. Transferfönstret öppnar på nyårsdagen, så lånet kan avbrytas redan i januari. Villa har nu gått obesegrade en längre tid.",
+      "timeline": [
+        {
+          "d": "Aug 2025",
+          "t": "Garnacho går från United till Chelsea"
+        },
+        {
+          "d": "Hösten",
+          "t": "Utlånad till Villa, utanför truppen"
+        },
+        {
+          "d": "I dag",
+          "t": "Villa–Leeds 2–0, Garnacho vill bort"
+        }
+      ],
+      "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/26105130/garnacho-dec-26-e1798300320584.jpg",
+      "sources": [
+        {
+          "name": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7889321/2026/12/26/alejandro-garnacho-villa-emery/"
+        },
+        {
+          "name": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7884595/2026/12/26/aston-villa-2-leeds-united-0-gruev-jackson/"
+        }
+      ]
+    },
+    {
+      "theme": "Samhälle",
+      "title": "Gangstern som styr från fängelset och blivit en ikon i Indien",
+      "what": "Lawrence Bishnoi har suttit i högsäkerhetsfängelse i över tio år. Ändå kopplas han till flera uppmärksammade mord, i Indien och ända bort i Kanada.",
+      "means": "Guardians Long Read försöker förklara hur makten kan bestå bakom murarna. Bishnoi började i studentpolitiken och byggde ett nätverk som han enligt utredare styr inifrån fängelset. Hans gäng kopplas bland annat till mordet på rapparen Sidhu Moose Wala. Kanada har anklagat indiska agenter för att använda gänget, något Indien förnekar.",
+      "timeline": [
+        {
+          "d": "Maj 2022",
+          "t": "Rapparen Sidhu Moose Wala mördas"
+        },
+        {
+          "d": "Okt 2024",
+          "t": "Kanada: indiska agenter använde gänget"
+        },
+        {
+          "d": "Sep 2025",
+          "t": "Kanada terrorstämplar Bishnoigänget"
+        }
+      ],
+      "img": "https://i.guim.co.uk/img/media/eae6e469b2f59e6fb742b53f0bfeff7f775676b6/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=41b0f40d3f11e6ad3e887e80c88159fe",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/news/audio/2026/dec/25/best-of-2026-lawrence-is-karma-the-gangster-who-became-an-icon-of-modis-india-podcast"
+        }
+      ]
     }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-russia-toll-01-bqvp/26int-russia-toll-01-bqvp-mediumSquareAt3X.jpg",
-   "sources": [
+  ],
+  "quiz": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html"
+      "q": "Hur kan ledamöter tvinga fram en omröstning som talmannen inte vill ha?",
+      "a": [
+        "Genom att 218 ledamöter skriver under",
+        "Genom ett beslut i Högsta domstolen",
+        "Genom att presidenten begär det"
+      ],
+      "r": 0
     },
     {
-     "name": "PBS News",
-     "url": "https://www.pbs.org/newshour/amp/show/russias-ethnic-minorities-disproportionately-conscripted-to-fight-the-war-in-ukraine"
+      "q": "Varför kan stängningen av kolaskdammen dröja till 2031?",
+      "a": [
+        "Grannarna har stämt bolaget",
+        "Trump tvingade verket att drivas vidare",
+        "Kolet har tagit slut"
+      ],
+      "r": 1
+    },
+    {
+      "q": "Vad betyder att ett mål kallas ”dubbelt” i ett krig?",
+      "a": [
+        "Det har anfallits två gånger",
+        "Det ligger på två länders mark",
+        "Det kan ha både civil och militär nytta"
+      ],
+      "r": 2
     }
-   ]
-  },
-  {
-   "theme": "Sverige",
-   "title": "Svensk rapport kartlägger Rysslands maskin för desinformation",
-   "what": "En svensk rapport visar att Rysslands desinformation har vuxit kraftigt på tio år och drivs som ett modernt företag. Rapporten ligger till grund för nya sanktioner från EU.",
-   "means": "Målen är enligt rapporten tre: bryta ned Ukraina, påverka Europa och forma den egna befolkningen. EU har på senare år börjat straffa inte bara enskilda propagandister utan hela apparaten bakom. Att en svensk kartläggning används visar att informationspåverkan nu räknas som en del av säkerhetspolitiken.",
-   "timeline": [
-    {
-     "d": "2022",
-     "t": "Sverige inrättar Psykologiska försvaret"
-    },
-    {
-     "d": "2024",
-     "t": "EU börjar sanktionera ryska hybridhot"
-    },
-    {
-     "d": "Dec 2026",
-     "t": "Ny rapport blir underlag för sanktioner"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/5b3d20d5-4023-4a08-86ec-b57c026c2e33.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/rapport-harifran-kommer-den-ryska-desinformationen/"
-    },
-    {
-     "name": "EEAS",
-     "url": "https://www.eeas.europa.eu/eeas/new-joint-report-exposes-desperate-russian-attempts-derail-ukraine’s-journey-towards-eu-membership_en"
-    }
-   ]
-  },
-  {
-   "theme": "USA",
-   "title": "Rubio och Trump ser historien som de starkas seger",
-   "what": "Utrikesminister Marco Rubio driver tanken att västländer bara kan agera om de är stolta över sin historia av erövring. NYT granskar hur idén formar USA:s politik.",
-   "means": "Synen ger ett historiskt stöd åt en politik som vill vidga USA:s makt, från Venezuela till hoten mot Kuba. Rubio har talat om västerländsk civilisation i Europa och hemma. Kritiker menar att den tonar ned folkrätt och mänskliga rättigheter. Anhängare ser den som ett svar på en självkritik de menar gjort väst svagt.",
-   "timeline": [
-    {
-     "d": "Feb 2026",
-     "t": "Rubio talar om gemensamt arv i München"
-    },
-    {
-     "d": "Okt 2026",
-     "t": "Rubio: bara det kristna väst byggde detta"
-    },
-    {
-     "d": "I dag",
-     "t": "NYT granskar idéerna bakom politiken"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/11/01/multimedia/01dc-rubio-history-czqp/01dc-rubio-history-czqp-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html"
-    },
-    {
-     "name": "Axios",
-     "url": "https://www.axios.com/2026/02/15/marco-rubio-maga-foreign-policy-munich"
-    }
-   ]
-  },
-  {
-   "theme": "Ekonomi",
-   "title": "Fler köper second hand, men mer av det skänkta blir sopor",
-   "what": "Andrahandsmarknaden växer kraftigt, men välgörenhetens butiker hamnar i kläm. Konkurrensen om de finaste plaggen ökar, samtidigt som en större del av gåvorna är skräp.",
-   "means": "Fler säljer själva sina bästa kläder på nätet, och kvar till insamlingen blir billigt och slitet mode. Det kostar pengar att sortera och bli av med det. Organisationer som Stockholms stadsmission måste därför ändra sin affärsmodell. Samtidigt ökar svenskarnas köp av nya kläder igen.",
-   "timeline": [
-    {
-     "d": "2025",
-     "t": "Textil ska samlas in separat i hela EU"
-    },
-    {
-     "d": "Sep 2026",
-     "t": "Textilkonsumtionen ökar igen i Sverige"
-    },
-    {
-     "d": "I dag",
-     "t": "Insamlarna larmar om växande avfall"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/c3e6a14c-2f46-4287-8ff0-e4d61a31cf27.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/ekonomi/avfallsberget-vaxer-nar-kampen-om-vardefulla-plagg-okar/"
-    },
-    {
-     "name": "Naturvårdsverket",
-     "url": "https://www.naturvardsverket.se/om-oss/aktuellt/nyheter-och-pressmeddelanden/2026/september/textilkonsumtionen-okar-igen/"
-    }
-   ]
-  },
-  {
-   "theme": "Politik",
-   "title": "Serbiens studentkandidat vill inte skylla sprängning på Ryssland",
-   "what": "Radomir Saičić, studentrörelsens kandidat och favorit i söndagens presidentval, säger att det är för tidigt att peka ut Ryssland. USA menar att rysk underrättelsetjänst låg bakom.",
-   "means": "Saičić är kemiprofessor och ny i politiken. Han lyfts fram av rörelsen som växte ur protesterna efter olyckan i Novi Sad. Försiktigheten visar hur svårt Serbien har det mellan EU och sin gamla vän Ryssland. Många serber ser fortfarande Moskva som en allierad.",
-   "timeline": [
-    {
-     "d": "Nov 2024",
-     "t": "Tak rasar i Novi Sad, protester börjar"
-    },
-    {
-     "d": "Nov 2026",
-     "t": "Studenterna utser Saičić till kandidat"
-    },
-    {
-     "d": "Söndag",
-     "t": "Serbien väljer president"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/3a7209aa-1ccb-4a35-a701-78f0c779019d.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/studentlistan-for-tidigt-att-peka-pa-ryssland/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/27/serbias-student-led-movement-nominates-chemistry-professor-for-presidency"
-    }
-   ]
-  },
-  {
-   "theme": "Teknik",
-   "title": "Hårdare chipregler kan ge USA två månaders försprång i AI",
-   "what": "Nya exportregler och hårdare tag mot smuggling kan öka USA:s ledning över Kina i AI med nästan två månader. Det visar en analys av NYT och experter.",
-   "means": "Två månader låter lite, men i AI går utvecklingen så fort att det räknas. Reglerna kom efter Nvidiaskandalen, där avancerade chip nådde Kina via mellanhänder. Kina svarar med egna chip och med att värva ingenjörer från Taiwan. Försprånget beror alltså lika mycket på hur väl reglerna följs.",
-   "timeline": [
-    {
-     "d": "2022",
-     "t": "USA börjar begränsa AI-chip till Kina"
-    },
-    {
-     "d": "Dec 2026",
-     "t": "47 bolag svartlistas efter Nvidiaskandalen"
-    },
-    {
-     "d": "Dec 2026",
-     "t": "Trump skriver under lagen om AI-chip"
-    }
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html"
-    },
-    {
-     "name": "CFR",
-     "url": "https://www.cfr.org/articles/how-china-obtained-billions-of-dollars-of-export-controlled-ai-chips-and-how-to-stop-it"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Bara hälften av Gazas kristna finns kvar",
-   "what": "Julen firades i det tysta bland Gazas kristna i år. Ungefär hälften av de palestinska kristna som bodde där före kriget är kvar.",
-   "means": "Kristna har funnits i Gaza i omkring 2 000 år, sedan kristendomens början. Före kriget var de ungefär tusen personer. Många har flytt, och kyrkor där folk sökt skydd har träffats av israeliska anfall. Vapenvilan har gett lite andrum, men många undrar om församlingen har en framtid.",
-   "timeline": [
-    {
-     "d": "Okt 2023",
-     "t": "Kriget börjar, kyrkor blir skyddsrum"
-    },
-    {
-     "d": "Jul 2025",
-     "t": "Katolska kyrkan i Gaza träffas, döda"
-    },
-    {
-     "d": "Okt 2025",
-     "t": "Vapenvila i Gaza"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-gaza-christians01-photo-khjc/26int-gaza-christians01-photo-khjc-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza"
-    }
-   ]
-  },
-  {
-   "theme": "Samhälle",
-   "title": "Dyra bostäder får fler amerikaner att bo flera generationer ihop",
-   "what": "Höga bostadskostnader gör att fler i USA bor med föräldrar eller barn. Vuxna barn flyttar hem, och äldre föräldrar flyttar in hos sina barn.",
-   "means": "Många bygger om garage eller sätter upp småhus på tomten för att få plats. Sådana extrabostäder kan enligt Pew öka utbudet av bostäder märkbart. Att bo ihop sparar pengar och gör det lättare att ta hand om barnbarn och äldre. Men det kräver också nya regler i kommuner som länge bara tillåtit en villa per tomt.",
-   "timeline": [
-    {
-     "d": "2008",
-     "t": "Finanskrisen får fler att flytta ihop"
-    },
-    {
-     "d": "2021",
-     "t": "Var femte amerikan bor flera generationer ihop"
-    },
-    {
-     "d": "Okt 2026",
-     "t": "Pew: extrabostäder kan öka utbudet"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/25/multimedia/25biz-multigen-housing-cvlb/25biz-multigen-housing-cvlb-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html"
-    },
-    {
-     "name": "Pew",
-     "url": "https://www.pew.org/research-and-analysis/reports/2026/10/accessory-dwelling-units-can-meaningfully-boost-housing-supply"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Pakistan stänger Al Jazeeras kontor i Islamabad",
-   "what": "Pakistan har stängt nyhetskanalen Al Jazeeras kontor i huvudstaden. Myndigheterna hänvisar till regelbrott.",
-   "means": "Stängningen kom efter att regeringen kritiserat hur kanalen bevakade ett dödligt anfall mot ett gruvprojekt. Pakistan har tidigare stängt utländska medier, och Al Jazeera ska ha blockerats redan i augusti. Pressfriheten i landet har länge kritiserats av journalistorganisationer.",
-   "timeline": [
-    {
-     "d": "2018",
-     "t": "Pakistan stänger Radio Free Europes kontor"
-    },
-    {
-     "d": "Aug 2026",
-     "t": "Al Jazeera uppges blockerad i Pakistan"
-    },
-    {
-     "d": "I dag",
-     "t": "Kontoret i Islamabad stängs"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-pakistan-al-jazeera-gvhl/26int-pakistan-al-jazeera-gvhl-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html"
-    }
-   ]
-  },
-  {
-   "theme": "Musik",
-   "title": "Prästen som spelar elektronisk musik på lördag och predikar på söndag",
-   "what": "Den portugisiske prästen Guilherme Peixoto är dj på kvällarna och står i predikstolen på söndagsmorgonen. NYT har följt honom.",
-   "means": "Peixoto är präst i en liten församling i norra Portugal. Han blev känd i hela världen när han spelade inför påvens mässa vid Världsungdomsdagarna i Lissabon. Nu turnerar han på stora festivaler. Han ser musiken som ett sätt att nå unga som sällan går i kyrkan.",
-   "timeline": [
-    {
-     "d": "Aug 2023",
-     "t": "Spelar vid Världsungdomsdagarna i Lissabon"
-    },
-    {
-     "d": "2024",
-     "t": "Turnerar på festivaler i Europa"
-    },
-    {
-     "d": "Dec 2025",
-     "t": "Tar sin musik till Latinamerika"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-Portugal-DJ-01-fpgw/00int-Portugal-DJ-01-fpgw-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/culture/2023/11/10/meet-the-portuguese-village-priest-dj-mixing-edm-with-faith"
-    }
-   ]
-  },
-  {
-   "theme": "Fotboll",
-   "title": "Arsenal jagar Leipzigs Antonio Nusa inför januarifönstret",
-   "what": "Arsenal vill värva den norske yttern Antonio Nusa från RB Leipzig när transferfönstret öppnar. Enligt flera uppgifter finns en principöverenskommelse.",
-   "means": "Nusa är snabb och dribblingsstark, och skulle ge Arteta fler alternativ på kanterna. Även brasilianske Breno Sales nämns. The Athletic går igenom vilka positioner klubben vill förstärka och vilka som kan lämna på lån.",
-   "timeline": [
-    {
-     "d": "2024",
-     "t": "Nusa går från Club Brugge till Leipzig"
-    },
-    {
-     "d": "Nov 2026",
-     "t": "Arsenal uppges säkra på affär i januari"
-    },
-    {
-     "d": "1 jan",
-     "t": "Transferfönstret öppnar"
-    }
-   ],
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/21131844/NusaSales.png",
-   "sources": [
-    {
-     "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7881374/2026/12/26/arsenal-january-transfer-dealsheet-latest-on-antonio-nusa-and-breno-sales-ahead-of-window/"
-    }
-   ]
-  },
-  {
-   "theme": "Historia",
-   "title": "Guinness rekordbok föddes ur ett gräl om en fågel",
-   "what": "Guinness World Records började som ett sätt att avgöra pubgräl. I dag tjänar bolaget pengar på att sälja rekordförsök till företag och länder.",
-   "means": "Idén kom 1951 när bryggerichefen Hugh Beaver inte kunde få svar på vilken fågel som var Europas snabbaste. Tvillingarna Norris och Ross McWhirter fick sammanställa en bok, som blev en storsäljare. När internet gjorde fakta gratis bytte bolaget affärsidé. Guardian Long Read berättar hur.",
-   "timeline": [
-    {
-     "d": "1951",
-     "t": "Grälet om Europas snabbaste fågel"
-    },
-    {
-     "d": "1955",
-     "t": "Första rekordboken ges ut"
-    },
-    {
-     "d": "2023",
-     "t": "Guardian granskar rekordbolaget"
-    }
-   ],
-   "img": "https://i.guim.co.uk/img/media/e2d2d8a6c48029dc0fdb5b4efde59fb4b624a7b9/474_0_2846_2277/master/2846.jpg?width=140&quality=85&auto=format&fit=max&s=6776025a4ac99187130bfc7fc54c4989",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/news/audio/2026/dec/02/from-the-archive-the-strange-survival-of-guinness-world-records-podcast"
-    }
-   ]
-  }
- ],
- "quiz": [
-  {
-   "q": "Varifrån kommer enligt NYT många av Rysslands stupade soldater?",
-   "a": [
-    "Från Moskva och S:t Petersburg",
-    "Från fattiga, avlägsna regioner",
-    "Från ockuperade Ukraina"
-   ],
-   "r": 1
-  },
-  {
-   "q": "Varför har insamlare av begagnade kläder fått det svårare?",
-   "a": [
-    "Folk skänker färre kläder",
-    "Staten har dragit in stödet",
-    "Fina plagg säljs, mer skräp skänks"
-   ],
-   "r": 2
-  },
-  {
-   "q": "Vad ledde till att Guinness rekordbok skapades?",
-   "a": [
-    "Ett gräl om Europas snabbaste fågel",
-    "Ett vad om världens längsta man",
-    "En tävling på bryggeriet"
-   ],
-   "r": 0
-  }
- ]
+  ]
 }
