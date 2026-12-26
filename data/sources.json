@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-26T04:51:43Z",
+ "fetched": "2026-12-26T10:40:00Z",
  "report": {
-  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 16,
-  "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 53,
+  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 12,
+  "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 54,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 20,
-  "https://www.dn.se/rss/": 110,
-  "https://www.nytimes.com/athletic/rss/news/": 9,
+  "https://www.dn.se/rss/": 109,
+  "https://www.nytimes.com/athletic/rss/news/": 27,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
@@ -103,46 +103,6 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Photos: Christmas Celebrations Around the World",
-   "link": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-   "desc": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
-   "img": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-02-vltk/25xp-christmas-in-photos-02-vltk-mediumSquareAt3X.jpg",
-   "t": 1798236842000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
-   "link": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
-   "desc": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
-   "img": "https://static01.nyt.com/images/2026/12/25/world/25int-canada-mccain/25int-canada-mccain-mediumSquareAt3X.jpg",
-   "t": 1798192882000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Sifting Through Other People’s Stuff, He’s Getting a Degree in Real Life",
-   "link": "https://www.nytimes.com/2026/12/25/style/sifting-through-other-peoples-stuff-hes-getting-a-degree-in-real-life.html",
-   "desc": "In high school, Michael Haskell made $7,000 a month flipping the contents of storage units. He is now in college in Atlanta, where he keeps uncovering cryptic personal stories.",
-   "img": "https://static01.nyt.com/images/2026/12/25/multimedia/25st-storage-teen-update-01-blfq/25st-storage-teen-update-01-blfq-mediumSquareAt3X.jpg",
-   "t": 1798204519000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "A New Jersey Teen Finds Treasure, and More, in Abandoned Storage Units",
-   "link": "https://www.nytimes.com/2026/03/31/style/new-jersey-teen-storage-units.html",
-   "desc": "Michael Haskell, 17, set out to make some money from his locker dives. He ended up learning about life.",
-   "img": "https://static01.nyt.com/images/2026/04/02/multimedia/ST-STORAGE-TEEN-stills-01-gjfl/ST-STORAGE-TEEN-stills-01-gjfl-mediumSquareAt3X-v2.jpg",
-   "t": 1774988377000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
    "title": "Every Gilded Age Gets the Aesthetic It Deserves",
    "link": "https://www.nytimes.com/2026/12/25/opinion/tech-ceos-taste-fashion.html",
    "desc": "If bad taste was once a social crime, now good taste is looked on as inauthentic, elitist and irrelevant.",
@@ -163,11 +123,51 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
-   "link": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
-   "desc": "During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.",
-   "img": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-pope-xmas-qhbv/25int-pope-xmas-qhbv-mediumSquareAt3X.jpg",
-   "t": 1798213806000,
+   "title": "Photos: Christmas Celebrations Around the World",
+   "link": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+   "desc": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
+   "img": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-02-vltk/25xp-christmas-in-photos-02-vltk-mediumSquareAt3X.jpg",
+   "t": 1798272260000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
+   "link": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
+   "desc": "Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.",
+   "img": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-france-bars-dispatch-01-cvbl/26int-france-bars-dispatch-01-cvbl-mediumSquareAt3X.jpg",
+   "t": 1798261268000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
+   "link": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+   "desc": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
+   "img": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-russia-toll-01-bqvp/26int-russia-toll-01-bqvp-mediumSquareAt3X.jpg",
+   "t": 1798279293000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
+   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
+   "desc": "Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.",
+   "img": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-gaza-christians01-photo-khjc/26int-gaza-christians01-photo-khjc-mediumSquareAt3X.jpg",
+   "t": 1798279316000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+   "link": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+   "desc": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.",
+   "img": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-pakistan-al-jazeera-gvhl/26int-pakistan-al-jazeera-gvhl-mediumSquareAt3X.jpg",
+   "t": 1798279694000,
    "theme": "Världen"
   },
   {
@@ -178,6 +178,16 @@
    "desc": "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”",
    "img": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-uk-king-message-tlkh/25int-uk-king-message-tlkh-mediumSquareAt3X.jpg",
    "t": 1798226768000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+   "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+   "desc": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages.",
+   "img": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-nigeria-1-pvfk/25int-nigeria-1-pvfk-mediumSquareAt3X.jpg",
+   "t": 1798242928000,
    "theme": "Världen"
   },
   {
@@ -203,11 +213,21 @@
   {
    "feed": "nyt",
    "source": "New York Times",
+   "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
+   "link": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
+   "desc": "During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.",
+   "img": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-pope-xmas-qhbv/25int-pope-xmas-qhbv-mediumSquareAt3X.jpg",
+   "t": 1798213806000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
    "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
    "link": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
    "desc": "Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.",
    "img": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-london-xmas-qtfp/25xp-london-xmas-qtfp-mediumSquareAt3X.jpg",
-   "t": 1798204378000,
+   "t": 1798272714000,
    "theme": "Världen"
   },
   {
@@ -218,6 +238,26 @@
    "desc": "Many of those affected by the catastrophe in August had rebuilt their homes and lives after earthquakes more than a decade ago.",
    "img": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-nepal-recovery-01-hkmw/23int-nepal-recovery-01-hkmw-mediumSquareAt3X.jpg",
    "t": 1798174878000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong",
+   "link": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+   "desc": "Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.",
+   "img": "https://static01.nyt.com/images/2026/11/01/multimedia/01dc-rubio-history-czqp/01dc-rubio-history-czqp-mediumSquareAt3X.jpg",
+   "t": 1798279229000,
+   "theme": "Politik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
+   "link": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
+   "desc": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
+   "img": "https://static01.nyt.com/images/2026/12/25/world/25int-canada-mccain/25int-canada-mccain-mediumSquareAt3X.jpg",
+   "t": 1798192882000,
    "theme": "Världen"
   },
   {
@@ -243,36 +283,6 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
-   "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
-   "desc": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
-   "img": "https://static01.nyt.com/images/2026/12/24/world/24int-ukraine-front-vid-cover/24int-ukraine-front-vid-cover-mediumSquareAt3X.jpg",
-   "t": 1798135823000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "The Chilean Mining Town Swallowed Up by Its Own Success",
-   "link": "https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html",
-   "desc": "Chuquicamata was once a thriving town in the Atacama Desert. Now, half of it lies buried beneath a mountain of rocks extracted from a giant copper mine next door.",
-   "img": "",
-   "t": 1798106412000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-   "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
-   "desc": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages.",
-   "img": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-nigeria-1-pvfk/25int-nigeria-1-pvfk-mediumSquareAt3X.jpg",
-   "t": 1798242927000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
    "title": "What Nepal’s Flood Survivors Need to Rebuild",
    "link": "https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html",
    "desc": "Three months after catastrophic floods hit Nepal, people are using shovels and wheelbarrows to dig mud from their homes as winter begins. Anupreeta Das, our South Asia correspondent, reports on the uncertain recovery.",
@@ -288,6 +298,16 @@
    "desc": "Pope Leo XIV addressed the faithful at St. Peter’s Basilica and expressed hope that the “peace of Christmas” could spread across the world.",
    "img": "https://static01.nyt.com/images/2026/12/24/multimedia/24xp-pope-speech-qbvl/24xp-pope-speech-qbvl-mediumSquareAt3X.jpg",
    "t": 1798162478000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+   "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+   "desc": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
+   "img": "https://static01.nyt.com/images/2026/12/24/world/24int-ukraine-front-vid-cover/24int-ukraine-front-vid-cover-mediumSquareAt3X.jpg",
+   "t": 1798135823000,
    "theme": "Världen"
   },
   {
@@ -368,6 +388,16 @@
    "desc": "Sean Cohan, a Brooklyn-born media executive, is betting that bold productions and Canadian pride can carry Crave through trade and streaming wars.",
    "img": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-canada-crave-top-hjpl/22int-canada-crave-top-hjpl-mediumSquareAt3X.jpg",
    "t": 1798106421000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "The Chilean Mining Town Swallowed Up by Its Own Success",
+   "link": "https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html",
+   "desc": "Chuquicamata was once a thriving town in the Atacama Desert. Now, half of it lies buried beneath a mountain of rocks extracted from a giant copper mine next door.",
+   "img": "",
+   "t": 1798106412000,
    "theme": "Världen"
   },
   {
@@ -591,46 +621,6 @@
    "theme": "Världen"
   },
   {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
-   "link": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html",
-   "desc": "In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.",
-   "img": "",
-   "t": 1798244115000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
-   "link": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
-   "desc": "The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.",
-   "img": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-mexico-author-pmlq/22int-mexico-author-pmlq-mediumSquareAt3X.jpg",
-   "t": 1797973249000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Cambridge Asks Chancellor to Step Back Amid Misconduct Investigation",
-   "link": "https://www.nytimes.com/2026/12/22/world/europe/cambridge-chancellor.html",
-   "desc": "Chris Smith, who holds the largely ceremonial position of chancellor at the prestigious British university, has denied accusations of sexual misconduct.",
-   "img": "https://static01.nyt.com/images/2026/12/22/world/22uk-cambridge/22uk-cambridge-mediumSquareAt3X.jpg",
-   "t": 1797961290000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Icelandic Police Kill Polar Bears That Came Ashore",
-   "link": "https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html",
-   "desc": "Polar bears are not native to Iceland, and sightings are rare. A conservation group said this pair may have drifted south from Greenland on an ice floe.",
-   "img": "",
-   "t": 1797957983000,
-   "theme": "Världen"
-  },
-  {
    "feed": "nyt-sci",
    "source": "New York Times",
    "title": "To Understand A.I.’s Leap Forward in 2026, Watch It Play These Games",
@@ -708,6 +698,16 @@
    "desc": "A study at an outdoor music festival found the insects were more attracted to people who had recently drunk beer, smoked weed and “shared their bed.”",
    "img": "https://static01.nyt.com/images/2026/12/20/science/20sci-mosquito-party/20sci-mosquito-party-mediumSquareAt3X.jpg",
    "t": 1797786982000,
+   "theme": "Vetenskap"
+  },
+  {
+   "feed": "nyt-sci",
+   "source": "New York Times",
+   "title": "Can Diet Weaken, or Strengthen, Mental Health?",
+   "link": "https://www.nytimes.com/2026/12/26/science/can-diet-weaken-or-strengthen-mental-health.html",
+   "desc": "Psychiatrists are intrigued by the possibility, but the evidence is far from conclusive.",
+   "img": "https://static01.nyt.com/images/2026/12/29/science/22SCI-Aftab-Metabolism/22SCI-Aftab-Metabolism-mediumSquareAt3X.jpg",
+   "t": 1798279234000,
    "theme": "Vetenskap"
   },
   {
@@ -811,14 +811,124 @@
    "theme": "Klimat"
   },
   {
-   "feed": "nyt-sci",
-   "source": "New York Times",
-   "title": "Takeaways From The Times’s Investigation of Colossal Biosciences",
-   "link": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-takeaways.html",
-   "desc": "Our reporting revealed a company that has overstated its achievements and sidestepped rules.",
-   "img": "https://static01.nyt.com/images/2026/12/17/multimedia/00cli-colossal-takeaways-02-cgjh/00cli-colossal-takeaways-02-cgjh-mediumSquareAt3X.jpg",
-   "t": 1797588193000,
-   "theme": "Klimat"
+   "feed": "dn",
+   "source": "DN",
+   "title": "Avfallsberget växer när kampen om värdefulla plagg ökar",
+   "link": "https://www.dn.se/ekonomi/avfallsberget-vaxer-nar-kampen-om-vardefulla-plagg-okar/",
+   "desc": "Second hand-marknaden växer kraftigt. Men trots ett rekordstort och växande intresse för cirkulär ekonomi står välgörenhetsorganisationer inför en ekonomisk paradox. Konkurrensen om de mest värdefulla andrahandskläderna har ökat, samtidigt som andelen avfall av det som doneras blivit större. – Vi måste ständigt skruva på vår affärsmodell, säger Staffan Arvas på Stockholms stadsmission.",
+   "img": "https://static.bonniernews.se/ba/c3e6a14c-2f46-4287-8ff0-e4d61a31cf27.jpeg?io=1&width=1000",
+   "t": 1798279919000,
+   "theme": "Ekonomi"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Fick fel julkort i tolv år – nu är mysteriet löst",
+   "link": "https://www.dn.se/sverige/fick-fel-julkort-i-tolv-ar-nu-ar-mysteriet-lost/",
+   "desc": "Familjen Windrot har skickat julkort i över tre decennier, men åtminstone de senaste tolv åren har ett av dem hamnat hos fel familj. På julafton löstes mysteriet med en efterlysning på Facebook. – Det är bara så mycket glädje, säger Eva Windrot.",
+   "img": "https://static.bonniernews.se/ba/1484bf29-99a0-491b-9fa5-fce83b71f2d1.jpeg?io=1&width=1000",
+   "t": 1798279066000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Mercedes GLB – en udda pjäs",
+   "link": "https://www.dn.se/motor/mercedes-glb-en-udda-pjas/",
+   "desc": "Den verkar redan ha tagit över taxibolagens fordonsflottor, eldrivna Mercedes GLB, trots att den egentligen ser mer ut som en familjebil med sin kantiga kaross. Vad är det som gör att den är så populär? Vi tar reda på det genom en provkörning.",
+   "img": "https://static.bonniernews.se/ba/dc8db9f1-8063-40e9-8257-21691ca981a3.jpeg?io=1&width=1000",
+   "t": 1798275930000,
+   "theme": ""
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Johan Croneman: Damstjärnan lyfter taket och japanen storgråter – dart-VM är den ultimata tv-sporten",
+   "link": "https://www.dn.se/sport/johan-croneman-damstjarnan-lyfter-taket-och-japanen-storgrater-dart-vm-ar-den-ultimata-tv-sporten/",
+   "desc": "Intresset för VM i dart ökar explosionsartat i många länder. Profiler som till exempel 22-åriga Beau Greaves, den storgråtande japanska vinnaren Ryuta Arahara och 17-åriga stjärnskottet Archie Self trollbinder tittarna. Ge dart-VM en chans – du kommer i alla fall att älska publiken, menar DN:s sport-i-tv-krönikör Johan Croneman.",
+   "img": "https://static.bonniernews.se/ba/743370f0-7042-4d13-9d39-436d7531462f.jpeg?io=1&width=1000",
+   "t": 1798275873000,
+   "theme": "Sport"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Osäker stämning vid finländska julbord – ingen vet vad man har att vänta från Ryssland",
+   "link": "https://www.dn.se/varlden/osaker-stamning-vid-finlandska-julbord-ingen-vet-vad-man-har-att-vanta-fran-ryssland/",
+   "desc": "PARGAS. Vi firade jul, drack glögg och fick plötsligt beskedet att det var en rysk kryssningsrobot som finska jaktplan hade skjutit ned i Pyhäjärvi. Kriget kommer närmare, vilket var obehagligt, men ingen chock. Alla i Finland vet att det är oundvikligt.",
+   "img": "https://static.bonniernews.se/ba/3103807d-635e-4070-86e8-b3ae1c7a6186.jpeg?io=1&width=1000",
+   "t": 1798274630000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Dataintrången ökar – så skyddar du dig",
+   "link": "https://www.dn.se/ekonomi/dataintrangen-okar-sa-skyddar-du-dig/",
+   "desc": "Dataintrången har ökat kraftigt under hösten – sannolikt på grund av den snabba AI-utvecklingen, enligt experter. För den som fått sina personuppgifter läckta finns flera saker att tänka på, enligt it-säkerhetsexperten Anders Nilsson.",
+   "img": "https://static.bonniernews.se/ba/b56895ab-7522-4860-bdf8-363b244c2361.jpeg?io=1&width=1000",
+   "t": 1798274577000,
+   "theme": "Ekonomi"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Pawel Pawlikowski: ”Nutiden känns som science fiction, som en utanför kroppen-upplevelse”",
+   "link": "https://www.dn.se/kultur/pawel-pawlikowski-nutiden-kanns-som-science-fiction-som-en-utanfor-kroppen-upplevelse/",
+   "desc": "Efter ”Ida” och ”Cold war” återvänder Pawel Pawlikowski till 1900-talets Europa. I hyllade ”Fatherland” skildrar han Nobelförfattaren Thomas Manns återkomst till efterkrigstidens Tyskland. I samband med världspremiären fick Fredrik Sahlin en masterclass i filmskapande av den Oscarbelönade regissören.",
+   "img": "https://static.bonniernews.se/ba/8f0ffe55-25e6-4892-9f47-8490306469fa.jpeg?io=1&width=1000",
+   "t": 1798273273000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Ståhlis: En hjälte piggar upp på stora drönardagen",
+   "link": "https://www.dn.se/kultur/stahlis-en-hjalte-piggar-upp-pa-stora-dronardagen/",
+   "desc": "I dag kan Ståhlis äntligen ligga på divanen och tryna med Douglas. Tillsammans funderar de på hjältedåd.",
+   "img": "https://static.bonniernews.se/ba/b6acc441-9cd3-49c8-ad23-023c86bd0b8b.jpeg?io=1&width=1000",
+   "t": 1798266600000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Max Hjelm: Det kusliga med Hamlet är hur nära den känns",
+   "link": "https://www.dn.se/ledare/max-hjelm-det-kusliga-med-hamlet-ar-hur-nara-den-kanns/",
+   "desc": "Några av den moderna världens viktigaste framsteg är att ha avskaffat de strukturer som blottas i Hamlet.",
+   "img": "https://static.bonniernews.se/ba/87033c01-3502-4f16-80d4-2dd3aad8133b.jpeg?io=1&width=1000",
+   "t": 1798265011000,
+   "theme": "Analys"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Förbundskaptenen: ”Tuffaste premiären under min tid”",
+   "link": "https://www.dn.se/sport/forbundskaptenen-tuffaste-premiaren-under-min-tid/",
+   "desc": "De regerande mästarna Sverige sätts på prov direkt när junior-VM i Kanada startar på annandagen. I premiären möter Juniorkronorna ärkerivalen Finland. – Det är nog den tuffaste premiärmatchen vi har haft under min tid, säger Magnus Hävelid, som gör sin femte säsong som förbundskapten för Juniorkronorna.",
+   "img": "https://static.bonniernews.se/ba/b9811b3e-ae24-408f-ab7f-cd4528a3f412.jpeg?io=1&width=1000",
+   "t": 1798265010000,
+   "theme": "Sport"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "JVM-matchguide: Blir det en ny klassisk match mot Finland?",
+   "link": "https://www.dn.se/sport/jvm-matchguide-blir-det-en-ny-klassisk-match-mot-finland/",
+   "desc": "Väntan är över. På annandag jul inleds junior-VM i ishockey. De regerande mästarna Sverige möter i sin premiärmatch Finland. Här är allt du behöver veta inför matchen:",
+   "img": "https://static.bonniernews.se/ba/2def789b-880c-48d8-b3fc-72618e3c65ac.jpeg?io=1&width=1000",
+   "t": 1798265006000,
+   "theme": "Sport"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Catia Hultquist: Vad är grejen med den sexiga tråkmånsen Mr Darcy?",
+   "link": "https://www.dn.se/kultur/catia-hultquist-vad-ar-grejen-med-den-sexiga-trakmansen-mr-darcy/",
+   "desc": "Så fort det är premiär för en ny version av den klassiska Jane Austen-karaktären går kvinnliga skribenter man ur huse för att analysera den senaste rolltolkningen. Glöm elpriser, klimathot, AI. Men vad är egentligen grejen med Mr Darcy-mannen?",
+   "img": "https://static.bonniernews.se/ba/f9d1d7db-9c20-421e-a779-38bae5460eeb.jpeg?io=1&width=1000",
+   "t": 1798263990000,
+   "theme": "Kultur"
   },
   {
    "feed": "dn",
@@ -1183,16 +1293,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Lisa Magnusson: Det är inte julfilmerna som är dåliga – det är jag som har tänkt fel",
-   "link": "https://www.dn.se/ledare/lisa-magnusson-det-ar-inte-julfilmerna-som-ar-daliga-det-ar-jag-som-har-tankt-fel/",
-   "desc": "Så gott som alla julfilmer är plågsamma att se – ja, även ”The holiday”. Men det är meningen.",
-   "img": "https://static.bonniernews.se/ba/76eaebce-888e-4c31-94e3-5a53da418b2e.jpeg?io=1&width=1000",
-   "t": 1798180338000,
-   "theme": "Analys"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Säverman: Klart barnbarnet ska prova lutfisk",
    "link": "https://www.dn.se/kultur/saverman-sjalvklart-ska-barnbarnet-prova-lutfisk/",
    "desc": "Mums, säger Säverman om lutfisk, som han har gillat i sju decennier. Men hur blir omdömet från den yngsta generationen?",
@@ -1219,16 +1319,6 @@
    "img": "https://static.bonniernews.se/ba/e937e6e0-bae9-402e-8851-5d8417592319.jpeg?io=1&width=1000",
    "t": 1798173374000,
    "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Kära dagboks årskrönika 2026",
-   "link": "https://www.dn.se/podd/kara-dagbok/kara-dagboks-arskronika-2026/",
-   "desc": "Hanna Fahl, Sebastian Nowacki och Mina Asp Romefors summerar det gångna årets viktigaste kulturhändelser.",
-   "img": "https://static.bonniernews.se/gcs/bilder/podspace/hleil2wixzx7vh7xttd7nc2lhzxdqbzo7aa5nkrw6giy7vmsa3eq.png?io=1&width=1000",
-   "t": 1798156800000,
-   "theme": ""
   },
   {
    "feed": "dn",
@@ -1753,122 +1843,12 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Får en tredjedel av herrarnas pengar: ”Ett hån”",
-   "link": "https://www.dn.se/sport/far-en-tredjedel-av-herrarnas-pengar-ett-han/",
-   "desc": "När Frida Westman som första svenska kvinnliga backhoppare vann i världscupen fick hon bara en tredjedel i prispengar jämfört med herrvinnaren. Utan stödet från miljardären Christer Gardell hade det varit svårt att livnära sig på sporten. – Det är ett hån med tanke på att vi lägger ned minst lika mycket tid som herrarna, säger hon.",
-   "img": "https://static.bonniernews.se/ba/7282362c-4044-4190-8c36-e92c75e007d6.jpeg?io=1&width=1000",
-   "t": 1798035467000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Myror ber om första hjälpen – i väntan på mer avancerad vård",
-   "link": "https://www.dn.se/varlden/myror-ber-om-forsta-hjalpen-i-vantan-pa-mer-avancerad-vard/",
-   "desc": "Vad händer med en myra som skadar sig långt från boet – där det finns en miljon andra myror som kan ersätta den? En ny studie visar att läget inte behöver vara så hopplöst som det kanske kan verka.",
-   "img": "https://static.bonniernews.se/ba/d3ba235a-0d57-4e89-b088-6b40e0908fcf.jpeg?io=1&width=1000",
-   "t": 1798028682000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Finland: Farkosten kom från öst",
-   "link": "https://www.dn.se/varlden/finland-har-skjutit-ner-misstankt-dronare/",
-   "desc": "Det är oklart om det obemannade föremålet som jaktplan sköt ned över centrala Finland var en drönare eller en robot. Farkosten passerade gränsen österifrån, uppger Finlands flygvapen utan att specificera varifrån.",
-   "img": "https://static.bonniernews.se/ba/312d2ea2-5ae3-473f-84e5-b6bebc1d22c7.jpeg?io=1&width=1000",
-   "t": 1798027143000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "DN avslöjar: Rysk åkare tilläts visa upp förbjuden sponsor",
-   "link": "https://www.dn.se/sport/dn-avslojar-rysk-akare-tillats-visa-upp-forbjuden-sponsor/",
-   "desc": "Inga ryska symboler tillåts på neutrala idrottares dräkter i världscupen. Trots det har skicrossåkaren Igor Omelin kunnat tävla med en hjälm som gör reklam för ett ryskt läskföretag. Efter DN:s frågor svarar Internationella skidförbundet, Fis, att de ska vidta åtgärder.",
-   "img": "https://static.bonniernews.se/ba/8cc69788-652e-4b4f-94d0-bc303c91c178.jpeg?io=1&width=1000",
-   "t": 1798024953000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Nathan Shachar: Trump och Eisenkot överens om nästan allt i Mar-a-Lago",
-   "link": "https://www.dn.se/varlden/nathan-shachar-trump-och-eisenkot-overens-om-nastan-allt-i-mar-a-lago/",
-   "desc": "USA:s president Donald Trump och Israels premiärminister Gadi Eisenkot var eniga på alla viktiga punkter som avhandlades under tisdagens möte i Florida, enligt talespersoner och läckor i bägge lägren.",
-   "img": "https://static.bonniernews.se/ba/3eab0641-e991-4b2d-805b-cfb31a84668f.jpeg?io=1&width=1000",
-   "t": 1798023585000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "21-åring häktad efter kryptorånet i Tyresö",
-   "link": "https://www.dn.se/sverige/21-aring-haktad-efter-kryptoranet-i-tyreso/",
-   "desc": "En 21-årig man har häktats efter det uppmärksammade rånet i Tyresö förra veckan. Tidigare i veckan häktades en 18-åring i samma ärende.",
-   "img": "https://static.bonniernews.se/ba/5f786c12-7dee-47d0-aa69-5368ff2be3f6.jpeg?io=1&width=1000",
-   "t": 1798022806000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Peter Magnussons pojkman på sexmöte i Vita huset",
    "link": "https://www.dn.se/kultur/peter-magnussons-pojkman-pa-sexmote-i-vita-huset/",
    "desc": "Peter Magnussons kanskeman är tillbaka, 17 år efter ”Sommaren med Göran”. Numera en frånskild naprapat som får oväntat besök i sin klinik när ett statsbesök går snett. Visst rycker det i smilbanden ibland men alltför många skämt annonseras för tydligt, skriver Fredrik Sahlin.",
    "img": "https://static.bonniernews.se/ba/a3b05321-47b2-45c0-bca3-2bdb71ad5731.jpeg?io=1&width=1000",
    "t": 1798022392000,
    "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Så påverkas hälsan av ändrade mat- och träningsvanor i jul",
-   "link": "https://www.dn.se/sverige/sa-paverkas-halsan-av-andrade-mat-och-traningsvanor-i-jul/",
-   "desc": "Många ändrar sina mat- och träningsvanor under helgdagarna. Här berättar experterna hur det påverkar hälsan och hur man kan tänka – utan att stressa i onödan. – Du kan göra ganska lite för att inte tappa så mycket av konditionen, säger Jenny Älmqvist Nae, universitetsadjunkt i fysioterapi.",
-   "img": "https://static.bonniernews.se/ba/77c05ad1-ecbe-4021-abbe-f82b0311cbf6.jpeg?io=1&width=1000",
-   "t": 1798022109000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Stomatolskylten till salu: ”Del av Stockholms historia”",
-   "link": "https://www.dn.se/sverige/stomatolskylten-till-salu-del-av-stockholms-historia/",
-   "desc": "Sveriges kanske mest kända skylt har lyst över Slussen i nästan 120 år. Nu är den ikoniska konstruktionen med texten ”Stomatol” till salu. – Den står nog tryggt där den står, säger säljaren Gustav Hasselgren.",
-   "img": "https://static.bonniernews.se/ba/41920aa7-da2b-4a9b-8b94-9662f2bb3e99.jpeg?io=1&width=1000",
-   "t": 1798022102000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Filmsverige om giganten: ”Överraskade med sin mångkunnighet”",
-   "link": "https://www.dn.se/kultur/filmsverige-om-giganten-overraskade-med-sin-mangkunnighet/",
-   "desc": "Regissören, skådespelaren och westernikonen Clint Eastwood har gått bort vid 96 års ålder. Hollywood och Filmsverige sörjer en gigant. – Han var en bra regissör, som bara blev bättre och bättre, säger journalisten Gunnar Rehlin, som träffat Eastwood flera gånger.",
-   "img": "https://static.bonniernews.se/ba/3ad37443-5936-4942-904f-eb0ad5d80d1f.jpeg?io=1&width=1000",
-   "t": 1798021327000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Vapenvilan igång – efter dödliga attacker",
-   "link": "https://www.dn.se/varlden/dodliga-ryska-bombningar-infor-vapenvilan/",
-   "desc": "Vapenvilan mellan Ukraina och Ryssland trädde i kraft på onsdagskvällen. Inför det tillfälliga eldupphöret dödades minst 16 personer i ryska attacker. Båda sidor hotar med vedergällning vid överträdelser. ”Ukrainas försvarsstyrkor står på vakt under julhelgen”, skriver landets försvarsdepartement.",
-   "img": "https://static.bonniernews.se/ba/fc2686c0-8724-4368-b70f-aa874c031838.jpeg?io=1&width=1000",
-   "t": 1798021261000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Svenska familjen flyttade till ryska gränsen: ”Blir det krig klarar vi oss bra”",
-   "link": "https://www.dn.se/varlden/svenska-familjen-flyttade-till-ryska-gransen-blir-det-krig-klarar-vi-oss-bra/",
-   "desc": "TOKRAJÄRVI. Svenska Elin och Erkki Kinnunen flyttade till Finlands gräns mot Ryssland. Där upplever de att de är i säkerhet. – Ibland kan det kännas tryggare att hålla sin fiende nära, säger hon.",
-   "img": "https://static.bonniernews.se/ba/53b611d2-70d5-4e34-ac1a-06d6d04d4e0d.jpeg?io=1&width=1000",
-   "t": 1798010512000,
-   "theme": "Världen"
   },
   {
    "feed": "dn",
@@ -1923,21 +1903,201 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "As college football bowls change, a quest to unearth a feeling from long, long ago",
-   "link": "https://www.nytimes.com/athletic/7886023/2026/12/25/college-football-bowls-jingle/",
-   "desc": "This year, I committed to finding the Bowl Week jingle that endured in my memory yet seemed surprisingly difficult to dig up.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/24091728/GettyImages-2025360-scaled-e1798121875185.jpg",
-   "t": 1798200005000,
+   "title": "The Transfer DealSheet: Latest on January window plans for Man Utd, Arsenal, Liverpool, Real Madrid and more",
+   "link": "https://www.nytimes.com/athletic/7875033/2026/12/26/transfer-latest-man-utd-premier-league-arsenal-liverpool-updates-january-window-2027/",
+   "desc": "This is The Athletic's latest understanding of the market ahead of the January transfer window",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/24150123/DS.png",
+   "t": 1798271111000,
    "theme": "Fotboll"
   },
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Fantasy football Week 16 injury report: Plan Bs and contingencies",
-   "link": "https://www.nytimes.com/athletic/7887619/2026/12/25/fantasy-football-week-16-injury-report/",
-   "desc": "Who's in, who's out and what to do if one of your fantasy football stars can't take the field.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/24120808/AP26355087365630-scaled.jpg",
-   "t": 1798196436000,
+   "title": "Man Utd January Transfer DealSheet: Latest on Quansah and Mateta interest ahead of window",
+   "link": "https://www.nytimes.com/athletic/7884026/2026/12/26/man-utd-transfer-latest-january-window-update-dealsheet/",
+   "desc": "This is the latest on United's plans ahead of the winter window opening on New Year's Day",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/23120603/manuds.jpg",
+   "t": 1798270858000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Brighton January Transfer DealSheet: Latest on Cozier-Duberry and other loans ahead of window",
+   "link": "https://www.nytimes.com/athletic/7847268/2026/12/26/brighton-transfer-january-plans/",
+   "desc": "What positions will they be looking at in January? Which players do they want? Do they need to sell? Will anyone move out on loan?",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/22050146/cozierbuon.png",
+   "t": 1798270844000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Forest January Transfer DealSheet: Latest on Aina future and Mamardashvili interest",
+   "link": "https://www.nytimes.com/athletic/7873514/2026/12/26/forest-january-transfer-dealsheet-latest-on-aina-future-and-mamardashvili-interest/",
+   "desc": "What positions will they be looking at in January? Which players do they want? Do they need to sell? Will anyone move out on loan?",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/20100127/ainamarma.png",
+   "t": 1798270843000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Leeds January Transfer DealSheet: Latest on Bahoya and other plans ahead of window",
+   "link": "https://www.nytimes.com/athletic/7869998/2026/12/26/leeds-january-transfer-dealsheet/",
+   "desc": "What positions will they be looking at in January? Which players do they want? Do they need to sell? Will anyone move out on loan?",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/22115303/farkeboyah.png",
+   "t": 1798270839000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Liverpool January Transfer DealSheet: Latest on Araujo and Camara ahead of window",
+   "link": "https://www.nytimes.com/athletic/7874999/2026/12/26/liverpool-january-transfer-latest-dealsheet-2027/",
+   "desc": "The Athletic has the latest on Liverpool's January plans ahead of the transfer window",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/19115550/liverpoolDS.jpg",
+   "t": 1798270827000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Aston Villa January Transfer DealSheet: Latest on Garnacho, Buendia and Guessand ahead of window",
+   "link": "https://www.nytimes.com/athletic/7845205/2026/12/26/aston-villa-transfers-january-plans/",
+   "desc": "What positions are they looking at? Will anyone move out on loan? Do they need to sell?",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/20091618/garnavbuendia.png",
+   "t": 1798270826000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Tottenham Hotspur January Transfer DealSheet: Latest on striker hopes for the window",
+   "link": "https://www.nytimes.com/athletic/7884375/2026/12/26/tottenham-january-transfer-dealsheet-latest-news/",
+   "desc": "Richarlison has left, Dominic Solanke is out of form and Omar Marmoush has scored once all season. Can De Zerbi strengthen his attack?",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/24114958/GettyImages-2310834269-scaled.jpg",
+   "t": 1798270825000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Man City January Transfer DealSheet: Latest on appeal impact ahead of the window",
+   "link": "https://www.nytimes.com/athletic/7872790/2026/12/26/man-city-january-transfer-dealsheet-latest-2027/",
+   "desc": "This is the latest on Manchester City's transfer plans for the January window",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/21075717/GettyImages-2310690644-scaled-e1797857895863.jpg",
+   "t": 1798270825000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Arsenal January Transfer DealSheet: Latest on Antonio Nusa and Breno Sales ahead of window",
+   "link": "https://www.nytimes.com/athletic/7881374/2026/12/26/arsenal-january-transfer-dealsheet-latest-on-antonio-nusa-and-breno-sales-ahead-of-window/",
+   "desc": "What positions will they be looking at in January? Which players do they want? Do they need to sell? Will anyone move out on loan?",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/21131844/NusaSales.png",
+   "t": 1798270814000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Chelsea January Transfer DealSheet: Latest on Scott and Kone ahead of window",
+   "link": "https://www.nytimes.com/athletic/7877336/2026/12/26/chelsea-transfer-dealsheet-january-2027/",
+   "desc": "This is the latest on Chelsea's plans ahead of the January transfer window",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/20114704/chelseads.jpg",
+   "t": 1798270813000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Newcastle January Transfer DealSheet: Latest on Younes Ebnoutalib interest",
+   "link": "https://www.nytimes.com/athletic/7880321/2026/12/26/newcastle-january-transfer-latest-2027-dealsheet/",
+   "desc": "This is the latest news on Newcastle's situation ahead of the January transfer window",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/21112604/GettyImages-2307788254-scaled-e1797870388545.jpg",
+   "t": 1798270808000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Real Madrid January Transfer DealSheet: Are the Spanish giants still thinking about Nico Paz?",
+   "link": "https://www.nytimes.com/athletic/7875151/2026/12/26/real-madrid-transfer-january-window-mourinho/",
+   "desc": "Real Madrid are generally reluctant to spend in the January transfer window. Will that change under Jose Mourinho this year?",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/19130206/GettyImages-2309166137.jpg",
+   "t": 1798270805000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "How a must-have Christmas game came to be regarded as a sport: 'It is just a lot of fun'",
+   "link": "https://www.nytimes.com/athletic/7865317/2026/12/26/subbuteo-table-football-popularity/",
+   "desc": "Table football has been quietly making a comeback, to such an extent that in some countries it is regarded as a sport",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/23103830/GettyImages-166656970.jpg",
+   "t": 1798263027000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Wrexham DealSheet: Focus on forwards and loans, with Nickson at forefront of deals",
+   "link": "https://www.nytimes.com/athletic/7831109/2026/12/26/wrexham-january-transfer-news-strikers/",
+   "desc": "Wrexham are looking to bolster their promotion claims with some attacking options after injuries to key players",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2025/10/01015041/GettyImages-2243864747-scaled-e1761976301519.jpg",
+   "t": 1798262589000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Barcelona January Transfer DealSheet: Will Hansi Flick's free-scoring side strengthen at the back?",
+   "link": "https://www.nytimes.com/athletic/7880893/2026/12/26/barcelona-transfer-dealsheet-balde-flick-deco/",
+   "desc": "Hansi Flick's side are flying high in La Liga and making progress in the Champions League. Are there still plans to strengthen?",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/21094835/GettyImages-2310108972-scaled.jpg",
+   "t": 1798262456000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Crystal Palace January Transfer DealSheet: Can they source at least one centre-back and some pace?",
+   "link": "https://www.nytimes.com/athletic/7883179/2026/12/26/crystal-palace-transfers-defender-pace-dealsheet/",
+   "desc": "Thomas Frank will have to create room in his 25-man Premier League squad to make the necessary mid-season additions",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/23113606/1223_PalaceDealSheet.jpg",
+   "t": 1798262449000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Everton January Transfer DealSheet: Will they sign a striker with TFG exploring a sale?",
+   "link": "https://www.nytimes.com/athletic/7862777/2026/12/26/everton-january-transfer-dealsheet-tfg/",
+   "desc": "Things are far from certain behind the scenes at Everton but they need reinforcements. Will they get them?",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/15052912/GettyImages-2307419612-scaled.jpg",
+   "t": 1798262218000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Elite clubs have a striker problem. They are obsessed with potential over potency",
+   "link": "https://www.nytimes.com/athletic/7884943/2026/12/26/manchester-united-hojlund-chelsea-jackson-delap/",
+   "desc": "Manchester United are struggling for goals. The number of reliable, available options may be even smaller than they imagined",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/24120848/hojlund-jackson.png",
+   "t": 1798261959000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Burglaries at footballers’ houses: ‘It’s a personal thing, people going through your s**t’",
+   "link": "https://www.nytimes.com/athletic/7869791/2026/12/26/footballers-targeted-burglaries-premier-league/",
+   "desc": "Wealthy footballers are often targeted by thieves while playing matches. So how traumatic is it, and what can they do about it?",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/21105950/1223_Football_Burglary_-scaled.jpg",
+   "t": 1798261659000,
    "theme": "Fotboll"
   },
   {
