@@ -1,397 +1,407 @@
 {
  "date": "2026-12-27",
- "slot": "lunch",
+ "slot": "kvall",
  "items": [
   {
-   "theme": "Världen",
-   "title": "Serbien väljer president i dag, Vučićs parti bojkottar",
-   "what": "Serbien håller presidentval i dag. Studentrörelsens kandidat Radomir Saičić är favorit sedan Vučićs parti valt att bojkotta valet.",
-   "means": "Valet kan fullborda maktskiftet efter att studenterna vann parlamentsvalet i oktober. En av de första frågorna blir explosionerna vid sprängämnesfabriken nära Belgrad, som USA tror att Ryssland låg bakom. Enligt New York Times måste den nya ledningen välja hur hårt den ska stå upp mot Moskva, landets gamla vän.",
+   "theme": "USA",
+   "title": "Hemlig rapport: flygvapnet var inte redo för kriget mot Iran",
+   "what": "En studie som det amerikanska flygvapnet själv beställt pekar ut brister under krigets första veckor. Det rapporterar New York Times.",
+   "means": "Rapporten varnar för att USA blir sårbart i ett krig mot Kina om bristerna inte rättas till. Den är den senaste i en rad läckor om hur dåligt förberett USA var. Tidigare i december kom en intern armérapport och en anteckning där chefen för Centcom varnade Trump för att det saknades en plan.",
    "timeline": [
     {
-     "d": "Okt 2026",
-     "t": "Studenterna vinner parlamentsvalet"
+     "d": "28 feb",
+     "t": "USA och Israel anfaller Iran"
     },
     {
      "d": "4 dec",
-     "t": "Vučićs parti beslutar att bojkotta"
+     "t": "Intern armérapport ifrågasätter beredskapen"
     },
     {
-     "d": "I dag",
-     "t": "Serbien röstar om ny president"
+     "d": "10 dec",
+     "t": "Centcom-chefens varning läcker ut"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-serbia-blast-1-fjhc/27int-serbia-blast-1-fjhc-mediumSquareAt3X.jpg",
+   "img": "https://static01.nyt.com/images/2026/12/26/multimedia/26dc-iran-study-top-mgvw/26dc-iran-study-top-mgvw-mediumSquareAt3X.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html"
+     "url": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html"
     },
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/04/vucics-former-ruling-party-to-boycott-presidential-election-clearing-way-for-student-list-"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news-analysis/2026/12/10/centcom-chiefs-secret-note-reveals-how-us-got-iran-war-planning-all-wrong"
     }
    ]
   },
   {
    "theme": "Sverige",
-   "title": "Två döda i skjutning i en villa i Tallkrogen",
-   "what": "Två personer sköts ihjäl i Tallkrogen i södra Stockholm natten till söndagen. Två personer är anhållna, misstänkta för mord.",
-   "means": "Skjutningen skedde helt eller delvis inne i en villa, enligt Åklagarmyndigheten. De anhållna är misstänkta på sannolika skäl, den högre misstankegraden. Det kommer bara dagar efter att polisen redovisat att antalet skjutningar i Sverige har halverats för andra året i rad, även om dödligt våld med skjutvapen fortfarande förekommer.",
+   "title": "En av de dödade i Tallkrogen var anställd hos polisen",
+   "what": "En av de två som sköts ihjäl i en villa i Tallkrogen natten till söndagen arbetade hos polisen. Rikspolischefen säger att tankarna går till de anhöriga.",
+   "means": "Beskedet tas emot med stor sorg bland kollegorna. ”Det är en fruktansvärd händelse”, skriver Katharina von Sydow på Polisförbundet till DN. Två personer är anhållna, misstänkta för mord. Skjutningen skedde helt eller delvis inne i villan, enligt Åklagarmyndigheten.",
    "timeline": [
-    {
-     "d": "2022",
-     "t": "Rekordår med 62 döda i skjutningar"
-    },
     {
      "d": "25 dec",
      "t": "Skjutningarna har halverats igen"
     },
     {
      "d": "I natt",
-     "t": "Två döda i Tallkrogen"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/8491981c-aa67-4d63-96a8-1e5c47bed536.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/tva-doda-i-skjutning-i-tallkrogen/"
-    },
-    {
-     "name": "TV4",
-     "url": "https://www.tv4.se/artikel/2AuK8EPRdrE6qXdBTVmNbt/tva-skjutna-i-villa-soeder-om-stockholm"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Ukraina slåss mot Ryssland i Afrika och Mellanöstern",
-   "what": "Ukraina skickar specialstyrkor, drönarteam och teknik till andra länder för att möta Ryssland där. Det har öppnat flera nya fronter, skriver New York Times.",
-   "means": "Ryssland har genom Wagner och dess efterträdare byggt upp inflytande i bland annat Mali och Sudan. Ukraina försöker göra det dyrare för Ryssland, och samtidigt sälja sin drönarkunskap till nya partner. Det har kostat: Mali bröt med Ukraina 2024 efter att Kiev antytt inblandning i ett bakhåll mot Wagner.",
-   "timeline": [
-    {
-     "d": "2023",
-     "t": "Ukrainska styrkor rapporteras i Sudan"
-    },
-    {
-     "d": "Aug 2024",
-     "t": "Mali bryter med Ukraina"
+     "t": "Två skjuts ihjäl i en villa i Tallkrogen"
     },
     {
      "d": "I dag",
-     "t": "NYT kartlägger Ukrainas fronter"
+     "t": "En av de döda var polisanställd"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-ukraine-drone-diplomacy-phlz/27int-ukraine-drone-diplomacy-phlz-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html"
-    },
-    {
-     "name": "Carnegie Endowment",
-     "url": "https://carnegieendowment.org/research/2025/11/a-shadow-war-in-the-global-south-are-kyivs-operations-in-africa-paying-off?lang=en"
-    }
-   ]
-  },
-  {
-   "theme": "Klimat",
-   "title": "El Niño slår mot Perus potatis, kycklingrestauranger ransonerar pommes",
-   "what": "Varmt väder har stört potatisskörden i Peru. Limas populära kycklingrestauranger har fått ändra eller ransonera sina pommes frites.",
-   "means": "Potatisen kommer ursprungligen från Anderna och Peru har tusentals sorter, så bristen träffar landets matkultur. El Niño, när Stillahavet värms upp, ger värme och regn som stör odlingen. Planteringen har minskat med en femtedel och regeringen har utlyst nödläge. Vissa restauranger överväger importerad förfriterad potatis.",
-   "timeline": [
-    {
-     "d": "2026",
-     "t": "El Niño tar fart i Stilla havet"
-    },
-    {
-     "d": "I höst",
-     "t": "Nödläge utlyses för potatisodlingen"
-    },
-    {
-     "d": "Före jul",
-     "t": "Restauranger ransonerar pommes"
-    }
-   ],
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html"
-    },
-    {
-     "name": "FreshPlaza",
-     "url": "https://www.freshplaza.com/europe/article/9893628/potato-planting-in-peru-falls-20-as-el-nino-disrupts-agriculture/"
-    }
-   ]
-  },
-  {
-   "theme": "USA",
-   "title": "Marjorie Taylor Greene: Trump är en belastning för republikanerna",
-   "what": "Marjorie Taylor Greene, tidigare en av Trumps främsta allierade, kallar hans ledarskap ett misslyckande. Hon varnar partiet inför valet 2028.",
-   "means": "Greene var länge en av MAGA-rörelsens mest kända röster i kongressen. Hon bröt med Trump bland annat om Epsteinfilerna, och han kallade henne förrädare. Hennes kritik kommer efter ett år med bakslag för Trump i Högsta domstolen och ett svårt mellanårsval, som DN:s experter beskriver som prövande för presidenten.",
-   "timeline": [
-    {
-     "d": "2020",
-     "t": "Greene väljs in i kongressen"
-    },
-    {
-     "d": "Nov 2025",
-     "t": "Brytning med Trump, hon avgår"
-    },
-    {
-     "d": "I dag",
-     "t": "Kallar Trump en belastning"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/f07a6130-6814-4ef8-a811-fb5c2a051257.jpeg?io=1&width=1000",
+   "img": "https://static.bonniernews.se/ba/4826f80b-1c67-4852-9948-7a1e82456328.jpeg?io=1&width=1000",
    "sources": [
     {
      "name": "DN",
-     "url": "https://www.dn.se/varlden/marjorie-taylor-greene-trump-har-misslyckats-en-belastning-infor-valet/"
+     "url": "https://www.dn.se/sverige/rikspolischefen-vara-tankar-gar-till-de-anhoriga/"
     },
     {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/trumps-2026-aret-har-varit-provande-for-honom/"
+     "name": "Sveriges Radio",
+     "url": "https://sverigesradio.se/artikel/polisanstalld-en-av-de-ihjalskjutna-i-tallkrogen"
     }
    ]
   },
   {
    "theme": "Teknik",
-   "title": "Shenzhens elektronikbasar: drömmen om rikedom och delar till Ryssland",
-   "what": "Elektronikmarknaden i Shenzhen hyllar slit och självgjorda förmögenheter. Där kan också delar till Rysslands krigsmaskin byta ägare, skriver New York Times.",
-   "means": "Huaqiangbei är världens största marknad för elektronikkomponenter, med tusentals små butiker. Där kan vem som helst köpa chip i små mängder, vilket gör handeln svår att kontrollera. USA har straffat bolag i Kina och Hongkong för att sälja komponenter som hamnat i ryska vapen. För Washington är basaren därför ett problem.",
+   "title": "Ryska störningar drabbade över 2 300 brittiska flygplan i år",
+   "what": "Ryssland har stört positioneringen för över 2 300 brittiska passagerarplan under 2026, enligt The Telegraph. De flesta fallen skedde över Östeuropa.",
+   "means": "Störningarna kan till stor del förklaras av att Ryssland försöker blanda bort Ukrainas drönare, som styrs med satellitnavigering. Flygplan i närheten får då fel position eller tappar signalen. Piloterna har andra system att falla tillbaka på. I november misstänktes ett ryskt fartyg för att ha stört 140 plan nära Storbritannien.",
    "timeline": [
-    {
-     "d": "1980",
-     "t": "Shenzhen blir Kinas första frizon"
-    },
     {
      "d": "2022",
-     "t": "Väst stoppar chipexport till Ryssland"
-    },
-    {
-     "d": "I dag",
-     "t": "NYT besöker basaren"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-china-dispatch-glzh/10int-china-dispatch-glzh-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html"
-    }
-   ]
-  },
-  {
-   "theme": "Samhälle",
-   "title": "Påven Leo kallar sig ibland fortfarande Bob Prevost",
-   "what": "Påven Leo talar ofta om sig själv med sitt gamla namn. Det suddar ut gränsen mellan den andlige ledaren och privatpersonen, skriver New York Times.",
-   "means": "När en kardinal blir påve tar han ett nytt namn, en tradition som markerar att han lämnar sitt gamla liv. Robert Prevost från Chicago blev den förste amerikanske påven i maj 2025. Att han ibland är bara Bob gör honom mer folklig, men väcker frågor om hur ett ämbete som är nästan 2 000 år gammalt ska föras.",
-   "timeline": [
-    {
-     "d": "1955",
-     "t": "Robert Prevost föds i Chicago"
-    },
-    {
-     "d": "Maj 2025",
-     "t": "Väljs till påve, tar namnet Leo XIV"
-    },
-    {
-     "d": "I dag",
-     "t": "NYT om påven som ibland är Bob"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-pope-prevost-01-mqhf/27int-pope-prevost-01-mqhf-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html"
-    }
-   ]
-  },
-  {
-   "theme": "Sverige",
-   "title": "Trafikverket: sabotage och extremväder kräver tåligare vägar och spår",
-   "what": "Trafikverket målar upp en mörk bild i sin nya omvärldsanalys. Cyberhot, hybridkrig, sabotage och extremväder ställer nya krav på svensk infrastruktur.",
-   "means": "Vägar, järnvägar och hamnar behövs både i vardagen och om Sverige skulle hamna i kris eller krig. Trafikverket har redan i höst varnat för hur hybrida metoder kan hota transporterna. Det innebär att nya anläggningar behöver byggas för att tåla mer, och att gamla behöver skyddas bättre.",
-   "timeline": [
-    {
-     "d": "2024",
-     "t": "Sverige går med i Nato"
-    },
-    {
-     "d": "Okt 2026",
-     "t": "Rapport om hybridhot mot transporter"
+     "t": "Störningarna ökar efter invasionen"
     },
     {
      "d": "Nov 2026",
-     "t": "Ny omvärldsanalys med fem trender"
+     "t": "Ryskt fartyg misstänks störa 140 plan"
+    },
+    {
+     "d": "I dag",
+     "t": "Telegraph: över 2 300 brittiska plan"
     }
    ],
-   "img": "https://static.bonniernews.se/ba/1e995733-7f35-4f56-8d10-fc0b89e7b6af.jpeg?io=1&width=1000",
+   "img": "https://static.bonniernews.se/ba/a542e3a3-7840-4735-a0b6-ade9bc58b1c9.jpeg?io=1&width=1000",
    "sources": [
     {
      "name": "DN",
-     "url": "https://www.dn.se/motor/nya-hot-staller-om-kraven-pa-infrastrukturen/"
+     "url": "https://www.dn.se/varlden/ryssland-har-hackat-over-2-000-brittiska-flighter/"
     },
     {
-     "name": "Trafikverket",
-     "url": "https://www.trafikverket.se/om-oss/nyheter/nationella-nyheter/2026/november/trafikverkets-omvarldsanalys-pekar-ut-fem-trender-for-transportsystemet/"
+     "name": "Militarnyi",
+     "url": "https://militarnyi.com/en/news/gps-jamming-russian-ship-140-flights-over-united-kingdom-and-north-sea/"
     }
    ]
   },
   {
-   "theme": "USA",
-   "title": "75-åring gripen för mordet på en 15-årig flicka i Colorado 1970",
-   "what": "En 75-årig man har gripits för mordet på Marilee Burt, 15, i Colorado. Hon försvann på väg hem från en basketmatch 1970 och hittades död i en kanjon dagen efter.",
-   "means": "Fallet var olöst i 56 år. Polisen i Arapahoe County har länge bett allmänheten om tips. Under senare år har många gamla mordfall i USA lösts med ny teknik, som dna-analys och släktforskningsdatabaser. Vad som till slut ledde polisen till den gripne har inte framgått i detalj.",
+   "theme": "Politik",
+   "title": "Bildt och Linde: Busch tar över i ett svårt utrikesläge",
+   "what": "DN har frågat två tidigare utrikesministrar om vad som väntar Ebba Busch 2027. ”Trump är mer på den ryska planhalvan”, säger Carl Bildt (M).",
+   "means": "Busch blev utrikesminister när den nya regeringen tillträdde i december, efter en lång regeringsbildning. Bildt beskriver ett USA som under Trump har närmat sig Ryssland, vilket ställer nya krav på Sverige och Europa. DN har också frågat Ann Linde (S). Bildt säger att Sverige måste ”lyfta sig i håret” för att klara utmaningen.",
    "timeline": [
     {
-     "d": "1970",
-     "t": "Marilee Burt försvinner och hittas död"
+     "d": "Sept 2026",
+     "t": "Riksdagsval, lång regeringsbildning följer"
     },
     {
-     "d": "Årtionden",
-     "t": "Fallet förblir olöst"
+     "d": "4 dec",
+     "t": "Ny regering med M, KD, L och C"
     },
     {
-     "d": "Julafton",
-     "t": "Polisen meddelar gripandet"
+     "d": "I dag",
+     "t": "Bildt och Linde om Buschs år"
     }
    ],
+   "img": "https://static.bonniernews.se/ba/e50ad7d7-8189-4221-bf78-c69fdc9c6abd.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sverige/carl-bildt-vi-maste-riktigt-lyfta-oss-i-haret-for-att-klara-utmaningen/"
+    },
+    {
+     "name": "SVT",
+     "url": "https://svt.se/nyheter/inrikes/ebba-busch-kd-blir-ny-utrikesminister"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Hamnstaden Aden förbereder sig när huthierna närmar sig",
+   "what": "Huthierna, som stöds av Iran, rycker fram mot Aden i södra Jemen. Invånarna i staden där regeringen har sitt säte väntar oroligt.",
+   "means": "Aden har i århundraden varit eftertraktad av imperier och handelsmän tack vare läget nära inloppet till Röda havet. Faller staden förlorar Jemens erkända regering sin sista stora bas. Hamnen är också en viktig väg in för nödhjälp till ett land där miljoner är beroende av den.",
+   "timeline": [
+    {
+     "d": "2014",
+     "t": "Huthierna intar huvudstaden Sanaa"
+    },
+    {
+     "d": "Nov 2026",
+     "t": "Regeringen drar sig tillbaka mot Aden"
+    },
+    {
+     "d": "12 dec",
+     "t": "Drönare dödar fyra i Aden"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/18/multimedia/00int-aden-dispatch-promo-vzwq/00int-aden-dispatch-promo-vzwq-mediumSquareAt3X.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html"
+     "url": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/75-year-man-arrested-charged-murder-colorado-teen/story?id=139166692"
+     "name": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk"
+    }
+   ]
+  },
+  {
+   "theme": "Teknik",
+   "title": "Altmans ombyggda ranch väcker frågor om han förbereder sig för kris",
+   "what": "OpenAI:s vd Sam Altman bygger om sin ranch i Napa i Kalifornien, med inslag som påminner om ett skyddsrum. OpenAI kallar slutsatserna spekulation.",
+   "means": "Altman har tidigare varnat för att AI kan hota mänskligheten om tekniken inte kontrolleras. Därför läses ombyggnaden av vissa som ett tecken på vad han själv tror. Han är inte ensam: flera rika teknikledare har byggt skyddsrum och reservsystem. Enligt rapporterna har han lagt minst 30 miljoner dollar på gården.",
+   "timeline": [
+    {
+     "d": "2016",
+     "t": "Altman berättar om vapen och gasmasker"
+    },
+    {
+     "d": "22 dec",
+     "t": "Rapporter om 30 miljoner på ranchen"
+    },
+    {
+     "d": "I dag",
+     "t": "NYT: ska vi oroa oss?"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/24/multimedia/24nat-altman-house-01-lhtf/24nat-altman-house-01-lhtf-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/23/sam-altman-napa-valley-ranch-bunker-openai/"
     }
    ]
   },
   {
    "theme": "Samhälle",
-   "title": "15 år efter tsunamin dyker han fortfarande efter sin fru",
-   "what": "Yasuo Takamatsu fick ett sista meddelande från sin fru Yuko innan tsunamin drog in över Japan 2011. Han dyker fortfarande i havet där hon försvann.",
-   "means": "Han lärde sig dyka för att leta efter henne och har gjort hundratals dyk. Hennes sista sms löd ungefär: ”Är du okej? Jag vill åka hem.” Över 2 500 människor räknas fortfarande som försvunna efter katastrofen. ”Det är mitt enda sätt att vara nära henne”, säger han till DN.",
+   "title": "Birmingham gick i konkurs, nu ligger soporna kvar på gatorna",
+   "what": "Storbritanniens näst största stad förklarade sig i praktiken bankrutt 2023. DN har åkt dit för att se vad som hände sedan.",
+   "means": "Staden har tagit sig ur den akuta krisen, men med nedskärningar som märks i vardagen. En utdragen strejk bland sophämtarna har gjort att soporna blivit liggande. Birmingham är inte ensamt: många engelska kommuner har stora underskott efter år av minskade statsbidrag och ökade kostnader för omsorg.",
    "timeline": [
     {
-     "d": "Mars 2011",
-     "t": "Tsunamin drar in över Onagawa"
+     "d": "Sept 2023",
+     "t": "Staden utfärdar ett konkursbesked"
     },
     {
-     "d": "2013",
-     "t": "Takamatsu börjar lära sig dyka"
+     "d": "2025",
+     "t": "Sophämtarna går ut i strejk"
     },
     {
      "d": "I dag",
-     "t": "Över 760 dyk efter Yuko"
+     "t": "DN: staden reser sig, soporna kvar"
     }
    ],
-   "img": "https://static.bonniernews.se/cfcdn-screen9/img/V/3/V354Ev_llauw8-1TWp44pQ_fg/image_6.jpg?io=1&width=1000",
+   "img": "https://static.bonniernews.se/ba/9da22110-eb39-4dd7-ac84-4ff9a6cbcd08.jpeg?io=1&width=1000",
    "sources": [
     {
      "name": "DN",
-     "url": "https://www.dn.se/varlden/15-ar-efter-tsunamin-dyker-han-fortfarande-efter-sin-fru/"
+     "url": "https://www.dn.se/varlden/birmingham-ar-miljonstaden-som-gick-i-konkurs-vad-hande-sedan/"
     },
     {
-     "name": "BBC",
-     "url": "https://bbc.in/1M9mpVb"
+     "name": "ICAEW",
+     "url": "https://www.icaew.com/insights/viewpoints-on-the-news/2023/sep-2023/birmingham-issues-section-114-notice-amid-financial-crisis"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Dna ger svar till familjer efter Nepals översvämningar",
+   "what": "Vid en massgrav i Nepal identifieras döda från augustis översvämningar med hjälp av dna. Tusentals dog, och många familjer väntar fortfarande på besked.",
+   "means": "Arbetet är långsamt eftersom många kroppar begravdes snabbt utan att identifieras. Dna-prover från anhöriga jämförs med prover från de döda. För dem som får ett svar blir det ett avslut. Många av de drabbade hade redan byggt upp sina hem en gång, efter jordbävningen för drygt tio år sedan.",
+   "timeline": [
+    {
+     "d": "2015",
+     "t": "Jordbävning dödar nära 9 000 i Nepal"
+    },
+    {
+     "d": "Aug 2026",
+     "t": "Översvämningar dödar tusentals"
+    },
+    {
+     "d": "20 dec",
+     "t": "NYT: Nepal sa nej till hjälp i dagar"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-nepal-dna-01-hvtc/23int-nepal-dna-01-hvtc-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-bodies-dna.html"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html"
+    }
+   ]
+  },
+  {
+   "theme": "Ekonomi",
+   "title": "Mellandagsrean lurar hjärnan med ”falska ankare”",
+   "what": "Rabattskyltar och nedräkningsklockor får rean att kännas som årets chans att spara. DN förklarar knepen som får utgifter att kännas som vinster.",
+   "means": "Ett av de viktigaste knepen är förankring: det första priset vi ser blir en referens, och allt under det känns billigt. Därför visas ett högt ordinarie pris bredvid reapriset. Effekten beskrevs av psykologerna Amos Tversky och Daniel Kahneman på 1970-talet. Tidsgränser får oss dessutom att besluta snabbt i stället för att jämföra.",
+   "timeline": [
+    {
+     "d": "1974",
+     "t": "Tversky och Kahneman beskriver förankring"
+    },
+    {
+     "d": "2002",
+     "t": "Kahneman får ekonomipriset"
+    },
+    {
+     "d": "I dag",
+     "t": "DN: fyra sätt att genomskåda rean"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/2f78b19b-2d10-4bd2-91b9-6b8b687a49c3.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/ekonomi/psykologin-bakom-mellandagsrean-sa-lurar-butikerna-din-hjarna-med-falska-ankare/"
+    },
+    {
+     "name": "St. Louis Fed",
+     "url": "https://www.stlouisfed.org/publications/page-one-economics/2021/04/01/the-anchoring-effect"
+    }
+   ]
+  },
+  {
+   "theme": "Musik",
+   "title": "Jätteorgeln i Stadshuset som många stockholmare inte känner till",
+   "what": "Orgeln i Stockholms stadshus är älskad av organister världen över. DN fick följa med bakom kulisserna.",
+   "means": "Orgeln står i Blå hallen och har över 10 000 pipor, vilket gör den till en av Nordens största. Den byggdes av tyska Walcker på 1920-talet, kort efter att Stadshuset invigdes. ”Det är som att bada i smör”, säger organisten Anna Holm om klangen. Ändå vet många stockholmare inte ens att den finns.",
+   "timeline": [
+    {
+     "d": "1923",
+     "t": "Stockholms stadshus invigs"
+    },
+    {
+     "d": "1920-tal",
+     "t": "Walcker bygger orgeln i Blå hallen"
+    },
+    {
+     "d": "I dag",
+     "t": "DN följer med bakom kulisserna"
+    }
+   ],
+   "img": "https://static.bonniernews.se/cfcdn-screen9/img/h/v/hvKMsvM3hxtz6qtDYuIlIQ_image/image.jpg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/kultur/sa-fungerar-megaorgeln-i-stockholms-stadshus-folj-med-bakom-kulisserna/"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Blue_Hall"
     }
    ]
   },
   {
    "theme": "Fotboll",
-   "title": "Bayern vill ha Rashford när Kane är skadad till mars",
-   "what": "Bayern München funderar på att hämta Marcus Rashford från Manchester United. Harry Kane har en fotledsskada och väntas vara borta till minst mars.",
-   "means": "Utan Kane saknar Bayern sin målgarant under vårens viktiga matcher. Enligt The Athletic skulle Rashford passa bättre än man kan tro, eftersom han kan spela både som anfallare och på kanten. För United, som ligger sist i ligan, kan ett lån eller en försäljning frigöra pengar inför januarifönstret.",
+   "title": "Isak utan mål i sju matcher, Alisson ber laget hjälpa honom",
+   "what": "Alexander Isak missade från tre meter när Liverpool spelade 1–1 mot Hull. Målvakten Alisson säger att laget måste hjälpa honom.",
+   "means": "Isak kom från Newcastle för rekordsumman 125 miljoner pund, men har haft svårt att hitta formen i Liverpool. Svensken har nu gått sju matcher utan mål. Tränaren Andoni Iraola har tidigare sagt att han hoppas att vila ska få fart på honom. Liverpool tappade poäng mot Hull efter ett omdiskuterat domslut.",
    "timeline": [
     {
-     "d": "2016",
-     "t": "Rashford debuterar för United"
+     "d": "Sept 2025",
+     "t": "Isak köps från Newcastle"
     },
     {
-     "d": "2023",
-     "t": "Kane lämnar Tottenham för Bayern"
+     "d": "Dec 2025",
+     "t": "Isak får Guldbollen"
     },
     {
      "d": "I går",
-     "t": "Bayern undersöker en övergång"
+     "t": "1–1 mot Hull, sju matcher utan mål"
     }
    ],
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/26091723/GettyImages-2309803278-scaled-e1798294668826.jpg",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/27064945/GettyImages-2311804736-scaled.jpg",
    "sources": [
     {
      "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7889129/2026/12/26/marcus-rashford-bayern-munich-manchester-united/"
+     "url": "https://www.nytimes.com/athletic/7890751/2026/12/27/liverpool-alexander-isak-goals-alisson/"
     },
     {
      "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7889313/2026/12/26/marcus-rashford-bayern-munich-loan-manchester-united/"
+     "url": "https://www.nytimes.com/athletic/7889789/2026/12/26/liverpool-hull-city-goal-decision-iraola/"
     }
    ]
   },
   {
-   "theme": "Film",
-   "title": "Spanska byn som aldrig glömt Den gode, den onde, den fule",
-   "what": "Clint Eastwood spelade in Den gode, den onde, den fule nära Salas de los Infantes i norra Spanien 1966. Byn har levt med filmen sedan dess.",
-   "means": "Den berömda slutduellen spelades in på Sad Hill, en kyrkogård med tusentals gravar som byggdes bara för filmen och sedan växte igen. Frivilliga grävde fram den igen 2015 och i dag kommer filmfans från hela världen dit. Eastwoods död i december ”träffade oss som en hink kallt vatten”, säger en invånare till New York Times.",
+   "theme": "Hälsa",
+   "title": "Demensbyn där de boende får ta risker",
+   "what": "I Hogeweyk utanför Amsterdam bor människor med svår demens i en egen by, med gator, butik och kafé. NYT Magazine undersöker om modellen kan lära resten av världen något.",
+   "means": "I stället för låsta avdelningar får de boende röra sig fritt inom byns gränser, handla och gå ut. Tanken kallas ”värdighet i att ta risker”: ett liv som liknar det gamla är värt att någon ibland snubblar. Hogeweyk öppnade 2009 och har sedan dess kopierats i flera länder.",
    "timeline": [
     {
-     "d": "1966",
-     "t": "Sergio Leone filmar i Burgos"
+     "d": "1906",
+     "t": "Alois Alzheimer beskriver sjukdomen"
     },
     {
-     "d": "2015",
-     "t": "Frivilliga gräver fram Sad Hill"
+     "d": "2009",
+     "t": "Hogeweyk öppnar i Weesp"
     },
     {
-     "d": "Dec 2026",
-     "t": "Clint Eastwood dör, 96 år gammal"
+     "d": "I dag",
+     "t": "Modellen finns nu i flera länder"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/23/world/23int-spain-clint-000001/23int-spain-clint-000001-mediumSquareAt3X.jpg",
+   "img": "https://static01.nyt.com/images/2026/12/24/magazine/24mag-alzheimers-06/24mag-alzheimers-06-mediumSquareAt3X.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html"
+     "url": "https://www.nytimes.com/2026/12/27/magazine/dementia-care-village-netherlands.html"
     },
     {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/lifestyle/travel-leisure/article/3278885/showdown-cemetery-good-bad-and-ugly-rebuilt-become-pilgrimage-site"
+     "name": "University of Washington",
+     "url": "https://depts.washington.edu/mbwc/news/article/dementia-residences"
     }
    ]
   }
  ],
  "quiz": [
   {
-   "q": "Varför är studentkandidaten Saičić favorit i Serbiens presidentval?",
+   "q": "Vilket krig varnar flygvapnets egen rapport för att USA är sårbart i?",
    "a": [
-    "Ryssland stödjer honom öppet",
-    "Vučićs parti bojkottar valet",
-    "Han är sittande president"
-   ],
-   "r": 1
-  },
-  {
-   "q": "Varför är elektronikbasaren i Shenzhen ett problem för USA?",
-   "a": [
-    "Den säljer falska iPhones",
-    "Den ägs av kinesiska armén",
-    "Delar till ryska vapen kan köpas där"
+    "Ett krig mot Ryssland",
+    "Ett krig mot Nordkorea",
+    "Ett krig mot Kina"
    ],
    "r": 2
   },
   {
-   "q": "Vad var Sad Hill från början?",
+   "q": "Varför stör Ryssland satellitnavigeringen i Östeuropa, enligt rapporten?",
    "a": [
-    "En kyrkogård byggd för en film",
-    "En gammal krigskyrkogård",
-    "Clint Eastwoods sommarhus"
+    "För att stoppa Ukrainas drönare",
+    "För att stänga luftrummet",
+    "För att testa ny teknik"
    ],
    "r": 0
+  },
+  {
+   "q": "Vad kallas knepet där ett högt ordinarie pris får reapriset att verka billigt?",
+   "a": [
+    "Knapphet",
+    "Förankring",
+    "Flockbeteende"
+   ],
+   "r": 1
   }
  ]
 }
