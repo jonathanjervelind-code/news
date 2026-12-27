@@ -1,395 +1,405 @@
 {
-  "date": "2026-12-26",
-  "slot": "kvall",
-  "items": [
+ "date": "2026-12-27",
+ "slot": "morgon",
+ "items": [
+  {
+   "theme": "Världen",
+   "title": "Netanyahus anhängare drabbade samman med polis i Tel Aviv",
+   "what": "Tusentals anhängare till Netanyahu protesterade i går kväll mot Eisenkots nya regering. Polis och demonstranter drabbade samman, och minst 29 greps.",
+   "means": "Det var tredje helgen i rad med våldsamma protester. Netanyahu har uppmanat sina anhängare att göra motstånd mot regeringen och sa på mötet att Eisenkot vill införa en diktatur som i Iran. Vissa ropade antiarabiska slagord och en motorväg blockerades. Protesterna visar hur splittrat Israel är efter maktskiftet.",
+   "timeline": [
     {
-      "theme": "Världen",
-      "title": "Netanyahu kallar till ny protest mot Eisenkots regering",
-      "what": "Tusentals anhängare till Benjamin Netanyahu väntas demonstrera i Tel Aviv i kväll. Förra lördagens protest slutade i kravaller, och polisen har fördubblat styrkorna.",
-      "means": "Netanyahu förlorade makten för drygt två veckor sedan och har lovat att fälla den nya regeringen. Protesterna har flera gånger riktats mot den arabiska minoriteten och blivit våldsamma. Netanyahu säger att den som använder våld inte är en av dem. Frågan är hur långt han kan driva gatan utan att förlora kontrollen över den.",
-      "timeline": [
-        {
-          "d": "10 dec",
-          "t": "Eisenkots regering godkänns i Knesset"
-        },
-        {
-          "d": "19 dec",
-          "t": "Protest i Tel Aviv blir kravaller, 45 gripna"
-        },
-        {
-          "d": "I kväll",
-          "t": "Ny protest, polisen fördubblar styrkorna"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-jbcm/26int-israel-protests-jbcm-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
-        },
-        {
-          "name": "The Times of Israel",
-          "url": "https://www.timesofisrael.com/tens-of-thousands-rally-against-government-in-tel-aviv-29-cops-hurt-over-20-protesters-arrested/"
-        }
-      ]
+     "d": "13 dec",
+     "t": "Rivaliserande möten för och mot nya regeringen"
     },
     {
-      "theme": "Sverige",
-      "title": "Centerkvinnorna trappar upp motståndet mot partiets högersväng",
-      "what": "Centerkvinnorna har blivit en symbol för dem i C som är emot regeringssamarbetet. Nu tänker de sätta hård press på partiledningen.",
-      "means": "Centern gick i november in i Kristerssons regering, som är beroende av SD. ”Partiets beslut har gjort mig till en lögnare”, säger en lokal företrädare till DN. Fyra av tio C-väljare ångrar sin röst, enligt DN/Ipsos. När kvinnoförbundet går emot ledningen blir det svårare för Elisabeth Thand Ringqvist att hålla ihop partiet.",
-      "timeline": [
-        {
-          "d": "13 sep",
-          "t": "Riksdagsval utan tydlig vinnare"
-        },
-        {
-          "d": "30 nov",
-          "t": "C släpper fram Kristersson, sju säger nej"
-        },
-        {
-          "d": "I dag",
-          "t": "Centerkvinnorna växlar upp protesterna"
-        }
-      ],
-      "img": "https://static.bonniernews.se/ba/c7ed5c6a-db75-4623-b743-79e821a6a470.jpeg?io=1&width=1000",
-      "sources": [
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/sverige/oro-i-c-over-framtiden-partiets-beslut-har-gjort-mig-till-en-lognare/"
-        }
-      ]
+     "d": "19 dec",
+     "t": "Över 40 poliser skadas vid protest"
     },
     {
-      "theme": "Klimat",
-      "title": "Trump höll kolkraftverk öppet, grannarna oroar sig för sina brunnar",
-      "what": "En damm med kolaska vid ett kraftverk har i åratal läckt metaller till grundvattnet. Eftersom Trump tvingat verket att fortsätta kan stängningen av dammen dröja till 2031.",
-      "means": "Kolaska är det som blir kvar när kol bränns. Den innehåller tungmetaller som arsenik och bly, och förvaras ofta i öppna dammar. Trumpregeringen har med nödbeslut tvingat flera kolkraftverk att drivas vidare, med hänvisning till elbehovet. För grannar som tar sitt dricksvatten ur egna brunnar betyder det fler år med risk.",
-      "timeline": [
-        {
-          "d": "2015",
-          "t": "USA inför regler för kolaska"
-        },
-        {
-          "d": "Maj 2025",
-          "t": "Första nödbeslutet håller ett kolverk öppet"
-        },
-        {
-          "d": "I dag",
-          "t": "Grannar fruktar för grundvattnet"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/23/multimedia/23CLI-POLLUTION-COAL-ASH-stillpromo-hgwv/23CLI-POLLUTION-COAL-ASH-stillpromo-hgwv-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/26/climate/trump-kept-a-coal-plant-open-now-its-neighbors-fear-for-their-wells.html"
-        },
-        {
-          "name": "Canary Media",
-          "url": "https://www.canarymedia.com/articles/fossil-fuels/trump-coal-plant-orders-retiring-map"
-        }
-      ]
-    },
-    {
-      "theme": "USA",
-      "title": "Rekordmånga gånger tvingade kongressledamöter fram omröstningar",
-      "what": "Med namninsamlingar bland ledamöterna har demokrater och utbrytande republikaner tagit över representanthusets dagordning. Det har hänt fler gånger än någonsin under en mandatperiod.",
-      "means": "Talmannen styr normalt vad som röstas om. Men om 218 ledamöter skriver under en så kallad discharge petition måste förslaget upp ändå. Metoden gav sällan något förr. Nu har den tvingat fram omröstningar om Epsteinakterna, sjukvårdsstöd och skydd för haitier. Det visar hur svag talman Mike Johnsons grepp om sin knappa majoritet är.",
-      "timeline": [
-        {
-          "d": "Jan 2025",
-          "t": "Republikanerna får knapp majoritet"
-        },
-        {
-          "d": "Nov 2025",
-          "t": "Omröstning om Epsteinakterna tvingas fram"
-        },
-        {
-          "d": "2026",
-          "t": "Rekordmånga omröstningar mot ledningens vilja"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/24/multimedia/00dc-petitions-zkbg/00dc-petitions-zkbg-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html"
-        },
-        {
-          "name": "NPR",
-          "url": "https://www.kunc.org/npr-news/2026-01-05/a-once-rare-legislative-tool-is-causing-headaches-for-mike-johnson"
-        }
-      ]
-    },
-    {
-      "theme": "Vetenskap",
-      "title": "Kan maten påverka den psykiska hälsan? Forskarna vet inte än",
-      "what": "Psykiatriker blir allt mer intresserade av om kosten kan försämra eller förbättra psykisk hälsa. Men beläggen är långt ifrån säkra, skriver NYT.",
-      "means": "Fältet kallas nutritionspsykiatri. Små studier har antytt att medelhavskost kan lindra depression och att ketogen kost kan hjälpa vid svåra psykiska sjukdomar. Men studierna är få och ofta korta, och det är svårt att skilja kostens effekt från resten av livet. Därför varnar forskare för att lova för mycket innan större försök är gjorda.",
-      "timeline": [
-        {
-          "d": "2017",
-          "t": "Studie: medelhavskost lindrar depression"
-        },
-        {
-          "d": "2020-talet",
-          "t": "Försök med ketogen kost inom psykiatrin"
-        },
-        {
-          "d": "I dag",
-          "t": "NYT: lovande men inte bevisat"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/29/science/22SCI-Aftab-Metabolism/22SCI-Aftab-Metabolism-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/26/science/can-diet-weaken-or-strengthen-mental-health.html"
-        },
-        {
-          "name": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Nutritional_psychiatry"
-        }
-      ]
-    },
-    {
-      "theme": "Analys",
-      "title": "Skyddet för civila i krig urholkas när fler mål kallas ”dubbla”",
-      "what": "Krigförande länder kallar allt fler civila mål för ”dubbla”, eftersom de också kan ha militär nytta. Därmed kringgås regler som skyddat civila i decennier.",
-      "means": "Krigets lagar tillåter bara anfall mot militära mål. Ett elnät eller en bro kan ofta användas av både civila och militärer. Ju bredare den kategorin blir, desto mer kan bombas lagligt på papperet. FN:s kommission har kallat Rysslands drönaranfall mot Ukrainas energi för krigsbrott, men liknande argument används i flera krig.",
-      "timeline": [
-        {
-          "d": "1949",
-          "t": "Genèvekonventionerna skyddar civila"
-        },
-        {
-          "d": "1977",
-          "t": "Tilläggsprotokoll definierar militära mål"
-        },
-        {
-          "d": "Nov 2026",
-          "t": "FN: ryska anfall mot elnätet är krigsbrott"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/06/multimedia/00IRAN-DUALUSETARGETS-01-wgzj/00IRAN-DUALUSETARGETS-01-wgzj-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html"
-        },
-        {
-          "name": "Yale Law Journal",
-          "url": "https://yalelawjournal.org/article/the-dangerous-rise-of-dual-use-objects-in-war"
-        }
-      ]
-    },
-    {
-      "theme": "Världen",
-      "title": "Norska kungahusets svåra år: våldtäktsdom, Epstein och kungens död",
-      "what": "2026 blev ett mardrömsår för Norges kungahus, skriver DN. Det började med Epsteinfilerna och rättegången mot kronprinsessans son och följdes av sjukdom och dödsfall.",
-      "means": "Marius Borg Høiby dömdes i juni till fyra års fängelse för bland annat våldtäkt. Kronprinsessan Mette-Marits kontakter med Jeffrey Epstein kom fram i amerikanska dokument. I augusti dog kung Harald, 89 år, och Haakon blev kung. Kungahuset har länge haft starkt stöd i Norge, men året har prövat det.",
-      "timeline": [
-        {
-          "d": "Jan 2026",
-          "t": "Epsteinfilerna når kronprinsessan"
-        },
-        {
-          "d": "15 juni",
-          "t": "Høiby döms till fyra års fängelse"
-        },
-        {
-          "d": "28 aug",
-          "t": "Kung Harald dör, Haakon blir kung"
-        }
-      ],
-      "img": "https://static.bonniernews.se/ba/67a2c0da-e158-4c04-a31d-4e3aed763f5e.jpeg?io=1&width=1000",
-      "sources": [
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/varlden/norska-kungahusets-mardromsar-valdtaktsdom-och-dodsfall/"
-        },
-        {
-          "name": "NPR",
-          "url": "https://npr.org/2026/08/28/nx-s1-5947778/norways-king-harald-v-dies-king-haakon-viii"
-        }
-      ]
-    },
-    {
-      "theme": "Samhälle",
-      "title": "Byarna i Frankrike förlorar sina barer, en by vill öppna igen",
-      "what": "Nästan 20 000 barer och tabacs stängde i Frankrike mellan 2002 och 2022. En by i västra Frankrike försöker få tillbaka sin.",
-      "means": "Byns bar har länge varit platsen där man träffas, köper tidningen och hör vad som hänt. När den stänger försvinner en mötesplats, särskilt för äldre som bor ensamma. En orsak är att landsbygden förlorar invånare. Sedan 2019 har ett franskt projekt hjälpt byar att öppna nya kaféer.",
-      "timeline": [
-        {
-          "d": "2002–2022",
-          "t": "Nästan 20 000 barer och tabacs stänger"
-        },
-        {
-          "d": "2019",
-          "t": "Projekt ska öppna kaféer på landsbygden"
-        },
-        {
-          "d": "I dag",
-          "t": "Byn som vill ha tillbaka sin bar"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-france-bars-dispatch-01-cvbl/26int-france-bars-dispatch-01-cvbl-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html"
-        }
-      ]
-    },
-    {
-      "theme": "Film",
-      "title": "Johnny Flynn, den blyge skådespelaren som spelar skurkar",
-      "what": "Johnny Flynn beskrivs som stillsam och vänlig. Ändå har han slagit igenom som skurk i Mobland och som Lucius Malfoy i nya Harry Potter-serien.",
-      "means": "Flynn är också musiker och har länge varit mer känd i Storbritannien än utanför. Rollen som Lucius Malfoy, Dracos kalle far, spelades i filmerna av Jason Isaacs, som har gett Flynn sitt gillande. Serien följer böckerna närmare än filmerna, och Flynn har sagt att den ger Malfoy en ny bakgrund.",
-      "timeline": [
-        {
-          "d": "2001",
-          "t": "Första Harry Potter-filmen har premiär"
-        },
-        {
-          "d": "2025",
-          "t": "Flynn spelar i Mobland"
-        },
-        {
-          "d": "25 dec",
-          "t": "Harry Potter-serien har premiär på HBO"
-        }
-      ],
-      "img": "https://static01.nyt.com/images/2026/12/27/multimedia/26ST-JOHNNY-FLYNN-promo-tvkj/26ST-JOHNNY-FLYNN-promo-tvkj-mediumSquareAt3X.jpg",
-      "sources": [
-        {
-          "name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html"
-        },
-        {
-          "name": "Slashfilm",
-          "url": "https://slashfilm.com/2355788/johnny-flynn-lucius-malfoy-harry-potter-hbo-tv-series-first-look"
-        }
-      ]
-    },
-    {
-      "theme": "Sport",
-      "title": "Dart-VM lockar allt fler tittare, med nya stjärnor på scenen",
-      "what": "Intresset för dart-VM i London växer snabbt i många länder. DN:s Johan Croneman kallar det den ultimata tv-sporten.",
-      "means": "VM spelas i Alexandra Palace kring jul och nyår, med en publik som klär ut sig och sjunger. I år har 22-åriga Beau Greaves vunnit med en stor vändning mot en man, och 17-åriga Archie Self har gått vidare. Sporten har blivit större sedan Luke Littler slog igenom som tonåring och drog in nya, unga tittare.",
-      "timeline": [
-        {
-          "d": "2008",
-          "t": "PDC:s VM flyttar till Alexandra Palace"
-        },
-        {
-          "d": "Jan 2024",
-          "t": "16-årige Littler når VM-finalen"
-        },
-        {
-          "d": "20 dec",
-          "t": "Beau Greaves vinner i VM"
-        }
-      ],
-      "img": "https://static.bonniernews.se/ba/743370f0-7042-4d13-9d39-436d7531462f.jpeg?io=1&width=1000",
-      "sources": [
-        {
-          "name": "DN",
-          "url": "https://www.dn.se/sport/johan-croneman-damstjarnan-lyfter-taket-och-japanen-storgrater-dart-vm-ar-den-ultimata-tv-sporten/"
-        },
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/darts/news/13626166/world-darts-championship-beau-greaves-delivers-epic-comeback-win-as-luke-littler-breezes-through-at-alexandra-palace"
-        }
-      ]
-    },
-    {
-      "theme": "Fotboll",
-      "title": "Villa slog Leeds efter självmål, Garnacho vill lämna klubben",
-      "what": "Aston Villa vann med 2–0 mot Leeds på annandagen, det första målet ett självmål av Ilia Gruev. Efter matchen sa Unai Emery att Alejandro Garnacho bett att få lämna.",
-      "means": "Det var Villas tredje raka seger. Garnacho är utlånad från Chelsea men har inte varit med i matchtruppen de senaste åtta matcherna. Transferfönstret öppnar på nyårsdagen, så lånet kan avbrytas redan i januari. Villa har nu gått obesegrade en längre tid.",
-      "timeline": [
-        {
-          "d": "Aug 2025",
-          "t": "Garnacho går från United till Chelsea"
-        },
-        {
-          "d": "Hösten",
-          "t": "Utlånad till Villa, utanför truppen"
-        },
-        {
-          "d": "I dag",
-          "t": "Villa–Leeds 2–0, Garnacho vill bort"
-        }
-      ],
-      "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/26105130/garnacho-dec-26-e1798300320584.jpg",
-      "sources": [
-        {
-          "name": "The Athletic",
-          "url": "https://www.nytimes.com/athletic/7889321/2026/12/26/alejandro-garnacho-villa-emery/"
-        },
-        {
-          "name": "The Athletic",
-          "url": "https://www.nytimes.com/athletic/7884595/2026/12/26/aston-villa-2-leeds-united-0-gruev-jackson/"
-        }
-      ]
-    },
-    {
-      "theme": "Samhälle",
-      "title": "Gangstern som styr från fängelset och blivit en ikon i Indien",
-      "what": "Lawrence Bishnoi har suttit i högsäkerhetsfängelse i över tio år. Ändå kopplas han till flera uppmärksammade mord, i Indien och ända bort i Kanada.",
-      "means": "Guardians Long Read försöker förklara hur makten kan bestå bakom murarna. Bishnoi började i studentpolitiken och byggde ett nätverk som han enligt utredare styr inifrån fängelset. Hans gäng kopplas bland annat till mordet på rapparen Sidhu Moose Wala. Kanada har anklagat indiska agenter för att använda gänget, något Indien förnekar.",
-      "timeline": [
-        {
-          "d": "Maj 2022",
-          "t": "Rapparen Sidhu Moose Wala mördas"
-        },
-        {
-          "d": "Okt 2024",
-          "t": "Kanada: indiska agenter använde gänget"
-        },
-        {
-          "d": "Sep 2025",
-          "t": "Kanada terrorstämplar Bishnoigänget"
-        }
-      ],
-      "img": "https://i.guim.co.uk/img/media/eae6e469b2f59e6fb742b53f0bfeff7f775676b6/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=41b0f40d3f11e6ad3e887e80c88159fe",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/news/audio/2026/dec/25/best-of-2026-lawrence-is-karma-the-gangster-who-became-an-icon-of-modis-india-podcast"
-        }
-      ]
+     "d": "I går",
+     "t": "Tredje helgen med våld, minst 29 gripna"
     }
-  ],
-  "quiz": [
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-new-top-bqgc/26int-israel-protests-new-top-bqgc-mediumSquareAt3X.jpg",
+   "sources": [
     {
-      "q": "Hur kan ledamöter tvinga fram en omröstning som talmannen inte vill ha?",
-      "a": [
-        "Genom att 218 ledamöter skriver under",
-        "Genom ett beslut i Högsta domstolen",
-        "Genom att presidenten begär det"
-      ],
-      "r": 0
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
     },
     {
-      "q": "Varför kan stängningen av kolaskdammen dröja till 2031?",
-      "a": [
-        "Grannarna har stämt bolaget",
-        "Trump tvingade verket att drivas vidare",
-        "Kolet har tagit slut"
-      ],
-      "r": 1
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/polis-och-demonstranter-har-drabbat-samman-i-tel-aviv/"
     },
     {
-      "q": "Vad betyder att ett mål kallas ”dubbelt” i ett krig?",
-      "a": [
-        "Det har anfallits två gånger",
-        "Det ligger på två länders mark",
-        "Det kan ha både civil och militär nytta"
-      ],
-      "r": 2
+     "name": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/hours-of-rioting-for-3rd-week-as-netanyahu-tells-rally-eisenkot-plans-iran-style-dictatorship/"
     }
-  ]
+   ]
+  },
+  {
+   "theme": "USA",
+   "title": "Amerikanskt basfartyg med helikoptrar siktat utanför Kuba",
+   "what": "Det amerikanska fartyget USS Hershel ”Woody” Williams, en flytande bas för helikoptrar, har siktats utanför Kubas kust. Det sker efter att Trump varnat för en invasion.",
+   "means": "Fartyget ökar misstankarna om att USA förbereder en operation liknande den i Venezuela, där Maduro störtades för snart ett år sedan. Trump vill se en ny ledare på Kuba och har skickat trupper till Guantánamo. Enligt DN:s expert finns skäl både för och emot att USA verkligen anfaller.",
+   "timeline": [
+    {
+     "d": "Jan 2026",
+     "t": "USA griper Maduro i Venezuela"
+    },
+    {
+     "d": "22 dec",
+     "t": "Militärövningar vid Guantánamo"
+    },
+    {
+     "d": "Julafton",
+     "t": "Basfartyget siktas utanför Kuba"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/89c2d24b-bbc3-4093-9400-15910c3695c5.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/amerikansk-flytande-militarbas-siktad-utanfor-kuba/"
+    },
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/expert-det-har-talar-for-och-emot-invasion-av-kuba/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+    }
+   ]
+  },
+  {
+   "theme": "Sverige",
+   "title": "Djalali har suttit tio år i Irans fängelse, krav på ny strategi",
+   "what": "Den svenske läkaren och forskaren Ahmadreza Djalali har nu suttit tio år i fängelse i Iran. På DN Debatt kräver skribenter akuta diplomatiska insatser.",
+   "means": "Djalali greps 2016 under en resa till Iran och dömdes till döden för spioneri, något han förnekar. Skribenterna menar att tiden är avgörande och att det krävs mer än karriärdiplomater för att få honom fri. Sverige har tidigare fått hem andra svenskar från Iran genom fångutväxling, men inte Djalali.",
+   "timeline": [
+    {
+     "d": "2016",
+     "t": "Djalali grips under en resa i Iran"
+    },
+    {
+     "d": "2017",
+     "t": "Döms till döden för spioneri"
+    },
+    {
+     "d": "I går",
+     "t": "Tio år i fängelse, krav på nya insatser"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/3f135c77-bc7c-4726-b8d0-7c07b1ca0732.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/debatt/karriardiplomater-minskar-chansen-for-frigivning-av-svenskar/"
+    },
+    {
+     "name": "Läkartidningen",
+     "url": "https://lakartidningen.se/nyheter/djalali-har-varit-fangslad-i-ett-decennium/"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Israel anföll Hizbollahs militära chef nära Beirut",
+   "what": "Israel säger att det har anfallit Bilal Abu Issa, Hizbollahs stabschef, nära Beirut. Israel tror att han dödades, Hizbollah har inte kommenterat.",
+   "means": "Det är andra gången på drygt ett år som Israel anfaller Hizbollahs militära chef, trots vapenvilan från 2024. Anfallet sker när Hizbollahs anhängare har lamslagit Beirut med protester mot Libanons regering, som vill avväpna gruppen. Enligt en israelisk tjänsteman fick USA veta om anfallet i förväg.",
+   "timeline": [
+    {
+     "d": "Nov 2024",
+     "t": "Vapenvila mellan Israel och Hizbollah"
+    },
+    {
+     "d": "Nov 2025",
+     "t": "Israel dödar förre stabschefen i Beirut"
+    },
+    {
+     "d": "I går",
+     "t": "Anfall mot nye stabschefen Abu Issa"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-hezbollah-photo-kpmj/26int-israel-hezbollah-photo-kpmj-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html"
+    },
+    {
+     "name": "The Jerusalem Post",
+     "url": "https://www.jpost.com/israel-news/defense-news/article-919420"
+    },
+    {
+     "name": "Israel Hayom",
+     "url": "https://www.israelhayom.com/2026/12/26/israel-believes-hezbollahs-chief-of-staff-eliminated-in-strike-near-beirut"
+    }
+   ]
+  },
+  {
+   "theme": "Vetenskap",
+   "title": "X-Labs: USA:s nya forskningspengar för de mest djärva idéerna",
+   "what": "Den amerikanska forskningsstiftelsen NSF delar ut stora summor till mycket ambitiösa projekt genom programmet X-Labs. Många forskare välkomnar det, trots regeringens nedskärningar.",
+   "means": "X-Labs lanserades i maj med 1,5 miljarder dollar och ger stora, flexibla anslag till team som vill göra genombrott, inte små steg. De första projekten handlar om nya vetenskapliga instrument. Samtidigt har Trumpregeringen dragit in många andra forskningsbidrag. Programmet kan bli en ny modell för hur USA finansierar forskning.",
+   "timeline": [
+    {
+     "d": "2025",
+     "t": "Trumpregeringen drar in forskningsbidrag"
+    },
+    {
+     "d": "Maj 2026",
+     "t": "NSF lanserar X-Labs, 1,5 miljarder dollar"
+    },
+    {
+     "d": "Därefter",
+     "t": "De första projekten, om instrument, väljs"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/07/multimedia/00SCI-XLABS-1-bplk/00SCI-XLABS-1-bplk-mediumSquareAt3X-v2.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html"
+    },
+    {
+     "name": "NSF",
+     "url": "https://www.nsf.gov/news/nsf-announces-15b-nsf-x-labs-initiative-pursue-generational"
+    }
+   ]
+  },
+  {
+   "theme": "USA",
+   "title": "Minst 80 stämningar i utredningen av Ilhan Omar",
+   "what": "Åklagare har utfärdat minst 80 stämningar i brottsutredningen om kongressledamoten Ilhan Omars invandringshistoria. Det visar hur bred utredningen har blivit.",
+   "means": "Omar, demokrat från Minnesota, kom till USA som flykting från Somalia. Republikaner har länge anklagat henne för fusk i samband med ett tidigare äktenskap, vilket hon förnekar. I oktober beslagtogs hennes telefon och släktingar kallades till förhör, tre veckor före mellanårsvalet. Hon har inte åtalats för något brott.",
+   "timeline": [
+    {
+     "d": "2019",
+     "t": "Omar blir kongressledamot"
+    },
+    {
+     "d": "Okt 2026",
+     "t": "Hennes telefon beslagtas, släktingar kallas"
+    },
+    {
+     "d": "I går",
+     "t": "Minst 80 stämningar kända"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/26/multimedia/26nat-omar-aunt-cjzh/26nat-omar-aunt-cjzh-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html"
+    },
+    {
+     "name": "PBS",
+     "url": "https://www.pbs.org/newshour/politics/ap-report-rep-ilhan-omars-phone-seized-and-relatives-subpoenaed-in-criminal-probe"
+    }
+   ]
+  },
+  {
+   "theme": "Samhälle",
+   "title": "Pepparsprej blir lättare att köpa i New York",
+   "what": "Guvernör Kathy Hochul har skrivit under en lag som låter vanliga butikskedjor sälja pepparsprej. Tidigare var försäljningen hårt begränsad i delstaten.",
+   "means": "New York har haft en av USA:s strängaste lagar om pepparsprej, som bara fick säljas av vissa handlare och inte på nätet. Den nya lagen gör det lättare för den som vill ha ett skydd, till exempel i tunnelbanan. I Sverige räknas pepparsprej som ett vapen och kräver licens.",
+   "timeline": [
+    {
+     "d": "Länge",
+     "t": "Bara vissa handlare fick sälja, inte på nätet"
+    },
+    {
+     "d": "2025",
+     "t": "Lagförslag om att lätta på reglerna"
+    },
+    {
+     "d": "19 dec",
+     "t": "Hochul skriver under den nya lagen"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/26/multimedia/26met-pepper-spray-ny-hfqt/26met-pepper-spray-ny-hfqt-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html"
+    },
+    {
+     "name": "NBC New York",
+     "url": "https://www.nbcnewyork.com/news/local/new-york-legal-pepper-spray/6588213/"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Irans allierade trappar upp: döda i Riyadh, hot i Bagdad",
+   "what": "Två personer dödades i en attack från huthirebellerna mot Saudiarabiens huvudstad. I Irak uppmanar en Iranallierad milis invånare nära USA:s ambassad att flytta.",
+   "means": "Det är de första dödsfallen i Riyadh sedan huthierna träffade flygplatsen i oktober, då tolv dog. De har skjutit robotar och drönare mot staden flera gånger i december. I Irak hotar milisen Kataib Hizbollah USA, samtidigt som Iraks regering försöker avväpna miliserna. Båda grupperna stöds av Iran.",
+   "timeline": [
+    {
+     "d": "Okt 2026",
+     "t": "Huthierna träffar Riyadhs flygplats, 12 döda"
+    },
+    {
+     "d": "December",
+     "t": "Robotar och drönare mot Riyadh"
+    },
+    {
+     "d": "I går",
+     "t": "Två döda i Riyadh, hot mot ambassad"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-saudi-deaths-photo1-lqgz/26int-saudi-deaths-photo1-lqgz-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html"
+    }
+   ]
+  },
+  {
+   "theme": "Politik",
+   "title": "Vance driver republikanerna mot en populistisk ekonomi",
+   "what": "Vicepresident JD Vance vill att republikanerna satsar på en mer populistisk ekonomisk politik. Partiets gamla falang för liten stat hoppas ta tillbaka inflytandet före 2028.",
+   "means": "Republikanerna gick dåligt i mellanårsvalet i november, och många väljare var missnöjda med levnadskostnaderna. Vance vill att staten tar en större roll i ekonomin. Det bryter med partiets tradition från Reagan, med låga skatter och fri marknad. Striden avgör vilket parti republikanerna blir efter Trump.",
+   "timeline": [
+    {
+     "d": "1980-tal",
+     "t": "Reagan gör liten stat till partiets linje"
+    },
+    {
+     "d": "Nov 2026",
+     "t": "Republikanerna förlorar i mellanårsvalet"
+    },
+    {
+     "d": "December",
+     "t": "Vance lägger fram sin ekonomiska vision"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/26/multimedia/26pol-gop-econ-01-gwcq/26pol-gop-econ-01-gwcq-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html"
+    },
+    {
+     "name": "NOTUS",
+     "url": "https://www.notus.org/2028-election/jd-vance-rattling-gop-old-guard-thatcher-friedman"
+    }
+   ]
+  },
+  {
+   "theme": "Sport",
+   "title": "Juniorkronorna förlorade JVM-premiären mot Finland med 5–2",
+   "what": "Sverige förlorade öppningsmatchen i junior-VM i Kanada mot Finland. Det är Sveriges första premiärförlust på 20 år.",
+   "means": "Sverige är regerande mästare efter guldet i januari. Backen Liam Pettersson säger att laget borde ha varit mer aggressivt från start. Det finns ingen tid att vila: mindre än ett dygn senare möter Sverige Slovakien i andra gruppspelsmatchen. Turneringen avgörs i början av januari.",
+   "timeline": [
+    {
+     "d": "För 20 år",
+     "t": "Senaste svenska premiärförlusten i JVM"
+    },
+    {
+     "d": "Jan 2026",
+     "t": "Sverige vinner JVM-guld"
+    },
+    {
+     "d": "Annandag",
+     "t": "Finland vinner premiären med 5–2"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/c0839f05-5374-4ea2-bfe8-f6eecf159147.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sport/sverige-vaknade-for-sent-mot-finland-i-jvm-premiaren/"
+    },
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sport/jvm-matchguide-slovakisk-spelare-avstangd-efter-ful-tackling/"
+    }
+   ]
+  },
+  {
+   "theme": "Fotboll",
+   "title": "Doku räddade City efter nytt misstag av Donnarumma",
+   "what": "Manchester City vann med 2–1 borta mot Newcastle efter ett avgörande mål av Jérémy Doku. City är nu tvåa, tre poäng efter Arsenal.",
+   "means": "Newcastles mål kom när målvakten Gianluigi Donnarumma kastade bollen rakt till Jacob Murphy. Det var hans sjätte misstag den här säsongen som lett till mål. Tränaren Enzo Maresca överväger nu att vila honom. För Arsenal betyder segern att City kommer närmare i toppen över julen.",
+   "timeline": [
+    {
+     "d": "2025",
+     "t": "Donnarumma kommer till City från PSG"
+    },
+    {
+     "d": "Före jul",
+     "t": "Arsenal slår United 3–2 och leder ligan"
+    },
+    {
+     "d": "I går",
+     "t": "City vinner, tre poäng efter Arsenal"
+    }
+   ],
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/26162328/GettyImages-2311821340-scaled-e1798320231695.jpg",
+   "sources": [
+    {
+     "name": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7884600/2026/12/26/newcastle-manchester-city-donnarumma-mistake-goal/"
+    },
+    {
+     "name": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7889950/2026/12/26/gianluigi-donnarumma-manchester-city-error-maresca-rest/"
+    }
+   ]
+  },
+  {
+   "theme": "Samhälle",
+   "title": "Halsbandsparakiterna i Storbritannien: hot eller syndabock?",
+   "what": "Tusentals gröna papegojor lever vilt i London och södra England. The Guardian undersöker striden om fåglarna: är de ett hot mot naturen eller offer för främlingsfientlighet?",
+   "means": "Halsbandsparakiten kommer ursprungligen från Asien och Afrika och har häckat vilt i England sedan slutet av 1960-talet. Myter säger att Jimi Hendrix släppte ut dem, men forskare har inte hittat stöd för det. Debatten om fåglarna speglar ofta hur människor talar om invandrare. Somliga vill begränsa dem för att skydda andra fåglar.",
+   "img": "https://i.guim.co.uk/img/media/81fb37ba5a4ce9913dcee6a7b66ee755adacf324/251_0_3833_3066/master/3833.jpg?width=140&quality=85&auto=format&fit=max&s=f0ee90829b55a70ae7f30484d8844a65",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/news/audio/2026/dec/04/alien-menace-or-victim-of-xenophobia-the-battle-over-britains-parakeets-podcast"
+    },
+    {
+     "name": "Natural History Museum",
+     "url": "https://www.nhm.ac.uk/discover/ring-necked-parakeets-in-london-and-uk.html"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Vad sa Netanyahu om Eisenkot på mötet i Tel Aviv?",
+   "a": [
+    "Att han vill ha val i vår",
+    "Att han vill ha en diktatur som i Iran",
+    "Att han är för vänlig mot USA"
+   ],
+   "r": 1
+  },
+  {
+   "q": "Varför är det första dödsfallen i Riyadh sedan oktober uppseendeväckande?",
+   "a": [
+    "Huthierna har hållit vapenvila",
+    "Det var första attacken någonsin",
+    "Attacker i december hade inte dödat någon"
+   ],
+   "r": 2
+  },
+  {
+   "q": "Vad är X-Labs?",
+   "a": [
+    "Ett NSF-program för djärv forskning",
+    "Ett nytt AI-bolag",
+    "Ett labb för rymdforskning i Texas"
+   ],
+   "r": 0
+  }
+ ]
 }
