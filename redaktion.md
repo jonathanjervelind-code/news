@@ -19,7 +19,12 @@ Jonathan, Stockholm. Läser NYT och DN. Vill förstå det viktigaste som hänt, 
 
 ## Urval: tolv nyheter
 1. Det viktigaste och mest intressanta från det senaste dygnet. Inte bara det som är störst, utan det som är värt att förstå.
-2. Blandning: högst två om krig och väpnade konflikter. Minst en om vetenskap eller teknik. Minst en om kultur eller samhälle. Minst en svensk nyhet från DN. En om fotboll från The Athletic, gärna Arsenal eller Premier League om det finns något.
+2. Blandning. Jonathan orkar inte med att nyheterna alltid handlar om Trump och amerikansk politik. Han vill lära sig om resten av världen.
+   - Högst en nyhet om Trump eller amerikansk inrikespolitik. Bara om den verkligen är dagens viktigaste, annars ingen.
+   - Högst fyra nyheter totalt om politik, krig, konflikter och katastrofer, i hela världen.
+   - Minst fyra nyheter som lär en något om världen: vetenskap, teknik, natur, historia, kultur, design, människor och platser. Gärna från andra länder och delar av världen än USA.
+   - Minst en svensk nyhet från DN. En om fotboll från The Athletic, gärna Arsenal eller Premier League om det finns något.
+   - Hellre en intressant mindre nyhet än ännu en tung nyhet som liknar de andra.
 3. Den sista, nummer tolv, är till för att lära sig något: från Guardian Long Read eller Quanta (turas om), eller en nyhet med en riktigt intressant bakgrund. Oavsett nyhetsläget.
 4. Inga upprepningar. En historia som fanns i arkivet de senaste sju dagarna kommer bara med om något verkligen nytt har hänt. Skriv då om det som är nytt.
 5. Samma händelse från flera källor blir en nyhet med flera källor.
