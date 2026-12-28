@@ -4,7 +4,7 @@
 // GitHub sparar sidan i upp till tio minuter. Den här raden frågar alltid efter senaste versionen
 // och laddar om direkt om det finns en nyare.
 (function(){
-  var V = "8"
+  var V = "9"
   fetch("version.txt?t=" + Date.now(), { cache: "no-store" }).then(function(r){ return r.text() }).then(function(v){
     v = v.trim()
     if (v && v !== V && location.search.indexOf("v=" + v) < 0) location.replace(location.pathname + "?v=" + v)
@@ -27,7 +27,7 @@
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
 html,body{margin:0;height:100%;min-height:100vh;min-height:100lvh;background:var(--bg);color:var(--fg);font-family:-apple-system,system-ui,sans-serif;overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-text-size-adjust:100%}
 button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:left;cursor:pointer}
-.serif,.nh,.tx,.tl .t,.opt{font-family:ui-serif,"New York",Charter,Georgia,serif}
+.serif,.nh,.tx,.tl .t,.db .q,.opt{font-family:ui-serif,"New York",Charter,Georgia,serif}
 
 /* Ett kort per skärm. Svep åt sidan för att byta kort, scrolla nedåt inom kortet. */
 #deck{position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;overflow:hidden;transition:opacity .3s}
@@ -52,6 +52,10 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 .tl .r:first-child{margin-top:0}
 .tl .d{display:block;font-size:11px;line-height:14px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--sub);font-variant-numeric:tabular-nums lining-nums}
 .tl .t{display:block;font-size:15px;line-height:1.2;margin-top:2px}
+/* Det talar för och emot: samma form som tidslinjen, frågan överst */
+.db .q{font-size:16px;line-height:1.22;margin:0 0 12px}
+.dsrc{position:relative;display:inline-block;margin-top:4px;padding:4px 14px 4px 0;font-size:13px;line-height:18px;font-weight:600;color:var(--fg)}
+.dsrc::after{content:"";position:absolute;right:3px;top:50%;width:5px;height:5px;margin-top:-4px;border-right:1.5px solid var(--sub);border-top:1.5px solid var(--sub);transform:rotate(45deg)}
 /* Källorna: tryck för att läsa hela artikeln */
 .srcs{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:auto;padding-top:18px;flex:none}
 .srcs button{position:relative;padding:6px 14px 6px 0;font-size:13px;line-height:18px;font-weight:600;color:var(--fg)}
@@ -129,8 +133,18 @@ function newsCard(a){
     (a.what ? '<p class="tx">' + escH(a.what) + '</p>' : "") +
     (a.means ? '<p class="tx m">' + escH(a.means) + '</p>' : "") +
     (tl ? '<div class="tl">' + tl + '</div>' : "") +
+    debH(a.debate) +
     (src ? '<div class="srcs">' + src + '</div>' : "") +
     '</div></section>'
+}
+// Det talar för och emot, bara på frågor där det finns en verklig strid
+function debH(d){
+  if (!d || !d.for || !d.against) return ""
+  function part(lbl, x){
+    return '<div class="r"><span class="d">' + lbl + '</span><span class="t">' + escH(x.t) + '</span>' +
+      (x.src && x.src.url ? '<button class="dsrc" data-open="' + escH(x.src.url) + '">' + escH(x.src.name) + '</button>' : "") + '</div>'
+  }
+  return '<div class="tl db">' + (d.q ? '<p class="q">' + escH(d.q) + '</p>' : "") + part("Det talar för", d.for) + part("Det talar emot", d.against) + '</div>'
 }
 function quizCard(q, k, n){
   var o = q.a.map(function(t, i){ return '<button class="opt" data-q="' + k + '" data-a="' + i + '"><span>' + escH(t) + '</span><i class="td"></i></button>' }).join("")

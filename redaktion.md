@@ -38,6 +38,9 @@ Allt på svenska. Enkelt och tydligt, korta meningar. Inga värdeord, ingen dram
 - `means`: brödtexten. Vad det betyder, varför det spelar roll och det sammanhang som behövs för att förstå. Tre eller fyra meningar, 260 till 340 tecken. Upprepa inte ingressen.
 - `timeline`: tre korta rader om hur vi kom hit, äldst först i filen (appen visar den senaste överst). `d` är tid ("1948", "Mars 2025", "I går"), högst 10 tecken. `t` högst 50 tecken, så att varje rad ryms på en rad. Kan utelämnas för nummer tolv om det inte passar.
 - `img`: bildadress från källan, om det finns. Annars utelämna.
+- `debate` (valfritt): det talar för och emot. Bara på nyheter som handlar om en fråga där det finns en verklig strid: en lag, ett politiskt vägval, en omstridd åtgärd. Två eller tre per upplaga, aldrig på rena fakta eller händelser (ingen falsk balans). Argumenten ska vara sådana som riktiga personer, grupper eller studier faktiskt för fram, och varje sida har en källa du har hittat med sökningen. Skriv dem lika starka och lika långa.
+  `{ "q": "Ska fler intagna få adhd-medicin?", "for": { "t": "…", "src": { "name": "…", "url": "https://…" } }, "against": { "t": "…", "src": { "name": "…", "url": "https://…" } } }`
+  `q` är frågan, högst 80 tecken. `t` högst 240 tecken vardera.
 - `sources`: en till tre, `{ "name": "New York Times", "url": "..." }`. Första källan öppnas när man trycker på kortet, så den ska vara den bästa att läsa vidare i. Jonathan prenumererar på New York Times och DN: har någon av dem skrivit om händelsen ska den vara med, gärna först. Hittar du en bra artikel hos en seriös källa i webbsökningen (till exempel The Guardian, BBC, Reuters, SVT) får den läggas till. Länka alltid till själva artikeln, aldrig till en startsida. Namn skrivs som tidningen själv skriver det.
 
 Längderna är gränser, inte mål. Allt måste få plats på en iPhone-skärm.

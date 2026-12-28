@@ -19,6 +19,14 @@ for i, a in enumerate(e.get("items", []), 1):
     n(a, "title", 70, w); n(a, "what", 200, w); n(a, "means", 340, w)
     for r in a.get("timeline", []):
         n(r, "d", 10, w + " tidslinje"); n(r, "t", 50, w + " tidslinje")
+    d = a.get("debate")
+    if d:
+        n(d, "q", 80, w + " debatt")
+        for side in ("for", "against"):
+            x = d.get(side) or {}
+            if not x.get("t"): err.append(f"{w}: debatt saknar {side}")
+            n(x, "t", 240, w + " debatt " + side)
+            if not (x.get("src") or {}).get("url", "").startswith("http"): err.append(f"{w}: debatt {side} saknar källa")
     if not a.get("sources"): err.append(f"{w}: källa saknas")
     for s in a.get("sources", []):
         if not s.get("url", "").startswith("http"): err.append(f"{w}: källa utan länk")
