@@ -1,429 +1,433 @@
 {
- "date": "2026-12-29",
- "slot": "lunch",
- "items": [
-  {
-   "theme": "Världen",
-   "title": "Kuba bryter med USA, säkerhetsrådet möts i dag",
-   "what": "Kuba har brutit de diplomatiska förbindelserna med USA och beordrat amerikanska diplomater att lämna landet. FN:s säkerhetsråd håller ett krismöte om anfallet i dag.",
-   "means": "Latinamerika är splittrat. Argentina och Colombia stöder anfallet, Brasilien och Mexiko fördömer det och Chile avstår från att fördöma. Kina varnar för att freden i regionen kan undergrävas. New York Times skriver att Peking kan använda Trumps anspråk på västra halvklotet för att hävda sig i Asien, till exempel kring Taiwan.",
-   "timeline": [
+  "date": "2026-12-29",
+  "slot": "kvall",
+  "items": [
     {
-     "d": "2015",
-     "t": "USA och Kuba återupptar förbindelserna"
+      "theme": "Världen",
+      "title": "USA försvarar Kubaanfallet i FN, även allierade tar avstånd",
+      "what": "FN:s säkerhetsråd höll i dag krismöte om USA:s anfall mot Havanna, där USA försvarade bombningen. Storbritanniens premiärminister säger att landet inte kan stödja den.",
+      "means": "Över 120 jurister, de flesta lärare vid amerikanska universitet, skriver i ett brev att anfallet bröt mot folkrätten. Även Europas högerpopulister är splittrade. I Sverige kräver S, MP och V att regeringen tar tydligare avstånd. Ett veto från USA gör att säkerhetsrådet i praktiken inte kan fatta beslut mot anfallet.",
+      "timeline": [
+        {
+          "d": "Jan 2026",
+          "t": "USA störtar Maduro i Venezuela"
+        },
+        {
+          "d": "I går",
+          "t": "USA bombar mål i Havannas hamn"
+        },
+        {
+          "d": "I dag",
+          "t": "Krismöte i FN:s säkerhetsråd"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-attack-law-kmwc/29int-cuba-live-attack-law-kmwc-mediumSquareAt3X.jpg",
+      "debate": {
+        "q": "Var anfallet mot Kuba förenligt med folkrätten?",
+        "for": {
+          "t": "Trump säger att Kuba hade mycket avancerade vapen, drönare och robotar, som var ett direkt hot mot USA. Han säger att USA var tvunget att slå ut vapnen.",
+          "src": {
+            "name": "DN",
+            "url": "https://www.dn.se/varlden/trump-vi-ar-inte-klara-forran-vi-ar-nojda/"
+          }
+        },
+        "against": {
+          "t": "Över 120 folkrättsexperter skriver att anfallet bröt mot FN-stadgan. Vapenexperter säger att bilderna Trump visat inte tyder på något omedelbart hot mot USA.",
+          "src": {
+            "name": "New York Times",
+            "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html"
+          }
+        }
+      },
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump"
+        },
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sverige/s-mp-och-v-buschs-kuba-linje-riskerar-fler-folkrattsbrott/"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/administration/6305223-live-updates-trump-cuba-strike/amp/"
+        }
+      ]
     },
     {
-     "d": "I går",
-     "t": "USA bombar mål i Havanna"
+      "theme": "Teknik",
+      "title": "Dataintrång har stängt Natures webbplatser sedan julafton",
+      "what": "Förlaget Springer Nature, som ger ut tidskriften Nature, har haft sina webbplatser nere sedan ett it-intrång den 24 december. Forskare kommer inte åt artiklar och kan inte skicka in nya.",
+      "means": "Springer Nature är ett av världens största vetenskapliga förlag, med tusentals tidskrifter. När både Nature och arkivet SpringerLink ligger nere stannar en del av forskningens vardag: att läsa, granska och publicera. Förlaget säger att sidorna ska öppnas igen steg för steg.",
+      "timeline": [
+        {
+          "d": "1869",
+          "t": "Första numret av Nature ges ut"
+        },
+        {
+          "d": "2015",
+          "t": "Springer och Nature går samman"
+        },
+        {
+          "d": "24 dec",
+          "t": "It-intrång, webbplatserna stängs"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/29/science/29SCI-SPRINGER-NATURE-OUTAGE/29SCI-SPRINGER-NATURE-OUTAGE-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/29/science/cyberattack-springer-nature-journal.html"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+        }
+      ]
     },
     {
-     "d": "I dag",
-     "t": "Krismöte i FN:s säkerhetsråd"
+      "theme": "Sverige",
+      "title": "Dubbelmordet i Tallkrogen var troligen ett beställningsmord",
+      "what": "Två pojkar på 16 och 17 år är häktade för mordet på en mamma och hennes 18-årige son i Tallkrogen. Åklagaren säger till DN att det troligen var ett beställningsmord.",
+      "means": "Enligt DN:s uppgifter hänger morden ihop med en konflikt mellan Foxtrotnätverket och Stockholmsnätverket Peppar. Polisen säger att nya dåd redan har stoppats och befarar hämnd. Att gängen anlitar unga tonåringar för att skjuta är ett mönster polisen har varnat för i flera år.",
+      "timeline": [
+        {
+          "d": "Söndag",
+          "t": "Mamma och son skjuts ihjäl i en villa"
+        },
+        {
+          "d": "I går",
+          "t": "En av de döda var anställd hos polisen"
+        },
+        {
+          "d": "I dag",
+          "t": "Två tonåringar häktade"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/2d6801e7-8616-437d-af3c-c1b7b0bdfb3a.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sverige/polisen-nya-dad-har-stoppats-efter-dubbelmordet/"
+        },
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sverige/tonaringar-begars-haktade-efter-dubbelmordet-en-till-misstankt/"
+        }
+      ]
+    },
+    {
+      "theme": "Klimat",
+      "title": "Fem ljuspunkter för klimatet under ett mörkt år",
+      "what": "Jordens temperatur fortsatte att stiga under 2026. New York Times har ändå samlat fem saker som gick åt rätt håll, från fler elbilar till en hotad antilop som har ökat kraftigt.",
+      "means": "Utsläppen och temperaturen är det som avgör klimatet på sikt, och där är beskedet fortfarande dåligt. Men flera förändringar som behövs har tagit fart, som att elbilar säljer mer. Att skydd av en art kan fungera visar att natur som har pressats hårt ibland kan återhämta sig snabbt.",
+      "timeline": [
+        {
+          "d": "2015",
+          "t": "Parisavtalet sätter målet 1,5 grader"
+        },
+        {
+          "d": "2024",
+          "t": "Första året över 1,5 grader i snitt"
+        },
+        {
+          "d": "2026",
+          "t": "Temperaturen fortsätter uppåt"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29cli-hope-01-jfgb/29cli-hope-01-jfgb-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html"
+        }
+      ]
+    },
+    {
+      "theme": "Politik",
+      "title": "Falsk video med Frederiksen leder till danskt deepfakeförbud",
+      "what": "En falsk video där Mette Frederiksen lovade att avskaffa julen fick Folketinget att agera. Danmark inför nu ett förbud mot deepfakes, falska videor av verkliga personer.",
+      "means": "Med AI kan vem som helst göra en trovärdig video där en känd person säger något hen aldrig sagt. Förbudet ska skydda människor och den politiska debatten mot sådana förfalskningar. Det är ovanligt långtgående i Europa, och frågan är hur gränsen ska dras mot satir och yttrandefrihet.",
+      "timeline": [
+        {
+          "d": "2024",
+          "t": "DF gör en egen deepfake av Frederiksen"
+        },
+        {
+          "d": "2025",
+          "t": "Förslag om rätt till eget ansikte och röst"
+        },
+        {
+          "d": "December",
+          "t": "Falsk julvideo, beslut om förbud"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/ebf0a3d9-db47-4ff5-b0f8-9f43e78d1be7.jpeg?io=1&width=1000",
+      "debate": {
+        "q": "Ska det vara förbjudet att göra deepfakes av verkliga personer?",
+        "for": {
+          "t": "Regeringen menar att falska videor av politiker kan lura väljare och skada människor, och att tekniken nu är så bra att ingen kan se skillnad. Därför behövs en tydlig regel.",
+          "src": {
+            "name": "Journalisten",
+            "url": "https://journalisten.dk/falske-mette-frederiksen-videoer-faar-minister-til-at-varsle-forbud/"
+          }
+        },
+        "against": {
+          "t": "Dansk Folkeparti och Liberal Alliance har hävdat att alla har rätt att göra falska videor som satir. De menar att ett förbud kan begränsa yttrandefriheten och den politiska humorn.",
+          "src": {
+            "name": "Piopio",
+            "url": "https://piopio.dk/dansk-folkeparti-og-liberal-alliance-alle-har-ret-til-fake"
+          }
+        }
+      },
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/varlden/falsk-frederiksen-leder-till-danskt-deepfakeforbud/"
+        },
+        {
+          "name": "Journalisten",
+          "url": "https://journalisten.dk/falske-mette-frederiksen-videoer-faar-minister-til-at-varsle-forbud/"
+        }
+      ]
+    },
+    {
+      "theme": "Vetenskap",
+      "title": "Pärlemormoln fick himlen att skimra över Sverige",
+      "what": "Sällsynta pärlemormoln har synts över stora delar av Sverige, från Lappland till västkusten. De lyser i regnbågens färger strax före soluppgång och efter solnedgång.",
+      "means": "Molnen bildas i stratosfären, ungefär 15 till 30 kilometer upp, där det måste vara kallare än cirka minus 78 grader. Eftersom de ligger så högt lyser solen på dem fast den har gått ned för oss. Små iskristaller bryter ljuset i olika färger. Samma sorts moln hjälper till att bryta ned ozonlagret över polerna.",
+      "timeline": [
+        {
+          "d": "1985",
+          "t": "Ozonhålet över Antarktis upptäcks"
+        },
+        {
+          "d": "1987",
+          "t": "Montrealprotokollet förbjuder freoner"
+        },
+        {
+          "d": "I går",
+          "t": "Pärlemormoln syns över Sverige"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/44341bdd-bd39-4f08-9e62-ac1709832ffe.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sverige/ovanligt-vaderfenomen-himlen-skimrar-av-farg/"
+        },
+        {
+          "name": "Dalslänningen",
+          "url": "https://www.dalslanningen.se/nyheter/fargsprakande-parlemormolnen-visade-sig-over-dalsland-de-ar-valdigt-coola"
+        }
+      ]
+    },
+    {
+      "theme": "Ekonomi",
+      "title": "Riksbankschefen: vi utsätts för attacker hela tiden",
+      "what": "Riksbanken utsätts ständigt för cyberhot, säger riksbankschefen Erik Thedéen i en intervju med DN. Samtidigt väntar flera svåra frågor om räntan under 2027.",
+      "means": "Riksbanken sköter bland annat systemet där bankerna flyttar pengar mellan sig, så ett lyckat angrepp kan störa betalningar i hela landet. Under 2026 höjde banken styrräntan för första gången på över tre år. Hur räntan går nästa år beror på inflationen, kronan och omvärlden.",
+      "timeline": [
+        {
+          "d": "2022",
+          "t": "Riksbanken börjar höja räntan mot inflationen"
+        },
+        {
+          "d": "2024",
+          "t": "Räntesänkningarna börjar"
+        },
+        {
+          "d": "2026",
+          "t": "Första höjningen på över tre år"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/e1d7d5f2-6d38-4d97-bbbd-b2af0325dad0.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/ekonomi/riksbanken-utsatts-for-standiga-cyberhot-attacker-hela-tiden/"
+        },
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/ekonomi/fyra-utmaningar-for-riksbanken-2027/"
+        }
+      ]
+    },
+    {
+      "theme": "Film",
+      "title": "Jeunet, regissören bakom Amélie, gör film av fransk bästsäljare",
+      "what": "Jean-Pierre Jeunets ”Färskt vatten till blommorna” bygger på Valérie Perrins roman om en kvinna som sköter en kyrkogård. DN:s recensent tycker att filmen är färgstark men spretig.",
+      "means": "Perrins roman blev en bästsäljare i Frankrike och har översatts till många språk. Jeunet är känd för sin sagolika bildvärld med mättade färger och udda figurer. I den här filmen möter den en stillsam berättelse om sorg och minnen. Leïla Bekhti spelar huvudrollen.",
+      "timeline": [
+        {
+          "d": "2001",
+          "t": "Jeunet gör ”Amélie från Montmartre”"
+        },
+        {
+          "d": "2018",
+          "t": "Perrins roman ges ut i Frankrike"
+        },
+        {
+          "d": "December",
+          "t": "Filmen har premiär"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/7cba4eeb-8c08-43f7-8fb9-b323de6e53ce.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/kultur/fargstark-men-spretig-kyrkogardsromantik-i-farskt-vatten-till-blommorna/"
+        }
+      ]
+    },
+    {
+      "theme": "Teknik",
+      "title": "Sverige godkänner Teslas system för självkörning",
+      "what": "Transportstyrelsen har godkänt Teslas avancerade förarstöd. Bilen kan styra, bromsa och svänga själv, men föraren måste hela tiden övervaka och får knappt släppa ratten.",
+      "means": "Sverige blir det femtonde landet i Europa som släpper in systemet. Tesla har länge kallat det ”full självkörning”, men i Europa heter det förarstöd, eftersom ansvaret ligger kvar hos föraren. Godkännandet gäller först nyregistrerade bilar. Bilar som redan rullar kan få det senare.",
+      "timeline": [
+        {
+          "d": "2016",
+          "t": "Tesla börjar sälja tillvalet självkörning"
+        },
+        {
+          "d": "2026",
+          "t": "Systemet godkänns i flera EU-länder"
+        },
+        {
+          "d": "I dag",
+          "t": "Klartecken i Sverige"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/2917f221-7543-4737-aeab-83e48200899f.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/ekonomi/klartecken-for-sjalvkorande-teslor-om-foraren-overvakar/"
+        },
+        {
+          "name": "Allt om Elbil",
+          "url": "https://alltomelbil.se/klart-sverige-godkanner-teslas-avancerade-forarassistanssystem-tad/"
+        }
+      ]
+    },
+    {
+      "theme": "Sport",
+      "title": "Shiffrin tog sin 111:e seger, Swenn-Larsson missade pallen",
+      "what": "Mikaela Shiffrin vann slalomtävlingen i österrikiska Gosau, hennes första världscupseger för säsongen. Anna Swenn-Larsson hade ledningen men slutade utanför pallen.",
+      "means": "Shiffrin har fler världscupsegrar än någon annan alpin åkare, och rekordet växer för varje seger. Den här säsongen har hon lagt mer kraft på storslalom och super-G, men slalom är fortfarande hennes bästa gren. För Swenn-Larsson var det ett läge att ta karriärens tredje världscupseger.",
+      "timeline": [
+        {
+          "d": "1989",
+          "t": "Stenmark slutar med 86 segrar"
+        },
+        {
+          "d": "Mars 2023",
+          "t": "Shiffrin slår Stenmarks rekord"
+        },
+        {
+          "d": "Feb 2025",
+          "t": "Shiffrin når 100 segrar"
+        }
+      ],
+      "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29083840/2311164244.jpeg",
+      "sources": [
+        {
+          "name": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7895987/2026/12/29/mikaela-shiffrin-slalom-world-cup-win-111-austria/"
+        },
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sport/swenn-larsson-tappade-ledning-och-missade-pallen/"
+        }
+      ]
+    },
+    {
+      "theme": "Fotboll",
+      "title": "Sjukdom i Liverpool inför toppmötet mot Aston Villa",
+      "what": "Liverpools tränare Andoni Iraola säger att någon i truppen kommer in med feber varje dag. På onsdag möter laget Aston Villa på Villa Park.",
+      "means": "Förlorar Liverpool går Villa förbi dem i tabellen. Villa är i form efter segrar mot Chelsea och Leeds under julen. Liverpool får i stället välja lag ur en trupp där flera spelare är sjuka. Det kommer mitt i julens täta schema, då lagen spelar med bara några dagars mellanrum.",
+      "timeline": [
+        {
+          "d": "Före jul",
+          "t": "Tiomannalaget Villa slår Chelsea"
+        },
+        {
+          "d": "26 dec",
+          "t": "Villa vinner mot Leeds"
+        },
+        {
+          "d": "I dag",
+          "t": "Iraola: sjukdom sprids i truppen"
+        }
+      ],
+      "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29060552/iraola-dec-26-scaled.jpg",
+      "sources": [
+        {
+          "name": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7895878/2026/12/29/liverpool-team-news-villa-iraola/"
+        }
+      ]
+    },
+    {
+      "theme": "Vetenskap",
+      "title": "Asteroiderna som snurrar så fort att de borde slitas sönder",
+      "what": "Nya teleskop hittar asteroider som roterar på några minuter. Enligt det forskarna trodde om hur asteroider är byggda borde de flyga isär.",
+      "means": "De flesta större asteroider tros vara lösa högar av grus och sten som hålls ihop av sin svaga tyngdkraft. Sådana klarar inte att snurra snabbare än ungefär ett varv på två timmar. Rubinobservatoriet i Chile har hittat en asteroid på 700 meter som snurrar ett varv på under två minuter. Den måste hållas ihop av något mer än tyngdkraften.",
+      "timeline": [
+        {
+          "d": "2025",
+          "t": "Rubinobservatoriet tar sina första bilder"
+        },
+        {
+          "d": "Jan 2026",
+          "t": "Rekordasteroiden 2025 MN45 presenteras"
+        },
+        {
+          "d": "December",
+          "t": "Fler snabba asteroider utmanar teorin"
+        }
+      ],
+      "img": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Default.webp",
+      "sources": [
+        {
+          "name": "Quanta Magazine",
+          "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/"
+        },
+        {
+          "name": "Space.com",
+          "url": "https://www.space.com/astronomy/asteroids/vera-rubin-observatory-discovers-the-fastest-spinning-asteroid-ever-and-its-huge"
+        }
+      ]
     }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-latin-america-qbfv/28int-cuba-live-latin-america-qbfv-mediumSquareAt3X.jpg",
-   "debate": {
-    "q": "Var det rätt av USA att anfalla Kuba?",
-    "for": {
-     "t": "Argentinas president Javier Milei står bakom Trump. Han menar att Kubas folk förtjänar att leva i frihet och har erbjudit Kuba hjälp från Argentina.",
-     "src": {
-      "name": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/milei-respaldo-la-liberacion-del-pueblo-cubano-en-medio-de-rumores-de-un-ataque-de-estados-unidos-nid27122026/"
-     }
+  ],
+  "quiz": [
+    {
+      "q": "Varför kan pärlemormoln lysa fast solen har gått ned?",
+      "a": [
+        "De lyser av egen kraft",
+        "De ligger så högt att solen når dem",
+        "De speglar ljus från städer"
+      ],
+      "r": 1
     },
-    "against": {
-     "t": "Brasilien och Mexiko fördömer anfallet. Länderna har länge krävt att Kubas suveränitet ska skyddas och menar att militärt våld mot ön bryter mot folkrätten.",
-     "src": {
-      "name": "MercoPress",
-      "url": "https://en.mercopress.com/2026/12/29/cuba-strike-argentina-and-colombia-back-it-brazil-and-mexico-condemn-it"
-     }
+    {
+      "q": "Vad gör den snabbaste asteroiden så märklig?",
+      "a": [
+        "Den borde ha slitits sönder",
+        "Den är på väg mot jorden",
+        "Den består av is"
+      ],
+      "r": 0
+    },
+    {
+      "q": "Vad gäller för Teslas system i Sverige?",
+      "a": [
+        "Bilen kör helt själv",
+        "Det är bara tillåtet på motorväg",
+        "Föraren måste hela tiden övervaka"
+      ],
+      "r": 2
     }
-   },
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html"
-    }
-   ]
-  },
-  {
-   "theme": "Vetenskap",
-   "title": "Radioteleskopet i Onsala visade först att kontinenterna rör sig",
-   "what": "För 40 år sedan använde svenska forskare radioteleskopet i Onsala för att mäta att kontinentalplattorna sakta glider isär. ”Vi blev först i världen”, säger professor Gunnar Elgered.",
-   "means": "Tekniken heter VLBI. Radioteleskop på olika kontinenter lyssnar på samma avlägsna kvasar, och skillnaden i när signalen når fram ger avståndet mellan dem med mycket hög precision. Upprepade mätningar visade att Europa och Nordamerika glider isär några centimeter om året, ungefär lika fort som naglar växer.",
-   "timeline": [
-    {
-     "d": "1912",
-     "t": "Wegener föreslår att kontinenter rör sig"
-    },
-    {
-     "d": "1960-tal",
-     "t": "Plattektoniken blir accepterad"
-    },
-    {
-     "d": "1980-tal",
-     "t": "Onsala mäter rörelsen direkt"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/0b1173b4-3154-4490-8b8b-40c8a571a77b.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/vi-blev-forst-i-varlden-sa-visade-svenska-forskare-att-kontinenterna-ror-pa-sig/"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Ukrainas anfall har gjort Krim allt mer isolerat",
-   "what": "Ukraina slår mot broar, järnvägar och bränsleleveranser till det ryskockuperade Krim. Invånarna märker det i vardagen, skriver New York Times.",
-   "means": "Krimbron över Kertjsundet är Rysslands viktigaste förbindelse med halvön. Den 18 december träffades järnvägsdelen igen och tågtrafiken stoppades. Målet är att göra det svårt för Ryssland att försörja sina styrkor i södra Ukraina, samtidigt som Ryssland fortsätter att bomba ukrainska städer och elnät.",
-   "timeline": [
-    {
-     "d": "2018",
-     "t": "Ryssland öppnar Krimbron"
-    },
-    {
-     "d": "Juni 2026",
-     "t": "Bränslebrist på Krim efter anfall"
-    },
-    {
-     "d": "18 dec",
-     "t": "Bron träffas, tågen stoppas"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/23/multimedia/00int-crimea-1-tkzg/00int-crimea-1-tkzg-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again"
-    }
-   ]
-  },
-  {
-   "theme": "Sverige",
-   "title": "Rekordmånga smällare beslagtagna, ett trettiotal unga misstänkta",
-   "what": "Tullverket har i år beslagtagit fler olagliga fyrverkerier än någonsin. Ett trettiotal minderåriga misstänks för smuggling efter att ha beställt smällare på nätet.",
-   "means": "Många unga tror att det är som att handla vad som helst på nätet, men att föra in olaglig pyroteknik räknas som smuggling. ”Du får tänka på fyrverkerier. Men du får inte göra någonting”, säger Eric Stassais på Tullverket. Smällarna säljs ibland i paket som ska lura tullen, enligt TV4.",
-   "timeline": [
-    {
-     "d": "Juni 2019",
-     "t": "Raketer med pinne förbjuds för privatpersoner"
-    },
-    {
-     "d": "Dec 2026",
-     "t": "Rekord i antal beslag"
-    },
-    {
-     "d": "I dag",
-     "t": "Minderåriga misstänks för smuggling"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/4012c023-c75e-4849-9809-5815b6bba2ec.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/tiotusentals-smallare-beslagtagna-minderariga-misstanks-for-smuggelbrott/"
-    },
-    {
-     "name": "TV4",
-     "url": "https://www.tv4.se/artikel/4NjjDxvGc601A1vJNxh6zN/rekordmanga-smaellare-beslagtagna-barn-blir-brottslingar"
-    }
-   ]
-  },
-  {
-   "theme": "Ekonomi",
-   "title": "Wirecard: domen mot Markus Braun faller den 14 januari",
-   "what": "Efter tre år i rätten i München närmar sig domen mot Wirecards förre vd Markus Braun. Åklagarna kräver 13 års fängelse, försvaret vill att han frias.",
-   "means": "Wirecard var Tysklands hetaste techbolag tills det 2020 erkände att 1,9 miljarder euro inte fanns. Braun skyller på kollegan Jan Marsalek, som flydde och enligt DN nu arbetar för Rysslands underrättelsetjänst i Moskva. Härvan blev en av Europas största bolagsskandaler och skakade förtroendet för Tysklands finanstillsyn.",
-   "timeline": [
-    {
-     "d": "Juni 2020",
-     "t": "Wirecard kollapsar, Marsalek flyr"
-    },
-    {
-     "d": "Dec 2022",
-     "t": "Rättegången börjar i München"
-    },
-    {
-     "d": "Dec 2026",
-     "t": "Åklagare kräver 13 års fängelse"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/81fa5c4e-b3e1-458a-a94f-739770f382b9.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/tyska-techundret-var-ett-luftslott-toppchefen-flydde-och-jobbar-nu-at-putin/"
-    },
-    {
-     "name": "Börsen-Zeitung",
-     "url": "https://www.boersen-zeitung.de/banken-finanzen/wirecard-urteil-soll-am-14-januar-fallen-4"
-    }
-   ]
-  },
-  {
-   "theme": "Kultur",
-   "title": "Tre utställningar lyfter Sveriges koloniala historia",
-   "what": "Sveriges del i kolonialismen och slavhandeln skildras i tre utställningar i Umeå och Stockholm. DN:s recensent beskriver suggestiva och spöklika verk.",
-   "means": "Många tänker på kolonialism som något andra länder ägnade sig åt. Men Sverige hade under 1600-talet ett fort på Guldkusten och ägde ön Saint-Barthélemy i Karibien i nästan hundra år, där slaveri var tillåtet fram till 1847. Konstnärerna tar sig an de människoöden som sällan syns i skolböckerna.",
-   "timeline": [
-    {
-     "d": "1650-tal",
-     "t": "Svenskt fort på Guldkusten i Afrika"
-    },
-    {
-     "d": "1784",
-     "t": "Sverige får Saint-Barthélemy"
-    },
-    {
-     "d": "1847",
-     "t": "Slaveriet avskaffas på ön"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/57c8a09f-4e6d-40b5-a650-79426d497700.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/kultur/spoklik-konst-om-var-sorgliga-koloniala-historia/"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Colombias förre president Petro anklagas för jobb mot sex",
-   "what": "Gustavo Petro anklagas för att ha gett kvinnor statliga uppdrag i utbyte mot sex. Han förnekar, och Högsta domstolen har inlett en utredning.",
-   "means": "Petro var Colombias första vänsterpresident och lämnade makten i augusti. Anklagelserna kommer samtidigt som den nya konservativa regeringen går hårt åt oppositionspolitiker och kritiska journalister, skriver New York Times. Det gör skandalen till en fråga både om maktmissbruk och om hur politiska motståndare behandlas.",
-   "timeline": [
-    {
-     "d": "2022",
-     "t": "Petro blir Colombias president"
-    },
-    {
-     "d": "Aug 2026",
-     "t": "Konservativ regering tar över"
-    },
-    {
-     "d": "Nov 2026",
-     "t": "Högsta domstolen utreder Petro"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-colombia-sex-scandal-ghqj/28int-colombia-sex-scandal-ghqj-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html"
-    },
-    {
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/world/americas/colombia-investigates-ex-president-petro-over-sex-scandal-top-court-says-1.500740638"
-    }
-   ]
-  },
-  {
-   "theme": "USA",
-   "title": "Elizabeth Holmes vill få domen för Theranosbedrägeriet upphävd",
-   "what": "Theranos grundare Elizabeth Holmes säger att åklagarna dolde bevis i rättegången mot henne. En domare tar i dag upp hur fallet ska gå vidare.",
-   "means": "Holmes lovade att Theranos kunde göra hundratals blodprov med en droppe blod. Tekniken fungerade inte, och 2022 dömdes hon för att ha lurat investerare. Hon har suttit i fängelse sedan 2023 och har nu bytt advokater. Försvaret pekar på miljontals dokument som det menar borde ha lämnats ut.",
-   "timeline": [
-    {
-     "d": "2015",
-     "t": "Granskning avslöjar Theranos brister"
-    },
-    {
-     "d": "Jan 2022",
-     "t": "Holmes döms för bedrägeri"
-    },
-    {
-     "d": "Maj 2023",
-     "t": "Holmes börjar avtjäna straffet"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29biz-holmes-hearing-zfkv/29biz-holmes-hearing-zfkv-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmess-theranos-court.html"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/news/us-news/elizabeth-holmes-seeks-prison-release-alleges-government-suppressed-ev-rcna615281"
-    }
-   ]
-  },
-  {
-   "theme": "Sport",
-   "title": "Christer Gardell ger 80 miljoner kronor till svensk basket",
-   "what": "Finansmannen Christer Gardell skänker 80 miljoner kronor till Svenska basketbollförbundet. ”Svensk basket har ett momentum nu”, säger han till DN.",
-   "means": "Gardell, grundare av investmentbolaget Cevian, har blivit en av svensk idrotts största privata givare. I år lovade han tennisen 100 miljoner och han sponsrar flera skidåkare. Han har sagt att näringslivet borde skämmas för att det minskat sin idrottssponsring. Gåvorna har väckt frågor om hur mycket inflytande en enskild givare ska få.",
-   "timeline": [
-    {
-     "d": "Apr 2026",
-     "t": "Gardells tennisgåva skakar förbundet"
-    },
-    {
-     "d": "Okt 2026",
-     "t": "Första miljonerna till tennisen"
-    },
-    {
-     "d": "I går",
-     "t": "80 miljoner till basketen"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/a75cbbdd-6b06-4d64-9f9c-4153bfdcd11e.jpeg?io=1&width=1000",
-   "debate": {
-    "q": "Ska en rik givare få ställa krav på idrottsförbunden?",
-    "for": {
-     "t": "Gardell menar att svensk idrott får för lite pengar och att näringslivet borde skämmas för att ha dragit ner på sponsringen. Han vill att pengarna ska ge resultat och uppmanar andra att följa efter.",
-     "src": {
-      "name": "Affärsvärlden",
-      "url": "https://www.affarsvarlden.se/artikel/gardell-naringslivet-ska-skammas-for-att-ha-dragit-ner-pa-idrottssponsringen"
-     }
-    },
-    "against": {
-     "t": "När Gardell lovade tennisen 100 miljoner följde krav med, och stora delar av förbundets styrelse lämnade. Kritiker kallade det en kupp där en enskild givare fick avgöra vem som styr förbundet.",
-     "src": {
-      "name": "TV4",
-      "url": "https://www.tv4.se/artikel/4IyBUyHebSoM4QuUrxknEE/efter-miljardaerens-krav-stora-delar-av-styrelsen-laemnar"
-     }
-    }
-   },
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sport/gardells-nya-jattegava-80-miljoner-kronor-till-svensk-basket/"
-    },
-    {
-     "name": "EFN",
-     "url": "https://efn.se/christer-gardells-tenniskupp-hyllas-och-kritiseras"
-    }
-   ]
-  },
-  {
-   "theme": "Sverige",
-   "title": "Mulen nyårsafton väntas, med regn i Stockholm",
-   "what": "Det blir mulet över nästan hela landet på nyårsafton och regn i Stockholm. I inre Svealand kan snö lysa upp natten.",
-   "means": "Vintern har varit så mild att det i delar av landet fortfarande är meteorologisk höst. Enligt SMHI:s definition börjar vintern först när dygnets medeltemperatur ligger under noll fem dagar i rad. I Stockholm blir det alltså regn snarare än snö när det nya året skjuts in.",
-   "timeline": [
-    {
-     "d": "Nov 2026",
-     "t": "Ovanligt milt i stora delar av landet"
-    },
-    {
-     "d": "26 dec",
-     "t": "Mild luft, regn väntas mot nyår"
-    },
-    {
-     "d": "31 dec",
-     "t": "Mulet, regn i Stockholm"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/37517f51-f54e-41bc-bfbf-23e2c80a081e.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/mulet-over-hela-landet-pa-nyarsafton-regn-i-stockholm/"
-    }
-   ]
-  },
-  {
-   "theme": "Fotboll",
-   "title": "Pogba ber Uniteds gamla stjärnor sluta ”döda” laget i medierna",
-   "what": "Paul Pogba vill att Manchester Uniteds tidigare spelare, som nu är tv-experter, tänker på hur deras kritik påverkar laget. Han har själv spelat med flera i dagens trupp.",
-   "means": "United har legat sist i Premier League i jul och kämpar mot nedflyttning. Flera före detta spelare är i dag tunga röster i brittisk tv och har hårt kritiserat laget. Pogba vet hur det känns: under sin andra sejour i klubben, 2016–2022, var han en av de mest kritiserade spelarna.",
-   "timeline": [
-    {
-     "d": "2016",
-     "t": "Pogba återvänder till United"
-    },
-    {
-     "d": "2022",
-     "t": "Pogba lämnar United igen"
-    },
-    {
-     "d": "Dec 2026",
-     "t": "United kämpar längst ned i tabellen"
-    }
-   ],
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29042919/pogba-world-sports-summit-scaled.jpg",
-   "sources": [
-    {
-     "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7895788/2026/12/29/paul-pogba-manchester-united-evra/"
-    }
-   ]
-  },
-  {
-   "theme": "Samhälle",
-   "title": "Mako Nishimura, den enda kvinnan som blivit yakuza",
-   "what": "Mako Nishimura slog sig in i Japans undre värld, en värld av män. Guardian Long Read berättar om hennes väg in och hur missbruk nästan förstörde henne.",
-   "means": "Yakuza har länge varit stängt för kvinnor. Nishimura tog sig in genom att slåss och följa gängens regler, ända till att skära av en bit av sitt finger. Samtidigt har yakuza krympt kraftigt sedan lagar på 1990-talet och 2010-talet gjorde det svårt att leva gängliv. I dag hjälper hon andra att lämna kriminaliteten.",
-   "timeline": [
-    {
-     "d": "1963",
-     "t": "Yakuza har över 180 000 medlemmar"
-    },
-    {
-     "d": "1992",
-     "t": "Japan inför lag mot organiserad brottslighet"
-    },
-    {
-     "d": "I dag",
-     "t": "Färre än 20 000 medlemmar kvar"
-    }
-   ],
-   "img": "https://i.guim.co.uk/img/media/cd8e115cc6b2871fec7f8d165b7258bf13428952/665_0_3335_2668/master/3335.jpg?width=140&quality=85&auto=format&fit=max&s=5b0cfe2b0d2545c69757ef7c41af5636",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/news/audio/2026/dec/18/best-of-2026-the-devils-child-the-rise-and-fall-of-the-only-female-yakuza-podcast"
-    },
-    {
-     "name": "The Conversation",
-     "url": "https://theconversation.edu.au/i-never-lost-a-fight-against-a-man-the-story-of-the-only-woman-to-join-japans-notorious-yakuza-220792"
-    }
-   ]
-  }
- ],
- "quiz": [
-  {
-   "q": "Hur visade forskarna i Onsala att kontinenterna rör sig?",
-   "a": [
-    "Med borrkärnor från havsbotten",
-    "Genom radiosignaler från avlägsna kvasarer",
-    "Med satelliter som fotograferade kusterna"
-   ],
-   "r": 1
-  },
-  {
-   "q": "Vad slår Ukraina mot för att isolera Krim?",
-   "a": [
-    "Ryska flottans hamnar i Östersjön",
-    "Krims vattenverk och skolor",
-    "Broar, järnvägar och bränsleleveranser"
-   ],
-   "r": 2
-  },
-  {
-   "q": "Vem skyller Wirecards förre vd Markus Braun på?",
-   "a": [
-    "Kollegan Jan Marsalek i Moskva",
-    "Tysklands finanstillsyn",
-    "Bolagets revisorer i Asien"
-   ],
-   "r": 0
-  }
- ]
+  ]
 }
