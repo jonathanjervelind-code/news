@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-29T00:36:57Z",
+ "fetched": "2026-12-29T05:13:03Z",
  "report": {
-  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 17,
+  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 19,
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 54,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 20,
-  "https://www.dn.se/rss/": 114,
-  "https://www.nytimes.com/athletic/rss/news/": 18,
+  "https://www.dn.se/rss/": 117,
+  "https://www.nytimes.com/athletic/rss/news/": 22,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
@@ -13,11 +13,21 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Marco Rubio’s Goal of Remaking Cuba Is Tested by U.S. Strikes",
-   "link": "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html",
-   "desc": "It is unclear how the U.S. strike will reverberate politically for the secretary of state, who is seen by Republicans as a strong presidential contender.",
-   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-cuba-rubio-gthv/28dc-cuba-rubio-gthv-mediumSquareAt3X.jpg",
-   "t": 1798502754000,
+   "title": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
+   "desc": "The predawn strike on a Cuban facility that the Trump administration says contained offensive weaponry comes as the president pushes for regime change in the country. But experts questioned the threat posed by Havana’s weapons.",
+   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-leadall-mhtw/28int-cuba-leadall-mhtw-mediumSquareAt3X.jpg",
+   "t": 1798497775000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision",
+   "link": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html",
+   "desc": "The bombing of drone and missile stores in Havana reflected President Trump’s version of the Monroe Doctrine: “The bottom line is, they will do as we say.”",
+   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-assess-pfjv/28dc-assess-pfjv-mediumSquareAt3X.jpg",
+   "t": 1798513262000,
    "theme": "Politik"
   },
   {
@@ -47,18 +57,8 @@
    "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
    "desc": "President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.",
    "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-trump-taiwan-tlqj/28dc-trump-taiwan-tlqj-mediumSquareAt3X.jpg",
-   "t": 1798498207000,
+   "t": 1798498208000,
    "theme": "Politik"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Nor’easter Batters the East Coast With Rain, Snow and High Winds",
-   "link": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
-   "desc": "The Mid-Atlantic and Northeast on Monday contended with what a forecaster called “just nasty” weather conditions, days after another storm disrupted holiday travel.",
-   "img": "https://static01.nyt.com/images/2026/12/28/arts/28vid-northeast-storm-cover-image/28vid-northeast-storm-cover-image-mediumSquareAt3X.jpg",
-   "t": 1798500898000,
-   "theme": ""
   },
   {
    "feed": "nyt",
@@ -73,11 +73,31 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
-   "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-   "desc": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.",
-   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-israel-protests-arab-top-lwbq/28int-israel-protests-arab-top-lwbq-mediumSquareAt3X.jpg",
-   "t": 1798496101000,
+   "title": "Nor’easter Batters the East Coast With Rain, Snow and High Winds",
+   "link": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
+   "desc": "Falling trees killed two people in Virginia and a driver in New York. The storm knocked out power for thousands of customers in several states.",
+   "img": "https://static01.nyt.com/images/2026/01/27/multimedia/27xp-northeast-storm-01-lvzf/27xp-northeast-storm-01-lvzf-mediumSquareAt3X.jpg",
+   "t": 1798517860000,
+   "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+   "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+   "desc": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
+   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-hezbollah-rebuilding-cfjg/29int-hezbollah-rebuilding-cfjg-mediumSquareAt3X.jpg",
+   "t": 1798520472000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Inside Our Search for Hezbollah’s New Arms Smugglers and Recruits",
+   "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
+   "desc": "We spent months meeting with jumpy weapons traders and bitter soldiers from Syria’s ousted Assad regime. They described a clandestine world of arms stashes, cash shipments and dreams of insurgency.",
+   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-hezbollah-rebuilding-dispatch-bchw/29int-hezbollah-rebuilding-dispatch-bchw-mediumSquareAt3X.jpg",
+   "t": 1798520465000,
    "theme": "Världen"
   },
   {
@@ -87,8 +107,28 @@
    "link": "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html",
    "desc": "The pop princess pledged her loyalty to Travis Kelce’s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.",
    "img": "",
-   "t": 1798475961000,
+   "t": 1798506583000,
    "theme": "Ekonomi"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "2026 Was a Year of Gold-Fueled Chaos",
+   "link": "https://www.nytimes.com/2026/12/29/world/americas/2026-was-a-year-of-gold-fueled-chaos.html",
+   "desc": "Around the world, the authorities struggled to contain the fallout from an out-of-control gold rush. Years of high prices have had unexpected, deadly consequences.",
+   "img": "https://static01.nyt.com/images/2026/12/18/multimedia/00int-gold-2026-promo/00int-gold-2026-promo-mediumSquareAt3X.jpg",
+   "t": 1798520482000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+   "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+   "desc": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.",
+   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-israel-protests-arab-top-lwbq/28int-israel-protests-arab-top-lwbq-mediumSquareAt3X.jpg",
+   "t": 1798496101000,
+   "theme": "Världen"
   },
   {
    "feed": "nyt",
@@ -109,26 +149,6 @@
    "img": "https://static01.nyt.com/images/2024/12/22/multimedia/22linde-promo-lmkz/22linde-promo-lmkz-mediumSquareAt3X.jpg",
    "t": 1735835022000,
    "theme": "Hälsa"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects",
-   "link": "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html",
-   "desc": "Democratic senators said the social media giant provided details on a legal settlement that was routed to President Trump’s Washington makeover without congressional approval.",
-   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-tiktok-thmv/28dc-tiktok-thmv-mediumSquareAt3X.jpg",
-   "t": 1798483978000,
-   "theme": "Politik"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
-   "link": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
-   "desc": "Residents and local leaders in some places are responding to poor service and rising electricity costs by seeking to break up with the investor-owned utilities that serve most Americans.",
-   "img": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-public-power--01-blfm/20biz-public-power--01-blfm-mediumSquareAt3X.jpg",
-   "t": 1798481884000,
-   "theme": "Ekonomi"
   },
   {
    "feed": "nyt",
@@ -163,11 +183,11 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Trump’s Strikes on Cuba Are a Cold War Trap",
-   "link": "https://www.nytimes.com/2026/12/28/opinion/trump-cuba-regime-change.html",
-   "desc": "Trump is courting the same fate in Cuba as his Cold War predecessors: tactical failure if regime change fails, strategic failure if it succeeds, lasting damage either way.",
-   "img": "https://static01.nyt.com/images/2026/12/28/opinion/28reid/28reid-mediumSquareAt3X.jpg",
-   "t": 1798481453000,
+   "title": "Trump Attacked Cuba. What Now?",
+   "link": "https://www.nytimes.com/2026/12/28/opinion/trump-cuba-strikes-what-next-live.html",
+   "desc": "In a live conversation, three Opinion contributors make sense of the U.S. strikes on Cuba and what could come next.",
+   "img": "https://static01.nyt.com/images/2026/12/28/opinion/28opinions-cuba-image/28opinions-cuba-image-mediumSquareAt3X.png",
+   "t": 1798505770000,
    "theme": ""
   },
   {
@@ -177,17 +197,17 @@
    "link": "https://www.nytimes.com/2026/12/28/us/sikh-temple-shooting-california.html",
    "desc": "The attack at the house of worship in Northern California, which also wounded five men, is not being investigated as a hate crime, the authorities said.",
    "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28nat-temple-shooting-pfgb/28nat-temple-shooting-pfgb-mediumSquareAt3X.jpg",
-   "t": 1798499402000,
+   "t": 1798505459000,
    "theme": "USA"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
+   "title": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
    "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
    "desc": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
    "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-promo630-hlbw/28int-cuba-live-promo630-hlbw-mediumSquareAt3X.jpg",
-   "t": 1798503536000,
+   "t": 1798514667000,
    "theme": "Världen"
   },
   {
@@ -303,11 +323,41 @@
   {
    "feed": "nyt",
    "source": "New York Times",
+   "title": "After U.S. Strikes, Cubans Worry What Comes Next",
+   "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
+   "desc": "Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana.",
+   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-mood-01-mqlz/29int-cuba-mood-01-mqlz-mediumSquareAt3X.jpg",
+   "t": 1798520491000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html",
+   "desc": "Two planes were especially close to the Cuban capital, according to the data.",
+   "img": "",
+   "t": 1798513392000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "What Is the Guantánamo Bay Base in Cuba?",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html",
+   "desc": "The naval station, the oldest American military installation abroad, has been at the center of several controversies in more than a century of operation.",
+   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-Guantanamo-explainer-vzmq/28int-cuba-live-Guantanamo-explainer-vzmq-mediumSquareAt3X.jpg",
+   "t": 1798507275000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
    "title": "Amid U.S. Strikes, Cuba Has No Good Choices",
    "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html",
    "desc": "After the U.S. attack, Cuba is faced with a far more powerful adversary intent on toppling its government, while its allies watch from afar.",
    "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-assess-04-qkmv/28int-cuba-live-assess-04-qkmv-mediumSquareAt3X.jpg",
-   "t": 1798501517000,
+   "t": 1798501518000,
    "theme": "Världen"
   },
   {
@@ -318,16 +368,6 @@
    "desc": "The buildings appear to be warehouses, offices or possibly maintenance facilities.",
    "img": "https://static01.nyt.com/images/2026/01/10/multimedia/int-cuba-live-damage-assessment-2-vjkt/int-cuba-live-damage-assessment-2-vjkt-mediumSquareAt3X.jpg",
    "t": 1798500800000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
-   "desc": "The predawn strike on a Cuban facility that the Trump administration says contained offensive weaponry comes as the president pushes for regime change in the country. But experts questioned the threat posed by Havana’s weapons.",
-   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-leadall-mhtw/28int-cuba-leadall-mhtw-mediumSquareAt3X.jpg",
-   "t": 1798497775000,
    "theme": "Världen"
   },
   {
@@ -557,7 +597,7 @@
    "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
    "desc": "",
    "img": "",
-   "t": 1798499790000,
+   "t": 1798514205000,
    "theme": "Världen"
   },
   {
@@ -638,66 +678,6 @@
    "desc": "Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.",
    "img": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-saudi-deaths-photo1-lqgz/26int-saudi-deaths-photo1-lqgz-mediumSquareAt3X.jpg",
    "t": 1798317910000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
-   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
-   "desc": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.",
-   "img": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-iraq-militia-warning-zbvt/26int-iraq-militia-warning-zbvt-mediumSquareAt3X.jpg",
-   "t": 1798311075000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-   "desc": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.",
-   "img": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-new-top-bqgc/26int-israel-protests-new-top-bqgc-mediumSquareAt3X.jpg",
-   "t": 1798355841000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Good Advice",
-   "link": "https://www.nytimes.com/2026/12/26/briefing/good-advice.html",
-   "desc": "Today, we close out the year with words of wisdom from Morning readers.",
-   "img": "https://static01.nyt.com/images/2026/12/26/multimedia/26theMorning-NL/26theMorning-NL-mediumSquareAt3X.jpg",
-   "t": 1798283501000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Best of 2026, Canada Edition",
-   "link": "https://www.nytimes.com/2026/12/26/world/canada/best-of-2026-canada-edition.html",
-   "desc": "A look at the Canadians who popped up in The New York Times’s “best of the year” lists.",
-   "img": "",
-   "t": 1798282809000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-   "link": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-   "desc": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.",
-   "img": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-pakistan-al-jazeera-gvhl/26int-pakistan-al-jazeera-gvhl-mediumSquareAt3X.jpg",
-   "t": 1798324025000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
-   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
-   "desc": "Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.",
-   "img": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-gaza-christians01-photo-khjc/26int-gaza-christians01-photo-khjc-mediumSquareAt3X.jpg",
-   "t": 1798299200000,
    "theme": "Världen"
   },
   {
@@ -899,6 +879,46 @@
    "img": "https://static01.nyt.com/images/2026/12/20/science/20sci-mosquito-party/20sci-mosquito-party-mediumSquareAt3X.jpg",
    "t": 1797786982000,
    "theme": "Vetenskap"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Guide: Här är bästa andningsövningen för dig",
+   "link": "https://www.dn.se/insidan/guide-har-ar-basta-andningsovningen-for-dig/",
+   "desc": "Psykoterapeuten Roshi Derakshan utbildade sig i breathwork, eller medveten andning, efter en psykedelisk upplevelse. I dag använder hon flera tekniker i terapirummet. Med guiden nedan kan du hitta rätt övning för dig – oavsett om du vill minska stress och ångest eller få bättre fokus.",
+   "img": "https://static.bonniernews.se/ba/da69b05b-5b5a-41b7-b671-734fce875fcd.jpeg?io=1&width=1000",
+   "t": 1798520865000,
+   "theme": ""
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "”Hur löser vi konflikten om pappas arv utan bråk?”",
+   "link": "https://www.dn.se/insidan/hur-loser-vi-konflikten-om-pappas-arv-utan-brak/",
+   "desc": "Efter pappans bortgång vill den efterlevande frun bo kvar i bostaden. Familjen pressar honom nu att stå tillbaka från sin del av arvet. Som särkullbarn känner han sig sviken och orolig för att konflikten i familjen ska växa. Psykoterapeuten Daniel Rosenlind ger råd.",
+   "img": "https://static.bonniernews.se/ba/3d31db2f-ae90-4fb2-b0a1-8a6006faa584.jpeg?io=1&width=1000",
+   "t": 1798519000000,
+   "theme": ""
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Max Hjelm: Ryssland är stympat – men hybridattackerna lär öka",
+   "link": "https://www.dn.se/ledare/max-hjelm-ryssland-ar-stympat-men-hybridattackerna-lar-oka/",
+   "desc": "Den ryska kryssningsroboten som kränkte finskt luftrum vid jul är en del av ett större mönster. Läget kräver beredskap och allvar – men inte panik.",
+   "img": "https://static.bonniernews.se/ba/071d5ac3-ba55-4654-a6a6-cb1b37127190.jpeg?io=1&width=1000",
+   "t": 1798518676000,
+   "theme": "Analys"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "De firar USA:s bomber – och drömmer om ett fritt Kuba",
+   "link": "https://www.dn.se/varlden/de-firar-usas-bomber-och-drommer-om-ett-fritt-kuba/",
+   "desc": "MIAMI. ”För ett fritt Kuba!” I Little Havana i Miami dansar och sjunger hundratals exilkubaner för andra dagen i rad. De hoppas att diktaturen i hemlandet snart ska falla och prisar USA:s president. – Vi älskar Trump och Marco Rubio, säger Renato Hernández.",
+   "img": "https://static.bonniernews.se/ba/200b69a9-d779-4f7a-b625-a1f0fa52cdbf.jpeg?io=1&width=1000",
+   "t": 1798518067000,
+   "theme": "Världen"
   },
   {
    "feed": "dn",
@@ -1923,16 +1943,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Catia Hultquist: Vad är grejen med den sexiga tråkmånsen Mr Darcy?",
-   "link": "https://www.dn.se/kultur/catia-hultquist-vad-ar-grejen-med-den-sexiga-trakmansen-mr-darcy/",
-   "desc": "Så fort det är premiär för en ny version av den klassiska Jane Austen-karaktären går kvinnliga skribenter man ur huse för att analysera den senaste rolltolkningen. Glöm elpriser, klimathot, AI. Men vad är egentligen grejen med Mr Darcy-mannen?",
-   "img": "https://static.bonniernews.se/ba/f9d1d7db-9c20-421e-a779-38bae5460eeb.jpeg?io=1&width=1000",
-   "t": 1798263990000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "”Jag älskar honom inte längre – ska jag stanna eller gå?”",
    "link": "https://www.dn.se/insidan/jag-alskar-honom-inte-langre-ska-jag-stanna-eller-ga/",
    "desc": "Hon har velat skilja sig länge – men varje gång hon tar upp det upp blir maken förtvivlad. Han mår dåligt och pratar ibland om att ta livet av sig. Ska hon ändå lämna – eller fortsätta upprätthålla en fasad av ett lyckligt äktenskap? Psykologen Anna Bennich ger råd.",
@@ -2043,11 +2053,81 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Giants vs. Lions live updates: Amon-Ra St. Brown active, latest ahead of NFL ‘Monday Night Football’",
+   "title": "Lions fend off late Giants rally to stay alive in NFC North race: Live updates and reaction",
    "link": "https://www.nytimes.com/athletic/live-blogs/giants-vs-lions-live-score-updates-nfl-mnf-result/mBi79rbQxMp9/",
    "desc": "Follow our live coverage of tonight's game as the Giants take on the Lions on 'Monday Night Football.'",
-   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/mBi79rbQxMp9_9s30R112a2CQ_1440x960.jpg",
-   "t": 1798504506000,
+   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/mBi79rbQxMp9_HJXipbXZw40I_1440x959.jpg",
+   "t": 1798521134000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Tim Payne, the World Cup footballer who went viral: 'I'm trying to embrace it all'",
+   "link": "https://www.nytimes.com/athletic/7880406/2026/12/29/tim-payne-new-zealand-world-cup-viral/",
+   "desc": "He gained millions of social media followers after being identified as the World Cup's 'least-known player'. What followed was a whirwind",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/22065419/Screenshot-2026-12-22-115401.png",
+   "t": 1798521084000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "De Zerbi in 2026: Few league wins, but victory in matches that matter - and a bright future",
+   "link": "https://www.nytimes.com/athletic/7887365/2026/12/29/tottenham-de-zerbi-2026-power/",
+   "desc": "Tottenham have won only nine games in 2026 - and yet under De Zerbi the club has turned a corner. Here is why...",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/24095756/GettyImages-2278088163-scaled.jpg",
+   "t": 1798521017000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Class excursions and a £41,000 price-tag: How UEFA is turning former players into executives",
+   "link": "https://www.nytimes.com/athletic/7869947/2026/12/29/uefa-executive-masters-international-players-mip-jan-vertonghen/",
+   "desc": "Launched in 2015, UEFA’s Executive Masters for International Players is an attempt to retain elite players within the game",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/26034754/IMG_1434-scaled.jpg",
+   "t": 1798521013000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Premier League predictions: Man United vs Sunderland, Villa vs Liverpool and rest of GW18",
+   "link": "https://www.nytimes.com/athletic/7894181/2026/12/29/premier-league-predictions-gw18/",
+   "desc": "Who do our writers back this week? Are they, the algorithm, a child or the subscribers top of the leaderboard? Here is The Athletic's guide",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/28101412/gameweek-18-promo.png",
+   "t": 1798520701000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Antonio Nusa vs Vinicius Junior: Who would suit Arsenal more in 2027?",
+   "link": "https://www.nytimes.com/athletic/7894000/2026/12/29/vinicius-junior-nusa-tactical-analysis-arsenal/",
+   "desc": "The Athletic analyses two players who have been linked with Mikel Arteta's offensively-underwhelming side",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/28082259/nusa-viniciusjr.png",
+   "t": 1798520701000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Fantasy football Week 17 waiver wire: Potential starters and pickups to block your opponent",
+   "link": "https://www.nytimes.com/athletic/7894710/2026/12/29/fantasy-football-waiver-wire-week-17-potential-starters-and-ways-to-block-your-opponent/",
+   "desc": "Jake Ciely shares his list of the top available players who could have an impact in Week 17 fantasy championships.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/28151518/2026-12-27T181305Z_1922596978_MT1USATODAY30667057_RTRMADP_3_NFL-CLEVELAND-BROWNS-AT-BALTIMORE-RAVENS-scaled.jpg",
+   "t": 1798520467000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Random women’s soccer days in 2026. Plus: The art of the farewell post",
+   "link": "https://www.nytimes.com/athletic/7895540/2026/12/28/womens-soccer-2026-recap-full-time/",
+   "desc": "Welcome to Full Time, The Athletic's women's soccer newsletter.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/28233426/GettyImages-2305117787.jpg",
+   "t": 1798519774000,
    "theme": "Fotboll"
   },
   {
@@ -2133,31 +2213,11 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Samaje Perine, Marvin Harrison Jr. star in fantasy football semis. Will it continue?",
-   "link": "https://www.nytimes.com/athletic/7893157/2026/12/28/fantasy-football-week-16-roundup-perine-mhj/",
-   "desc": "Andy Behrens looks at the top stories coming out of Week 16 in fantasy football, including a headlining performance by Samaje Perine.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/27201507/2026-12-26T231637Z_101581312_MT1USATODAY30663544_RTRMADP_3_CINCINNATI-BENGALS-RUNNING-BACK-SAMAJE-PERINE-34-STIFF-scaled.jpg",
-   "t": 1798467115000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
    "title": "Manchester United in talks over post-season tour to South Africa",
    "link": "https://www.nytimes.com/athletic/7885904/2026/12/28/manchester-united-south-africa-tour-postseason/",
    "desc": "It would be a second post-season trip in three years after a two-game tour of Asia at the end of the 2024-25 campaign.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/23103812/GettyImages-2217034112-scaled-e1798040326929.jpg",
    "t": 1798455325000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Giants vs. Lions expert predictions: Why Detroit is our 27-20 pick on 'Monday Night Football'",
-   "link": "https://www.nytimes.com/athletic/7881572/2026/12/28/giants-lions-takeaways-result-score/",
-   "desc": "Two teams hunting for division titles meet in a big Week 16 \"Monday Night Football\" matchup.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/27164948/2025-11-23T225026Z_1683300397_MT1USATODAY27665606_RTRMADP_3_NFL-NEW-YORK-GIANTS-AT-DETROIT-LIONS-scaled.jpg",
-   "t": 1798441246000,
    "theme": "Fotboll"
   },
   {
@@ -2188,16 +2248,6 @@
    "desc": "With the transfer portal set to open Jan. 4, North Carolina still needs a general manager and new coordinators on offense and defense.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/22212242/AustinThomasOleMiss-scaled.jpg",
    "t": 1798408124000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Mauricio Pochettino hopes 'special' Marcus Rashford will stay at Manchester United",
-   "link": "https://www.nytimes.com/athletic/7892164/2026/12/27/marcus-rashford-future-manchester-united-bayern-munich-pochettino/",
-   "desc": "Rashford scored United’s second goal in a 2-0 win over Nottingham Forest which saw Pochettino's side climb out of the relegation zone.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/27151727/GettyImages-2310910289-scaled.jpg",
-   "t": 1798402918000,
    "theme": "Fotboll"
   },
   {
