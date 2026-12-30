@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-30T11:49:11Z",
+ "fetched": "2026-12-30T18:58:54Z",
  "report": {
-  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 16,
-  "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 58,
+  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 17,
+  "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 55,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 20,
-  "https://www.dn.se/rss/": 114,
-  "https://www.nytimes.com/athletic/rss/news/": 21,
+  "https://www.dn.se/rss/": 113,
+  "https://www.nytimes.com/athletic/rss/news/": 24,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
@@ -13,12 +13,12 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
-   "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
-   "desc": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
-   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-military-03-mtcw/29int-cuba-military-03-mtcw-mediumSquareAt3X.jpg",
-   "t": 1798606866000,
-   "theme": "Världen"
+   "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
+   "link": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
+   "desc": "The woman’s access to the U.S. Embassy in Beijing let her cultivate American contacts and try to collect secrets until the authorities found out. Her law firm, WilmerHale, fired her in 2024.",
+   "img": "https://static01.nyt.com/images/2026/11/25/multimedia/25dc-spying-gwpm/25dc-spying-gwpm-mediumSquareAt3X.jpg",
+   "t": 1798652450000,
+   "theme": "Politik"
   },
   {
    "feed": "nyt",
@@ -27,7 +27,27 @@
    "link": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
    "desc": "The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”",
    "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30pol-dsa-cuba-01-zwft/30pol-dsa-cuba-01-zwft-mediumSquareAt3X.jpg",
-   "t": 1798624999000,
+   "t": 1798638881000,
+   "theme": "Politik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Young Cuban Americans Have Mixed Feelings About the U.S. Attack",
+   "link": "https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html",
+   "desc": "Children of immigrants sometimes break with their parents on homeland politics. But many younger Cuban Americans share support for a hawkish approach.",
+   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-young-cubans-1-lgqk/29nat-young-cubans-1-lgqk-mediumSquareAt3X.jpg",
+   "t": 1798581845000,
+   "theme": "USA"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Supreme Court Justices Often Shielded From Increasingly Skeptical Public",
+   "link": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html",
+   "desc": "A New York Times analysis found public appearances by the nine justices are highly choreographed, often limited to like-minded crowds and sometimes unannounced.",
+   "img": "https://static01.nyt.com/images/2026/11/25/multimedia/00dc-scotus-speeches-top-tkqf/00dc-scotus-speeches-top-tkqf-mediumSquareAt3X.jpg",
+   "t": 1798651648000,
    "theme": "Politik"
   },
   {
@@ -43,61 +63,161 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-   "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-   "desc": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
-   "img": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg",
-   "t": 1798625847000,
+   "title": "12 Trend Predictions for Life in 2027",
+   "link": "https://www.nytimes.com/2026/12/30/style/2027-trend-predictions.html",
+   "desc": "What we’ll eat, wear and worry about next year.",
+   "img": "",
+   "t": 1798649167000,
+   "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+   "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "desc": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
+   "img": "https://static01.nyt.com/images/2026/01/11/multimedia/11biz-anthropic-xai-01-jwzq/11biz-anthropic-xai-01-jwzq-mediumSquareAt3X.jpg",
+   "t": 1798655708000,
    "theme": "Teknik"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Le Pen’s Ascent in France Casts a Shadow Over the E.U.",
-   "link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
-   "desc": "A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-france-europe-01-cvfm/30int-france-europe-01-cvfm-mediumSquareAt3X.jpg",
-   "t": 1798630381000,
+   "title": "California Storm Threatens Heavy Rain and Significant Flooding Through New Year’s Day",
+   "link": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
+   "desc": "Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.",
+   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-socalstorm-tpkf/30wea-socalstorm-tpkf-mediumSquareAt3X.jpg",
+   "t": 1798652229000,
+   "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe",
+   "link": "https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html",
+   "desc": "Resorts around Lake Tahoe closed and were calling off New Year’s Eve celebrations amid blizzard forecasts.",
+   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-avalanche/30wea-avalanche-mediumSquareAt3X.jpg",
+   "t": 1798654722000,
+   "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "A Boom in Weight Loss Drugs Has U.S. Factories Humming",
+   "link": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
+   "desc": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
+   "img": "https://static01.nyt.com/images/2026/12/20/multimedia/00biz-pharma-factories--02-qlvz/00biz-pharma-factories--02-qlvz-mediumSquareAt3X.jpg",
+   "t": 1798655369000,
+   "theme": "Ekonomi"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
+   "link": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
+   "desc": "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.",
+   "img": "https://static01.nyt.com/images/2026/08/27/multimedia/00biz-snap-settlement-hfo-cmhl/00biz-snap-settlement-hfo-cmhl-mediumSquareAt3X.jpg",
+   "t": 1798653264000,
+   "theme": "Teknik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Searching for Meaning in a ‘Biological Age Test’",
+   "link": "https://www.nytimes.com/2026/12/30/science/biological-age-test-sisters.html",
+   "desc": "The sisters took it together, after years of estrangement. Then one of them wondered if the results might shed light on another mystery about her health.",
+   "img": "https://static01.nyt.com/images/2026/10/08/multimedia/00SCI-BIO-TEST-FOLO-stillpromo/00SCI-BIO-TEST-FOLO-stillpromo-mediumSquareAt3X.jpg",
+   "t": 1798642806000,
+   "theme": "Vetenskap"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "What Can a Biological Age Test Actually Tell You?",
+   "link": "https://www.nytimes.com/2026/10/15/well/biological-age-tests.html",
+   "desc": "Experts weigh in on the tests’ current accuracy and usefulness.",
+   "img": "",
+   "t": 1792054826000,
+   "theme": "Hälsa"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "The A.I. Risks Are Real. America Can Act Even if Trump Won’t.",
+   "link": "https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html",
+   "desc": "What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.",
+   "img": "https://static01.nyt.com/images/2026/12/30/opinion/30AIsafety-editorial/30AIsafety-editorial-mediumSquareAt3X.jpg",
+   "t": 1798640540000,
+   "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.",
+   "link": "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html",
+   "desc": "The president has taken custody of a very American impulse to treat Iran and Cuba as permanent enemies, launching wars to settle some of Washington’s oldest scores.",
+   "img": "https://static01.nyt.com/images/2027/01/03/multimedia/30rhodes1-vtlj/30rhodes1-vtlj-mediumSquareAt3X.jpg",
+   "t": 1798655378000,
+   "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "The Year in Photos",
+   "link": "https://www.nytimes.com/2026/12/30/briefing/the-year-in-photos.html",
+   "desc": "We look back on some of the best images captured by Times photojournalists.",
+   "img": "https://static01.nyt.com/images/2026/12/25/multimedia/xxthemorning-year-in-photos-TOP-pbgw/xxthemorning-year-in-photos-TOP-pbgw-mediumSquareAt3X.jpg",
+   "t": 1798632673000,
+   "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+   "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+   "desc": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
+   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-strikes-01-khgb/30int-ukraine-strikes-01-khgb-mediumSquareAt3X.jpg",
+   "t": 1798648035000,
    "theme": "Världen"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "After Senate Win, Adam Hamilton Prepares for Swearing-In and Says He Aims to Unite Americans",
-   "link": "https://www.nytimes.com/2026/12/30/us/politics/adam-hamilton-senate-kansas-congress.html",
-   "desc": "The Kansas Democrat and megachurch pastor elected to represent his conservative state is among the fresh faces bringing a new perspective to Capitol Hill.",
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-hamilton-tmlc/30dc-hamilton-tmlc-mediumSquareAt3X.jpg",
-   "t": 1798624913000,
-   "theme": "Politik"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "What Just Happened? Wrapping Up a Pivotal Election Year.",
-   "link": "https://www.nytimes.com/2026/12/30/us/elections/what-happened-year.html",
-   "desc": "As 2026 comes to a close, a look at the key factors that handed Democrats control of both chambers of Congress.",
-   "img": "https://static01.nyt.com/images/2026/12/16/multimedia/2026-12-15-elections-wrapped-index/2026-12-15-elections-wrapped-index-mediumSquareAt3X-v17.png",
-   "t": 1798624867000,
-   "theme": "USA"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Russia Strikes Ukrainian Cities Hours Before a Truce, Again",
-   "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html",
-   "desc": "At least nine regions of the country reported major power cuts as Russia tries to break the backs of cities by shutting off the heat and electricity.",
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-strikes-01-flbk/30int-ukraine-strikes-01-flbk-mediumSquareAt3X.jpg",
-   "t": 1798624985000,
+   "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+   "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+   "desc": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
+   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-military-03-mtcw/29int-cuba-military-03-mtcw-mediumSquareAt3X.jpg",
+   "t": 1798637632000,
    "theme": "Världen"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "He Helped Beat Back Heroin but Worries About the Next Drug War",
+   "title": "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes",
    "link": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
    "desc": "Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?",
    "img": "https://static01.nyt.com/images/2026/12/17/multimedia/int-portugal-drugs-promo/int-portugal-drugs-hzlb-mediumSquareAt3X.jpg",
-   "t": 1798625779000,
+   "t": 1798635352000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
+   "link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
+   "desc": "A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
+   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-france-europe-01-cvfm/30int-france-europe-01-cvfm-mediumSquareAt3X-v2.jpg",
+   "t": 1798633895000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+   "link": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+   "desc": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”",
+   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-nkorea-cuba-pqfm/30int-nkorea-cuba-pqfm-mediumSquareAt3X.jpg",
+   "t": 1798603146000,
    "theme": "Världen"
   },
   {
@@ -108,76 +228,6 @@
    "desc": "In Sydney, an outbreak of tainted vape “juice,” sold as THC liquid, showed how easily the modern drug supply can be manipulated.",
    "img": "https://static01.nyt.com/images/2026/12/18/multimedia/00int-oz-vapes-cbql/00int-oz-vapes-cbql-mediumSquareAt3X.jpg",
    "t": 1798624807000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
-   "link": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
-   "desc": "In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.",
-   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/00SCI-META-AI-01-vlph/00SCI-META-AI-01-vlph-mediumSquareAt3X.jpg",
-   "t": 1798583069000,
-   "theme": "Vetenskap"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.",
-   "link": "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html",
-   "desc": "The series premiere drew 46.8 million viewers in three days, underscoring the boy wizard’s enduring appeal amid a debate over Ms. Rowling’s views on transgender rights.",
-   "img": "",
-   "t": 1798590086000,
-   "theme": "Ekonomi"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "The A.I. Risks Are Real. America Can Act Even if Trump Won’t.",
-   "link": "https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html",
-   "desc": "What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.",
-   "img": "https://static01.nyt.com/images/2026/12/30/opinion/30AIsafety-editorial/30AIsafety-editorial-mediumSquareAt3X.jpg",
-   "t": 1798630582000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.",
-   "link": "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html",
-   "desc": "The president has taken custody of a very American impulse to treat Iran and Cuba as permanent enemies, launching wars to settle some of Washington’s oldest scores.",
-   "img": "https://static01.nyt.com/images/2027/01/03/multimedia/30rhodes1-vtlj/30rhodes1-vtlj-mediumSquareAt3X.jpg",
-   "t": 1798628423000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "The Year in Photos",
-   "link": "https://www.nytimes.com/2026/12/30/briefing/the-year-in-photos.html",
-   "desc": "We look back on some of the best images captured by Times photojournalists.",
-   "img": "https://static01.nyt.com/images/2026/12/25/multimedia/xxthemorning-year-in-photos-TOP-pbgw/xxthemorning-year-in-photos-TOP-pbgw-mediumSquareAt3X.jpg",
-   "t": 1798630641000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "In a Ceaselessly Stormy Week, California Enters Its Messiest Stretch Yet",
-   "link": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
-   "desc": "Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.",
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-socalstorm-tpkf/30wea-socalstorm-tpkf-mediumSquareAt3X.jpg",
-   "t": 1798627190000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
-   "link": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
-   "desc": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”",
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-nkorea-cuba-pqfm/30int-nkorea-cuba-pqfm-mediumSquareAt3X.jpg",
-   "t": 1798603146000,
    "theme": "Världen"
   },
   {
@@ -197,7 +247,17 @@
    "link": "https://www.nytimes.com/2026/12/29/world/americas/gold-rush-disease-ebola-tuberculosis-mining-deaths.html",
    "desc": "Around the world, the authorities struggled to contain the fallout from an out-of-control gold rush. Years of high prices have had unexpected, deadly consequences.",
    "img": "https://static01.nyt.com/images/2026/12/18/multimedia/00int-gold-2026-promo/00int-gold-2026-promo-mediumSquareAt3X.jpg",
-   "t": 1798619185000,
+   "t": 1798633737000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Award-Winning Australian Writer Denies Using A.I.",
+   "link": "https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html",
+   "desc": "Kailum Graves, who has won several literary awards this year, is under scrutiny for possible A.I. use in his writing. “I wrote my stories myself,” he said.",
+   "img": "https://static01.nyt.com/images/2026/12/30/world/30int-oz-writer-ai/30int-oz-writer-ai-mediumSquareAt3X.jpg",
+   "t": 1798638123000,
    "theme": "Världen"
   },
   {
@@ -233,41 +293,21 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "‘Sex Contracts’ Scandal Roils Colombia and Gustavo Petro",
-   "link": "https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html",
-   "desc": "Mr. Petro denied exchanging government jobs for sex. The accusations come as a new conservative government targets opposition figures and critical journalists.",
-   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-colombia-sex-scandal-ghqj/28int-colombia-sex-scandal-ghqj-mediumSquareAt3X.jpg",
-   "t": 1798560409000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
-   "link": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
-   "desc": "Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.",
-   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-taiwan-cuba-01-hwvk/29int-taiwan-cuba-01-hwvk-mediumSquareAt3X.jpg",
-   "t": 1798562876000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Hezbollah Has New Arms Smugglers. Here’s How We Met Them.",
-   "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
-   "desc": "We spent months meeting with jumpy weapons traders and bitter soldiers from Syria’s ousted Assad regime. They described a clandestine world of arms stashes, cash shipments and dreams of insurgency.",
-   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-hezbollah-rebuilding-dispatch-bchw/29int-hezbollah-rebuilding-dispatch-bchw-mediumSquareAt3X.jpg",
-   "t": 1798552608000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
    "title": "Long Before Castro, Dictators Ruled Cuba",
    "link": "https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html",
    "desc": "The U.S. strike on Cuba was celebrated by some Cuban Americans who recalled a time before the rise of the Communist government. Historians say those days were not great for many Cubans.",
    "img": "https://static01.nyt.com/images/2026/12/29/world/29int-Cuba-History1/29int-Cuba-History1-mediumSquareAt3X.jpg",
-   "t": 1798603134000,
+   "t": 1798648751000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93",
+   "link": "https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html",
+   "desc": "Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children. Her story inspired a film.",
+   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30xp-philomena-lbqt/30xp-philomena-lbqt-mediumSquareAt3X.jpg",
+   "t": 1798650039000,
    "theme": "Världen"
   },
   {
@@ -277,7 +317,7 @@
    "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html",
    "desc": "The meeting served as a loyalty test after the U.S. attack divided world leaders. Most leaders lavished praise on Mr. Trump. A few spoke out.",
    "img": "https://static01.nyt.com/images/2026/01/29/multimedia/29int-cuba-live-shield-meeting-khcq/29int-cuba-live-shield-meeting-khcq-mediumSquareAt3X.jpg",
-   "t": 1798602936000,
+   "t": 1798602937000,
    "theme": "Världen"
   },
   {
@@ -307,7 +347,7 @@
    "link": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
    "desc": "The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. military action in Cuba and elsewhere.",
    "img": "",
-   "t": 1798629956000,
+   "t": 1798644620000,
    "theme": ""
   },
   {
@@ -335,9 +375,9 @@
    "source": "New York Times",
    "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
    "link": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
-   "desc": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack, but offered Cuba little beyond words.",
+   "desc": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack but offered Cuba little beyond words.",
    "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-leadall-01-phgc/29int-cuba-leadall-01-phgc-mediumSquareAt3X.jpg",
-   "t": 1798599545000,
+   "t": 1798635919000,
    "theme": "Världen"
   },
   {
@@ -367,7 +407,7 @@
    "link": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
    "desc": "The final Climate Forward newsletter of 2026 highlights our yearlong series on pollution, plus some positive news.",
    "img": "https://static01.nyt.com/images/2026/12/24/multimedia/cli-newsletter-series1-gqpw/cli-newsletter-series1-gqpw-mediumSquareAt3X.jpg",
-   "t": 1798574028000,
+   "t": 1798574029000,
    "theme": "Klimat"
   },
   {
@@ -433,6 +473,16 @@
   {
    "feed": "nyt",
    "source": "New York Times",
+   "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
+   "link": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
+   "desc": "Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.",
+   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-taiwan-cuba-01-hwvk/29int-taiwan-cuba-01-hwvk-mediumSquareAt3X.jpg",
+   "t": 1798562876000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
    "title": "Here’s the latest.",
    "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
    "desc": "President Trump faces criticism of the U.S. strikes on Cuba both from world leaders — including right-wing allies in Latin America.",
@@ -469,6 +519,26 @@
    "img": "https://static01.nyt.com/images/2026/12/29/climate/29cli-hope-new/29cli-hope-new-mediumSquareAt3X.jpg",
    "t": 1798551323000,
    "theme": "Klimat"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "‘Sex Contracts’ Scandal Roils Colombia and Gustavo Petro",
+   "link": "https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html",
+   "desc": "Mr. Petro denied exchanging government jobs for sex. The accusations come as a new conservative government targets opposition figures and critical journalists.",
+   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-colombia-sex-scandal-ghqj/28int-colombia-sex-scandal-ghqj-mediumSquareAt3X.jpg",
+   "t": 1798560409000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Hezbollah Has New Arms Smugglers. Here’s How We Met Them.",
+   "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
+   "desc": "We spent months meeting with jumpy weapons traders and bitter soldiers from Syria’s ousted Assad regime. They described a clandestine world of arms stashes, cash shipments and dreams of insurgency.",
+   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-hezbollah-rebuilding-dispatch-bchw/29int-hezbollah-rebuilding-dispatch-bchw-mediumSquareAt3X.jpg",
+   "t": 1798552608000,
+   "theme": "Världen"
   },
   {
    "feed": "nyt",
@@ -651,54 +721,14 @@
    "theme": "Världen"
   },
   {
-   "feed": "nyt",
+   "feed": "nyt-sci",
    "source": "New York Times",
-   "title": "Trump’s Goals and Justifications for Strike on Cuba Unclear",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-strike-goals.html",
-   "desc": "Ahead of the president’s news conference, the administration has many questions to answer about the threat from the island nation.",
-   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-sanger-wfzh/28int-cuba-live-sanger-wfzh-mediumSquareAt3X.jpg",
-   "t": 1798468807000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
-   "desc": "Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.",
-   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-global-reax-sub-qlgh/28int-cuba-live-global-reax-sub-qlgh-mediumSquareAt3X.jpg",
-   "t": 1798523223000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html",
-   "desc": "The administration has cited Cuba’s drone and missile program to justify its strike.",
-   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-drone-program-sub-fvlg/-28int-cuba-live-drone-program-sub-fvlg-mediumSquareAt3X.jpg",
-   "t": 1798475815000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Cuba’s president says the U.S. rationale for the attack is ‘slanderous and false.’",
-   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false",
-   "desc": "",
-   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-diaz-canel-01-jfht/28int-cuba-live-diaz-canel-01-jfht-mediumSquareAt3X.jpg",
-   "t": 1798460948000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Cuba Strike Is Trump’s Latest Western Hemisphere Power Play",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
-   "desc": "The United States has used military force to assert dominance in the region, including by capturing Venezuela’s leader and launching deadly boat strikes.",
-   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-western-hemisphere-01-pvfl/28int-cuba-live-western-hemisphere-01-pvfl-mediumSquareAt3X.jpg",
-   "t": 1798486256000,
-   "theme": "Världen"
+   "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+   "link": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+   "desc": "In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.",
+   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/00SCI-META-AI-01-vlph/00SCI-META-AI-01-vlph-mediumSquareAt3X.jpg",
+   "t": 1798583069000,
+   "theme": "Vetenskap"
   },
   {
    "feed": "nyt-sci",
@@ -773,12 +803,12 @@
   {
    "feed": "nyt-sci",
    "source": "New York Times",
-   "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
-   "link": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
-   "desc": "As Apollo 8, returning from the moon, took a photo of Earth, it captured the glint of a Chinese nuclear test — a remarkable convergence that had gone unnoticed for nearly 60 years.",
-   "img": "https://static01.nyt.com/images/2026/12/24/multimedia/24sci-ai-apollo-nuke-01-lgfm/24sci-ai-apollo-nuke-01-lgfm-mediumSquareAt3X.jpg",
-   "t": 1798106618000,
-   "theme": "Vetenskap"
+   "title": "A Heater Hanging in Your Window? Plug-in Heat Pumps Hit the Market",
+   "link": "https://www.nytimes.com/2026/12/30/climate/heat-pumps-nyc-window.html",
+   "desc": "A highly efficient and climate friendly heater that works much like a window air-conditioner is taking off after a test run in New York City public housing apartments.",
+   "img": "https://static01.nyt.com/images/2026/12/15/climate/00CLI-WINDOW-HEAT-PUMPS/00CLI-WINDOW-HEAT-PUMPS-mediumSquareAt3X.jpg",
+   "t": 1798641187000,
+   "theme": "Klimat"
   },
   {
    "feed": "nyt-sci",
@@ -809,6 +839,16 @@
    "img": "",
    "t": 1798192825000,
    "theme": "USA"
+  },
+  {
+   "feed": "nyt-sci",
+   "source": "New York Times",
+   "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+   "link": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+   "desc": "As Apollo 8, returning from the moon, took a photo of Earth, it captured the glint of a Chinese nuclear test — a remarkable convergence that had gone unnoticed for nearly 60 years.",
+   "img": "https://static01.nyt.com/images/2026/12/24/multimedia/24sci-ai-apollo-nuke-01-lgfm/24sci-ai-apollo-nuke-01-lgfm-mediumSquareAt3X.jpg",
+   "t": 1798106618000,
+   "theme": "Vetenskap"
   },
   {
    "feed": "nyt-sci",
@@ -851,24 +891,194 @@
    "theme": "Vetenskap"
   },
   {
-   "feed": "nyt-sci",
-   "source": "New York Times",
-   "title": "Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?",
-   "link": "https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html",
-   "desc": "He was said to be Sweden’s most notorious serial killer. But in 2008, he revealed an even more unsettling truth. He has died at 76.",
-   "img": "",
-   "t": 1797956494000,
+   "feed": "dn",
+   "source": "DN",
+   "title": "Tusk anklagar Moskva – kritiseras för att gå i Putins fälla",
+   "link": "https://www.dn.se/varlden/tusk-anklagar-moskva-kritiseras-for-att-ga-i-putins-falla/",
+   "desc": "Donald Tusk anklagar Moskva för att försöka splittra Nato genom att behandla Finland och Polen olika. Samtidigt menar polska bedömare att premiärministerns utspel spelar Kreml i händerna. – Vi borde inte visa hur mycket vi bryr oss om det här, säger statsvetaren Agnieszka Bryc till polsk radio.",
+   "img": "https://static.bonniernews.se/ba/de8015e3-ce0f-41fa-98d6-62340a7f3ad4.jpeg?io=1&width=1000",
+   "t": 1798653975000,
    "theme": "Världen"
   },
   {
-   "feed": "nyt-sci",
-   "source": "New York Times",
-   "title": "‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race",
-   "link": "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html",
-   "desc": "Neel Nanda’s expertise is in “interpretability,” or the science of understanding A.I. behavior. He fears the technology is advancing too fast for the field to keep up.",
-   "img": "https://static01.nyt.com/images/2026/12/21/multimedia/21SCI-AI-NANDA-stillpromo/21SCI-AI-NANDA-stillpromo-mediumSquareAt3X.jpg",
-   "t": 1797880322000,
-   "theme": "Vetenskap"
+   "feed": "dn",
+   "source": "DN",
+   "title": "Isobel Hadley-Kamptz: Tänk om reklamjinglarna för nätkasinon i stället handlade om hur kul det är med kokain?",
+   "link": "https://www.dn.se/ledare/isobel-hadley-kamptz-tank-om-reklamjinglarna-for-natcasinon-i-stallet-handlade-om-hur-kul-det-ar/",
+   "desc": "I dag har 10 procent av killarna i årskurs nio och 14 procent av dem i tvåan i gymnasiet spelproblem. Samtidigt verkar den svenska poddvärlden primärt finansieras av reklam för nätkasinon.",
+   "img": "https://static.bonniernews.se/ba/7092e646-89e7-4ed7-9afa-61d65f50d98d.jpeg?io=1&width=1000",
+   "t": 1798653524000,
+   "theme": "Analys"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Ryska attacker inför vapenvilan: ”Bevisar Putins sanna intention”",
+   "link": "https://www.dn.se/varlden/ryska-attacker-infor-vapenvilan-bevisar-putins-sanna-intention/",
+   "desc": "Klockan på 22.01 svensk tid onsdag kväll träder den nya vapenvilan i kraft mellan Ryssland och Ukraina. Samtidigt pågår den sista planerade fångutväxlingen, men enligt Ukrainas president är det senaste dygnets attacker ett bevis på att Kreml inte söker diplomati i god tro. ”Putin vill inte tillåta ett ögonblicks lindring i det här kriget”, skriver Zelenskyj på Telegram.",
+   "img": "https://static.bonniernews.se/ba/b0356f15-f75e-4ee3-bc55-a1ff03b36ba9.jpeg?io=1&width=1000",
+   "t": 1798653287000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "”Tour de Ski blir en maktdemonstration av Sverige”",
+   "link": "https://www.dn.se/sport/tour-de-ski-blir-en-maktdemonstration-av-sverige/",
+   "desc": "De svenska damerna har dominerat i längdskidornas världscup. Anders Byström tror på ”en fantastisk kamp” mellan Linn Svahn och Frida Karlsson om totaltiteln i Tour de Ski. – Men det är ganska chansartade tävlingar så jag tror vi kan få se en del överraskningar, säger Sveriges tidigare landslagschef.",
+   "img": "https://static.bonniernews.se/ba/c761e22b-7204-4392-91c1-3c9abe5383da.jpeg?io=1&width=1000",
+   "t": 1798651973000,
+   "theme": "Sport"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Trump skulle slå ut Kubas ”attackdrönare” – träffade spisfabrik",
+   "link": "https://www.dn.se/varlden/trump-skulle-sla-ut-kubas-attackdronare-traffade-spisfabrik/",
+   "desc": "RIO DE JANEIRO. Inga offentliga hotbedömningar har visat att Kuba planerat ett angrepp mot USA, skriver Politico. När militärexperter granskat Pentagons bilder på ”attackdrönarna” hittade de vad som ser ut att vara hobbydrönare.",
+   "img": "https://static.bonniernews.se/ba/db3854b3-1395-451d-a60b-3b1f343f95e4.jpeg?io=1&width=1000",
+   "t": 1798651825000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Två av skolans elever åtalas för mordplan",
+   "link": "https://www.dn.se/sverige/tva-av-skolans-elever-atalas-for-mordplan/",
+   "desc": "Kämpetorpsskolan i södra Stockholm hamnade mitt i gängvåldet 2026. Nu åtalas två elever – en flicka och en pojke – för inblandning i ett mord och en mordplan. – Vi bedömer att han har involverat andra kamrater, säger åklagaren Niksa Lucic om pojken.",
+   "img": "https://static.bonniernews.se/ba/5fa52f6a-54b4-4650-a312-ee345cb7977b.jpeg?io=1&width=1000",
+   "t": 1798651690000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Kriminologen varnar: Fler flickor rekryteras till gängen",
+   "link": "https://www.dn.se/sverige/kriminologen-varnar-fler-flickor-rekryteras-till-gangen/",
+   "desc": "Flera flickor åtalas för inblandning i mordet på en 17-årig pojke. Nu pekar flera kriminologer på att fallet är anmärkningsvärt – och att tjejer verkar användas mer och på ett annat sätt än tidigare bland gängen. – Det är ovanligt att flickor begår den här typen av brott, men min uppfattning är att det blir vanligare, säger kriminologen Manne Gerell.",
+   "img": "https://static.bonniernews.se/ba/6f00d788-af8a-4aa0-9a20-f8fa4e99165b.jpeg?io=1&width=1000",
+   "t": 1798651674000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Lena Endre släpper housesingel med Axel Boman och Mr Tophat",
+   "link": "https://www.dn.se/kultur/lena-endre-slapper-housesingel-med-axel-boman-och-mr-tophat/",
+   "desc": "På nyårsafton släpper skådespelaren Lena Endre en housesingel med producenterna Axel Boman och Mr Tophat. På låten, ”Den sista given”, läser hon upp en dikt av Bruno K. Öijer. För henne var samarbetet självklart, inte minst eftersom hon länge varit ett house-head. – Bruno K. Öijers texter är klockrena till housemusik, säger Lena Endre.",
+   "img": "https://static.bonniernews.se/ba/735bac78-1a10-40c9-bd61-58d1ddb170a6.jpeg?io=1&width=1000",
+   "t": 1798650818000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Svenska filmbranschen måste diskutera AI-utvecklingen innan det är försent",
+   "link": "https://www.dn.se/kultur/svenska-filmbranschen-maste-diskutera-ai-utvecklingen-innan-det-ar-forsent/",
+   "desc": "Teknikutvecklingen sker vecka för vecka och AI-generade långfilmer börjar ta plats på biograferna. Det behövs ett levande filmsamtal om vad det är som gör den mänskliga faktorn oersättlig i konsten, skriver Klas Haggren.",
+   "img": "https://static.bonniernews.se/ba/d783e209-eba2-4869-9a55-4bbfdda58b53.jpeg?io=1&width=1000",
+   "t": 1798650000000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "JVM-matchguide: Sverige spelar för enklare motstånd i kvartsfinalen",
+   "link": "https://www.dn.se/sport/jvm-matchguide-sverige-spelar-for-enklare-motstand-i-kvartsfinalen/",
+   "desc": "Gruppspelet i junior-VM avslutas natten mot nyårsdagen svensk tid. I den sista gruppspelsmatchen möter Sverige USA. Den svenska kvartsfinalplatsen är redan säkrad, men matchen kommer att avgöra vilket lag Juniorkronorna får möta i kvarten. Här är allt du behöver veta inför den matchen:",
+   "img": "https://static.bonniernews.se/ba/1491eec7-fb67-44a6-bfdd-cc02c4b6576e.jpeg?io=1&width=1000",
+   "t": 1798647857000,
+   "theme": "Sport"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Strömmer om GW Perssons kritik: ”Framstår som cyniskt”",
+   "link": "https://www.dn.se/sverige/strommer-om-gw-perssons-kritik-framstar-som-cyniskt/",
+   "desc": "Justitieminister Gunnar Strömmer slår tillbaka mot Leif GW Persson efter kriminologens kritik mot Tidöregeringens kriminalpolitik. Enligt Strömmer har alla reformer varit ”ytterst nödvändiga”.",
+   "img": "https://static.bonniernews.se/ba/443356fc-259b-4a95-bf1a-d70c76c5c30f.jpeg?io=1&width=1000",
+   "t": 1798647717000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Gucci-chef ber om ursäkt – kallade kunder för kossor",
+   "link": "https://www.dn.se/varlden/gucci-chef-ber-om-ursakt-kallade-kunder-for-kossor/",
+   "desc": "Gucci-chefen Luca de Meo liknar kunder vid kossor som är ”galna” och ska ”mjölkas som kor” i en läckt video. Nu ber han om ursäkt. – Den dagen gick jag för långt, säger han.",
+   "img": "https://static.bonniernews.se/ba/416f293f-6a9e-4d4b-8ac4-69c341b92deb.jpeg?io=1&width=1000",
+   "t": 1798644816000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Pappa ingrep för att skydda sin son – frias",
+   "link": "https://www.dn.se/sverige/pappa-ingrep-for-att-skydda-sin-son-frias/",
+   "desc": "En man i 50-årsåldern som åtalats för misshandel frias av Uddevalla tingsrätt. Enligt domen ingrep mannen med våld när sonen utsattes för ett påbörjat sexuellt övergrepp. Rätten konstaterar att mannen agerat i nödvärn.",
+   "img": "https://static.bonniernews.se/ba/43489d11-216a-4ba5-9a40-10f5a3b96754.jpeg?io=1&width=1000",
+   "t": 1798644176000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Nya villkor kan tvinga ”Bajen” slopa starkölen: ”Som att amputera en kroppsdel”",
+   "link": "https://www.dn.se/sport/nya-villkor-kan-tvinga-bajen-slopa-starkolen-som-att-amputera-en-kroppsdel/",
+   "desc": "Hammarby bandy är i en ekonomisk krissituation sedan Stockholms stad höjde priset för att arrangera matcher på lagets hemmaarena Zinkensdamms IP. Slutar de servera starköl får de betala en billigare taxa, men det vill inte klubben göra. – Det är som att amputera en kroppsdel, säger ordföranden Jan Henriksson.",
+   "img": "https://static.bonniernews.se/ba/e4714561-b152-4798-bb2b-eb5b142e4e8e.jpeg?io=1&width=1000",
+   "t": 1798639520000,
+   "theme": "Sport"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Varghundarna som höll familj instängd har lämnats tillbaka",
+   "link": "https://www.dn.se/sverige/varghundarna-som-holl-familj-instangd-har-lamnats-tillbaka/",
+   "desc": "De två varghundarna utanför Linneryd, som rev familjen Karlssons får och hindrade paret från att lämna huset, har lämnats tillbaka till ägaren. Hundarna måste hållas i en inhägnad, eller vara kopplade och bära munkorg när de är utanför den. Men Peter Karlsson är besviken på länsstyrelsens beslut. – Hade jag vetat det här skulle jag ha skjutit dem i nödvärn, säger han.",
+   "img": "https://static.bonniernews.se/cfcdn-screen9/img/Q/n/QnnG2sjedTNOHV46Bp8iZg_image/image.jpg?io=1&width=1000",
+   "t": 1798639443000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Uppgifter: Tysk minister gömde försvarsplan från AFD",
+   "link": "https://www.dn.se/varlden/uppgifter-tysk-minister-gomde-forsvarsplan-fran-afd/",
+   "desc": "Tysklands försvarsminister Boris Pistorius ska ha gömt ett militärt dokument från Sachsen-Anhalt innan AFD tog makten. Detta av oro för att det högerradikala partiet skulle lämna över känsliga uppgifter om bland annat Natostyrkor till Ryssland, enligt Der Spiegel.",
+   "img": "https://static.bonniernews.se/ba/010c6b9e-0379-40c3-9eb1-b4b9c6972d83.jpeg?io=1&width=1000",
+   "t": 1798638312000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Kulturdebatt. 10 röster som tystnat 2026",
+   "link": "https://www.dn.se/kultur/10-roster-som-tystnat-2026/",
+   "desc": "DN Kultur minns några kända konstnärer och kulturpersonligheter som lämnat oss under året som gått. Från Birgitta Andersson till Staffan Westerberg.",
+   "img": "https://static.bonniernews.se/ba/1ee35178-300c-4aef-8dd9-7976c6950975.jpeg?io=1&width=1000",
+   "t": 1798637453000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Han är 11 år och ny andlig ledare i Mongoliet",
+   "link": "https://www.dn.se/varlden/han-ar-11-ar-och-ny-andlig-ledare-i-mongoliet/",
+   "desc": "En USA-född 11-årig pojke, utsedd av Dalai lama, har svurits in som högste buddistiske ledare i Mongoliet. Hans tillträde väcker protester i Kinas styrande kommunistparti som vill kontrollera valen av de andliga buddistiska ledarna.",
+   "img": "https://static.bonniernews.se/ba/ac9793a1-056f-406b-a46b-62786c798446.jpeg?io=1&width=1000",
+   "t": 1798636672000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Nordkorea rustar i gränsområdet mot Syd: ”Provocerande”",
+   "link": "https://www.dn.se/varlden/nordkorea-rustar-i-gransomradet-mot-syd-provocerande/",
+   "desc": "Nordkorea rustar i den demilitariserade zonen. Diktaturen säger sig vilja ha en bestående landsgräns mot grannen i söder. – Från sydkoreanskt håll är det enormt provocerande. Man ser det här som en eskalering, säger Nordkoreakännaren Niklas Swanström.",
+   "img": "https://static.bonniernews.se/ba/04e4f291-97a4-476d-972c-c15793676c73.jpeg?io=1&width=1000",
+   "t": 1798633729000,
+   "theme": "Världen"
   },
   {
    "feed": "dn",
@@ -1013,10 +1223,10 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Ukraina: Räddningsinsats för 220 gruvarbetare igång",
+   "title": "Gruvarbetare räddade efter ryska bombattacken",
    "link": "https://www.dn.se/varlden/ukraina-220-gruvarbetare-fast-efter-rysk-attack/",
-   "desc": "Över 220 gruvarbetare satt under natten fast under jord sedan en rysk attack brutit strömmen i den ukrainska staden Kryvyj Rih, uppger det lokala militärstyret. Vid 08.45 lokal tid uppgavs ett 80-tal av dem tagits upp till ytan i en räddningsinsats.",
-   "img": "https://static.bonniernews.se/ba/f2cd77ac-5322-412e-99e7-dd89e61aa10c.jpeg?io=1&width=1000",
+   "desc": "Över 220 gruvarbetare satt under natten fast under jord sedan en rysk attack brutit strömmen i den ukrainska staden Kryvyj Rih, uppgav det lokala militärstyret. Vid lunchtid hade samtliga räddats, enligt militären.",
+   "img": "https://static.bonniernews.se/ba/d9bdc0b3-94dc-48c5-a9a2-ee78f880e27c.jpeg?io=1&width=1000",
    "t": 1798609373000,
    "theme": "Världen"
   },
@@ -1059,16 +1269,6 @@
    "img": "https://static.bonniernews.se/ba/42749b38-addd-4aad-a791-5d8260e6591d.jpeg?io=1&width=1000",
    "t": 1798606280000,
    "theme": ""
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Ledare: Här är fem siffror som visar vart världen är på väg",
-   "link": "https://www.dn.se/ledare/har-ar-fem-siffror-som-visar-vart-varlden-ar-pa-vag/",
-   "desc": "Klimatförändringarna syns både i människors vardag och i den knastertorra statistiken.",
-   "img": "https://static.bonniernews.se/ba/cb6af121-f042-4d6e-ac66-89eed6602474.jpeg?io=1&width=1000",
-   "t": 1798604884000,
-   "theme": "Analys"
   },
   {
    "feed": "dn",
@@ -1553,32 +1753,12 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "”Hur löser vi konflikten om pappas arv utan bråk?”",
-   "link": "https://www.dn.se/insidan/hur-loser-vi-konflikten-om-pappas-arv-utan-brak/",
-   "desc": "Efter pappans bortgång vill den efterlevande frun bo kvar i bostaden. Familjen pressar honom nu att stå tillbaka från sin del av arvet. Som särkullbarn känner han sig sviken och orolig för att konflikten i familjen ska växa. Psykoterapeuten Daniel Rosenlind ger råd.",
-   "img": "https://static.bonniernews.se/ba/3d31db2f-ae90-4fb2-b0a1-8a6006faa584.jpeg?io=1&width=1000",
-   "t": 1798519000000,
-   "theme": ""
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "De firar USA:s bomber – och drömmer om ett fritt Kuba",
    "link": "https://www.dn.se/varlden/de-firar-usas-bomber-och-drommer-om-ett-fritt-kuba/",
    "desc": "MIAMI. ”För ett fritt Kuba!” I Little Havana i Miami dansar och sjunger hundratals exilkubaner för andra dagen i rad. De hoppas att diktaturen i hemlandet snart ska falla och prisar USA:s president. – Vi älskar Trump och Marco Rubio, säger Renato Hernández.",
    "img": "https://static.bonniernews.se/ba/200b69a9-d779-4f7a-b625-a1f0fa52cdbf.jpeg?io=1&width=1000",
    "t": 1798518067000,
    "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Wirecardskandalen – kommer den någonsin få sin upplösning?",
-   "link": "https://www.dn.se/podd/spotlight/wirecardskandalen-kommer-den-nagonsin-fa-sin-upplosning/",
-   "desc": "Det är en av Europas största bolagshärvor – ett tyskt bedrägeri som gått till historien. Wirecardskandalen handlar om två mycket olika chefer, den ryska underrättelsetjänsten, och runt två miljarder euro som plötsligt försvinner. Nu är den flera år långa rättsprocessen snart slut – man hade kunnat tro att det skulle sätta punkt för historien. Om nu inte en av huvudpersonerna hade gått upp i rök. Programledare: Måns Mosesson. Med Lina Lund, DN:s EU-korrespondent. Producenter: Elinor Ahlborn och Olivia Bengtsson.",
-   "img": "https://static.bonniernews.se/gcs/bilder/podspace/7syg6hmten34q5lilxgqwxyam7ei5g66r2vziusyj6tegikuir7q.jpg?io=1&width=1000",
-   "t": 1798502400000,
-   "theme": ""
   },
   {
    "feed": "dn",
@@ -1773,86 +1953,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Folkrättsexpert: USA:s attack mot Kuba kan gynna Ryssland",
-   "link": "https://www.dn.se/varlden/folkrattsexpert-usas-attack-mot-kuba-kan-gynna-ryssland/",
-   "desc": "USA:s attack mot Kuba är inte förenlig med folkrätten, säger Mark Klamberg, professor i folkrätt vid Stockholms universitet. I förlängningen kan den gynna Ryssland, menar han. – Den delen av folkrätten kan helt tömmas på sin relevans.",
-   "img": "https://static.bonniernews.se/ba/beaeb5a5-10ff-4bb3-905e-b188d91c02f2.jpeg?io=1&width=1000",
-   "t": 1798470859000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Emma Bouvin: Hade Tel Aviv varit Västbanken hade demonstranter skjutits",
-   "link": "https://www.dn.se/varlden/emma-bouvin-hade-tel-aviv-varit-vastbanken-hade-demonstranter-skjutits/",
-   "desc": "Protesterna växer i Israel. Trots tusentals utkommenderade poliser lyckas demonstranterna, uppviglade av Netanyahu, skapa kaos på Tel Avivs gator. De spärrar av motorvägar, hugger polishästar och kastar sten mot utryckningspersonal. Hade palestinier på Västbanken försökt med samma sak hade de skjutits ihjäl.",
-   "img": "https://static.bonniernews.se/ba/41593252-c0e3-41c7-bf8d-b0c45b0e5ad4.jpeg?io=1&width=1000",
-   "t": 1798469012000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Björn Wiman: Attacken mot Kuba är vansinnig – och helt normal",
-   "link": "https://www.dn.se/kultur/bjorn-wiman-attacken-mot-kuba-ar-vansinnig-och-helt-normal/",
-   "desc": "En förevändning eller bara lite geopolitiskt ultravåld? USA:s angrepp mot Kuba stärker ytterligare den kusliga känsla som präglar vår tid – allting ser ut som vanligt men är i grunden förändrat, skriver Björn Wiman.",
-   "img": "https://static.bonniernews.se/ba/305dc4b2-8424-48c2-891d-482b82d89d3e.jpeg?io=1&width=1000",
-   "t": 1798463364000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Den evigt obekväme Wolf Biermann sparkar både uppåt och neråt",
-   "link": "https://www.dn.se/kultur/den-evigt-obekvame-wolf-biermann-sparkar-bade-uppat-och-nerat/",
-   "desc": "BERLIN. Varje diktatur föder dissidenter – en mycket ovanlig sorts personer, som inte klarar av att hålla truten. Wolf Biermann var en ventil för DDR-medborgarna, men han gisslade dem också. Anna-Lena Laurén har sett den nya dokumentärfilmen om trubaduren.",
-   "img": "https://static.bonniernews.se/ba/c7aea865-f17a-420f-a68f-d040b8d330dc.jpeg?io=1&width=1000",
-   "t": 1798462928000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Kristersson om attacken mot Kuba: ”Alla stater har ett ansvar”",
-   "link": "https://www.dn.se/sverige/busch-uppmanar-till-nedtrappning-foljer-utvecklingen/",
-   "desc": "Utrikesminister Ebba Busch (KD) uppmanar till nedtrappning efter USA:s attack mot Kuba. Statsminister Ulf Kristersson (M) vill se att samtliga parter undviker ytterligare eskalering. – Alla stater har ett ansvar att respektera och agera i enlighet med internationell rätt, skriver statsministern i ett meddelande till DN.",
-   "img": "https://static.bonniernews.se/ba/ace398b9-2f58-4060-9740-75f6a3389f58.jpeg?io=1&width=1000",
-   "t": 1798461616000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Hon stoppar upp döda djur: ”Lärde mig på Youtube”",
-   "link": "https://www.dn.se/kultur/hon-stoppar-upp-doda-djur-larde-mig-pa-youtube/",
-   "desc": "I Carolina Lindahls lägenhet är frysen full av bäverhud. Sedan hon började stoppa upp djur har uppdragen varit många – men hon säger alltid nej till husdjur. Samtidigt har taxidermin blivit ett sätt att närma sig döden. – När man har ett dött djur framför sig blir det väldigt tydligt att livet inte längre finns kvar i kroppen.",
-   "img": "https://static.bonniernews.se/ba/a6a09835-5a7b-461e-ae1d-6c5291070798.jpeg?io=1&width=1000",
-   "t": 1798457799000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Michael Winiarski: Kuba är inget hot – Trump har helt andra skäl",
-   "link": "https://www.dn.se/varlden/michael-winiarski-kuba-ar-inget-hot-trump-har-helt-andra-skal/",
-   "desc": "Att USA skulle gå till angrepp mot Kuba är precis vad man kunde förutse efter Donald Trumps alla hotfulla uttalanden och de många tecknen på en amerikansk militär uppladdning kring det karibiska öriket. Frågan är nu hur Trump ska uppnå sitt mål, att störta den kubanska regeringen.",
-   "img": "https://static.bonniernews.se/ba/5a998bd9-2d51-4366-960c-db0af2fdd49d.jpeg?io=1&width=1000",
-   "t": 1798455542000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Experter: Bilderna bevisar inte avancerat vapenprogram",
-   "link": "https://www.dn.se/varlden/experter-bilderna-bevisar-inte-avancerat-vapenprogram/",
-   "desc": "I samband med den amerikanska attacken mot Kuba delade president Donald Trump bilder som uppges visa olika typer av attackdrönare i Havanna. Det ser inte ut som ett avancerat vapenprogram som skulle vara ett hot mot USA, enligt försvarsexperter. – Det är på en nivå man kan förvänta sig av vilket litet land som helst, säger Hans Liwång.",
-   "img": "https://static.bonniernews.se/ba/7601b70b-3892-4bc6-9ff2-3c59884c5d66.jpeg?io=1&width=1000",
-   "t": 1798453779000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Kunglig oäkting rumlar runt i Europa – men pjäsen om Anna Hofman går inte riktigt ihop",
    "link": "https://www.dn.se/kultur/kunglig-oakting-rumlar-runt-i-europa-men-pjasen-om-anna-hofman-gar-inte-riktigt-ihop/",
    "desc": "Anna Hofman-Uddgren var en svensk pionjär och kosmopolit. Det är glädjande att hon uppmärksammas – men föreställningen om hennes liv är inte färdig, menar Valerie Kyeyune Backström.",
@@ -1863,102 +1963,12 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Rappare ställer in turné efter dödlig trängselolycka",
-   "link": "https://www.dn.se/kultur/rappare-staller-in-turne-efter-dodlig-trangselolycka/",
-   "desc": "Den franske rapparen Tiakola ställer in den återstående delen av sin Afrikaturné. Det efter att 21 personer dött i samband med hans konsert i Kameruns huvudstad Yaoundé på lördagen.",
-   "img": "https://static.bonniernews.se/ba/b2e12b57-91af-4aa1-9f11-4a1fccab3c5d.jpeg?io=1&width=1000",
-   "t": 1798451337000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Detta vet vi och detta vet vi inte om USA:s attack mot Kuba",
-   "link": "https://www.dn.se/varlden/detta-vet-vi-och-detta-vet-vi-inte-om-usas-attack-mot-kuba/",
-   "desc": "USA har bombat Havanna på Kuba, enligt president Donald Trump. Detta vet vi om anfallet – och detta vet vi inte.",
-   "img": "https://static.bonniernews.se/ba/97f20935-5431-4ff4-9071-2abbf92af960.jpeg?io=1&width=1000",
-   "t": 1798450343000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Expert: Ett anfall för att öka trycket på regimen",
-   "link": "https://www.dn.se/varlden/expert-ett-anfall-for-att-oka-trycket-pa-regimen/",
-   "desc": "USA:s anfall mot Havanna ska inte ses som början en fullskalig invasion, menar statsvetaren Fredrik Uggla. – Det är sannolikt en del i att öka trycket på regimen, säger han. Att Kubas robotar och drönare skulle utgöra ett militärt hot mot USA är bara en förevändning för anfallet.",
-   "img": "https://static.bonniernews.se/ba/dd6cda64-1a5e-491d-9278-a23e6d9b5343.jpeg?io=1&width=1000",
-   "t": 1798446164000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "USA har bombat Kubas huvudstad Havanna",
-   "link": "https://www.dn.se/varlden/donald-trump-usa-har-bombat-kuba/",
-   "desc": "USA har under natten mot måndag bombat Kubas huvudstad Havanna. President Donald Trump kallar det för en ”fläckfri” operation medan världsledare uppmanar till nedtrappning. ”Om Kuba vidtar några offensiva åtgärder mot USA kommer landet att utsättas för en betydligt kraftfullare och allvarligare attack”, skriver Trump på Truth social.",
-   "img": "https://static.bonniernews.se/ba/15693b7f-7f77-414f-b036-4524289f3d63.jpeg?io=1&width=1000",
-   "t": 1798442551000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "n'Jonas: När makten bodde i tjänstevilla mitt i byn",
-   "link": "https://www.dn.se/kultur/n-jonas-nar-makten-bodde-mitt-i-byn/",
-   "desc": "n'Jonas växte upp i – smaka på ordet – tjänstevilla. Det var en annan tid, ett annat klassamhälle. Men avståndet mellan arbetaren, ingenjören och läkaren var ändå kort.",
-   "img": "https://static.bonniernews.se/ba/41ea26cc-9904-4397-96ad-3cd4eab9304f.jpeg?io=1&width=1000",
-   "t": 1798439400000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Skavmaxat och ube – här är alla årets nya ord",
-   "link": "https://www.dn.se/kultur/skavmaxat-och-ube-har-ar-alla-arets-nya-ord/",
-   "desc": "Hur mycket har du skavmaxat i år? Och när chillade du på en kajbalkong senast? Bland årets nyord märks det osäkra omvärldsläget men också trenden att optimera sin livsstil.",
-   "img": "https://static.bonniernews.se/ba/26059599-8121-4515-90fe-f27c1b4a461f.jpeg?io=1&width=1000",
-   "t": 1798437633000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Överfulla fängelser drabbar intagna med adhd",
-   "link": "https://www.dn.se/sverige/overfulla-fangelser-drabbar-intagna-med-adhd/",
-   "desc": "Ökad risk för återfall i brott – ändå brister adhd-vården på svenska fängelser. På anstalten i Luleå rycker en gammal sjöman in där Kriminalvården inte räcker till. – Jag sviker aldrig de här killarna, säger Bengt Westling.",
-   "img": "https://static.bonniernews.se/ba/db495fb3-6cec-4674-810c-239aae92d79f.jpeg?io=1&width=1000",
-   "t": 1798432957000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Fungerar verkligen breathwork? Forskare reder ut",
    "link": "https://www.dn.se/insidan/fungerar-verkligen-breathwork-forskare-reder-ut/",
    "desc": "Breathwork, eller medveten andning, syns överallt just nu och utlovar allt från minskad stress och smärtlindring till bättre syresättning. Men fungerar det? DN tar hjälp av forskare för att reda ut vad som stämmer, om man kan andningsträna för mycket och när övningarna rent av kan vara farliga.",
    "img": "https://static.bonniernews.se/ba/37291d77-373b-41b0-853e-afb38f68baa2.jpeg?io=1&width=1000",
    "t": 1798431029000,
    "theme": ""
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Lagkaptenen hyllas efter revanschen: ”Grymt bra”",
-   "link": "https://www.dn.se/sport/snabb-revansch-for-sverige-lagkaptenen-visade-vagen/",
-   "desc": "Sverige var ute efter revansch i söndagskvällens match mot Slovakien. Då klev lagkaptenen Eddie Genborg fram och visade vägen. Juniorkronorna vann den viktiga andra gruppspelsmatchen i junior-VM med 5–2. Stor segerorganisatör var Genborg som gjorde tre av målen.",
-   "img": "https://static.bonniernews.se/ba/e9b329a3-8e0e-4ec6-8f12-da9e501b8a5b.jpeg?io=1&width=1000",
-   "t": 1798412784000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Namn och Nytt: Patta katten och vattenslangsbus",
-   "link": "https://www.dn.se/kultur/namn-och-nytt-patta-katten-och-vattenslangsbus/",
-   "desc": "Här är dagens Namn och Nytt. En klassisk avdelning i DN – varje dag sedan 1909. Nuförtiden med kåserier, serier och läsarnas bidrag.",
-   "img": "https://static.bonniernews.se/ba/ffb48f06-cce1-43cf-aaf4-c31a442c51df.jpeg?io=1&width=1000",
-   "t": 1798412400000,
-   "theme": "Kultur"
   },
   {
    "feed": "dn",
@@ -2013,6 +2023,106 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
+   "title": "Premier League live scores: Latest updates with Manchester United, Arsenal and Liverpool in action",
+   "link": "https://www.nytimes.com/athletic/live-blogs/premier-league-live-updates-scores-results-news/n9tzCloE1ny0/",
+   "desc": "Follow live from the final seven Premier League matches of 2026.",
+   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/n9tzCloE1ny0_HqtNaz4K2o2H_1440x960.jpg",
+   "t": 1798656909000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Jesse Derry to have Sporting CP loan terminated and return to Chelsea",
+   "link": "https://www.nytimes.com/athletic/7898820/2026/12/30/jesse-derry-chelsea-sporting-cp-loan-transfer-terminated/",
+   "desc": "The 19-year-old moved to the Portuguese club on a season-long loan in the summer but has started only once.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30133240/GettyImages-2306866294-scaled-e1798655594462.jpg",
+   "t": 1798655913000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "College football bowl predictions: The Athletic staff picks winners for all 40 games",
+   "link": "https://www.nytimes.com/athletic/7863809/2026/12/30/bowl-predictions-pick-em/",
+   "desc": "The Athletic's staff picks every game during college football bowl season.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29125353/GettyImages-2302920895-scaled.jpg",
+   "t": 1798652263000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Oregon QB Dylan Raiola enters portal after leading Ducks to Alamo Bowl win",
+   "link": "https://www.nytimes.com/athletic/7898615/2026/12/30/dylan-raiola-oregon-transfer-portal/",
+   "desc": "The former five-star recruit is seeking a new program for the second time in as many years. He has two seasons of eligibility remaining.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/09/27203332/GettyImages-2297321273-scaled.jpg",
+   "t": 1798650731000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "How Manchester City were held to Everton draw in Premier League as Rulli replaced Donnarumma",
+   "link": "https://www.nytimes.com/athletic/live-blogs/everton-vs-manchester-city-live-updates-premier-league-score-result/BnQRrZXtqsRB/",
+   "desc": "Stuttering Everton’s improved performance held Enzo Maresca’s City on Merseyside.",
+   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/BnQRrZXtqsRB_ZNUk7pw5z9gf_1440x975.jpg",
+   "t": 1798643803000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Fantasy football team matchup rankings for Week 17 championships",
+   "link": "https://www.nytimes.com/athletic/7896706/2026/12/30/fantasy-football-playoffs-team-matchup-rankings-strength-of-schedule-week-17/",
+   "desc": "Do you have tough start/sit decisions? Wondering who to add for final rounds of the playoffs? Jake Ciely's team matchup rankings can help.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29141917/GettyImages-2306484627.jpg",
+   "t": 1798639151000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Start? Sit? Craft your best Week 17 fantasy football lineup with our tool",
+   "link": "https://www.nytimes.com/athletic/7538205/2026/12/30/fantasy-football-start-sit-advice-lineup-tips-player-rankings/",
+   "desc": "Need fantasy football lineup advice for Week 17? Use our interactive start/sit tool to help you decide.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/08/02101704/FantasyFootball_FantasyConceirge-1.png",
+   "t": 1798635932000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Spurs had to find a way through Brighton's press. Four minutes in, De Zerbi's solution was on show",
+   "link": "https://www.nytimes.com/athletic/7897984/2026/12/30/tottenham-hotspur-brighton-premier-league-analysis/",
+   "desc": "Tottenham had the right idea against Brighton's man-to-man press, executing it neatly for their goal before very nearly clinching the win",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30091651/Spurs_build_up_Brighton_2-1.png",
+   "t": 1798634609000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Five thoughts on Nebraska as it enters ReliaQuest Bowl: Huskers already talking CFP in 2027",
+   "link": "https://www.nytimes.com/athletic/7896936/2026/12/30/nebraska-football-reliaquest-bowl-preview-florida/",
+   "desc": "Nebraska is set to leverage its strong financial position with a productive January in the transfer portal.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29170241/rhule-scaled-e1798581801844.jpg",
+   "t": 1798633823000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Chelsea ban players and staff from playing Fantasy Premier League over team news leaks",
+   "link": "https://www.nytimes.com/athletic/7898130/2026/12/30/chelsea-fantasy-premier-league-ban/",
+   "desc": "An account registered to Morgan Rogers was spotted adding team-mate Joao Pedro to his starting line-up ahead of the match vs. Coventry.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30060259/GettyImages-2311881936-scaled-e1798628607394.jpg",
+   "t": 1798631684000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
    "title": "Nottingham Forest make contact with Sporting CP over Maxi Araujo",
    "link": "https://www.nytimes.com/athletic/7898128/2026/12/30/nottingham-forest-maxi-araujo-transfer/",
    "desc": "The Uruguay international is high on the Premier League club’s list of targets, as they look to bolster the left side of defence.",
@@ -2033,46 +2143,6 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Eagles 3-round mock draft: Taking Colin Simmons and other College Football Playoff prospects",
-   "link": "https://www.nytimes.com/athletic/7897362/2026/12/30/eagles-mock-draft-2027-colin-simmons-college-football-playoff/",
-   "desc": "What if the Eagles used their first four picks exclusively on prospects playing in the College Football Playoff quarterfinals?",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29221114/Eagles-CFP-mock.jpg",
-   "t": 1798628450000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "USMNT 2026 superlatives: The bests and worsts of a home World Cup year",
-   "link": "https://www.nytimes.com/athletic/7887725/2026/12/30/usmnt-2026-best-worst-players-moments-world-cup-balogun-pochettino/",
-   "desc": "For eight long years, 2026 was the year. It was a deadline for North America, for American soccer, for Major League Soccer, for the U..S. men’s national team and others, the date by which they had to be ready to propel their sport into a new era. It promised a party, and an opportunity, unlike any other. And in many ways, it delivered. But did the USMNT deliver? Which U.S. players did their part, and which fell short of meeting the moment? The end of this landmark year is the perfect time to reflect and dissect those questions. The USMNT concluded 2026 on a seven-game winning streak, the...",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/24221922/USMNT-Year-2026.jpeg",
-   "t": 1798628428000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Fantasy football’s best and worst Week 17 matchups: Ravens set to take flight",
-   "link": "https://www.nytimes.com/athletic/7896564/2026/12/30/fantasy-football-best-worst-matchups-week-17-flowers-ravens/",
-   "desc": "KC Joyner says Baltimore's passing game is set up for success in fantasy football's championship week.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29131359/GettyImages-2298237447.jpg",
-   "t": 1798627738000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Arch Manning and NFL Draft prospects to watch in the College Football Playoff quarterfinals",
-   "link": "https://www.nytimes.com/athletic/7894416/2026/12/30/nfl-draft-2027-cfp-quarterfinals-prospects/",
-   "desc": "The CFP bucks traditional bowl games, but it gives NFL teams unique, competitive matchups in which they can better evaluate key prospects.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29133647/GettyImages-2311314739-scaled.jpg",
-   "t": 1798627242000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
    "title": "Utah vs. Miami expert predictions: Can Miami spoil unbeaten Utah's CFP debut?",
    "link": "https://www.nytimes.com/athletic/7896499/2026/12/30/utah-miami-fiesta-bowl-final-score-result/",
    "desc": "What to expect in the first College Football Playoff quarterfinal as No. 2 seed Utah meets No. 7 seed Miami in the Fiesta Bowl.",
@@ -2088,16 +2158,6 @@
    "desc": "Wafle, the best player on USC’s defense in 2026, posted 46 tackles, including 12 1/2 TFLs and six sacks.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30001040/GettyImages-2301413275-scaled-e1798607465131.jpg",
    "t": 1798609329000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "How Rulli replaced Donnarumma, kept out Everton in Manchester City’s goalless Premier League draw",
-   "link": "https://www.nytimes.com/athletic/live-blogs/everton-vs-manchester-city-live-updates-premier-league-score-result/BnQRrZXtqsRB/",
-   "desc": "Stuttering Everton’s improved performance held Enzo Maresca’s City on Merseyside.",
-   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/BnQRrZXtqsRB_ZNUk7pw5z9gf_1440x975.jpg",
-   "t": 1798587903000,
    "theme": "Fotboll"
   },
   {
@@ -2178,26 +2238,6 @@
    "desc": "Follow our live coverage of tonight's game as the Giants take on the Lions on 'Monday Night Football.'",
    "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/mBi79rbQxMp9_HJXipbXZw40I_1440x959.jpg",
    "t": 1798524021000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Luke Wafle informs USC that he intends to enter the transfer portal: Source",
-   "link": "https://www.nytimes.com/athletic/7894695/2026/12/28/luke-wafle-usc-transfer/",
-   "desc": "Wafle was a key piece to the Trojans’ 2026 recruiting class, which ranked No. 1 in the country.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/28140806/2026-11-28T204449Z_402468359_MT1USATODAY30467149_RTRMADP_3_NCAA-FOOTBALL-SOUTHERN-CALIFORNIA-AT-UCLA-scaled.jpg",
-   "t": 1798495922000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "West Ham make offer for Burnley captain Josh Cullen",
-   "link": "https://www.nytimes.com/athletic/7894748/2026/12/28/josh-cullen-west-ham-burnley-offer-transfer/",
-   "desc": "A move would reunite the 30-year-old midfielder with West Ham head coach Scott Parker, who he worked with between 2024 and 2026.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/28143435/GettyImages-2310918445-scaled-e1798486502820.jpg",
-   "t": 1798494781000,
    "theme": "Fotboll"
   },
   {
