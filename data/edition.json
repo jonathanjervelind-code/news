@@ -1,445 +1,420 @@
 {
- "date": "2026-12-30",
- "slot": "lunch",
- "items": [
-  {
-   "theme": "Världen",
-   "title": "Ryska anfall släckte Ukraina timmar före nyårsvapenvilan",
-   "what": "Ryssland anföll i natt Kiev och flera andra städer med robotar och drönare. Minst åtta dog, och i Kryvyj Rih blev över 220 gruvarbetare instängda under jord när strömmen gick.",
-   "means": "Det är samma mönster som vid jul: hårda anfall precis innan en vapenvila. Målen är el, värme och vatten, och minst nio regioner fick stora strömavbrott. I Kryvyj Rih startade en räddningsinsats, och på morgonen hade ett 80-tal gruvarbetare kommit upp. Utan ström stannar hissar och ventilation i gruvorna.",
-   "timeline": [
+  "date": "2026-12-30",
+  "slot": "kvall",
+  "items": [
     {
-     "d": "24 dec",
-     "t": "Julens vapenvila börjar"
+      "theme": "Världen",
+      "title": "Kubas militär saknar bränsle och har gammal utrustning",
+      "what": "Kubas armé, som en gång skickade soldater över hela världen, är i dag svag. ”Deras båtar flyter inte, deras plan flyger inte”, säger en erfaren underrättelseofficer till New York Times.",
+      "means": "Bilden står i kontrast till USA:s motivering för anfallet, att Kuba byggt upp offensiva vapen. Bristen på bränsle slår mot allt på ön, även försvaret. Samtidigt säger Trump att Rubio har överlämnat USA:s villkor till Kubas regering. Vad villkoren innehåller är inte offentligt.",
+      "timeline": [
+        {
+          "d": "1975",
+          "t": "Kubanska soldater skickas till Angola"
+        },
+        {
+          "d": "Maj 2026",
+          "t": "Kuba säger att bränslet är slut"
+        },
+        {
+          "d": "28 dec",
+          "t": "USA bombar en marinbas i Havanna"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-military-03-mtcw/29int-cuba-military-03-mtcw-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+        }
+      ]
     },
     {
-     "d": "26 dec",
-     "t": "Robotar mot Kiev när vilan tar slut"
+      "theme": "Sverige",
+      "title": "Meta stängde Angela Aholas konton kvällen före hennes event",
+      "what": "Angela Ahola förlorade sina konton på Instagram, Facebook och Threads. All marknadsföring, kundkontakt och privata minnen försvann, och nu tar hon strid mot Meta.",
+      "means": "För många småföretagare är Metas appar hela skyltfönstret. Konton stängs ofta av automatiska system, och det kan vara svårt att nå en människa som kan ompröva beslutet. EU:s digitala lag DSA ger användare rätt att överklaga och att vända sig till fristående tvistlösningsorgan.",
+      "timeline": [
+        {
+          "d": "2004",
+          "t": "Facebook grundas"
+        },
+        {
+          "d": "2024",
+          "t": "EU:s lag DSA börjar gälla fullt ut"
+        },
+        {
+          "d": "I dag",
+          "t": "Ahola går till strid mot Meta"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/5a16013b-7df9-40bc-a5e4-62c3c6742683.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sverige/angelas-foretag-drabbades-nar-meta-stangde-hennes-konton/"
+        }
+      ]
     },
     {
-     "d": "I natt",
-     "t": "Nya anfall före nyårsvapenvilan"
+      "theme": "Hälsa",
+      "title": "Portugal slog tillbaka heroinet, klarar man de syntetiska drogerna?",
+      "what": "Portugal avkriminaliserade innehav av små mängder narkotika 2001 och satsade på vård. New York Times frågar om modellen håller när syntetiska droger tar över.",
+      "means": "På 1990-talet hade Portugal en av Europas värsta heroinkriser. Efter reformen fick den som åkte fast med lite narkotika träffa en kommission i stället för att åtalas. Hiv bland missbrukare och dödsfallen minskade kraftigt. Syntetiska droger är billigare och starkare, och kräver kanske andra verktyg.",
+      "timeline": [
+        {
+          "d": "1990-tal",
+          "t": "Heroinkris i Portugal"
+        },
+        {
+          "d": "2001",
+          "t": "Innehav för eget bruk avkriminaliseras"
+        },
+        {
+          "d": "2023",
+          "t": "Kritik växer i Porto mot öppen droghandel"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/17/multimedia/int-portugal-drugs-promo/int-portugal-drugs-hzlb-mediumSquareAt3X.jpg",
+      "debate": {
+        "q": "Ska innehav av narkotika för eget bruk avkriminaliseras?",
+        "for": {
+          "t": "Läkaren João Goulão, som formade Portugals politik, menar att beroende ska mötas som en sjukdom. Straff driver bort människor från vården, medan avkriminalisering gav färre hivfall och färre överdoser.",
+          "src": {
+            "name": "MAPS",
+            "url": "https://maps.org/news/bulletin/decriminalization-and-harm-reduction-in-portugal-an-interview-with-dr-joao-goulao/"
+          }
+        },
+        "against": {
+          "t": "Kritiker i Porto och Lissabon säger att modellen har slitits ut. Öppen droghandel och synligt bruk har ökat, och när vården fått mindre pengar finns inget som får människor att sluta.",
+          "src": {
+            "name": "Press Herald",
+            "url": "https://www.pressherald.com/2023/07/08/once-hailed-for-decriminalizing-drugs-portugal-is-now-having-doubts/"
+          }
+        }
+      },
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html"
+        },
+        {
+          "name": "NOS",
+          "url": "https://nos.nl/nieuwsuur/artikel/2518969-portugees-drugsbeleid-is-wereldwijd-voorbeeld-maar-in-eigen-land-groeit-kritiek"
+        }
+      ]
+    },
+    {
+      "theme": "Världen",
+      "title": "Finlands gränsbevakning får mer makt till sjöss vid nyår",
+      "what": "En ny lag ger Finlands gränsbevakning större möjligheter att skydda undervattenskablar. Den får också ingripa mot misstänkta fartyg och drönare.",
+      "means": "Lagen kommer efter flera år av skadade kablar i Finska viken och en rysk robot som sköts ned över Finland för en vecka sedan. Tidigare har myndigheterna haft svårt att stoppa fartyg i tid. ”Man vill säkerställa att man är på tårna”, säger försvarsforskaren Hans Liwång till DN.",
+      "timeline": [
+        {
+          "d": "Dec 2024",
+          "t": "Eagle S skadar kabeln Estlink 2"
+        },
+        {
+          "d": "28 dec",
+          "t": "Putin medger att roboten var rysk"
+        },
+        {
+          "d": "1 jan",
+          "t": "Gränsbevakningens nya befogenheter"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/68466952-efc1-4f47-aeec-ec5672c40c0a.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/varlden/finland-starker-gransbevakningen-far-mer-makt/"
+        },
+        {
+          "name": "Finlands regering",
+          "url": "https://valtioneuvosto.fi/sv/-/1410869/gransbevakningsvasendets-beredskap-i-havsomraden-och-mojligheter-att-ingripa-mot-dronare-ska-starkas"
+        }
+      ]
+    },
+    {
+      "theme": "Kultur",
+      "title": "SVT vill att journalisterna ska bli mer som influerare",
+      "what": "Åtta av tio som ser Rapport i tv är 60 år eller äldre. Nu uppmanar SVT Nyheter sina reportrar att agera mer som influerare på Tiktok och Youtube.",
+      "means": "De unga får sina nyheter i sociala medier, inte från tablå-tv. För ett public service-bolag som betalas av alla är det ett problem om en hel generation inte nås. Men att följa plattformarnas logik väcker frågor om hur nyheter och personligt tonfall går ihop. DN har besökt tv-huset.",
+      "timeline": [
+        {
+          "d": "1969",
+          "t": "Rapport sänds för första gången"
+        },
+        {
+          "d": "2006",
+          "t": "SVT Play startar"
+        },
+        {
+          "d": "I dag",
+          "t": "SVT Play ska bli mer som Tiktok"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/e357237c-714e-4d77-b1fc-dad5f105a4a8.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/kultur/darfor-ser-svt-play-alltmer-ut-som-tiktok/"
+        }
+      ]
+    },
+    {
+      "theme": "Klimat",
+      "title": "Stormar i Kalifornien, städer ställer in nyårsfirandet",
+      "what": "Södra Kalifornien går in i den värsta delen av en vecka med ständiga stormar. Flera städer ställer in sina nyårsfiranden efter varningar för regn och snö.",
+      "means": "Stormarna drivs av så kallade atmosfäriska floder, långa band av vattenånga som dras in från Stilla havet. När de når land faller ånga ned som regn och snö. I bränd terräng, som runt Los Angeles efter bränderna 2025, ökar risken för lerskred eftersom marken inte suger upp vattnet.",
+      "timeline": [
+        {
+          "d": "Jan 2025",
+          "t": "Stora bränder i Los Angeles"
+        },
+        {
+          "d": "29 dec",
+          "t": "Stormar slår mot båda kusterna"
+        },
+        {
+          "d": "I dag",
+          "t": "Nyårsfiranden ställs in"
+        }
+      ],
+      "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-socalstorm-tpkf/30wea-socalstorm-tpkf-mediumSquareAt3X.jpg",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html"
+        }
+      ]
+    },
+    {
+      "theme": "Sport",
+      "title": "AI kan bli domare i snowboard, och skulle ha ändrat ett OS-guld",
+      "what": "AI-bedömning i snowboard och freeski har redan testats i X Games. Hade samma verktyg fått döma i OS hade en guldmedaljör förlorat sin titel, skriver DN.",
+      "means": "I grenar som halfpipe och slopestyle sätter domare poäng på svårighet, höjd och stil. Det är svårt att se varje snurr i full fart, och bedömningarna ifrågasätts ofta. AI kan räkna rotationer exakt, men frågan är om en maskin kan bedöma stil och nytänkande, som är grenens kärna.",
+      "timeline": [
+        {
+          "d": "1998",
+          "t": "Snowboard blir OS-gren"
+        },
+        {
+          "d": "Jan 2025",
+          "t": "X Games testar AI-domare i halfpipe"
+        },
+        {
+          "d": "Feb 2026",
+          "t": "OS i Milano och Cortina"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/e31148c2-894c-45b4-9a4c-05f133d748b5.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/sport/framtiden-for-bedomningssporter-ai-utser-vinnaren/"
+        },
+        {
+          "name": "CBC",
+          "url": "https://amp.cbc.ca/sports/olympics/winter/snowboard/artificial-intelligence-experiment-x-games-aspen-halfpipe-judging-1.7437544"
+        }
+      ]
+    },
+    {
+      "theme": "Film",
+      "title": "Harry Potter-serien slog HBO:s rekord, bojkotten fick lite effekt",
+      "what": "Första avsnittet av HBO:s Harry Potter sågs av 46,8 miljoner tittare på tre dagar. Det är HBO:s största premiär hittills.",
+      "means": "Inför premiären uppmanade kritiker av J.K. Rowling till bojkott på grund av hennes syn på transpersoners rättigheter. Siffrorna visar att bojkotten fick lite genomslag, trots ljumma recensioner på sina håll. Serien ska följa en bok per säsong, och HBO har satsat stort på att den ska gå i tio år.",
+      "timeline": [
+        {
+          "d": "1997",
+          "t": "Den första boken ges ut"
+        },
+        {
+          "d": "2011",
+          "t": "Den sista filmen har premiär"
+        },
+        {
+          "d": "Juldagen",
+          "t": "Tv-serien har premiär"
+        }
+      ],
+      "debate": {
+        "q": "Ska man bojkotta Harry Potter-serien på grund av Rowling?",
+        "for": {
+          "t": "Förespråkare för bojkott säger att varje tittare ger Rowling pengar och inflytande. Hon har själv finansierat kampanjer mot transpersoners rättigheter, och då blir valet att titta också ett ställningstagande.",
+          "src": {
+            "name": "Newser",
+            "url": "https://www.newser.com/story/402291/harry-potter-starts-streaming-amid-rowlings-shadow.html"
+          }
+        },
+        "against": {
+          "t": "HBO säger att Rowling har rätt till sina åsikter och att serien görs av hundratals andra. Många fans menar att verket och berättelsen om utanförskap kan skiljas från vad upphovspersonen tycker i dag.",
+          "src": {
+            "name": "AOL",
+            "url": "https://www.aol.com/hbo-defends-j-k-rowling-205231188.html"
+          }
+        }
+      },
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html"
+        },
+        {
+          "name": "TVLine",
+          "url": "https://www.tvline.com/2358159/harry-potter-premiere-ratings-episode-1-viewers-hbo-record"
+        }
+      ]
+    },
+    {
+      "theme": "Musik",
+      "title": "Månadens jazz: pianisten Shuteen reser från Berlin till Mongoliet",
+      "what": "DN:s jazzkritiker väljer Shuteen Erdenebaatars ”Bright folk” till månadens bästa skiva. Den mongoliska pianisten spelar med en kvartett som hela tiden växlar upp.",
+      "means": "Erdenebaatar bor och arbetar i Europa, men hennes musik bär spår av Mongoliet, ett land med en stark folkmusiktradition. Där finns strupsång och hästhuvudfiolen morin khuur. Enligt recensenten Po Tidholm är resan tillbaka till rötterna skivans starkaste berättelse.",
+      "timeline": [
+        {
+          "d": "2023",
+          "t": "Debutskivan Rising Sun"
+        },
+        {
+          "d": "2024",
+          "t": "Uppföljaren Under the Same Stars"
+        },
+        {
+          "d": "Dec 2026",
+          "t": "Bright folk blir månadens jazz i DN"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/b67f3036-072f-4766-b052-46f6b3b82f37.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/kultur/manadens-basta-jazz-ar-ett-vemodigt-aterseende-av-mongoliet/"
+        }
+      ]
+    },
+    {
+      "theme": "Världen",
+      "title": "Sydney lovar sitt största fyrverkeri någonsin",
+      "what": "Sydney förbereder sin största nyårsshow hittills. Staden är en av de första storstäderna i världen att gå in i det nya året, tio timmar före Sverige.",
+      "means": "Fyrverkeriet över hamnen och Harbour Bridge ses av över en miljon människor på plats och av hundratals miljoner i tv. Showen är också en del av stadens varumärke för turismen. Förra nyåret hölls en tyst minut före fyrverkeriet, efter attacken vid Bondi Beach i december 2025.",
+      "timeline": [
+        {
+          "d": "1932",
+          "t": "Harbour Bridge invigs"
+        },
+        {
+          "d": "Dec 2025",
+          "t": "Attacken vid Bondi Beach"
+        },
+        {
+          "d": "I morgon",
+          "t": "Den största showen hittills"
+        }
+      ],
+      "img": "https://static.bonniernews.se/ba/23619b64-2308-4b70-a6e8-b2dfc9218ec5.jpeg?io=1&width=1000",
+      "sources": [
+        {
+          "name": "DN",
+          "url": "https://www.dn.se/varlden/sydneys-lofte-storsta-fyrverkerierna-nagonsin/"
+        },
+        {
+          "name": "eNCA",
+          "url": "https://www.enca.com/news-top-stories/sydney-falls-silent-fireworks-bring-2026"
+        }
+      ]
+    },
+    {
+      "theme": "Fotboll",
+      "title": "Forest har kontaktat Sporting om Maxi Araújo",
+      "what": "Nottingham Forest vill förstärka vänsterkanten i försvaret och har hört av sig till Sporting. Uruguays landslagsman Maxi Araújo står högt på listan, enligt The Athletic.",
+      "means": "Januarifönstret öppnar på fredag, och Forest letar efter en vänsterback. Forest var intresserade redan 2024, innan han valde Sporting. Portugisiska klubbar lever till stor del på att sälja spelare, och Premier League är den liga i Europa som har mest pengar att köpa för.",
+      "timeline": [
+        {
+          "d": "2024",
+          "t": "Lyser i Copa América för Uruguay"
+        },
+        {
+          "d": "2024",
+          "t": "Flyttar från Toluca till Sporting"
+        },
+        {
+          "d": "I dag",
+          "t": "Forest kontaktar Sporting"
+        }
+      ],
+      "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30060828/GettyImages-2307650613-scaled-e1798628928177.jpg",
+      "sources": [
+        {
+          "name": "The Athletic",
+          "url": "https://www.nytimes.com/athletic/7898128/2026/12/30/nottingham-forest-maxi-araujo-transfer/"
+        }
+      ]
+    },
+    {
+      "theme": "Historia",
+      "title": "Flickan i lådan: fallet Ursula Herrmann delar fortfarande Tyskland",
+      "what": "1981 cyklade tioåriga Ursula Herrmann hem från sin kusin i Bayern. Hon kom aldrig fram. Guardian Long Read berättar om ett av Tysklands mest omstridda brottsfall.",
+      "means": "Ursula hade begravts levande i en trälåda i skogen av kidnappare som krävde lösensumma. Luftningen fungerade inte och hon kvävdes. Först 2010 dömdes en man, Werner Mazurek, till livstid. Domen vilade till stor del på en gammal bandspelare, och Ursulas bror tvivlar på att rätt person dömts.",
+      "timeline": [
+        {
+          "d": "Sep 1981",
+          "t": "Ursula försvinner på väg hem"
+        },
+        {
+          "d": "2008",
+          "t": "Werner Mazurek grips"
+        },
+        {
+          "d": "2010",
+          "t": "Mazurek döms till livstids fängelse"
+        }
+      ],
+      "img": "https://i.guim.co.uk/img/media/443665628ff68f53c575a75847d60c18cdda0a9d/1400_0_5904_4724/master/5904.jpg?width=140&quality=85&auto=format&fit=max&s=7a7b9428b3ddf887c5ba5c1dd52531ad",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/news/audio/2026/dec/21/best-of-2026-the-girl-in-the-box-the-mysterious-that-shocked-germany-podcast"
+        },
+        {
+          "name": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/mystery-of-child-buried-alive-solved-as-accused-convicted-1.643889"
+        }
+      ]
     }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-strikes-01-flbk/30int-ukraine-strikes-01-flbk-mediumSquareAt3X.jpg",
-   "sources": [
+  ],
+  "quiz": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html"
+      "q": "Vad säger underrättelseofficeren om Kubas militär?",
+      "a": [
+        "Den har fått nya vapen från Kina",
+        "Båtarna flyter inte, planen flyger inte",
+        "Den har skickat trupper till Angola"
+      ],
+      "r": 1
     },
     {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/ukraina-220-gruvarbetare-fast-efter-rysk-attack/"
+      "q": "Vad händer i Portugal med den som åker fast med lite narkotika?",
+      "a": [
+        "Får träffa en kommission",
+        "Döms till kortare fängelse",
+        "Utvisas om de inte är medborgare"
+      ],
+      "r": 0
     },
     {
-     "name": "The Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/"
+      "q": "Vad är en atmosfärisk flod?",
+      "a": [
+        "En flod som svämmar över i storm",
+        "En havsström från Arktis",
+        "Ett band av vattenånga i luften"
+      ],
+      "r": 2
     }
-   ]
-  },
-  {
-   "theme": "Teknik",
-   "title": "NYT: Trump varnades om Alice Huang, men teg om Nvidiachefen",
-   "what": "New York Times beskriver hur utredare ringade in Alice Huang, chef på Megaspeed. Hon hade en relation med Nvidias grundare Jensen Huang, och hans fall blev ett av årets största i teknikvärlden.",
-   "means": "Enligt tidningen varnades Trump för över ett år sedan för hennes kopplingar till kinesisk underrättelsetjänst, men bjöd ändå med Jensen Huang till Peking. Megaspeed blev enligt interna dokument en väg för amerikanska AI-chip till Kina. Jensen Huang har sagt i kongressen att han inte trodde att hon var spion.",
-   "timeline": [
-    {
-     "d": "12 nov",
-     "t": "Jensen Huang avgår som Nvidias vd"
-    },
-    {
-     "d": "1 dec",
-     "t": "Han vittnar i kongressen"
-    },
-    {
-     "d": "24 dec",
-     "t": "Singapore åtalar Megaspeed"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2027/01/03/business/30biz-jensen-alice-fall-lead/30biz-jensen-alice-fall-lead-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
-    }
-   ]
-  },
-  {
-   "theme": "Sverige",
-   "title": "Sverige får en civil utrikes underrättelsetjänst vid nyår",
-   "what": "Vid årsskiftet startar Sveriges utrikes underrättelsetjänst, en ny myndighet som ska upptäcka hot mot Sverige utifrån. Den kallas redan ”Sveriges MI6”.",
-   "means": "Hittills har utrikes underrättelser främst skötts av militären, genom Must och FRA. Den nya myndigheten är civil och ska ge regeringen underlag om hot som inte är krig, till exempel sabotage och påverkan. Säkerhetsforskaren Magnus Ranstorp säger till DN att den ska möta hybridhot i gråzonen mellan krig och fred.",
-   "timeline": [
-    {
-     "d": "Okt 2025",
-     "t": "Utredare ska bygga upp myndigheten"
-    },
-    {
-     "d": "Aug 2026",
-     "t": "Riksdagens utskott säger ja"
-    },
-    {
-     "d": "1 jan",
-     "t": "Myndigheten börjar arbeta"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/b7164a5c-dd20-4f2e-85fd-40241dc496f5.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/ny-spionmyndighet-pa-plats-blir-sveriges-mi6/"
-    },
-    {
-     "name": "Riksdagen",
-     "url": "https://www.riksdagen.se/sv/aktuellt/aktuelltnotiser/2026/aug/11/utrikesutskottet-sager-ja-till-regelverket-kring_cms17da824d-7830-4135-a93c-268bb83c7c53sv/"
-    }
-   ]
-  },
-  {
-   "theme": "Vetenskap",
-   "title": "Över 100 000 påhittade källor i forskningen bara under 2025",
-   "what": "En studie i Nature har letat efter källhänvisningar som inte finns i vetenskapliga artiklar. Forskarna uppskattar att över 100 000 sådana fejkkällor publicerades under 2025.",
-   "means": "Källorna ser riktiga ut men är troligen påhittade av AI-verktyg som forskare använt för att skriva. Granskningen före publicering missar enligt studien nästan hälften av dem. Jonas Jeppson på Npof, som prövar oredlighet i svensk forskning, säger till DN att det riskerar förtroendet för vetenskapen.",
-   "timeline": [
-    {
-     "d": "2022",
-     "t": "ChatGPT släpps och sprids snabbt"
-    },
-    {
-     "d": "2025",
-     "t": "Över 100 000 fejkkällor, enligt studien"
-    },
-    {
-     "d": "Dec 2026",
-     "t": "Studien publiceras i Nature"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/505251ed-caca-4a6b-8515-fbdd1b5092ca.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/ny-studie-ai-forfalskningar-chockerande-vanligt-i-forskning/"
-    },
-    {
-     "name": "IFLScience",
-     "url": "https://www.iflscience.com/ai-may-have-hallucinated-over-100000-citations-in-scientific-papers-in-2025-alone-and-the-problem-is-growing-85524"
-    }
-   ]
-  },
-  {
-   "theme": "Analys",
-   "title": "Om Le Pen vinner i Frankrike prövas hela EU-projektet",
-   "what": "Marine Le Pen leder inför Frankrikes presidentval i vår. New York Times beskriver vad hennes seger skulle betyda för EU.",
-   "means": "Frankrike har tillsammans med Tyskland drivit EU framåt sedan starten. Le Pens parti vill inte längre lämna EU, men vill flytta makt från Bryssel till länderna och sätta franska intressen först. Det kan bromsa allt från gemensam försvarsbudget till stödet för Ukraina, i en tid då högerpopulister växer i flera EU-länder.",
-   "timeline": [
-    {
-     "d": "2017",
-     "t": "Le Pen förlorar mot Macron"
-    },
-    {
-     "d": "2022",
-     "t": "Förlorar igen, men med mindre marginal"
-    },
-    {
-     "d": "2026",
-     "t": "Leder opinionsmätningarna"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-france-europe-01-cvfm/30int-france-europe-01-cvfm-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html"
-    },
-    {
-     "name": "ECFR",
-     "url": "https://ecfr.eu/article/how-to-think-about-a-le-pen-presidency-of-france/"
-    }
-   ]
-  },
-  {
-   "theme": "Hälsa",
-   "title": "Opioider i THC-vätska för e-cigaretter spreds i Sydney",
-   "what": "I Sydney såldes vätska för e-cigaretter som cannabis, men den innehöll starka syntetiska opioider. New York Times beskriver hur langarna använde vejpen som trojansk häst.",
-   "means": "Opioiderna kallas nitazener och kan vara starkare än fentanyl. Användarna trodde att de rökte cannabis och visste inte vad de fick i sig, vilket gav allvarliga överdoser. Fallet visar hur lätt dagens droghandel kan blanda in nya ämnen. Australien har haft länge strikta regler för vanliga e-cigaretter.",
-   "timeline": [
-    {
-     "d": "2024",
-     "t": "NSW varnar för nitazener i Sydney"
-    },
-    {
-     "d": "Aug 2025",
-     "t": "Första åtalet för förgiftad vejpvätska"
-    },
-    {
-     "d": "Dec 2026",
-     "t": "NYT kartlägger utbrottet"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/18/multimedia/00int-oz-vapes-cbql/00int-oz-vapes-cbql-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/30/world/australia/sydney-opioid-marijuana-drug.html"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://www.abc.net.au/news/2025-08-06/nsw-nitazene-laced-vape-liquid-man-charged/105618912"
-    }
-   ]
-  },
-  {
-   "theme": "Sverige",
-   "title": "HD: det var rätt att häkta 14-årig flicka misstänkt i mordfall",
-   "what": "Högsta domstolen säger att det fanns skäl att häkta en 14-årig flicka misstänkt för medhjälp till mord i Älvsjö. Det är första vägledande domen sedan straffbarhetsåldern sänktes.",
-   "means": "Barn häktas bara om det finns synnerliga skäl, och tidigare kunde ingen under 15 år straffas alls. Nu gäller 14 år för vissa allvarliga brott, och domstolarna behövde veta hur reglerna ska användas. Riksåklagaren bad därför HD pröva fallet. Domen blir rättesnöre för hur unga misstänkta behandlas framöver.",
-   "timeline": [
-    {
-     "d": "2025",
-     "t": "Regeringen föreslår sänkt straffålder"
-    },
-    {
-     "d": "2026",
-     "t": "Lägre gräns för grova brott gäller"
-    },
-    {
-     "d": "I dag",
-     "t": "HD godkänner häktningen"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/2970e866-052b-4543-882e-ba36f608d610.jpeg?io=1&width=1000",
-   "debate": {
-    "q": "Ska 14-åringar kunna häktas och straffas för grova brott?",
-    "for": {
-     "t": "Regeringen säger att gängen använder allt yngre barn till skjutningar och mord, just för att de inte kan straffas. Samhället måste kunna ingripa hårt mot de grövsta brotten, oavsett ålder.",
-     "src": {
-      "name": "Regeringen",
-      "url": "https://regeringen.se/contentassets/29c477a1d6ae40e29258ad2af676a6dc/skarpta-regler-for-unga-lagovertradare.pdf"
-     }
-    },
-    "against": {
-     "t": "Barnrättsorganisationer säger att frihetsberövande av barn ska vara en sista utväg enligt barnkonventionen. De menar att straff inte gör unga mindre brottsbenägna och att stöd och vård fungerar bättre.",
-     "src": {
-      "name": "Barnombudsmannen",
-      "url": "https://regeringen.se/contentassets/0fee143cfc4c4ef4ae0164813b4bcbe1/barnombudsmannen.pdf"
-     }
-    }
-   },
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/hd-ratt-att-hakta-14-aring-misstankt-i-mordfall/"
-    },
-    {
-     "name": "Dagens Juridik",
-     "url": "https://www.dagensjuridik.se/nyheter/hd-det-fanns-synnerliga-skal-att-hakta-14-aring/"
-    }
-   ]
-  },
-  {
-   "theme": "Klimat",
-   "title": "Demokratiska guvernörer vänder sig till kärnkraften",
-   "what": "New Jersey förbereder sig för att tillåta en ny, avancerad reaktor, första gången på över ett halvsekel. Flera demokratiska guvernörer har bytt fot i frågan.",
-   "means": "Länge var kärnkraft tabu i partiet efter olyckor, avfallsfrågan och dyra byggen. Nu driver elbehovet från datacenter och stigande elräkningar på. New Yorks guvernör Kathy Hochul vill bygga ut till åtta gigawatt. Senaste stora bygget, Vogtle i Georgia, blev flera år försenat och mycket dyrare än planerat.",
-   "timeline": [
-    {
-     "d": "1979",
-     "t": "Olyckan i Three Mile Island"
-    },
-    {
-     "d": "2024",
-     "t": "Vogtle i Georgia klar, år försenad"
-    },
-    {
-     "d": "2026",
-     "t": "Hochul och Sherrill satsar på kärnkraft"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2027/01/03/nyregion/03met-nuclear-NJ-01-ptvq/23met-nuclear-NJ-01-ptvq-mediumSquareAt3X.jpg",
-   "debate": {
-    "q": "Ska delstaterna satsa skattepengar på ny kärnkraft?",
-    "for": {
-     "t": "Guvernör Hochul säger att New York behöver stabil el utan utsläpp när efterfrågan växer, och att kärnkraft kan ge det. Hon vill att delstaten bygger åtta gigawatt ny kärnkraft.",
-     "src": {
-      "name": "Utility Dive",
-      "url": "https://www.utilitydive.com/news/new-york-gov-hochul-expands-nuclear-aspirations-to-8-gw-fleet/809571/"
-     }
-    },
-    "against": {
-     "t": "36 delstatspolitiker i New York vill inte att invånarna ska betala för reaktorerna. De pekar på risken för förseningar och skenande kostnader, som i Georgia, och vill hellre satsa på sol och vind.",
-     "src": {
-      "name": "News10",
-      "url": "https://www.news10.com/capitol/ny-nuclear-policy-opposition/"
-     }
-    }
-   },
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/30/nyregion/new-jersey-nuclear-power-sherrill.html"
-    },
-    {
-     "name": "E&E News",
-     "url": "https://www.eenews.net/articles/democratic-governors-turn-to-nuclear-power-as-response-to-energy-crunch/"
-    }
-   ]
-  },
-  {
-   "theme": "Böcker",
-   "title": "Prisad debutant misstänks ha låtit AI skriva hans texter",
-   "what": "Australiske Kailum Graves vann minst åtta litterära priser 2026, utan någon tidigare karriär. Nu drar tidskrifter och priser in hans verk, misstänkta för att vara skrivna av AI.",
-   "means": "Graves förnekar alla anklagelser. Fallet är ett av flera i år där vinnare av skrivartävlingar misstänks för AI-texter, bland annat i Commonwealthpriset för noveller. Det finns inget säkert sätt att bevisa att en text är AI-skriven, så juryer och tidskrifter står ofta handfallna när misstanken kommer.",
-   "timeline": [
-    {
-     "d": "Juli 2026",
-     "t": "Graves vinner Furphypriset"
-    },
-    {
-     "d": "2026",
-     "t": "Minst åtta priser under året"
-    },
-    {
-     "d": "Dec 2026",
-     "t": "Verk dras in efter AI-misstankar"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/11846078-5f1b-4976-bae7-1746f6f0fa96.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/kultur/prisad-forfattare-anklagas-for-att-ha-ai-genererat-sina-texter/"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.kunc.org/npr-news/2026-12-05/a-zimbabwean-writer-won-a-prestigious-literary-award-then-came-the-ai-allegations"
-    }
-   ]
-  },
-  {
-   "theme": "Sport",
-   "title": "Juniorkronorna slog Tyskland för 26:e gången av 26",
-   "what": "Sverige vann med 2–1 mot Tyskland i natt i junior-VM i ishockey. Tyskland har aldrig slagit Sverige i ett junior-VM.",
-   "means": "Segern var svårare än väntat, och forwarden Eric Nilson säger att laget inte är supernöjt. Men segersviten mot Tyskland håller, efter en tung start i turneringen. Sverige förlorade premiären mot Finland med 5–2, och vann sedan mot Slovakien med 5–2 när lagkaptenen Eddie Genborg gjorde tre mål.",
-   "timeline": [
-    {
-     "d": "26 dec",
-     "t": "Förlust mot Finland, 2–5"
-    },
-    {
-     "d": "Söndag",
-     "t": "Seger mot Slovakien, 5–2"
-    },
-    {
-     "d": "I natt",
-     "t": "Seger mot Tyskland, 2–1"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/66e774f2-6182-48dc-aec5-6ff5876911bb.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sport/svenska-segersviten-intakt-vann-mot-tyskland/"
-    }
-   ]
-  },
-  {
-   "theme": "Fotboll",
-   "title": "Donnarumma petad, ersättaren Rulli räddade City mot Everton",
-   "what": "Manchester Citys tränare Enzo Maresca petade Gianluigi Donnarumma inför matchen mot Everton. Ersättaren Gerónimo Rulli höll nollan, och det slutade 0–0.",
-   "means": "Donnarumma har gjort flera dyra misstag den senaste tiden, och Maresca ville se något nytt. Rulli gjorde sin första match för klubben och höll City kvar när Everton spelade bättre än på länge. Maresca säger att det är för tidigt att utse en förstemålvakt. City har nu gått åtta matcher utan förlust.",
-   "timeline": [
-    {
-     "d": "Sep 2025",
-     "t": "City köper Donnarumma från PSG"
-    },
-    {
-     "d": "December",
-     "t": "Flera misstag av Donnarumma"
-    },
-    {
-     "d": "I går",
-     "t": "Rulli håller nollan mot Everton"
-    }
-   ],
-   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/BnQRrZXtqsRB_ZNUk7pw5z9gf_1440x975.jpg",
-   "sources": [
-    {
-     "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/live-blogs/everton-vs-manchester-city-live-updates-premier-league-score-result/BnQRrZXtqsRB/"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton"
-    }
-   ]
-  },
-  {
-   "theme": "Vetenskap",
-   "title": "Proteinforskaren som sett AI ta över har råd till matematikerna",
-   "what": "Mohammed AlQuraishi forskar om proteiner vid Columbia och såg AI förändra hans fält på några år. I Quanta berättar han vad matematikerna kan lära av det, nu när AI når deras ämne.",
-   "means": "Ett proteins form avgör vad det gör i kroppen, och att förutsäga formen var biologins stora olösta problem i 50 år. AlphaFold löste mycket av det 2020. AlQuraishi menar att forskare då behöver förstå hur AI kommer fram till svaren, inte bara få dem. Annars blir vetenskapen svar utan förståelse.",
-   "timeline": [
-    {
-     "d": "1972",
-     "t": "Anfinsen får Nobelpris för proteinveckning"
-    },
-    {
-     "d": "2020",
-     "t": "AlphaFold 2 knäcker proteinproblemet"
-    },
-    {
-     "d": "2024",
-     "t": "Nobelpris för AI-modellen"
-    }
-   ],
-   "img": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Default.webp",
-   "sources": [
-    {
-     "name": "Quanta",
-     "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
-    },
-    {
-     "name": "Quanta",
-     "url": "https://www.quantamagazine.org/how-ai-revolutionized-protein-science-but-didnt-end-it-20240626/"
-    }
-   ]
-  }
- ],
- "quiz": [
-  {
-   "q": "Varför blev gruvarbetarna i Kryvyj Rih instängda under jord?",
-   "a": [
-    "Gruvan rasade av en robot",
-    "Strömmen gick efter anfallen",
-    "De gömde sig från drönarna"
-   ],
-   "r": 1
-  },
-  {
-   "q": "Vad har den nya myndigheten Sveriges utrikes underrättelsetjänst för roll?",
-   "a": [
-    "Ersätta Säpo i Sverige",
-    "Leda militära insatser",
-    "Upptäcka hot från utlandet"
-   ],
-   "r": 2
-  },
-  {
-   "q": "Vad är problemet med de 100 000 källorna i Nature-studien?",
-   "a": [
-    "De finns inte på riktigt",
-    "De är skrivna på kinesiska",
-    "De är äldre än 50 år"
-   ],
-   "r": 0
-  }
- ]
+  ]
 }
