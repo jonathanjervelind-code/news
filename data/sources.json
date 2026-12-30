@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-30T11:13:31Z",
+ "fetched": "2026-12-30T11:49:11Z",
  "report": {
   "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 16,
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 58,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 20,
   "https://www.dn.se/rss/": 114,
-  "https://www.nytimes.com/athletic/rss/news/": 20,
+  "https://www.nytimes.com/athletic/rss/news/": 21,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
@@ -53,11 +53,11 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "A Far-Right Ascent in France Casts a Shadow Over the European Project",
+   "title": "Le Pen’s Ascent in France Casts a Shadow Over the E.U.",
    "link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
-   "desc": "The election of Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
+   "desc": "A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
    "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-france-europe-01-cvfm/30int-france-europe-01-cvfm-mediumSquareAt3X.jpg",
-   "t": 1798624880000,
+   "t": 1798630381000,
    "theme": "Världen"
   },
   {
@@ -83,21 +83,11 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Once Taboo, Nuclear Power Gains Unfamiliar Allies: Democratic Governors",
-   "link": "https://www.nytimes.com/2026/12/30/nyregion/new-jersey-nuclear-power-sherrill.html",
-   "desc": "For the first time in more than half a century, New Jersey is preparing to open the door to construction of an advanced nuclear reactor.",
-   "img": "https://static01.nyt.com/images/2027/01/03/nyregion/03met-nuclear-NJ-01-ptvq/23met-nuclear-NJ-01-ptvq-mediumSquareAt3X.jpg",
-   "t": 1798617605000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
    "title": "Russia Strikes Ukrainian Cities Hours Before a Truce, Again",
    "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html",
    "desc": "At least nine regions of the country reported major power cuts as Russia tries to break the backs of cities by shutting off the heat and electricity.",
    "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-strikes-01-flbk/30int-ukraine-strikes-01-flbk-mediumSquareAt3X.jpg",
-   "t": 1798624984000,
+   "t": 1798624985000,
    "theme": "Världen"
   },
   {
@@ -143,11 +133,11 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "California Should Act to Protect Americans From A.I.",
+   "title": "The A.I. Risks Are Real. America Can Act Even if Trump Won’t.",
    "link": "https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html",
    "desc": "What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.",
    "img": "https://static01.nyt.com/images/2026/12/30/opinion/30AIsafety-editorial/30AIsafety-editorial-mediumSquareAt3X.jpg",
-   "t": 1798628413000,
+   "t": 1798630582000,
    "theme": ""
   },
   {
@@ -158,6 +148,16 @@
    "desc": "The president has taken custody of a very American impulse to treat Iran and Cuba as permanent enemies, launching wars to settle some of Washington’s oldest scores.",
    "img": "https://static01.nyt.com/images/2027/01/03/multimedia/30rhodes1-vtlj/30rhodes1-vtlj-mediumSquareAt3X.jpg",
    "t": 1798628423000,
+   "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "The Year in Photos",
+   "link": "https://www.nytimes.com/2026/12/30/briefing/the-year-in-photos.html",
+   "desc": "We look back on some of the best images captured by Times photojournalists.",
+   "img": "https://static01.nyt.com/images/2026/12/25/multimedia/xxthemorning-year-in-photos-TOP-pbgw/xxthemorning-year-in-photos-TOP-pbgw-mediumSquareAt3X.jpg",
+   "t": 1798630641000,
    "theme": ""
   },
   {
@@ -307,7 +307,7 @@
    "link": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
    "desc": "The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. military action in Cuba and elsewhere.",
    "img": "",
-   "t": 1798589149000,
+   "t": 1798629956000,
    "theme": ""
   },
   {
@@ -875,7 +875,7 @@
    "source": "DN",
    "title": "Kuba-frågan splittrar den spanska högern än mer",
    "link": "https://www.dn.se/varlden/kuba-fragan-splittrar-den-spanska-hogern-an-mer/",
-   "desc": "Regeringsförhandlingarna i Spanien mellan konservativa Partido Popular och högerpopulistiska Vox har gått trögt. Nu har partiernas olika syn på Kuba-krisen komplicerat uppgiften ytterligare.",
+   "desc": "Regeringsförhandlingarna i Spanien mellan konservativa Partido Popular och högerpopulistiska Vox har gått trögt. Nu har partiernas olika syn på USA:s attack mot Kuba komplicerat uppgiften ytterligare.",
    "img": "https://static.bonniernews.se/ba/349f5302-4fb0-4938-95fb-9c12cda15e51.jpeg?io=1&width=1000",
    "t": 1798628751000,
    "theme": "Världen"
@@ -2009,6 +2009,16 @@
    "img": "https://static.bonniernews.se/ba/b644591e-8072-4e19-a5b1-774e1f69d303.jpeg?io=1&width=1000",
    "t": 1798191900000,
    "theme": "Kultur"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Nottingham Forest make contact with Sporting CP over Maxi Araujo",
+   "link": "https://www.nytimes.com/athletic/7898128/2026/12/30/nottingham-forest-maxi-araujo-transfer/",
+   "desc": "The Uruguay international is high on the Premier League club’s list of targets, as they look to bolster the left side of defence.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30060828/GettyImages-2307650613-scaled-e1798628928177.jpg",
+   "t": 1798631100000,
+   "theme": "Fotboll"
   },
   {
    "feed": "athletic",
