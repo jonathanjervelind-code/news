@@ -1,15 +1,35 @@
 {
- "fetched": "2026-12-30T22:01:47Z",
+ "fetched": "2026-12-31T05:12:55Z",
  "report": {
-  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 17,
+  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 15,
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 55,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 20,
-  "https://www.dn.se/rss/": 113,
-  "https://www.nytimes.com/athletic/rss/news/": 27,
+  "https://www.dn.se/rss/": 112,
+  "https://www.nytimes.com/athletic/rss/news/": 31,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
  "items": [
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
+   "desc": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
+   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-iran-militaryplanning-01-pmbl/31int-iran-militaryplanning-01-pmbl-mediumSquareAt3X.jpg",
+   "t": 1798693281000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Trump Weighs New Round of Major Strikes Against Iran",
+   "link": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
+   "desc": "Administration officials met to discuss options, and the Israeli military was on high alert. President Trump has yet to make a final decision, and the timing and scale of any attack remain unclear.",
+   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-trump-iran-gkmh/30dc-trump-iran-gkmh-mediumSquareAt3X.jpg",
+   "t": 1798686780000,
+   "theme": "Politik"
+  },
   {
    "feed": "nyt",
    "source": "New York Times",
@@ -23,41 +43,41 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
-   "link": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
-   "desc": "The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”",
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30pol-dsa-cuba-01-zwft/30pol-dsa-cuba-01-zwft-mediumSquareAt3X.jpg",
-   "t": 1798638882000,
-   "theme": "Politik"
+   "title": "Cuban Officials Say They Are Digging In for a Fight",
+   "link": "https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html",
+   "desc": "The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies.",
+   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/31int-cuba-regime-01-mtcw/29int-cuba-military-01-mtcw-mediumSquareAt3X.jpg",
+   "t": 1798693279000,
+   "theme": "Världen"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Young Cuban Americans Have Mixed Feelings About the U.S. Attack",
-   "link": "https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html",
-   "desc": "Children of immigrants sometimes break with their parents on homeland politics. But many younger Cuban Americans share support for a hawkish approach.",
-   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-young-cubans-1-lgqk/29nat-young-cubans-1-lgqk-mediumSquareAt3X.jpg",
-   "t": 1798581845000,
+   "title": "‘The Quiet American’ Is Popular Again, Even if America Has Changed",
+   "link": "https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html",
+   "desc": "Readers in Vietnam and beyond are finding new lessons in Graham Greene’s novel about American intervention abroad. This time for a less innocent America.",
+   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/00int-quiet-american-01-pvwc/00int-quiet-american-01-pvwc-mediumSquareAt3X.jpg",
+   "t": 1798693271000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California",
+   "link": "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html",
+   "desc": "Organizers said the parade in Pasadena, a New Year’s Day tradition for more than a century, is likely to be held one day later.",
+   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/00nat-rose-parade-HFO-jwzq/00nat-rose-parade-HFO-jwzq-mediumSquareAt3X.jpg",
+   "t": 1798693263000,
    "theme": "USA"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Supreme Court Justices Often Shielded From Increasingly Skeptical Public",
-   "link": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html",
-   "desc": "A New York Times analysis found public appearances by the nine justices are highly choreographed, often limited to like-minded crowds and sometimes unannounced.",
-   "img": "https://static01.nyt.com/images/2026/11/25/multimedia/00dc-scotus-speeches-top-tkqf/00dc-scotus-speeches-top-tkqf-mediumSquareAt3X.jpg",
-   "t": 1798651648000,
-   "theme": "Politik"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
    "title": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day",
    "link": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
-   "desc": "Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.",
+   "desc": "Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow in California.",
    "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-socalstorm-tpkf/30wea-socalstorm-tpkf-mediumSquareAt3X.jpg",
-   "t": 1798661428000,
+   "t": 1798682817000,
    "theme": ""
   },
   {
@@ -83,62 +103,32 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
-   "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
-   "desc": "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.",
-   "img": "https://static01.nyt.com/images/2027/01/03/business/30biz-jensen-alice-fall-lead/30biz-jensen-alice-fall-lead-mediumSquareAt3X.jpg",
-   "t": 1798625907000,
-   "theme": "Teknik"
+   "title": "N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More",
+   "link": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
+   "desc": "Without security upgrades, officials fear, hackers could soon use A.I. to crack weaker encryption to steal secrets and siphon cash.",
+   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-encryption-tmkq/30dc-encryption-tmkq-mediumSquareAt3X.jpg",
+   "t": 1798671658000,
+   "theme": "Politik"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-   "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-   "desc": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
-   "img": "https://static01.nyt.com/images/2026/01/11/multimedia/11biz-anthropic-xai-01-jwzq/11biz-anthropic-xai-01-jwzq-mediumSquareAt3X.jpg",
-   "t": 1798655708000,
-   "theme": "Teknik"
+   "title": "Tiny Oregon Town Reels Under the Spotlight After a Police Shooting",
+   "link": "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html",
+   "desc": "The killing of Katherine Timmerman, a former valedictorian on her way to Utah for Christmas, has led to death threats and angry invective aimed at the town where she died.",
+   "img": "https://static01.nyt.com/images/2026/12/31/pageoneplus/30nat-burns-shooting-timmerman/28nat-police-shooting-mediumSquareAt3X.jpg",
+   "t": 1798667346000,
+   "theme": "USA"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "A Boom in Weight Loss Drugs Has U.S. Factories Humming",
-   "link": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
-   "desc": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
-   "img": "https://static01.nyt.com/images/2026/12/20/multimedia/00biz-pharma-factories--02-qlvz/00biz-pharma-factories--02-qlvz-mediumSquareAt3X.jpg",
-   "t": 1798655369000,
-   "theme": "Ekonomi"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
-   "link": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
-   "desc": "The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.",
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-uae-flydubai-hlmf/30int-uae-flydubai-hlmf-mediumSquareAt3X.jpg",
-   "t": 1798661108000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Searching for Meaning in a ‘Biological Age Test’",
-   "link": "https://www.nytimes.com/2026/12/30/science/biological-age-test-sisters.html",
-   "desc": "The sisters took it together, after years of estrangement. Then one of them wondered if the results might shed light on another mystery about her health.",
-   "img": "https://static01.nyt.com/images/2026/10/08/multimedia/00SCI-BIO-TEST-FOLO-stillpromo/00SCI-BIO-TEST-FOLO-stillpromo-mediumSquareAt3X.jpg",
-   "t": 1798642806000,
-   "theme": "Vetenskap"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "What Can a Biological Age Test Actually Tell You?",
-   "link": "https://www.nytimes.com/2026/10/15/well/biological-age-tests.html",
-   "desc": "Experts weigh in on the tests’ current accuracy and usefulness.",
-   "img": "",
-   "t": 1792054826000,
-   "theme": "Hälsa"
+   "title": "Bryan Kohberger’s Family Discussed Idaho Murders Before His Arrest",
+   "link": "https://www.nytimes.com/2026/12/30/us/kohberger-family-idaho-murders.html",
+   "desc": "An audio recording of an F.B.I. interview reveals that Mr. Kohberger analyzed the 2022 killings with his family, and his sisters debated whether he was involved.",
+   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/00nat-kohberger-vqcp/00nat-kohberger-vqcp-mediumSquareAt3X.jpg",
+   "t": 1798680409000,
+   "theme": "USA"
   },
   {
    "feed": "nyt",
@@ -147,7 +137,7 @@
    "link": "https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html",
    "desc": "What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.",
    "img": "https://static01.nyt.com/images/2026/12/30/opinion/30AIsafety-editorial/30AIsafety-editorial-mediumSquareAt3X.jpg",
-   "t": 1798664104000,
+   "t": 1798664105000,
    "theme": ""
   },
   {
@@ -163,22 +153,12 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "The Year in Photos",
-   "link": "https://www.nytimes.com/2026/12/30/briefing/the-year-in-photos.html",
-   "desc": "We look back on some of the best images captured by Times photojournalists.",
-   "img": "https://static01.nyt.com/images/2026/12/25/multimedia/xxthemorning-year-in-photos-TOP-pbgw/xxthemorning-year-in-photos-TOP-pbgw-mediumSquareAt3X.jpg",
-   "t": 1798632673000,
+   "title": "How a Reunion of Actors From ‘The Wire’ Led to a Social Media Firestorm",
+   "link": "https://www.nytimes.com/2026/12/30/nyregion/the-wire-cast-harlem-photo-shoot-police.html",
+   "desc": "Four members of the fourth season cast of the acclaimed HBO series staged a 20th anniversary photo shoot at a Harlem brownstone. Here’s what we know about what happened next.",
+   "img": "https://static01.nyt.com/images/2026/12/30/nyregion/30met-the-wire3/30met-the-wire3-mediumSquareAt3X.jpg",
+   "t": 1798689031000,
    "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
-   "link": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
-   "desc": "The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil.",
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-turkey-s400-1-mzkv/30int-turkey-s400-1-mzkv-mediumSquareAt3X.jpg",
-   "t": 1798660782000,
-   "theme": "Världen"
   },
   {
    "feed": "nyt",
@@ -207,7 +187,17 @@
    "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
    "desc": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
    "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-strikes-01-khgb/30int-ukraine-strikes-01-khgb-mediumSquareAt3X.jpg",
-   "t": 1798664829000,
+   "t": 1798664830000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
+   "link": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
+   "desc": "The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.",
+   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-uae-flydubai-hlmf/30int-uae-flydubai-hlmf-mediumSquareAt3X.jpg",
+   "t": 1798661108000,
    "theme": "Världen"
   },
   {
@@ -217,7 +207,7 @@
    "link": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
    "desc": "Officials denied that any data was stolen in a cyberattack that halted Ecuador’s ID and passport services. But amid a surge in A.I.-driven hacks, lawmakers and security firms raised alarms.",
    "img": "https://static01.nyt.com/images/2026/12/28/world/28int-ecuador-cyberattack/28int-ecuador-cyberattack-mediumSquareAt3X.jpg",
-   "t": 1798662704000,
+   "t": 1798669883000,
    "theme": "Världen"
   },
   {
@@ -228,6 +218,16 @@
    "desc": "A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
    "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-france-europe-01-cvfm/30int-france-europe-01-cvfm-mediumSquareAt3X-v2.jpg",
    "t": 1798633895000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
+   "link": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
+   "desc": "The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil.",
+   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-turkey-s400-1-mzkv/30int-turkey-s400-1-mzkv-mediumSquareAt3X.jpg",
+   "t": 1798660782000,
    "theme": "Världen"
   },
   {
@@ -293,11 +293,31 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Trump Threatens to Ban U.S. Remittances to Somalia",
+   "title": "Wildfire Was Rare in Highland Scotland. Now It’s Charred, and Scared.",
+   "link": "https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html",
+   "desc": "As climate change brings unfamiliar heat and drought to Britain, the carbon-rich peat that blankets parts of the Scottish Highlands is increasingly at risk.",
+   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-uk-scotland-wildfire-01-bckv/15int-uk-scotland-wildfire-01-bckv-mediumSquareAt3X.jpg",
+   "t": 1798693270000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Who’s in Charge in Cuba",
+   "link": "https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html",
+   "desc": "Our correspondent Jack Nicas explains the potential complications of regime change in Cuba.",
+   "img": "",
+   "t": 1798682232000,
+   "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Trump Considers Blocking Somalis From Sending Money Home",
    "link": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
-   "desc": "President Trump announced plans to ban U.S. remittances to Somalia, arguing without evidence that the money benefited terrorists and threatening a vital source of cash for millions.",
+   "desc": "President Trump announced plans to ban U.S. cash transfers to Somalia, arguing without evidence that the money benefited terrorists.",
    "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-somalia-1-zckg/30int-somalia-1-zckg-mediumSquareAt3X.jpg",
-   "t": 1798666928000,
+   "t": 1798673098000,
    "theme": "Världen"
   },
   {
@@ -316,8 +336,8 @@
    "title": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93",
    "link": "https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html",
    "desc": "Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children. Her story inspired a film.",
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30xp-philomena-lbqt/30xp-philomena-lbqt-mediumSquareAt3X.jpg",
-   "t": 1798650039000,
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/30xp-philomena-lbqt-print1/30xp-philomena-lbqt-mediumSquareAt3X.jpg",
+   "t": 1798650040000,
    "theme": "Världen"
   },
   {
@@ -661,54 +681,14 @@
    "theme": "Världen"
   },
   {
-   "feed": "nyt",
+   "feed": "nyt-sci",
    "source": "New York Times",
-   "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
-   "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
-   "desc": "President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.",
-   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-trump-taiwan-tlqj/28dc-trump-taiwan-tlqj-mediumSquareAt3X.jpg",
-   "t": 1798498208000,
-   "theme": "Politik"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
-   "desc": "On Monday, several right-wing American allies — joining left-wing critics — expressed concern over U.S. military action in Havana.",
-   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-latin-america-qbfv/28int-cuba-live-latin-america-qbfv-mediumSquareAt3X.jpg",
-   "t": 1798529606000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Cuban Drones Photos Posted by Trump Don’t Indicate Immediate Security Risk, Weapons Experts Say",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
-   "desc": "Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.",
-   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-drones-verified-pgzh/29int-cuba-live-drones-verified-pgzh-mediumSquareAt3X.jpg",
-   "t": 1798529528000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Unclear What Comes Next For Cuba’s Leaders",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html",
-   "desc": "After Nicolás Maduro was ousted as president of Venezuela in January, U.S. officials predicted that Cuba’s Communist leaders would soon follow. They are hanging on.",
-   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-loyalty-vmbj/28int-cuba-live-loyalty-vmbj-mediumSquareAt3X.jpg",
-   "t": 1798491761000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Cuba politics are personal for Rubio, and crucial for Florida Republicans.",
-   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/us-strike-cuba-marco-rubio-florida",
-   "desc": "The military strikes on Cuba may not win over Americans who hoped President Trump would reject foreign entanglements. But they are popular in Florida.",
-   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-florida-politics-vgwp/28int-cuba-live-florida-politics-vgwp-mediumSquareAt3X.jpg",
-   "t": 1798485711000,
-   "theme": "Världen"
+   "title": "Searching for Meaning in a ‘Biological Age Test’",
+   "link": "https://www.nytimes.com/2026/12/30/science/biological-age-test-sisters.html",
+   "desc": "The sisters took it together, after years of estrangement. Then one of them wondered if the results might shed light on another mystery about her health.",
+   "img": "https://static01.nyt.com/images/2026/10/08/multimedia/00SCI-BIO-TEST-FOLO-stillpromo/00SCI-BIO-TEST-FOLO-stillpromo-mediumSquareAt3X.jpg",
+   "t": 1798642806000,
+   "theme": "Vetenskap"
   },
   {
    "feed": "nyt-sci",
@@ -879,6 +859,36 @@
    "img": "",
    "t": 1798038116000,
    "theme": "Vetenskap"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Ledare: Trump såg oövervinnerlig ut – det gör han inte längre",
+   "link": "https://www.dn.se/ledare/trump-sag-oovervinnerlig-ut-det-gor-han-inte-langre/",
+   "desc": "Det vilar något olycksbådande över 2027. Men räkna inte bort människors kreativitet och motståndskraft.",
+   "img": "https://static.bonniernews.se/ba/c857f2e5-5d82-4c07-a356-14d401c6d729.jpeg?io=1&width=1000",
+   "t": 1798691016000,
+   "theme": "Analys"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Från etta till villa – paret renoverade sju bostäder på elva år",
+   "link": "https://www.dn.se/ekonomi/fran-etta-till-villa-paret-renoverade-sju-bostader-pa-elva-ar/",
+   "desc": "Från ettan på Södermalm till radhuset i Enskede. Elin och Gabriel Stuart har renoverat sju bostäder sedan de blev ett par. Nu väntar nästa stora projekt – en villa som ska renoveras från grunden. – Vi är inte tillräckligt vassa för att få svart bälte i bostadskarriär, säger de.",
+   "img": "https://static.bonniernews.se/ba/79d61a6b-52d1-4385-8e91-121df9b6f330.jpeg?io=1&width=1000",
+   "t": 1798690467000,
+   "theme": "Ekonomi"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Namn och Nytt: Knäskål och korslagda räkor",
+   "link": "https://www.dn.se/kultur/namn-och-nytt-knaskal-och-korslagda-rakor/",
+   "desc": "Här är dagens Namn och Nytt. En klassisk avdelning i DN – varje dag sedan 1909. Nuförtiden med kåserier, serier och läsarnas bidrag.",
+   "img": "https://static.bonniernews.se/ba/b2ef961f-595b-439f-9cd7-351a1d81dc61.jpeg?io=1&width=1000",
+   "t": 1798671600000,
+   "theme": "Kultur"
   },
   {
    "feed": "dn",
@@ -1243,16 +1253,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Aron Lund: Hamas terrorattack den 7 oktober och Irankriget ändrade allt – för Jemen",
-   "link": "https://www.dn.se/ledare/aron-lund-hamas-terrorattack-den-7-oktober-och-irankriget-andrade-allt-for-jemen/",
-   "desc": "Irankriget knäckte Jemens bräckliga vapenvila. Kan ett eldupphör mellan USA och Iran nu stoppa våldet även i Jemen? Det är inte givet. KOLUMNEN. Aron Lund är fristående kolumnist på DN:s ledarsida, Mellanösternanalytiker knuten till bland annat Utrikespolitiska institutet och arbetar till vardags på Totalförsvarets forskningsinstitut.",
-   "img": "https://static.bonniernews.se/ba/ba86600d-85b3-4e24-b02e-ea4000048bd7.jpeg?io=1&width=1000",
-   "t": 1798617030000,
-   "theme": "Analys"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Därför ser SVT Play alltmer ut som Tiktok",
    "link": "https://www.dn.se/kultur/darfor-ser-svt-play-alltmer-ut-som-tiktok/",
    "desc": "Åtta av tio som ser Rapport i linjär-tv är 60 år eller äldre – samtidigt flyr de unga till sociala medier. För att vända trenden uppmanar SVT Nyheter sina journalister att agera mer som influerare på Tiktok och Youtube. DN har besökt tv-huset för att ta reda på hur det nya SVT kommer att se ut.",
@@ -1319,16 +1319,6 @@
    "img": "https://static.bonniernews.se/cfcdn-screen9/img/X/9/X9ZupplUdWnWe0sysa7mDg_fg/image_6.jpg?io=1&width=1000",
    "t": 1798607212000,
    "theme": "Ekonomi"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "När garv inte är kul – rädslan för att bli skrattad åt",
-   "link": "https://www.dn.se/insidan/nar-garv-inte-ar-kul-radslan-for-att-bli-skrattad-at/",
-   "desc": "Hahahaha!!! Ett rungande skratt börjar spridas i gruppen, men det är inte säkert att det handlar om glädje. Skrattets psykologiska motiv kan vara komplexa eller mörka och effekterna kan vara förödande.",
-   "img": "https://static.bonniernews.se/ba/42749b38-addd-4aad-a791-5d8260e6591d.jpeg?io=1&width=1000",
-   "t": 1798606280000,
-   "theme": ""
   },
   {
    "feed": "dn",
@@ -1923,26 +1913,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Stulen helikopter årets mysterium inför backhopparveckan: ”Som dolda kameran”",
-   "link": "https://www.dn.se/sport/stulen-helikopter-arets-mysterium-infor-backhopparveckan-som-dolda-kameran/",
-   "desc": "En ikon som inte längre kan flyga, en fräck kupp i månljuset och en europeisk arresteringsorder som till sist gett napp. Inför den klassiska backhopparveckan är en stulen helikopter årets mysterium i sporten. – Det kändes som dolda kameran, säger tidigare OS-vinnaren Thomas Morgenstern.",
-   "img": "https://static.bonniernews.se/ba/fede7415-db27-4365-8e93-b34f00180c67.jpeg?io=1&width=1000",
-   "t": 1798479675000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "JVM-matchguide: Kan Tyskland bryta förlustsviten mot Sverige?",
-   "link": "https://www.dn.se/sport/jvm-matchguide-kan-tyskland-bryta-forlustsviten-mot-sverige/",
-   "desc": "Efter en matchledig måndag är de svenska juniorerna redo för den tredje gruppspelsmatchen. Där möter Sverige Tyskland. Här är allt du behöver veta om den matchen:",
-   "img": "https://static.bonniernews.se/ba/3f6259f3-afc3-42ef-afd5-fac0ceb2b365.jpeg?io=1&width=1000",
-   "t": 1798477995000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Kunglig oäkting rumlar runt i Europa – men pjäsen om Anna Hofman går inte riktigt ihop",
    "link": "https://www.dn.se/kultur/kunglig-oakting-rumlar-runt-i-europa-men-pjasen-om-anna-hofman-gar-inte-riktigt-ihop/",
    "desc": "Anna Hofman-Uddgren var en svensk pionjär och kosmopolit. Det är glädjande att hon uppmärksammas – men föreställningen om hennes liv är inte färdig, menar Valerie Kyeyune Backström.",
@@ -2013,11 +1983,91 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Premier League live scores: Latest updates as Liverpool lead 10-man Villa after Man Utd, Arsenal wins",
+   "title": "Devon Dampier leads Utah to decisive College Football Playoff Fiesta Bowl win over Miami: live reaction",
+   "link": "https://www.nytimes.com/athletic/live-blogs/miami-vs-utah-live-updates-score-college-football-playoff-fiesta-bowl-result/D94yv49hWKq6/",
+   "desc": "Follow our live reaction to Utah's 35-18 win in tonight's CFP quarterfinal game.",
+   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/D94yv49hWKq6_t5Gcvaej7Hdj_1440x960.jpg",
+   "t": 1798693792000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Six months on, was the 2026 World Cup a good tournament?",
+   "link": "https://www.nytimes.com/athletic/7883707/2026/12/31/world-cup-2026-reviewed-messi-mbappe-spain/",
+   "desc": "Michael Cox reviews a tournament that was entertaining in the moment, but left little lasting impression",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/22114942/GettyImages-2280577548-scaled.jpg",
+   "t": 1798693516000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Unbeaten Utah surges past Miami in Fiesta Bowl to prove it belongs on biggest CFP stages",
+   "link": "https://www.nytimes.com/athletic/7896499/2026/12/30/utah-beats-miami-final-score/",
+   "desc": "Devon Dampier and Utah overcame a sluggish start to romp past Miami 35-18 in Wednesday's College Football Playoff quarterfinal.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30230219/GettyImages-2312347455-scaled.jpg",
+   "t": 1798691442000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Premier League live scores: Latest reaction as Liverpool, Chelsea run riot after Man Utd, Arsenal wins",
    "link": "https://www.nytimes.com/athletic/live-blogs/premier-league-live-updates-scores-results-news/n9tzCloE1ny0/",
-   "desc": "Follow live from the final seven Premier League matches of 2026.",
-   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/n9tzCloE1ny0_YFa83MKPAO4T_1440x960.jpg",
-   "t": 1798667925000,
+   "desc": "2026 was wrapped up in style in the Premier League as Chelsea and Liverpool posted big wins.",
+   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/n9tzCloE1ny0_jUmh2rgFJvbH_1440x960.jpg",
+   "t": 1798673173000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Mikel Arteta on Lewis-Skelly's Arsenal future: 'Myles will play games, he's a player I love'",
+   "link": "https://www.nytimes.com/athletic/7899412/2026/12/30/mikel-arteta-myles-lewis-skelly-future-arsenal/",
+   "desc": "Lewis-Skelly, 20, was left out of the squad for a third consecutive match for Wednesday's win at Fulham.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08093432/GettyImages-2306700066-scaled-e1796740496841.jpg",
+   "t": 1798671010000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Alvaro Arbeloa confident of remaining Fulham head coach for next game: 'I am a fighter'",
+   "link": "https://www.nytimes.com/athletic/7899294/2026/12/30/alvaro-arbeloa-fulham-coach-confident-update/",
+   "desc": "Fulham's defeat by Arsenal on Wednesday extended their winless run to 11 matches.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30172858/GettyImages-2311800131-scaled-e1798669760165.jpg",
+   "t": 1798670169000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Aston Villa 2 Liverpool 5 - Chiesa an unlikely hero, did Mings' red card turn the game?",
+   "link": "https://www.nytimes.com/athletic/7896087/2026/12/30/aston-villa-2-liverpool-5-mings-chiesa/",
+   "desc": "Liverpool came from two down to beat 10-man Aston Villa, ending the home side's 13-game unbeaten run in the Premier League",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30170433/GettyImages-2312316805-scaled-e1798668353246.jpg",
+   "t": 1798670046000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Sarah Storey and Lando Norris recognised on New Year Honours List",
+   "link": "https://www.nytimes.com/athletic/7898479/2026/12/30/new-year-honours-list-2027/",
+   "desc": "England most-capped footballer Fara Williams gets an OBE while Welsh rugby union greats George North and Leigh Halfpenny are also honoured.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30102422/NYE-HONOURS.png",
+   "t": 1798669859000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Ipswich 0 Chelsea 4 - How good were the Rogers and Caicedo goals? Who is teen striker Ezenwata?",
+   "link": "https://www.nytimes.com/athletic/7896088/2026/12/30/chelsea-ipswich-premier-league-result-analysis/",
+   "desc": "Reaction and analysis following Wednesday night's resounding Premier League victory away to the table's bottom side",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30164043/GettyImages-2312315018-scaled.jpg",
+   "t": 1798668429000,
    "theme": "Fotboll"
   },
   {
@@ -2043,11 +2093,21 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Arsenal go six clear: How good was Raya's 50-yard 'pre-assist'? Clean-sheet issues? Why no Lewis-Skelly?",
+   "title": "Fulham 1 Arsenal 2: How good was Raya's 50-yard 'pre-assist'? Clean-sheet issues? Why no Lewis-Skelly?",
    "link": "https://www.nytimes.com/athletic/7895828/2026/12/30/arsenal-hincapie-raya-lewis-skelly/",
    "desc": "Our writers break down the talking points from the champions' trip across London to Craven Cottage",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30153910/GettyImages-2312305025-scaled-e1798663167868.jpg",
    "t": 1798665714000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "2026 College Football Playoff projections: Latest odds to advance in the 12-team bracket",
+   "link": "https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/",
+   "desc": "",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/08/25174814/CFB_PlayoffProj_BracketPromo.jpg",
+   "t": 1798664410000,
    "theme": "Fotboll"
   },
   {
@@ -2153,26 +2213,6 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Start? Sit? Craft your best Week 17 fantasy football lineup with our tool",
-   "link": "https://www.nytimes.com/athletic/7538205/2026/12/30/fantasy-football-start-sit-advice-lineup-tips-player-rankings/",
-   "desc": "Need fantasy football lineup advice for Week 17? Use our interactive start/sit tool to help you decide.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/08/02101704/FantasyFootball_FantasyConceirge-1.png",
-   "t": 1798635932000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Spurs had to find a way through Brighton's press. Four minutes in, De Zerbi's solution was on show",
-   "link": "https://www.nytimes.com/athletic/7897984/2026/12/30/tottenham-hotspur-brighton-premier-league-analysis/",
-   "desc": "Tottenham had the right idea against Brighton's man-to-man press, executing it neatly for their goal before very nearly clinching the win",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30091651/Spurs_build_up_Brighton_2-1.png",
-   "t": 1798634609000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
    "title": "Chelsea ban players and staff from playing Fantasy Premier League over team news leaks",
    "link": "https://www.nytimes.com/athletic/7898130/2026/12/30/chelsea-fantasy-premier-league-ban/",
    "desc": "An account registered to Morgan Rogers was spotted adding team-mate Joao Pedro to his starting line-up ahead of the match vs. Coventry.",
@@ -2203,16 +2243,6 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Utah vs. Miami expert predictions: Can Miami spoil unbeaten Utah's CFP debut?",
-   "link": "https://www.nytimes.com/athletic/7896499/2026/12/30/utah-miami-fiesta-bowl-final-score-result/",
-   "desc": "What to expect in the first College Football Playoff quarterfinal as No. 2 seed Utah meets No. 7 seed Miami in the Fiesta Bowl.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29123844/GettyImages-2308423748-scaled.jpg",
-   "t": 1798623942000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
    "title": "Luke Wafle reverses field, says he wants to return to USC",
    "link": "https://www.nytimes.com/athletic/7897695/2026/12/30/luke-wafle-usc-staying-transfer/",
    "desc": "Wafle, the best player on USC’s defense in 2026, posted 46 tackles, including 12 1/2 TFLs and six sacks.",
@@ -2228,26 +2258,6 @@
    "desc": "Minchey reportedly signed a two-year contract with Kentucky after transferring from Notre Dame last year.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29173613/GettyImages-2305152776.jpg",
    "t": 1798584605000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Ben Roethlisberger, Rob Gronkowski among 2027 Hall of Fame finalists",
-   "link": "https://www.nytimes.com/athletic/7896563/2026/12/29/ben-roethlisberger-rob-gronkowski-football-hall-of-fame-2027/",
-   "desc": "Adrian Peterson and Richard Sherman join Gronk and Big Ben as first-time finalists. Eli Manning did not make the cut in his third try.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29131013/GettyImages-1363683374-scaled.jpg",
-   "t": 1798569932000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Mikaela Shiffrin gets her first World Cup win this season, record 111th in career",
-   "link": "https://www.nytimes.com/athletic/7895987/2026/12/29/mikaela-shiffrin-slalom-world-cup-win-111-austria/",
-   "desc": "In a season with more of her focus on giant slalom and super-G, Shiffrin returned to the top of the podium Tuesday in her best discipline.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29083840/2311164244.jpeg",
-   "t": 1798554074000,
    "theme": "Fotboll"
   },
   {
@@ -2279,6 +2289,16 @@
    "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/Scir09gQm96X_uN5KxiW5U3xu_1440x960.jpg",
    "t": 1798402202000,
    "theme": "Fotboll"
+  },
+  {
+   "feed": "guardian",
+   "source": "The Guardian",
+   "title": "The bomb-maker next door",
+   "link": "https://www.theguardian.com/news/2026/dec/31/the-bomb-maker-next-door",
+   "desc": "His neighbours said he was a ‘gentle soul’ who stopped to talk to everybody. But when John ‘Spike’ Nelson died, police found more than 400 bombs and booby-traps in his ramshackle house in Merseyside This piece first appeared in Dispatch He had only been gone for 45 minutes, but the body was already cold. Mark Plevin had spent the evening with John Nelson before popping back to his own house next door for a break. By the time he returned, Nelson was dead. It had probably happened only moments after he had left. When the paramedics finally arrived, there was no point attempting CPR. The story mi",
+   "img": "https://i.guim.co.uk/img/media/3e482c540323b4e885e155a059e72af5ae18c578/0_1_5000_3998/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=893ebfe79543f15bb9bf64f72ca93d3a",
+   "t": 1798693241000,
+   "theme": ""
   },
   {
    "feed": "guardian",
@@ -2468,16 +2488,6 @@
    "desc": "Why have our media diets become so dominated by videos of people with microphones sitting in armchairs explaining things to each other? The crime issue of the Long Read magazine is out now. Click here to order We live in a visual age. Phones, YouTube, Instagram, TikTok, AI video. And yet when one scrolls and clicks through the endless feeds of video – some long, some short – that dominate our media diets, there is one type of image that now recurs over and over and over again. It is curiously ordinary: two or three people sit at a table or on sofas, each with a chunky black microphone in front",
    "img": "https://i.guim.co.uk/img/media/1517f6530275b50f14b9dd20bdad7762533e1efb/0_1316_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=8ff9958132ddd5b361afc112841b7bbe",
    "t": 1796101214000,
-   "theme": ""
-  },
-  {
-   "feed": "guardian",
-   "source": "The Guardian",
-   "title": "‘We can’t be at the bottom indefinitely’: Can Britain’s most maligned service station be turned around? – podcast",
-   "link": "https://www.theguardian.com/news/audio/2026/nov/30/we-cant-be-at-the-bottom-indefinitely-can-britains-most-maligned-service-station-be-turned-around-podcast",
-   "desc": "In 2022 and 2023, Hartshead Moor East, near Leeds, was voted the worst in Great Britain. Ever since, staff have been on a mission to redeem its reputation By Imogen West Knights. Read by Nikki Patel The crime issue of the Long Read magazine is out now. Click here to order Read the text version here Support the Guardian today: theguardian.com/longreadpod Continue reading...",
-   "img": "https://i.guim.co.uk/img/media/563ccb1ff6f78ea7d5f29c68ca9d29e747258b61/0_11_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=5e6affe5f7df08ae56473ae96fca00b0",
-   "t": 1796014828000,
    "theme": ""
   },
   {
