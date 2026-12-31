@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-31T11:13:33Z",
+ "fetched": "2026-12-31T12:14:29Z",
  "report": {
-  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 19,
-  "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 56,
+  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 22,
+  "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 57,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 20,
   "https://www.dn.se/rss/": 108,
-  "https://www.nytimes.com/athletic/rss/news/": 26,
+  "https://www.nytimes.com/athletic/rss/news/": 27,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
@@ -37,8 +37,18 @@
    "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
    "desc": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
    "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg",
-   "t": 1798712606000,
+   "t": 1798715660000,
    "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Oil Prices Jump on Prospect of U.S. Strikes on Iran",
+   "link": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+   "desc": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
+   "img": "",
+   "t": 1798718929000,
+   "theme": "Ekonomi"
   },
   {
    "feed": "nyt",
@@ -67,7 +77,7 @@
    "link": "https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html",
    "desc": "The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies.",
    "img": "https://static01.nyt.com/images/2026/12/29/multimedia/31int-cuba-regime-01-mtcw/29int-cuba-military-01-mtcw-mediumSquareAt3X.jpg",
-   "t": 1798693279000,
+   "t": 1798693280000,
    "theme": "Världen"
   },
   {
@@ -79,6 +89,16 @@
    "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30xp-90miles/30xp-90miles-mediumSquareAt3X.jpg",
    "t": 1798685798000,
    "theme": "USA"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Powerful Storm Batters California, Forcing New Year’s Cancellations",
+   "link": "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html",
+   "desc": "The worst of the rain will fall in Southern California, the National Weather Service said. Hundreds of residents in Los Angeles County were ordered to evacuate.",
+   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/00nat-rose-parade-HFO-jwzq/00nat-rose-parade-HFO-jwzq-mediumSquareAt3X.jpg",
+   "t": 1798718015000,
+   "theme": ""
   },
   {
    "feed": "nyt",
@@ -193,12 +213,22 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Luca de Meo, Kering CEO, Apologizes for Saying Clients Were Milked ‘Like Cows’",
-   "link": "https://www.nytimes.com/2026/12/30/style/luca-de-meo-kering-gucci-customers.html",
-   "desc": "Luca de Meo, the head of Kering, the parent company of Gucci, said his comments “went too far,” and a spokeswoman said they had been taken out of context.",
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/ST-GUCCI-APOLOGY-mkqt/ST-GUCCI-APOLOGY-mkqt-mediumSquareAt3X.jpg",
-   "t": 1798692813000,
+   "title": "What You Followed",
+   "link": "https://www.nytimes.com/2026/12/31/briefing/most-read-stories.html",
+   "desc": "We look back at the year’s most-read stories.",
+   "img": "",
+   "t": 1798714196000,
    "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Judge Allows Federal Planning Board to Meet on Trump’s Construction Projects",
+   "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+   "desc": "The panel is expected to vote on some of the president’s prized projects at an unusual meeting on New Year’s Eve, days before Democrats take control of Congress.",
+   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-dc-planning-01-lfpz/31xp-dc-planning-01-lfpz-mediumSquareAt3X.jpg",
+   "t": 1798718413000,
+   "theme": "Politik"
   },
   {
    "feed": "nyt",
@@ -303,6 +333,16 @@
   {
    "feed": "nyt",
    "source": "New York Times",
+   "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
+   "link": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
+   "desc": "Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares.",
+   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30xp-airlines/30xp-airlines-mediumSquareAt3X.jpg",
+   "t": 1798718450000,
+   "theme": "USA"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
    "title": "‘The Quiet American’ Is Popular Again, Even if America Has Changed",
    "link": "https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html",
    "desc": "Readers in Vietnam and beyond are finding new lessons in Graham Greene’s novel about American intervention abroad. This time for a less innocent America.",
@@ -317,7 +357,7 @@
    "link": "https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html",
    "desc": "Our correspondent Jack Nicas explains the potential complications of regime change in Cuba.",
    "img": "",
-   "t": 1798682232000,
+   "t": 1798717100000,
    "theme": ""
   },
   {
@@ -1963,6 +2003,36 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
+   "title": "Max Dowman signs first Arsenal professional contract, deal until 2029",
+   "link": "https://www.nytimes.com/athletic/7816488/2026/12/31/arsenal-max-dowman-professional-contract/",
+   "desc": "Dowman became the Premier League’s youngest-ever scorer with a goal against Everton in March.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/03/14153834/GettyImages-2266508842-scaled.jpg",
+   "t": 1798718470000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Colts' Charvarius Ward Sr. wants to play 'meaningful football.' Can that happen in Indy?",
+   "link": "https://www.nytimes.com/athletic/7899555/2026/12/31/colts-charvarius-ward-contract-concussions-retirement/",
+   "desc": "Ward, who has started in three Super Bowls, has one more year remaining on his contract. “We’ll see what goes on,” he says.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30193442/2026-08-01T212718Z_203755018_MT1USATODAY29495203_RTRMADP_3_INDIANAPOLIS-COLTS-CORNERBACK-CHARVARIUS-WARD-SR-7-HOLDS-scaled-e1798677352314.jpg",
+   "t": 1798718447000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Real Madrid’s Thibaut Courtois expected to miss around three weeks due to ankle injury",
+   "link": "https://www.nytimes.com/athletic/7900430/2026/12/31/real-madrid-courtois-injury-ankle-training/",
+   "desc": "Real return from the winter break to face Getafe at the Santiago Bernabeu on Sunday.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/10/25070923/GettyImages-2299647862-scaled-e1798716572542.jpg",
+   "t": 1798716961000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
    "title": "Portal Buzz: How the PCSA will affect the transfer market, plus a lackluster QB crop",
    "link": "https://www.nytimes.com/athletic/7898519/2026/12/31/college-football-transfer-portal-qbs-pcsa/",
    "desc": "Will the extended portal window create a second wave of transfers? Will more players sign multiyear contracts?",
@@ -2028,16 +2098,6 @@
    "desc": "The best moments, players and key storylines from global women's soccer this year, and what to expect from 2027.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30154603/02_ColorBlock_ThreePhotos-OneColor-1.png",
    "t": 1798713948000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "How Wake Forest built a CFP team on a budget: Femur measurements, retention and careful spending",
-   "link": "https://www.nytimes.com/athletic/7899389/2026/12/31/wake-forest-roster-budget-recruitment-jake-dickert/",
-   "desc": "Wake Forest's football GM, now at Michigan, said the program leaned into anthropometrics to discover players with hidden upside.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30181047/GettyImages-2309093215-1.jpg",
-   "t": 1798711519000,
    "theme": "Fotboll"
   },
   {
@@ -2178,16 +2238,6 @@
    "desc": "Wafle, the best player on USC’s defense in 2026, posted 46 tackles, including 12 1/2 TFLs and six sacks.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30001040/GettyImages-2301413275-scaled-e1798607465131.jpg",
    "t": 1798609329000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Kenny Minchey tells Kentucky he intends to enter transfer portal: Source",
-   "link": "https://www.nytimes.com/athletic/7897143/2026/12/29/kenny-minchey-transfer-portal-kentucky-notre-dame/",
-   "desc": "Minchey reportedly signed a two-year contract with Kentucky after transferring from Notre Dame last year.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29173613/GettyImages-2305152776.jpg",
-   "t": 1798584605000,
    "theme": "Fotboll"
   },
   {
