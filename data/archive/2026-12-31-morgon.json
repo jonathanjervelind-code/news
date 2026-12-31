@@ -1,0 +1,461 @@
+{
+ "date": "2026-12-31",
+ "slot": "morgon",
+ "items": [
+  {
+   "theme": "Världen",
+   "title": "Trump överväger nya stora anfall mot Iran",
+   "what": "Trumps säkerhetsrådgivare har mötts för att diskutera nya anfall mot Iran, och Israels militär är i hög beredskap. Något beslut är inte fattat, enligt New York Times.",
+   "means": "Kriget började i februari när USA och Israel anföll Iran och dödade ayatolla Khamenei. Enligt NYT vände sig regimen då till en hemlig plan, Plan 110, för att klara sig utan sina ledare. Samtalen om kärnprogrammet står still. Före jul bad Vance och Bessent i ett brev Irans ledare om direkta samtal.",
+   "timeline": [
+    {
+     "d": "Feb 2026",
+     "t": "USA och Israel anfaller, Khamenei dödas"
+    },
+    {
+     "d": "Dec 2026",
+     "t": "USA:s blockad stoppar Irans oljeexport"
+    },
+    {
+     "d": "30 dec",
+     "t": "Trump samlar rådgivare om nya anfall"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-trump-iran-gkmh/30dc-trump-iran-gkmh-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-31/trump-weighs-fresh-round-of-major-strikes-on-iran-nyt-says"
+    }
+   ]
+  },
+  {
+   "theme": "Sverige",
+   "title": "Sverige betalar för tomma fängelseceller i Estland",
+   "what": "Sverige hyr fängelseplatser i Tartu för att avlasta överfulla anstalter. Under hösten har ungefär två tredjedelar av cellerna stått tomma, efter ett missförstånd om gängkriminella.",
+   "means": "Avtalet skrevs under 2025 och de första svenska fångarna kom till Tartu i augusti. Estland har krävt att inga gängkriminella skickas dit, vilket gör att färre fångar kan flyttas. De svenska fängelserna är fortsatt överbelagda, och enligt DN spricker nu en ny prognos för Kriminalvården.",
+   "timeline": [
+    {
+     "d": "Juni 2025",
+     "t": "Sverige och Estland skriver avtal"
+    },
+    {
+     "d": "Aug 2026",
+     "t": "De första svenska fångarna kommer till Tartu"
+    },
+    {
+     "d": "Hösten",
+     "t": "Två tredjedelar av cellerna står tomma"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/d5ad1d2e-af76-44e7-8701-84437b6457c3.jpeg?io=1&width=1000",
+   "debate": {
+    "q": "Ska Sverige hyra fängelseplatser utomlands?",
+    "for": {
+     "t": "Regeringen säger att platsbristen i fängelserna är akut och att hyrda platser i Estland kan avlasta snabbare än nya anstalter, som tar flera år att bygga.",
+     "src": {
+      "name": "Regeringen",
+      "url": "https://regeringen.se/pressmeddelanden/2025/06/sverige-och-estland-har-undertecknat-avtal-om-att-hyra-fangelseplatser/"
+     }
+    },
+    "against": {
+     "t": "Kritiker inom kriminalvården kallar projektet krångligt och dyrt och menar att det bör avbrytas innan ett dyrt misstag blir permanent.",
+     "src": {
+      "name": "Tidskrift för Kriminalvård",
+      "url": "https://www.tfkriminalvard.se/debatt/estlandsprojektet-bor-avbrytas-2/"
+     }
+    }
+   },
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sverige/sverige-betalar-for-tomma-celler-efter-missforstandet/"
+    },
+    {
+     "name": "SVT",
+     "url": "https://www.svt.se/nyheter/inrikes/kravet-infor-fangarnas-flytt-inga-gangkriminella"
+    }
+   ]
+  },
+  {
+   "theme": "Teknik",
+   "title": "NSA: AI kan snart knäcka svag kryptering i banker och chattar",
+   "what": "USA:s signalspaningsmyndighet NSA varnar för att hackare med hjälp av AI snart kan knäcka äldre kryptering. Utan uppgraderingar kan hemligheter och pengar stjälas.",
+   "means": "Kryptering skyddar allt från bankbetalningar till meddelanden. I början av december uppmanade NSA till ett omedelbart byte till så kallad postkvantkryptering, efter att AI-bolag rapporterat upptäckter inom kryptografi. Ett skäl till brådskan är att angripare kan spara krypterad data i dag och läsa den senare.",
+   "timeline": [
+    {
+     "d": "2022",
+     "t": "NSA beslutar om byte till kvantsäker kryptering"
+    },
+    {
+     "d": "Aug 2024",
+     "t": "Första standarderna för kvantsäker kryptering"
+    },
+    {
+     "d": "Dec 2026",
+     "t": "NSA kräver snabbt byte efter AI-fynd"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-encryption-tmkq/30dc-encryption-tmkq-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+    },
+    {
+     "name": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Kubas ledare vägrar lämna makten efter USA:s anfall",
+   "what": "Trumpregeringen vill att Kubas ledare lämnar makten. Kubanska företrädare säger till New York Times att de i stället förbereder sig för en strid.",
+   "means": "Anfallet mot Havanna den 28 december verkar ha gjort ledningen hårdare, inte svagare. President Díaz-Canel har lovat att aldrig ge upp. Kuba har lite att slå tillbaka med, eftersom militären saknar bränsle. I kongressen vill demokraterna rösta nästa vecka om att stoppa militära insatser mot Kuba.",
+   "timeline": [
+    {
+     "d": "1959",
+     "t": "Castro tar makten på Kuba"
+    },
+    {
+     "d": "28 dec",
+     "t": "USA bombar militära mål i Havanna"
+    },
+    {
+     "d": "29 dec",
+     "t": "Kuba bryter förbindelserna med USA"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/31int-cuba-regime-01-mtcw/29int-cuba-military-01-mtcw-mediumSquareAt3X.jpg",
+   "debate": {
+    "q": "Var USA:s anfall mot Kuba förenligt med folkrätten?",
+    "for": {
+     "t": "Trumpregeringen säger att anfallet riktades mot kubanska attackdrönare och militära mål som utgjorde ett hot mot USA. Trump varnar för att USA inte är klart med Kuba.",
+     "src": {
+      "name": "CNN",
+      "url": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk"
+     }
+    },
+    "against": {
+     "t": "Över 120 jurister och forskare, de flesta vid amerikanska universitet, har i ett brev skrivit att anfallet bröt mot folkrätten. Även flera av USA:s allierade tog avstånd i FN:s säkerhetsråd.",
+     "src": {
+      "name": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html"
+     }
+    }
+   },
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html"
+    },
+    {
+     "name": "Miami Herald",
+     "url": "https://www.yahoo.com/news/us/articles/wont-back-down-u-strike-150000836.html"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html"
+    }
+   ]
+  },
+  {
+   "theme": "Kultur",
+   "title": "11-årig pojke har blivit Mongoliets högste buddistiske ledare",
+   "what": "En USA-född 11-åring har installerats som Mongoliets högste buddistiske ledare. Han utsågs av Dalai lama, och Kinas kommunistparti protesterar.",
+   "means": "Ämbetet heter Jebtsundamba Khutughtu, eller Bogd, och är ett av de viktigaste inom den tibetanska buddhismen. Den åttonde i raden var Mongoliets statschef fram till 1924. Kina vill själv bestämma vilka som räknas som återfödda lamor, och ser Dalai lamas val som en utmaning mot Peking.",
+   "timeline": [
+    {
+     "d": "1911",
+     "t": "Bogd khan blir Mongoliets statschef"
+    },
+    {
+     "d": "2023",
+     "t": "Dalai lama presenterar pojken i Indien"
+    },
+    {
+     "d": "Dec 2026",
+     "t": "Pojken installeras i Mongoliet"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/ac9793a1-056f-406b-a46b-62786c798446.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/han-ar-11-ar-och-ny-andlig-ledare-i-mongoliet/"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
+    }
+   ]
+  },
+  {
+   "theme": "Klimat",
+   "title": "Bränderna blir fler i Skottlands högland, torven hotas",
+   "what": "Skogsbränder var länge ovanliga i det skotska höglandet. Nu ger värme och torka allt fler bränder, rapporterar New York Times.",
+   "means": "Stora delar av höglandet täcks av torv, som lagrat kol i tusentals år. När torven brinner släpps kolet ut. Den skotska megabranden 2025 släppte enligt en studie ut nästan ett års brandutsläpp för hela Storbritannien på fyra dagar. I juli 2026 brann det i Cairngorms nationalpark.",
+   "timeline": [
+    {
+     "d": "2025",
+     "t": "Storbritanniens första megabrand, i Skottland"
+    },
+    {
+     "d": "Juli 2026",
+     "t": "Stor brand i Cairngorms nationalpark"
+    },
+    {
+     "d": "2026",
+     "t": "Studie: branden tömde torven på kol"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-uk-scotland-wildfire-01-bckv/15int-uk-scotland-wildfire-01-bckv-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html"
+    },
+    {
+     "name": "University of East Anglia",
+     "url": "https://www.uea.ac.uk/about/news/article/uks-first-megafire-unleashed-nearly-a-year-of-fire-emissions-in-four-days"
+    }
+   ]
+  },
+  {
+   "theme": "Politik",
+   "title": "Pistorius lät hämta hemlig försvarsplan innan AfD tog makten",
+   "what": "Tysklands försvarsminister lät hämta ett hemligt militärt dokument från delstaten Sachsen-Anhalt innan AfD tog över regeringen där, enligt Der Spiegel.",
+   "means": "Dokumentet är Operationsplan Deutschland, som beskriver hur Natostyrkor ska tas emot och förflyttas genom Tyskland i en kris. Oron var att det högerradikala AfD skulle kunna lämna känsliga uppgifter vidare till Ryssland. AfD vann valet i Sachsen-Anhalt i september och leder nu delstaten.",
+   "timeline": [
+    {
+     "d": "2024",
+     "t": "Tyskland tar fram en hemlig plan för kris"
+    },
+    {
+     "d": "Sep 2026",
+     "t": "AfD vinner valet i Sachsen-Anhalt"
+    },
+    {
+     "d": "30 dec",
+     "t": "Spiegel: planen hämtades från Magdeburg"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/010c6b9e-0379-40c3-9eb1-b4b9c6972d83.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/varlden/uppgifter-tysk-minister-gomde-forsvarsplan-fran-afd/"
+    },
+    {
+     "name": "Tagesspiegel",
+     "url": "https://www.tagesspiegel.de/politik/vor-machtubernahme-der-afd-pistorius-liess-offenbar-geheimen-militarplan-in-sachsen-anhalt-sichern-16468128.html"
+    },
+    {
+     "name": "The Irish Times",
+     "url": "https://www.irishtimes.com/world/europe/2026/09/22/german-leaders-prepare-to-deny-far-right-access-to-secret-war-plan/"
+    }
+   ]
+  },
+  {
+   "theme": "Teknik",
+   "title": "Värmepumpar som hängs i fönstret har kommit ut på marknaden",
+   "what": "En värmepump som monteras i fönstret, ungefär som en luftkonditionering, börjar säljas brett. Den testades först i New Yorks allmännyttiga hyreshus.",
+   "means": "Vanliga värmepumpar kräver ofta en utedel och rördragning, vilket är svårt i hyreslägenheter. Fönstermodellen kopplas till ett vanligt eluttag och kan både värma och kyla. En värmepump flyttar värme i stället för att skapa den, och drar därför betydligt mindre el än ett vanligt element.",
+   "timeline": [
+    {
+     "d": "2023",
+     "t": "Test i New Yorks allmännyttiga bostäder"
+    },
+    {
+     "d": "Feb 2026",
+     "t": "Boston börjar också testa"
+    },
+    {
+     "d": "Dec 2026",
+     "t": "Fönstervärmepumpar säljs till vanliga kunder"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/15/climate/00CLI-WINDOW-HEAT-PUMPS/00CLI-WINDOW-HEAT-PUMPS-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/30/climate/heat-pumps-nyc-window.html"
+    },
+    {
+     "name": "WBUR",
+     "url": "https://www.wbur.org/news/2026/02/10/window-heat-pump-gradient-boston-housing-authority-decarbonization"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Turkiet har gjort sig av med ryska robotar, vill köpa F-35",
+   "what": "Turkiet säger att landets ryska luftvärnssystem S-400 har lämnat landet. Det röjer ett stort hinder för att få köpa USA:s stridsflygplan F-35.",
+   "means": "Turkiet köpte S-400 från Ryssland trots att landet är med i Nato. USA svarade med att utesluta Turkiet ur F-35-programmet och införa sanktioner. Oron var att det ryska systemet skulle kunna samla in data om det amerikanska planet. Nu kan grälet mellan de två Natoländerna vara på väg att lösas.",
+   "timeline": [
+    {
+     "d": "2017",
+     "t": "Turkiet köper S-400 från Ryssland"
+    },
+    {
+     "d": "2019",
+     "t": "USA utesluter Turkiet ur F-35-programmet"
+    },
+    {
+     "d": "30 dec",
+     "t": "Turkiet: robotsystemen har lämnat landet"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-turkey-s400-1-mzkv/30int-turkey-s400-1-mzkv-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261230-turkey-removes-russian-s-400s-in-major-step-towards-ending-us-dispute"
+    }
+   ]
+  },
+  {
+   "theme": "Böcker",
+   "title": "Greenes roman Den stillsamme amerikanen läses igen",
+   "what": "Läsare i Vietnam och andra länder hittar nya lärdomar i Graham Greenes roman om amerikansk inblandning utomlands, skriver New York Times.",
+   "means": "Romanen kom 1955 och utspelar sig i Saigon under Frankrikes krig i Indokina. Den handlar om en ung amerikan som med goda avsikter ställer till stor skada. Boken ses som en förvarning om USA:s krig i Vietnam. I dag läses den mot ett annat USA, som enligt NYT inte längre framstår som oskyldigt.",
+   "timeline": [
+    {
+     "d": "1955",
+     "t": "Romanen ges ut"
+    },
+    {
+     "d": "1965",
+     "t": "USA skickar stridstrupper till Vietnam"
+    },
+    {
+     "d": "2002",
+     "t": "Filmatisering med Michael Caine"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/00int-quiet-american-01-pvwc/00int-quiet-american-01-pvwc-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html"
+    },
+    {
+     "name": "Foreign Policy",
+     "url": "https://foreignpolicy.com/2026/08/14/graham-greene-quiet-american-us-exceptionalism-war-vietnam-trump/"
+    }
+   ]
+  },
+  {
+   "theme": "Fotboll",
+   "title": "Arsenal vände mot Fulham och leder ligan med sex poäng",
+   "what": "Arsenal låg under efter Basseys mål men vann med 2–1 på Craven Cottage. Piero Hincapié och Christos Tzolis gjorde Arsenals mål.",
+   "means": "Segern gör att de regerande mästarna drar ifrån i toppen. The Athletic lyfter fram en 50 meter lång passning från målvakten David Raya som startade ett av målen. Laget har dock svårt att hålla nollan, och unge Myles Lewis-Skelly fick inte spela. Arteta lovar att han kommer att få matcher.",
+   "timeline": [
+    {
+     "d": "Maj 2026",
+     "t": "Arsenal vinner Premier League"
+    },
+    {
+     "d": "27 dec",
+     "t": "1–1 mot jumbon Crystal Palace"
+    },
+    {
+     "d": "30 dec",
+     "t": "2–1 borta mot Fulham"
+    }
+   ],
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30153910/GettyImages-2312305025-scaled-e1798663167868.jpg",
+   "sources": [
+    {
+     "name": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7895828/2026/12/30/arsenal-hincapie-raya-lewis-skelly/"
+    },
+    {
+     "name": "Goal",
+     "url": "https://www.goal.com/en-au/news/arsenal-player-ratings-fulham-piero-hincapie-christos-tzolis-comeback-craven-cottage/blte0d35e573469c213"
+    }
+   ]
+  },
+  {
+   "theme": "Historia",
+   "title": "Philomena Lee är död, kvinnan vars son togs av nunnor",
+   "what": "Philomena Lee, vars sökande efter sin bortadopterade son blev bok och film, har dött 93 år gammal. Hon blev en symbol för Irlands tvångsadoptioner.",
+   "means": "Som ogift och gravid skickades hon till klostret Sean Ross Abbey, där hon födde sin son 1952. Han adopterades bort till USA och fick namnet Michael Hess. När hon till slut fick veta vart han tagit vägen hade han redan dött. Hennes kamp bidrog till att Irland granskade sina hem för ogifta mödrar.",
+   "timeline": [
+    {
+     "d": "1952",
+     "t": "Philomena föder sin son på Sean Ross Abbey"
+    },
+    {
+     "d": "2013",
+     "t": "Filmen Philomena, med Judi Dench"
+    },
+    {
+     "d": "2021",
+     "t": "Utredning: 9 000 barn dog i Irlands hem"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/30xp-philomena-lbqt-print1/30xp-philomena-lbqt-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html"
+    },
+    {
+     "name": "The Irish Times",
+     "url": "https://www.irishtimes.com/obituaries/2026/12/30/philomena-lee-obituary-campaigner-spent-50-years-searching-for-son-after-forced-adoption/"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/ireland/2026/1229/1604290-adoption-rights-campaigner-philomena-lee-dies-aged-93/"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Vilken roll hade den åttonde Bogd i Mongoliet fram till 1924?",
+   "a": [
+    "Dalai lamas lärare",
+    "Kinas utsände guvernör",
+    "Mongoliets statschef"
+   ],
+   "r": 2
+  },
+  {
+   "q": "Varför står många av cellerna i Tartu tomma?",
+   "a": [
+    "Estland vill inte ha gängkriminella",
+    "Fängelset är inte färdigbyggt",
+    "De svenska fångarna har vägrat flytta"
+   ],
+   "r": 0
+  },
+  {
+   "q": "Varför stängdes Turkiet ute från F-35-programmet?",
+   "a": [
+    "Landet lämnade Nato",
+    "Landet köpte ryska S-400",
+    "Landet vägrade betala planen"
+   ],
+   "r": 1
+  }
+ ]
+}
