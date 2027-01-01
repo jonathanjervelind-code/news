@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-31T21:51:10Z",
+ "fetched": "2027-01-01T05:13:21Z",
  "report": {
-  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 25,
+  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 18,
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 55,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 20,
-  "https://www.dn.se/rss/": 110,
-  "https://www.nytimes.com/athletic/rss/news/": 27,
+  "https://www.dn.se/rss/": 111,
+  "https://www.nytimes.com/athletic/rss/news/": 25,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
@@ -13,12 +13,62 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Trump Raises Tariffs on Canadian Cars, Reigniting Trade War",
+   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
    "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
-   "desc": "The move fulfills a threat the president issued in August, and came as Democrats prepare to try to undo his duties.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/00dc-hfo-canada-tariffs-qjvh/00dc-hfo-canada-tariffs-qjvh-mediumSquareAt3X.jpg",
-   "t": 1798753611000,
+   "desc": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
+   "img": "https://static01.nyt.com/images/2025/01/29/multimedia/31DC-HFO-CANADA-TARIFFS-1/31DC-HFO-CANADA-TARIFFS-1-mediumSquareAt3X.jpg",
+   "t": 1798771193000,
    "theme": "Ekonomi"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+   "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+   "desc": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
+   "img": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
+   "t": 1798762893000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "New Year’s 2027: Celebrations Around the World",
+   "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+   "desc": "See how people across the globe ushered in the new year.",
+   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-new-years-eve-photos-singapore-00-qzml/31xp-new-years-eve-photos-singapore-00-qzml-mediumSquareAt3X.jpg",
+   "t": 1798772685000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Who Are the People Celebrating New Year’s Eve in Times Square?",
+   "link": "https://www.nytimes.com/2026/12/31/nyregion/times-square-new-years-crowds.html",
+   "desc": "Many New Yorkers can’t think of anything worse than being crammed into the crowd watching the ball drop. But those who attend say it’s a thrill.",
+   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31met-times-square-crowd-1/31met-times-square-crowd-1-mediumSquareAt3X.jpg",
+   "t": 1798772959000,
+   "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
+   "link": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
+   "desc": "The ruling means about 70 percent of the 547 prisoners on California’s death row will remain sentenced to death. The governor’s request had set off an unusual legal drama.",
+   "img": "https://static01.nyt.com/images/2026/12/21/multimedia/00nat-ca-commutations-hfo-1-gptc/00nat-ca-commutations-hfo-1-gptc-mediumSquareAt3X.jpg",
+   "t": 1798775900000,
+   "theme": "USA"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Newsom Opts California Into Trump’s Federal School Choice Program",
+   "link": "https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html",
+   "desc": "Several other Democratic governors have signed up for the program, which has divided the party. The federal scholarships will allow families to use taxpayer dollars for private schools, among other options.",
+   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28nat-newsom-vouchers-qwtk/28nat-newsom-vouchers-qwtk-mediumSquareAt3X.jpg",
+   "t": 1798766195000,
+   "theme": "USA"
   },
   {
    "feed": "nyt",
@@ -27,7 +77,7 @@
    "link": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html",
    "desc": "In relentless storms, researchers see a preview of a hotter planet with more extreme weather.",
    "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31cli-upheaval-01-lkjv/31cli-upheaval-01-lkjv-mediumSquareAt3X.jpg",
-   "t": 1798752383000,
+   "t": 1798752384000,
    "theme": "Klimat"
   },
   {
@@ -35,200 +85,80 @@
    "source": "New York Times",
    "title": "California Faces Flooding as Storm Disrupts New Years Plans",
    "link": "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html",
-   "desc": "The worst of the rain will fall in Southern California, forecasters said. Hundreds of residents in Los Angeles County were ordered to evacuate, and the Rose Parade was pushed back.",
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/00nat-rose-parade-HFO-jwzq/00nat-rose-parade-HFO-jwzq-mediumSquareAt3X.jpg",
-   "t": 1798750502000,
+   "desc": "The storm has brought heavy rains, mudslides and even a tornado in Southern California, which is expected to bear the brunt of the impact, forecasters said.",
+   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31wea-castorm-vid-cover-vltm/31wea-castorm-vid-cover-vltm-mediumSquareAt3X.jpg",
+   "t": 1798771401000,
    "theme": ""
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "A Month’s Rain in a Few Days: What to Know About California’s Storm",
-   "link": "https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html",
-   "desc": "This winter’s El Niño is helping to drive powerful weather systems.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31cli-cali-storm-01b-mjwg/31cli-cali-storm-01b-mjwg-mediumSquareAt3X.jpg",
-   "t": 1798711305000,
-   "theme": "Klimat"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-   "desc": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-iran-militaryplanning-01-pmbl/31int-iran-militaryplanning-01-pmbl-mediumSquareAt3X.jpg",
-   "t": 1798750263000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Trump Weighs New Round of Major Strikes Against Iran",
-   "link": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
-   "desc": "Administration officials met to discuss options, and the Israeli military was on high alert. President Trump has yet to make a final decision, and the timing and scale of any attack remain unclear.",
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-trump-iran-gkmh/30dc-trump-iran-gkmh-mediumSquareAt3X.jpg",
-   "t": 1798686780000,
-   "theme": "Politik"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-   "desc": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg",
-   "t": 1798729712000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
-   "link": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
-   "desc": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31Biz-oil-01-lhck/31Biz-oil-01-lhck-mediumSquareAt3X.jpg",
-   "t": 1798751170000,
-   "theme": "Ekonomi"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "New Year’s 2027: Celebrations Around the World",
-   "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-   "desc": "See how people across the globe ushered in the new year.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-nye-top-art-wmgq/31xp-nye-top-art-wmgq-mediumSquareAt3X.jpg",
-   "t": 1798742650000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "What Are You Doing New Year’s Eve?",
-   "link": "https://www.nytimes.com/2026/12/31/nyregion/new-years-eve-activities-nyc.html",
-   "desc": "Here’s what to know about different ways to celebrate tonight, from a roller rink in Bushwick to an overnight run in Central Park — not to mention the ball drop in Times Square.",
-   "img": "https://static01.nyt.com/images/2026/12/25/multimedia/31nytoday-25cul-nyc-nye-roundup-balldrop-pbmv-copy/31nytoday-25cul-nyc-nye-roundup-balldrop-pbmv-copy-mediumSquareAt3X.jpg",
-   "t": 1798711290000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects",
+   "title": "Planning Board Approves Trump Golf Course and Advances Other Prized Projects",
    "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
-   "desc": "The panel is expected to vote on some of the president’s prized projects at an unusual meeting on New Year’s Eve, days before Democrats take control of Congress.",
+   "desc": "A commission controlled by the president’s allies met on New Year’s Eve in a rush to advance several D.C. projects before Democrats take control of Congress on Sunday.",
    "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-planning-NEW-whlv/31dc-planning-NEW-whlv-mediumSquareAt3X.jpg",
-   "t": 1798743766000,
+   "t": 1798775602000,
    "theme": "Politik"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "In a Washington Suburb, an End to a War Over Décor",
-   "link": "https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html",
-   "desc": "Frank Capone fought his HOA over bird feeders, holiday lights and parking rules. Six years later he’s out $40,000, but the birds are happy.",
-   "img": "https://static01.nyt.com/images/2026/12/16/multimedia/dc-frank-update-2-vhcm/dc-frank-update-2-vhcm-mediumSquareAt3X.jpg",
-   "t": 1798748515000,
+   "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
+   "link": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
+   "desc": "In a social media post, President Trump said that Mr. Zeldin would begin serving immediately in his new role. He will continue to lead the E.P.A.",
+   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-zeldin-gwvh/31dc-zeldin-gwvh-mediumSquareAt3X.jpg",
+   "t": 1798775480000,
    "theme": "Politik"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Don’t Tread on Frank: How One Man’s Yard Became a Battlefield",
-   "link": "https://www.nytimes.com/2025/11/19/us/politics/hoa-politics.html",
-   "desc": "The clash is about strong personalities, an exacting homeowners’ association and a partisan divide that has reached the hyperlocal level.",
-   "img": "https://static01.nyt.com/images/2025/11/06/us/politics/dc-hoa-1/dc-hoa-1-mediumSquareAt3X.jpg",
-   "t": 1763546455000,
-   "theme": "Politik"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "‘An Imaginary Future Where I Am Not’: A.L.S. Strikes a Young Mother",
-   "link": "https://www.nytimes.com/2026/12/31/well/an-imaginary-future-where-i-am-not-als-strikes-a-young-mother.html",
-   "desc": "Evan Campa has lost most of her ability to walk, speak and eat. But she does everything she can to be there for her children.",
-   "img": "https://static01.nyt.com/images/2026/12/16/multimedia/00ALS-EVAN-newedit-01-fwlc/00ALS-EVAN-newedit-01-fwlc-mediumSquareAt3X.jpg",
-   "t": 1798729742000,
-   "theme": "Hälsa"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
-   "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
-   "desc": "Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.",
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-counteroffensive-01-cjzm/30int-ukraine-counteroffensive-01-cjzm-mediumSquareAt3X.jpg",
-   "t": 1798731847000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "D.H.S. Extends T.P.S. for Over 100,000 Ukrainians",
-   "link": "https://www.nytimes.com/2026/12/31/us/tps-extension-ukraine.html",
-   "desc": "The Trump administration automatically renewed Temporary Protected Status for Ukrainians. But it also urged recipients to prepare to leave.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31nat-immig-tps-ukraine-1-tqfj/31nat-immig-tps-ukraine-1-tqfj-mediumSquareAt3X.jpg",
-   "t": 1798753389000,
-   "theme": "USA"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.",
-   "link": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html",
-   "desc": "A year ago, the technology seemed capable only of parroting or remixing concepts from the data it trained on. But recently it may have crossed a threshold.",
-   "img": "https://static01.nyt.com/images/2026/12/30/science/30SCI-AI-IDEAS/30SCI-AI-IDEAS-mediumSquareAt3X-v2.png",
-   "t": 1798711281000,
-   "theme": "Vetenskap"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
-   "link": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
-   "desc": "The S&P 500 closed the year up 6.1 percent after nearly ending in the red two weeks ago as doubts about the A.I. trade intensified.",
-   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/2026-12-08-stock-market-yearend-index/2026-12-08-stock-market-yearend-index-mediumSquareAt3X-v15.png",
-   "t": 1798751300000,
-   "theme": "Ekonomi"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "What Just Happened? Wrapping Up a Pivotal Election Year.",
-   "link": "https://www.nytimes.com/2026/12/30/us/elections/what-happened-year.html",
-   "desc": "As 2026 comes to a close, a look at the key factors that handed Democrats control of both chambers of Congress.",
-   "img": "https://static01.nyt.com/images/2026/12/16/multimedia/2026-12-15-elections-wrapped-index/2026-12-15-elections-wrapped-index-mediumSquareAt3X-v18.png",
-   "t": 1798624867000,
-   "theme": "USA"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
-   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
-   "desc": "Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Israel-Residence-01-cwzt/31int-Israel-Residence-01-cwzt-mediumSquareAt3X.jpg",
-   "t": 1798740889000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Terri White, Theater Stalwart Who Came Back From Homelessness, Has Died",
-   "link": "https://www.nytimes.com/2026/12/31/theater/terri-white-dead.html",
-   "desc": "With a soulful voice and impeccable phrasing, she could caress a pensive love song at a piano bar or belt a showstopper on Broadway. She was 73.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/00obit-white-terri-zqwc/00obit-white-terri-zqwc-mediumSquareAt3X.jpg",
-   "t": 1798749256000,
+   "title": "He Moved to Ohio to Die. Then an Odd Thing Happened.",
+   "link": "https://www.nytimes.com/2026/12/30/nyregion/prostate-cancer-diagnosis-brian-cahill.html",
+   "desc": "Brian Cahill had accepted that prostate cancer was going to end his life. Now he’s not so sure about that — or how to handle having a future.",
+   "img": "https://static01.nyt.com/images/2027/01/03/nyregion/03met-cancerfriend-update-top-01-gftk/00met-cancerfriend-update-top-01-gftk-mediumSquareAt3X.jpg",
+   "t": 1798617609000,
    "theme": ""
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
-   "link": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
-   "desc": "At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-india-avalanche-jtgb/31int-india-avalanche-jtgb-mediumSquareAt3X.jpg",
-   "t": 1798747349000,
-   "theme": "Världen"
+   "title": "Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court",
+   "link": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
+   "desc": "In his annual year-end report, Chief Justice Roberts drew on history to insist that the judiciary deserves respect from the other branches.",
+   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-scotus-mktv/31dc-scotus-mktv-mediumSquareAt3X.jpg",
+   "t": 1798758549000,
+   "theme": "Politik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "TingTing Liu, Lawyer Under Investigation as Chinese Spy, Asserts Innocence",
+   "link": "https://www.nytimes.com/2026/12/31/us/politics/lawyer-chinese-spying-liu-wilmerhale.html",
+   "desc": "“I am not a spy,” she said. The Justice Department has been investigating whether the woman, TingTing Liu, used her position at an American law firm in Beijing to compromise U.S. diplomats with sex.",
+   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-spy-lgmh/31dc-spy-lgmh-mediumSquareAt3X.jpg",
+   "t": 1798758192000,
+   "theme": "Politik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Australia’s Economy Is Faltering and Fears of Recession Are Growing",
+   "link": "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html",
+   "desc": "Persistent inflation, high interest rates and falling property prices are straining Australian businesses and households, with more pain expected.",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/Biz-Oz-Economy-01-jkpv/Biz-Oz-Economy-01-jkpv-mediumSquareAt3X.jpg",
+   "t": 1798779625000,
+   "theme": "Ekonomi"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Louie Pérez, Co-Founder of Los Lobos, Dies at 73",
+   "link": "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html",
+   "desc": "The band’s version of the Mexican folk song “La Bamba” topped charts and led to decades of international success, including four Grammy Awards.",
+   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-perez/31xp-perez-mediumSquareAt3X.jpg",
+   "t": 1798777260000,
+   "theme": "Kultur"
   },
   {
    "feed": "nyt",
@@ -253,12 +183,32 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients",
-   "link": "https://www.nytimes.com/2026/12/31/us/organ-transplants-tourism-foreign.html",
-   "desc": "Montefiore Medical Center agreed to provide transplants to people from Abu Dhabi and negotiated other deals with Middle Eastern nations, a congressional report found.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31INV-transplants-foreign-02/31INV-transplants-foreign-02-mediumSquareAt3X.jpg",
-   "t": 1798743075000,
-   "theme": "USA"
+   "title": "As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to",
+   "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html",
+   "desc": "The war has divided the party and was seen as a major liability in the midterm elections. Tensions are rising anew amid uncertainty about the president’s next move.",
+   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31pol-gop-iran-qkvg/31pol-gop-iran-qkvg-mediumSquareAt3X.jpg",
+   "t": 1798769406000,
+   "theme": "Politik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
+   "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
+   "desc": "Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.",
+   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-counteroffensive-01-cjzm/30int-ukraine-counteroffensive-01-cjzm-mediumSquareAt3X.jpg",
+   "t": 1798731847000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+   "desc": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
+   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-iran-militaryplanning-01-pmbl/31int-iran-militaryplanning-01-pmbl-mediumSquareAt3X.jpg",
+   "t": 1798750263000,
+   "theme": "Världen"
   },
   {
    "feed": "nyt",
@@ -268,6 +218,26 @@
    "desc": "A politically weakened Chancellor Friedrich Merz used his New Year’s speech to call for patience and national pride.",
    "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-germany-merz-vplg/31int-germany-merz-vplg-mediumSquareAt3X.jpg",
    "t": 1798732663000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
+   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
+   "desc": "Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot.",
+   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Israel-Residence-01-cwzt/31int-Israel-Residence-01-cwzt-mediumSquareAt3X.jpg",
+   "t": 1798740889000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+   "desc": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
+   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg",
+   "t": 1798729712000,
    "theme": "Världen"
   },
   {
@@ -353,11 +323,21 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Battered by U.S. Tariffs, Canada’s Auto Industry Faces a New Trade Threat",
-   "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-   "desc": "President Trump said he would double tariffs on Canadian-made cars and auto parts. If he carries through with the threat, some warn, it may stall industry on both sides of the border.",
-   "img": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
-   "t": 1798752978000,
+   "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
+   "link": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
+   "desc": "Under a new law, anyone born after Jan. 1, 2009, will never be able to buy tobacco legally in the U.K. Here’s how that works.",
+   "img": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-UK-SMOKING-BAN-WTK-kvmj/01int-UK-SMOKING-BAN-WTK-kvmj-mediumSquareAt3X.jpg",
+   "t": 1798779664000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal",
+   "link": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html",
+   "desc": "Ricardo Martinelli, who governed Panama from 2009 to 2014, was convicted in a case stemming from the Odebrecht corruption scandal.",
+   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-panama-president-wtzf/31int-panama-president-wtzf-mediumSquareAt3X.jpg",
+   "t": 1798760025000,
    "theme": "Världen"
   },
   {
@@ -378,6 +358,16 @@
    "desc": "Eltayib Hassan, a cameraman, was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.",
    "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-sudan-strike-tzbp/31int-sudan-strike-tzbp-mediumSquareAt3X.jpg",
    "t": 1798744688000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
+   "link": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
+   "desc": "At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community.",
+   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-india-avalanche-jtgb/31int-india-avalanche-jtgb-mediumSquareAt3X.jpg",
+   "t": 1798747349000,
    "theme": "Världen"
   },
   {
@@ -731,24 +721,14 @@
    "theme": "Världen"
   },
   {
-   "feed": "nyt",
+   "feed": "nyt-sci",
    "source": "New York Times",
-   "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
-   "link": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
-   "desc": "Global temperatures kept rising, but so did electric vehicle sales, and an endangered antelope made a big comeback.",
-   "img": "https://static01.nyt.com/images/2026/12/29/climate/29cli-hope-new/29cli-hope-new-mediumSquareAt3X.jpg",
-   "t": 1798551323000,
-   "theme": "Klimat"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "‘Sex Contracts’ Scandal Roils Colombia and Gustavo Petro",
-   "link": "https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html",
-   "desc": "Mr. Petro denied exchanging government jobs for sex. The accusations come as a new conservative government targets opposition figures and critical journalists.",
-   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-colombia-sex-scandal-ghqj/28int-colombia-sex-scandal-ghqj-mediumSquareAt3X.jpg",
-   "t": 1798560409000,
-   "theme": "Världen"
+   "title": "Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.",
+   "link": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html",
+   "desc": "A year ago, the technology seemed capable only of parroting or remixing concepts from the data it trained on. But recently it may have crossed a threshold.",
+   "img": "https://static01.nyt.com/images/2026/12/30/science/30SCI-AI-IDEAS/30SCI-AI-IDEAS-mediumSquareAt3X-v2.png",
+   "t": 1798711281000,
+   "theme": "Vetenskap"
   },
   {
    "feed": "nyt-sci",
@@ -833,11 +813,51 @@
   {
    "feed": "nyt-sci",
    "source": "New York Times",
+   "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+   "link": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+   "desc": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
+   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31SCI-WANG-MEMO-jlgf/31SCI-WANG-MEMO-jlgf-mediumSquareAt3X.jpg",
+   "t": 1798767545000,
+   "theme": "Vetenskap"
+  },
+  {
+   "feed": "nyt-sci",
+   "source": "New York Times",
+   "title": "A Month’s Rain in a Few Days: What to Know About California’s Storm",
+   "link": "https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html",
+   "desc": "This winter’s El Niño is helping to drive powerful weather systems.",
+   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31cli-cali-storm-01b-mjwg/31cli-cali-storm-01b-mjwg-mediumSquareAt3X.jpg",
+   "t": 1798711305000,
+   "theme": "Klimat"
+  },
+  {
+   "feed": "nyt-sci",
+   "source": "New York Times",
+   "title": "‘An Imaginary Future Where I Am Not’: A.L.S. Strikes a Young Mother",
+   "link": "https://www.nytimes.com/2026/12/31/well/an-imaginary-future-where-i-am-not-als-strikes-a-young-mother.html",
+   "desc": "Evan Campa has lost most of her ability to walk, speak and eat. But she does everything she can to be there for her children.",
+   "img": "https://static01.nyt.com/images/2026/12/16/multimedia/00ALS-EVAN-newedit-01-fwlc/00ALS-EVAN-newedit-01-fwlc-mediumSquareAt3X.jpg",
+   "t": 1798729742000,
+   "theme": "Hälsa"
+  },
+  {
+   "feed": "nyt-sci",
+   "source": "New York Times",
    "title": "A Heater Hanging in Your Window? Plug-in Heat Pumps Hit the Market",
    "link": "https://www.nytimes.com/2026/12/30/climate/heat-pumps-nyc-window.html",
    "desc": "A highly efficient and climate friendly heater that works much like a window air-conditioner is taking off after a test run in New York City public housing apartments.",
    "img": "https://static01.nyt.com/images/2026/12/15/climate/00CLI-WINDOW-HEAT-PUMPS/00CLI-WINDOW-HEAT-PUMPS-mediumSquareAt3X.jpg",
    "t": 1798662801000,
+   "theme": "Klimat"
+  },
+  {
+   "feed": "nyt-sci",
+   "source": "New York Times",
+   "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
+   "link": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
+   "desc": "Global temperatures kept rising, but so did electric vehicle sales, and an endangered antelope made a big comeback.",
+   "img": "https://static01.nyt.com/images/2026/12/29/climate/29cli-hope-new/29cli-hope-new-mediumSquareAt3X.jpg",
+   "t": 1798551323000,
    "theme": "Klimat"
   },
   {
@@ -891,14 +911,64 @@
    "theme": "Vetenskap"
   },
   {
-   "feed": "nyt-sci",
-   "source": "New York Times",
-   "title": "At San Onofre Surf Beach, El Niño Is a Glimpse of a Gnarlier Future",
-   "link": "https://www.nytimes.com/2026/12/23/climate/california-surfing-san-onofre-el-nino.html",
-   "desc": "Juiced-up tides swept away the beach at San Onofre faster than anyone can remember. As the seas rise, the question is how, and whether, to rebuild.",
-   "img": "https://static01.nyt.com/images/2026/12/23/multimedia/23cli-surfing-stillpromo-mvgz/23cli-surfing-stillpromo-mvgz-mediumSquareAt3X.jpg",
-   "t": 1798020154000,
-   "theme": "Klimat"
+   "feed": "dn",
+   "source": "DN",
+   "title": "De kastades ut när Ivo stängde hvb-hemmen: ”Allt rasade”",
+   "link": "https://www.dn.se/sverige/de-kastades-ut-nar-ivo-stangde-hvb-hemmen-allt-rasade/",
+   "desc": "De senaste åren har mängder med hvb-hem stängts i ett försök att rensa branschen från kriminella aktörer. Hundratals unga rycktes upp från sin kända tillvaro och man sa att det var ”för deras eget bästa”. Nu frågar vi några av dem hur det faktiskt blev.",
+   "img": "https://static.bonniernews.se/ba/2052ab11-bab0-4f99-9b1e-3dc51784fb2c.jpeg?io=1&width=1000",
+   "t": 1798779745000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Johannes Klenell: I Ulf Kristerssons Sverige tiger inte svensken – han strutsar",
+   "link": "https://www.dn.se/kultur/johannes-klenell-i-ulf-kristerssons-sverige-tiger-inte-svensken-han-strutsar/",
+   "desc": "Donald Trump och hans gäng har slutat låtsas vara någonting annat än mobbare. Men Ulf Kristersson reagerar som på avslöjanden om Sverigedemokraterna – ”alla” har ett ansvar. En svensk mumlar, konstaterar Johannes Klenell.",
+   "img": "https://static.bonniernews.se/ba/db939134-3e75-41c6-b655-7002c88d3eeb.jpeg?io=1&width=1000",
+   "t": 1798779485000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Skifte bland börsens rikaste: Aktierna miljonärerna köpte och sålde 2026",
+   "link": "https://www.dn.se/ekonomi/skifte-bland-borsens-rikaste-aktierna-miljonarerna-kopte-och-salde-2026/",
+   "desc": "Trots att marknaden skakats om rejält vid flera tillfällen summeras 2026 som ett starkt börsår. Svenska miljonärer har fokuserat mer på amerikanska aktier än svenska och familjen Wallenbergs investmentbolag har petats från köptoppen. Här är aktierna som börsens rikaste köpte och sålde förra året – och så spås 2027 bli.",
+   "img": "https://static.bonniernews.se/ba/e82d865a-e654-4742-a45b-67f13bbae799.jpeg?io=1&width=1000",
+   "t": 1798777587000,
+   "theme": "Ekonomi"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Mardrömsperiod ger Sverige tuff kvartsfinal i JVM",
+   "link": "https://www.dn.se/sport/mardromsperiod-ger-sverige-tuff-kvartsfinal-i-jvm/",
+   "desc": "Juniorkronorna fick en tuff start på det nya året. Sverige förlorade den sista gruppspelsmatchen i junior-VM mot USA med 6–2, efter en stark amerikansk insats i den andra perioden. I och med den förlusten väntar en tuff svensk kvartsfinal mot Tjeckien.",
+   "img": "https://static.bonniernews.se/ba/42faacb0-12d6-414b-93bb-051cfa595493.jpeg?io=1&width=1000",
+   "t": 1798777248000,
+   "theme": "Sport"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Det här blir inne (och ute) 2027",
+   "link": "https://www.dn.se/podd/kara-dagbok/det-har-blir-inne-och-ute-2027/",
+   "desc": "Hanna Fahl och Sebastian Nowacki trendspanar och siar om det nya året.",
+   "img": "https://static.bonniernews.se/gcs/bilder/podspace/hleil2wixzx7vh7xttd7nc2lhzxdqbzo7aa5nkrw6giy7vmsa3eq.png?io=1&width=1000",
+   "t": 1798761600000,
+   "theme": ""
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Namn och Nytt: Kebabpizza och Gott tjugetjusju!",
+   "link": "https://www.dn.se/kultur/namn-och-nytt-kebabpizza-och-gott-tjugetjusju/",
+   "desc": "Här är dagens Namn och Nytt. En klassisk avdelning i DN – varje dag sedan 1909. Nuförtiden med kåserier, serier och läsarnas bidrag.",
+   "img": "https://static.bonniernews.se/ba/3fa529a6-802c-4a9f-8e89-d398db274821.jpeg?io=1&width=1000",
+   "t": 1798758000000,
+   "theme": "Kultur"
   },
   {
    "feed": "dn",
@@ -1115,7 +1185,7 @@
    "source": "DN",
    "title": "Nu börjar det nya året – firanden runt om i världen",
    "link": "https://www.dn.se/varlden/nu-borjar-det-nya-aret-firanden-runt-om-i-varlden/",
-   "desc": "Gott slut! Medan Sverige räknar ner börjar firandet av det nya året på andra håll. Först ut i världen att ringa in 2027 var Kiribati. Här är schemat för dagen.",
+   "desc": "Gott nytt år! Nu har klockan slagit tolv också i Sverige. Skådespelaren Gustaf Hammarsten fick uppdraget att läsa Alfred Tennysons ”Nyårsklockan” vid årets traditionsenliga firande på Skansen. – Ring klocka, ring i bistra nyårsnatten, sade han från scenen några minuter innan midnatt.",
    "img": "https://static.bonniernews.se/cfcdn-screen9/img/Q/H/QHq1ei6dYGannTW08xQEIQ_image/image.jpg?io=1&width=1000",
    "t": 1798710934000,
    "theme": "Världen"
@@ -1863,56 +1933,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Militärexperten chattade om säkerhetsläget efter robotkränkningen i Finland",
-   "link": "https://www.dn.se/sverige/chatta-med-militarexperten-om-sakerhetslaget-efter-robotkrankningen-i-finland/",
-   "desc": "Vad betyder den ryska robotkränkningen över Finland för hotbilden i vårt närområde? Kan liknande händelser drabba även Sverige? Vad kan Ryssland tänkas göra härnäst? Militärexperten Jörgen Elfving chattade om säkerhetsläget.",
-   "img": "https://static.bonniernews.se/ba/7cba2995-8dfc-4327-8958-c0095937db1b.jpeg?io=1&width=1000",
-   "t": 1798557222000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Ovanligt väderfenomen – himlen skimrar av färg",
-   "link": "https://www.dn.se/sverige/ovanligt-vaderfenomen-himlen-skimrar-av-farg/",
-   "desc": "Ett ovanligt väderfenomen har fått himlen att skimra av färg i delar av södra Sverige. Karin Wilén är en av dem som fick se det. – Jag var ute på gården, och så lyfte jag blicken, säger hon.",
-   "img": "https://static.bonniernews.se/ba/44341bdd-bd39-4f08-9e62-ac1709832ffe.jpeg?io=1&width=1000",
-   "t": 1798556694000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Fyra utmaningar för Riksbanken 2027",
-   "link": "https://www.dn.se/ekonomi/fyra-utmaningar-for-riksbanken-2027/",
-   "desc": "Riksbanken höjde styrräntan en gång under 2026, vilket var första gången på över tre år. Hur det blir nästa år beror på flera faktorer – här är fyra utmaningar för Riksbanken och dess chef Erik Thedéen.",
-   "img": "https://static.bonniernews.se/ba/cdf8a849-0a05-439f-b6d3-263e86f26cff.jpeg?io=1&width=1000",
-   "t": 1798552631000,
-   "theme": "Ekonomi"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Riksbanken utsätts för ständiga cyberhot: ”Attacker hela tiden”",
-   "link": "https://www.dn.se/ekonomi/riksbanken-utsatts-for-standiga-cyberhot-attacker-hela-tiden/",
-   "desc": "Riksbanken får brottas med inflationen, räntan och kronan. Men den utsätts också ofta för cyberhot. Det berättar riksbankschefen Erik Thedéen i en DN-intervju. – Vi ser attacker hela tiden, säger han.",
-   "img": "https://static.bonniernews.se/ba/e1d7d5f2-6d38-4d97-bbbd-b2af0325dad0.jpeg?io=1&width=1000",
-   "t": 1798552620000,
-   "theme": "Ekonomi"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Kulturdebatt. Valands proprefekt: Onödigt att skapa motsättningar mellan konstnärer och konstnärliga forskare",
-   "link": "https://www.dn.se/kultur/valands-proprefekt-onodigt-att-skapa-motsattningar-mellan-konstnarer-och-konstnarliga-forskare/",
-   "desc": "REPLIK. Konstnärlig forskning snedvrider inte högskolornas rekryteringsprocesser, utan handlar om att skapa nya möjligheter för konsten och i förlängningen förändra akademins syn på kunskap. Det skriver HDK-Valands proprefekt Niclas Östlind i en replik till Sara Kristoffersson – som svarar direkt.",
-   "img": "https://static.bonniernews.se/ba/e59fc9ee-455a-4402-b871-014261edf2be.jpeg?io=1&width=1000",
-   "t": 1798551247000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Nytt land men samma klättring – guide till Tour de Ski",
    "link": "https://www.dn.se/sport/nytt-land-men-samma-klattring-guide-till-tour-de-ski/",
    "desc": "Tour de Ski-premiären tidigareläggs på nyårsdagen på grund av de hårda vindarna som väntas i franska Les Rousses. Här är en guide till årets Tour de Ski.",
@@ -2003,6 +2023,46 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
+   "title": "Florian Wirtz’s ‘chop shot’, an unusual technique borrowed from his hero Mesut Ozil",
+   "link": "https://www.nytimes.com/athletic/7900901/2027/01/01/wirtz-chop-shot-ozil/",
+   "desc": "Against Aston Villa, the Liverpool playmaker produced a moment of brilliance — reminiscent of a skill mastered by another German No 10",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2027/01/31124428/GettyImages-2312319113-scaled.jpg",
+   "t": 1798780153000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Why Leeds' rotations have been a Premier League revelation this season",
+   "link": "https://www.nytimes.com/athletic/7898279/2027/01/01/leeds-rotations-tactics-justin-bogle/",
+   "desc": "Daniel Farke's right-side players are constantly unlocking defences, and it makes his team extremely fun to watch",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30083738/GettyImages-2312164029-scaled.jpg",
+   "t": 1798779957000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Premier League predictions: Spurs vs Man City, Chelsea vs Newcastle and the rest of GW19",
+   "link": "https://www.nytimes.com/athletic/7900827/2027/01/01/premier-league-predictions-gw19/",
+   "desc": "The machine may be taking over, but our experts haven't given up the fight",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31114654/gameweek-19-promo.png",
+   "t": 1798779907000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Bengals survive Ravens’ upset bid in overtime to claim first AFC North title since 2022",
+   "link": "https://www.nytimes.com/athletic/7901296/2026/12/31/ravens-bengals-score-result-takeaways-thursday-night-football/",
+   "desc": "Joe Burrow threw for 410 yards and four touchdowns as Cincinnati avoided the divisional upset.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31222600/GettyImages-2312450844-scaled.jpg",
+   "t": 1798778403000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
    "title": "Texas, Wake Forest preparing for unprecedented rain and wind at Rose Bowl",
    "link": "https://www.nytimes.com/athletic/7901277/2026/12/31/rose-bowl-texas-wake-forest-weather-rain-wind/",
    "desc": "Ultimately, the College Football Playoff quarterfinal in Pasadena, Calif., could come down to which team protects the ball best.",
@@ -2086,7 +2146,7 @@
    "title": "Fantasy football Week 17 injury report: Lineup intel for the championships",
    "link": "https://www.nytimes.com/athletic/7898407/2026/12/31/fantasy-football-week-17-injury-report-lineup-intel-championships/",
    "desc": "Who's in, who's out and what to do if your star player won't take the field in Week 17.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31080857/2026-12-29T041646Z_960549508_MT1USATODAY30675700_RTRMADP_3_NFL-NEW-YORK-GIANTS-AT-DETROIT-LIONS-scaled.jpg",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31185504/GettyImages-2311072936-scaled.jpg",
    "t": 1798729156000,
    "theme": "Fotboll"
   },
@@ -2103,31 +2163,11 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "What football thinks of Max Dowman, the boy born to glide: 'It's freakish'",
-   "link": "https://www.nytimes.com/athletic/7898462/2026/12/31/max-dowman-arsenal-what-football-thinks/",
-   "desc": "After signing his first professional deal, football insiders reveals what makes Arsenal's generational talent so special",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30193645/1231_MaxDowman-1-scaled.jpg",
-   "t": 1798719353000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
    "title": "Max Dowman signs first Arsenal professional contract, deal until 2029",
    "link": "https://www.nytimes.com/athletic/7816488/2026/12/31/arsenal-max-dowman-professional-contract/",
    "desc": "Dowman became the Premier League’s youngest-ever scorer with a goal against Everton in March.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/03/14153834/GettyImages-2266508842-scaled.jpg",
    "t": 1798718470000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Colts' Charvarius Ward Sr. wants to play 'meaningful football.' Can that happen in Indy?",
-   "link": "https://www.nytimes.com/athletic/7899555/2026/12/31/colts-charvarius-ward-contract-concussions-retirement/",
-   "desc": "Ward, who has started in three Super Bowls, has one more year remaining on his contract. “We’ll see what goes on,” he says.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30193442/2026-08-01T212718Z_203755018_MT1USATODAY29495203_RTRMADP_3_INDIANAPOLIS-COLTS-CORNERBACK-CHARVARIUS-WARD-SR-7-HOLDS-scaled-e1798677352314.jpg",
-   "t": 1798718447000,
    "theme": "Fotboll"
   },
   {
@@ -2203,36 +2243,6 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Oregon State breakout star Jesse Legree to enter transfer portal 2 months after re-signing",
-   "link": "https://www.nytimes.com/athletic/7875142/2026/12/30/jesse-legree-oregon-state-football-transfer-portal/",
-   "desc": "Legree re-signed with Oregon State during the season, but will now pursue options elsewhere.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/19125032/GettyImages-2300725213-scaled.jpg",
-   "t": 1798659575000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "LA Galaxy parts ways with general manager Will Kuntz",
-   "link": "https://www.nytimes.com/athletic/7898942/2026/12/30/will-kuntz-la-galaxy-general-manager-departure/",
-   "desc": "Kuntz joined in 2023 but will not have his contract renewed after a review of the club’s soccer operations structure.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30141410/GettyImages-2275173020-scaled-e1798658085875.jpg",
-   "t": 1798658505000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Jesse Derry to have Sporting CP loan terminated and return to Chelsea",
-   "link": "https://www.nytimes.com/athletic/7898820/2026/12/30/jesse-derry-chelsea-sporting-cp-loan-transfer-terminated/",
-   "desc": "The 19-year-old moved to the Portuguese club on a season-long loan in the summer but has started only once.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30133240/GettyImages-2306866294-scaled-e1798655594462.jpg",
-   "t": 1798655913000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
    "title": "How Manchester City were held to Everton draw in Premier League as Rulli replaced Donnarumma",
    "link": "https://www.nytimes.com/athletic/live-blogs/everton-vs-manchester-city-live-updates-premier-league-score-result/BnQRrZXtqsRB/",
    "desc": "Stuttering Everton’s improved performance held Enzo Maresca’s City on Merseyside.",
@@ -2261,14 +2271,14 @@
    "theme": "Fotboll"
   },
   {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "How a Marcus Rashford goal lifted Manchester United off the bottom of the Premier League table in win against Nottingham Forest",
-   "link": "https://www.nytimes.com/athletic/live-blogs/manchester-united-vs-nottingham-forest-live-updates-premier-league-score-result/Scir09gQm96X/",
-   "desc": "Catch up as relegation-threatened United defeated Forest at Old Trafford today.",
-   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/Scir09gQm96X_uN5KxiW5U3xu_1440x960.jpg",
-   "t": 1798402202000,
-   "theme": "Fotboll"
+   "feed": "guardian",
+   "source": "The Guardian",
+   "title": "Best of 2026: The body snatchers: how a young Nigerian man was lured to London in an organ-trafficking plot – podcast",
+   "link": "https://www.theguardian.com/news/audio/2027/jan/01/best-of-2026-the-body-snatchers-how-a-young-nigerian-man-was-lured-to-london-in-an-organ-trafficking-plot-podcast",
+   "desc": "To celebrate the winter edition of the Long Read magazine, every Monday and Friday for the rest of December we’re publishing some of our favourite crime-themed audio long reads of 2026, or an archive story from the magazine. Each episode features an introduction from one of the long read editors. This week from August: Daniel was working at a market in Lagos when he was given the chance to start anew in the UK. He had no idea what was expected of him in return By Alexis Okeowo. Read by Nneka Okoye Read the text version here Support the Guardian today: theguardian.com/longreadpod Continue readi",
+   "img": "https://i.guim.co.uk/img/media/16cf57f3b18d47aa2909be1969ea874598c1b907/0_998_4000_3198/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=c7ee45e31c65c5a1eb2f621c5c99e96c",
+   "t": 1798779611000,
+   "theme": ""
   },
   {
    "feed": "guardian",
@@ -2458,16 +2468,6 @@
    "desc": "We are raiding the Guardian long read archives to bring you some classic pieces from years past, with new introductions from the authors This week, from 2023: For more than half a century, one organisation has been cataloguing all of life’s superlatives. But has it gone from being about the pursuit of knowledge to simply another big business? By Imogen West-Knights. Read by Avena Mansergh Wallace Read the text version here Support the Guardian today: theguardian.com/longreadpod Continue reading...",
    "img": "https://i.guim.co.uk/img/media/e2d2d8a6c48029dc0fdb5b4efde59fb4b624a7b9/474_0_2846_2277/master/2846.jpg?width=140&quality=85&auto=format&fit=max&s=6776025a4ac99187130bfc7fc54c4989",
    "t": 1796187622000,
-   "theme": ""
-  },
-  {
-   "feed": "guardian",
-   "source": "The Guardian",
-   "title": "The rest is chat: how we became obsessed with watching people talk",
-   "link": "https://www.theguardian.com/news/2026/dec/01/the-rest-is-chat-how-we-became-obsessed-with-watching-people-talk",
-   "desc": "Why have our media diets become so dominated by videos of people with microphones sitting in armchairs explaining things to each other? The crime issue of the Long Read magazine is out now. Click here to order We live in a visual age. Phones, YouTube, Instagram, TikTok, AI video. And yet when one scrolls and clicks through the endless feeds of video – some long, some short – that dominate our media diets, there is one type of image that now recurs over and over and over again. It is curiously ordinary: two or three people sit at a table or on sofas, each with a chunky black microphone in front",
-   "img": "https://i.guim.co.uk/img/media/1517f6530275b50f14b9dd20bdad7762533e1efb/0_1316_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=8ff9958132ddd5b361afc112841b7bbe",
-   "t": 1796101214000,
    "theme": ""
   },
   {
