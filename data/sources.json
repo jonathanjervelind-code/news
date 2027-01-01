@@ -1,11 +1,11 @@
 {
- "fetched": "2027-01-01T12:43:30Z",
+ "fetched": "2027-01-01T16:43:34Z",
  "report": {
-  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 20,
+  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 19,
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 54,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 20,
-  "https://www.dn.se/rss/": 112,
-  "https://www.nytimes.com/athletic/rss/news/": 19,
+  "https://www.dn.se/rss/": 110,
+  "https://www.nytimes.com/athletic/rss/news/": 21,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
@@ -27,7 +27,7 @@
    "link": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
    "desc": "Incoming Democrats have lots of ambitious ideas for expanding health care. Enacting them will be tough without squeezing the elderly.",
    "img": "https://static01.nyt.com/images/2027/01/03/business/03entitlement-puzzle-illo/03entitlement-puzzle-illo-mediumSquareAt3X.jpg",
-   "t": 1798797644000,
+   "t": 1798797645000,
    "theme": "Ekonomi"
   },
   {
@@ -53,12 +53,22 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Southern California Braces for Peak of an Already Powerful Storm System",
+   "title": "Forecasters Warn of Floods and Tornadoes as Storm Batters Southern California",
    "link": "https://www.nytimes.com/2027/01/01/weather/southern-california-storms.html",
-   "desc": "The region has been inundated with heavy rains, mudslides and even a tornado this week. Forecasters expect the worst of the storm to last until the afternoon.",
+   "desc": "The region has already been inundated with heavy rains and mudslides this week. Forecasters expect the worst of the storm to last until the afternoon.",
    "img": "https://static01.nyt.com/images/2026/01/01/multimedia/01nat-california-storm-gzbq/01nat-california-storm-gzbq-mediumSquareAt3X.jpg",
-   "t": 1798797613000,
+   "t": 1798820955000,
    "theme": ""
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
+   "link": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html",
+   "desc": "The tornado, part of the powerful storm system that is drenching Southern California, lifted the trailer and left it in a broken heap 60 feet away.",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01nat-tornado-trailer-glkw/01nat-tornado-trailer-glkw-mediumSquareAt3X.jpg",
+   "t": 1798811301000,
+   "theme": "USA"
   },
   {
    "feed": "nyt",
@@ -86,8 +96,8 @@
    "title": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
    "link": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
    "desc": "The ruling means about 70 percent of the 547 prisoners on California’s death row will remain sentenced to death. The governor’s request had set off an unusual legal drama.",
-   "img": "https://static01.nyt.com/images/2026/12/21/multimedia/00nat-ca-commutations-hfo-1-gptc/00nat-ca-commutations-hfo-1-gptc-mediumSquareAt3X.jpg",
-   "t": 1798775900000,
+   "img": "https://static01.nyt.com/images/2026/12/21/multimedia/00nat-ca-commutations-hfo-1-gptc/00nat-ca-commutations-hfo-1-gptc-mediumSquareAt3X-v2.jpg",
+   "t": 1798813778000,
    "theme": "USA"
   },
   {
@@ -97,7 +107,7 @@
    "link": "https://www.nytimes.com/2027/01/01/magazine/death-row-governors-capital-punishment.html",
    "desc": "Support for capital punishment is falling. And we’re putting more people to death.",
    "img": "https://static01.nyt.com/images/2027/01/10/magazine/10mag-context-PROMO/10mag-context-PROMO-mediumSquareAt3X.jpg",
-   "t": 1798797631000,
+   "t": 1798818546000,
    "theme": ""
   },
   {
@@ -117,58 +127,38 @@
    "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
    "desc": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
    "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01Iran-talks-lwgj/01Iran-talks-lwgj-mediumSquareAt3X.jpg",
-   "t": 1798803088000,
+   "t": 1798812970000,
    "theme": "Världen"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
-   "link": "https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html",
-   "desc": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.",
-   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-cuba-mood-01-pqkb/01int-cuba-mood-01-pqkb-mediumSquareAt3X.jpg",
-   "t": 1798797725000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Planning Board Approves Trump Golf Course and Advances Other Prized Projects",
-   "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
-   "desc": "A commission controlled by the president’s allies met on New Year’s Eve in a rush to advance several D.C. projects before Democrats take control of Congress on Sunday.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-planning-NEW-whlv/31dc-planning-NEW-whlv-mediumSquareAt3X.jpg",
-   "t": 1798798058000,
-   "theme": "Politik"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Trump’s Ban on Payments to Somalia May Backfire",
-   "link": "https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html",
-   "desc": "Squelching legal channels only drives money transfers underground, potentially strengthening terrorist groups rather than weakening them, aid experts say.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31BIZ-SOMALI-REMITTANCE-02-qkgb/31BIZ-SOMALI-REMITTANCE-02-qkgb-mediumSquareAt3X.jpg",
-   "t": 1798797721000,
-   "theme": "Ekonomi"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "He Moved to Ohio to Die. Then an Odd Thing Happened.",
-   "link": "https://www.nytimes.com/2026/12/30/nyregion/prostate-cancer-diagnosis-brian-cahill.html",
-   "desc": "Brian Cahill had accepted that prostate cancer was going to end his life. Now he’s not so sure about that — or how to handle having a future.",
-   "img": "https://static01.nyt.com/images/2027/01/03/nyregion/03met-cancerfriend-update-top-01-gftk/00met-cancerfriend-update-top-01-gftk-mediumSquareAt3X.jpg",
-   "t": 1798617609000,
+   "title": "How A.I. Coaxes Us to Turn Our Brains Off",
+   "link": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+   "desc": "The alarming consequences of offloading our cognitive tasks to machines.",
+   "img": "https://static01.nyt.com/images/2027/01/10/magazine/10mag-Brain-01/10mag-Brain-01-mediumSquareAt3X.jpg",
+   "t": 1798797625000,
    "theme": ""
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Louie Pérez, Co-Founder of Los Lobos, Dies at 73",
-   "link": "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html",
-   "desc": "The band, best known for its chart-topping version of the Mexican folk song “La Bamba,” saw decades of success with music that spoke to the Mexican American experience.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-perez/31xp-perez-mediumSquareAt3X.jpg",
-   "t": 1798791977000,
-   "theme": "Kultur"
+   "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+   "link": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+   "desc": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-cuba-mood-01-pqkb/01int-cuba-mood-01-pqkb-mediumSquareAt3X.jpg",
+   "t": 1798797726000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+   "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+   "desc": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-india-avalanche-4-kbfm/01int-india-avalanche-4-kbfm-mediumSquareAt3X.jpg",
+   "t": 1798819613000,
+   "theme": "Världen"
   },
   {
    "feed": "nyt",
@@ -177,7 +167,7 @@
    "link": "https://www.nytimes.com/2027/01/01/opinion/kevin-mccarthy-advice-hakeem-jeffries.html",
    "desc": "Lasting change is possible with clarity of purpose and cheerful persistence, even during a period of divided government.",
    "img": "https://static01.nyt.com/images/2027/01/02/multimedia/02mccarthy-chpg/02mccarthy-chpg-mediumSquareAt3X.jpg",
-   "t": 1798801224000,
+   "t": 1798801225000,
    "theme": ""
   },
   {
@@ -203,11 +193,11 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "How Israeli Settlers and Soccer ‘Ultras’ Are Stoking Violent Protests",
-   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
-   "desc": "For three straight weeks, large demonstrations in Israel against the new government have descended into riots, with attacks on Arabs and clashes with the police.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/00int-Israel-protests-01-bwfc/00int-Israel-protests-01-bwfc-mediumSquareAt3X.jpg",
-   "t": 1798797543000,
+   "title": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+   "desc": "The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01Gaza-strikes-01-lmjc/01Gaza-strikes-01-lmjc-mediumSquareAt3X.jpg",
+   "t": 1798813429000,
    "theme": "Världen"
   },
   {
@@ -217,7 +207,17 @@
    "link": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
    "desc": "Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.",
    "img": "https://static01.nyt.com/images/2026/12/23/multimedia/00int-ukraine-manicurists-02-fgkb/00int-ukraine-manicurists-02-fgkb-mediumSquareAt3X.jpg",
-   "t": 1798797638000,
+   "t": 1798813337000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+   "desc": "The Lebanese army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-Lebanon-protests-kbmc/01int-Lebanon-protests-kbmc-mediumSquareAt3X.jpg",
+   "t": 1798821568000,
    "theme": "Världen"
   },
   {
@@ -227,7 +227,17 @@
    "link": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
    "desc": "The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”",
    "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01pope-peace-lbgq/01pope-peace-lbgq-mediumSquareAt3X.jpg",
-   "t": 1798805830000,
+   "t": 1798805831000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "How Israeli Settlers and Soccer ‘Ultras’ Are Stoking Violent Protests",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
+   "desc": "For three straight weeks, large demonstrations in Israel against the new government have descended into riots, with attacks on Arabs and clashes with the police.",
+   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/00int-Israel-protests-01-bwfc/00int-Israel-protests-01-bwfc-mediumSquareAt3X.jpg",
+   "t": 1798797543000,
    "theme": "Världen"
   },
   {
@@ -273,36 +283,6 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
-   "link": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html",
-   "desc": "A politically weakened Chancellor Friedrich Merz used his New Year’s speech to call for patience and national pride.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-germany-merz-vplg/31int-germany-merz-vplg-mediumSquareAt3X.jpg",
-   "t": 1798732663000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
-   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
-   "desc": "Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Israel-Residence-01-cwzt/31int-Israel-Residence-01-cwzt-mediumSquareAt3X.jpg",
-   "t": 1798740889000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-   "desc": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg",
-   "t": 1798729712000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
    "title": "Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal",
    "link": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html",
    "desc": "Ricardo Martinelli, who governed Panama from 2009 to 2014, was convicted in a case stemming from the Odebrecht corruption scandal.",
@@ -323,6 +303,26 @@
   {
    "feed": "nyt",
    "source": "New York Times",
+   "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
+   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
+   "desc": "Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot.",
+   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Israel-Residence-01-cwzt/31int-Israel-Residence-01-cwzt-mediumSquareAt3X.jpg",
+   "t": 1798740889000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
+   "link": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html",
+   "desc": "A politically weakened Chancellor Friedrich Merz used his New Year’s speech to call for patience and national pride.",
+   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-germany-merz-vplg/31int-germany-merz-vplg-mediumSquareAt3X.jpg",
+   "t": 1798732663000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
    "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
    "link": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
    "desc": "Eltayib Hassan, a cameraman, was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.",
@@ -338,6 +338,16 @@
    "desc": "At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community.",
    "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-india-avalanche-jtgb/31int-india-avalanche-jtgb-mediumSquareAt3X.jpg",
    "t": 1798747349000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+   "desc": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
+   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg",
+   "t": 1798729712000,
    "theme": "Världen"
   },
   {
@@ -661,36 +671,6 @@
    "theme": "Världen"
   },
   {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
-   "link": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
-   "desc": "A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.",
-   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-findland-russia-01-gvtc/29int-findland-russia-01-gvtc-mediumSquareAt3X.jpg",
-   "t": 1798573186000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-   "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
-   "desc": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
-   "img": "https://static01.nyt.com/images/2026/12/11/multimedia/29int-cuba-live-shipping/11int-Cuba-WTK-thml-mediumSquareAt3X.jpg",
-   "t": 1798565460000,
-   "theme": "Ekonomi"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
-   "link": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
-   "desc": "Saudi Arabia has not commented on the Iran-backed militia’s claims. The Yemeni government began an operation months ago to retake the city, Mokha, from the Houthis, with Saudi support.",
-   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-yemen-mokha-1-wtcz/29int-yemen-mokha-1-wtcz-mediumSquareAt3X.jpg",
-   "t": 1798562863000,
-   "theme": "Världen"
-  },
-  {
    "feed": "nyt-sci",
    "source": "New York Times",
    "title": "Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.",
@@ -803,21 +783,11 @@
   {
    "feed": "nyt-sci",
    "source": "New York Times",
-   "title": "How A.I. Coaxes Us to Turn Our Brains Off",
-   "link": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
-   "desc": "The alarming consequences of offloading our cognitive tasks to machines.",
-   "img": "https://static01.nyt.com/images/2027/01/10/magazine/10mag-Brain-01/10mag-Brain-01-mediumSquareAt3X.jpg",
-   "t": 1798797624000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt-sci",
-   "source": "New York Times",
    "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
    "link": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
    "desc": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
    "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31SCI-WANG-MEMO-jlgf/31SCI-WANG-MEMO-jlgf-mediumSquareAt3X.jpg",
-   "t": 1798767545000,
+   "t": 1798816604000,
    "theme": "Vetenskap"
   },
   {
@@ -879,6 +849,96 @@
    "img": "https://static01.nyt.com/images/2026/02/12/multimedia/23cli-epa-rollbacks-02/23cli-epa-rollbacks-02-mediumSquareAt3X.jpg",
    "t": 1798463955000,
    "theme": "Klimat"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "”Vi blev varnade för att komma till Polen”",
+   "link": "https://www.dn.se/varlden/vi-blev-varnade-for-att-komma-till-polen/",
+   "desc": "WARSZAWA. Hälften av ukrainarna i Polen har personliga erfarenheter av fientliga attityder mot ukrainska flyktingar. Ibland går det till fysiska angrepp. – Vi blev varnade för att ta oss hit, säger Kateryna Gorska, som lämnade Kiev för Warszawa i somras.",
+   "img": "https://static.bonniernews.se/ba/fadf04fb-cdf2-4c57-a2b8-1a0cb36d783f.jpeg?io=1&width=1000",
+   "t": 1798819133000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Översvämningar och hagelstorm slår mot USA",
+   "link": "https://www.dn.se/varlden/oversvamningar-och-hagelstorm-slar-mot-usa/",
+   "desc": "Meteorologerna har varnat i dagar – och nu har stormen nått sin fulla kraft längs den amerikanska västkusten. Orkanvindar har uppmätts och i Los Angeles väntas en genomsnittlig månads regn falla under fredagen.",
+   "img": "https://static.bonniernews.se/cfcdn-screen9/img/8/y/8ymbHQdiwmUA7jtO90zWvg_image/image.jpg?io=1&width=1000",
+   "t": 1798818801000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Se upp – 2027 bjuder på spektakulära himlafenomen",
+   "link": "https://www.dn.se/varlden/se-upp-2027-bjuder-pa-spektakulara-himlafenomen/",
+   "desc": "Välkomna till 2027 – året som kommer att bjuda på en rad spektakulära meteorregn, vackra fullmånar och solförmörkelser. DN har sammanställt hela listan, som baseras på uppgifter från bland annat American Meteor Society och NASA.",
+   "img": "https://static.bonniernews.se/ba/b214bc66-7362-476b-9f80-212c8fa41ec6.jpeg?io=1&width=1000",
+   "t": 1798816969000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Har filmen en fascistisk makt över våra psyken?",
+   "link": "https://www.dn.se/kultur/har-filmen-en-fascistisk-makt-over-vara-psyken/",
+   "desc": "Den brittiska kritikerveteranen David Thomson har skrivit det gångna årets mesta cineastiska guldgruva. En rik och revisionistisk bok som lodar djupt i filmhistorien och funderar över filmens ansvar för den tid vi lever i.",
+   "img": "https://static.bonniernews.se/ba/dbd0b44f-22e2-4947-88a3-0be12a581f5a.jpeg?io=1&width=1000",
+   "t": 1798816251000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "SVT:s nästa julspecial – tv-serie om familj i karantän",
+   "link": "https://www.dn.se/kultur/svts-nasta-julspecial-tv-serie-om-familj-i-karantan/",
+   "desc": "SVT:s nästa stora julseriesatsning handlar om en familj med många hemligheter som på grund av ett virus plötsligt måste isoleras tillsammans i sju dagar. Tråkigt? Nej, det hinner det inte bli. – Om något så är det för mycket som händer på kort tid, säger Francesca Hornak, författaren bakom den brittiska bokförlagan.",
+   "img": "https://static.bonniernews.se/ba/828d35a8-48c9-43f0-8b9e-aaa12ddc6664.jpeg?io=1&width=1000",
+   "t": 1798812038000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Nathan Shachar: Orädda ledare söker slut på Irans dominans",
+   "link": "https://www.dn.se/varlden/nathan-shachar-oradda-ledare-soker-slut-pa-irans-dominans/",
+   "desc": "Under 2026 har två arabiska regeringschefer, med livet som insats, konfronterat Irans mångåriga dominans över deras länder. Libanons premiärminister Nawaf Salam, 73, och Iraks Ali al-Zaidi, 41, har bägge svurit att avväpna Irans miliser.",
+   "img": "https://static.bonniernews.se/ba/0f7f01f4-1dcc-4bda-aed6-c4f3fd4e7772.jpeg?io=1&width=1000",
+   "t": 1798810729000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Japans svar på backhoppning runt nyår – en stor maratonfest",
+   "link": "https://www.dn.se/sport/japans-svar-pa-backhoppning-runt-nyar-en-stor-maratonfest/",
+   "desc": "I Sverige har många haft backhoppning som en tv-tradition på nyårsdagen. I Japan är det maraton som får tv-tittarna att bänka sig. Bakom fenomenet finns en löpare som ”försvann” i OS i Stockholm 1912. Det här är berättelsen om Hakone Ekiden. Maratonloppet för universitetsstudenter som förra året lockade 56 miljoner japanska tv-tittare.",
+   "img": "https://static.bonniernews.se/ba/b770c914-13f1-45f3-a257-6a9086aa8596.jpeg?io=1&width=1000",
+   "t": 1798809399000,
+   "theme": "Sport"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Här gräddas tusen pizzor på nyårsdagen",
+   "link": "https://www.dn.se/sverige/har-graddas-tusen-pizzor-pa-nyar/",
+   "desc": "Landets tusentals pizzerior går för högvarv i dag, pizzans informella högtid. Många restauranger slår rekord på nyårsdagen och exempelvis Formaggio i Stockholm kommer möjligen nå drömgränsen i år – tusen stycken.",
+   "img": "https://static.bonniernews.se/ba/b0829988-812a-47a5-88eb-ee7d900a7df0.jpeg?io=1&width=1000",
+   "t": 1798808404000,
+   "theme": "Sverige"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Polisen: ”Stanna hemma – trafikläget är ansträngt”",
+   "link": "https://www.dn.se/sverige/polisen-stanna-hemma-trafiklaget-ar-anstrangt/",
+   "desc": "SMHI har utfärdat en varning för tidvis kraftigt snöfall i delar av Gästrikland och Svealand. Trafikläget är ansträngt. – Stanna hellre hemma och titta på backhoppning än att ge dig ut i trafiken, säger Mats Pettersson, polisens presstalesperson i region Öst.",
+   "img": "https://static.bonniernews.se/ba/7da3d5cc-41a7-4167-95ea-fba2d4e24115.jpeg?io=1&width=1000",
+   "t": 1798807494000,
+   "theme": "Sverige"
   },
   {
    "feed": "dn",
@@ -1373,16 +1433,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Lisa Magnusson: Är du en pinsam tönt? Grattis!",
-   "link": "https://www.dn.se/ledare/lisa-magnusson-ar-du-en-pinsam-tont-grattis/",
-   "desc": "År 2027 kommer du att erövra världen. Det hävdar DN:s orakel, Lisa Magnusson.",
-   "img": "https://static.bonniernews.se/ba/9caf5a75-0793-4613-ac50-85a324d4c33c.jpeg?io=1&width=1000",
-   "t": 1798696329000,
-   "theme": "Analys"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Krig, klimat och AI – klarar den nya regeringen tidens utmaningar?",
    "link": "https://www.dn.se/sverige/krig-klimat-och-ai-klarar-den-nya-regeringen-tidens-utmaningar/",
    "desc": "Ulf Kristerssons nya regering vilar på ett bräckligt underlag men ställs samtidigt inför stora utmaningar. Här är sex områden där Sveriges framtid står på spel.",
@@ -1823,96 +1873,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Svensk uddamålsseger mot Tyskland: ”Inte supernöjda”",
-   "link": "https://www.dn.se/sport/svenska-segersviten-intakt-vann-mot-tyskland/",
-   "desc": "Tyskland får fortsätta att jaga den första segern mot Sverige i ett junior-VM. När Juniorkronorna vann nattens match var det den 26:e svenska segern på 26 försök. Men den här gången kom vinsten först efter efter viss möda och visst besvär. – Vi är kanske inte supernöjda med ”bara” en 2–1-vinst, säger forwarden Eric Nilson, som återigen gjorde en bra match.",
-   "img": "https://static.bonniernews.se/ba/66e774f2-6182-48dc-aec5-6ff5876911bb.jpeg?io=1&width=1000",
-   "t": 1798603793000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Namn och Nytt: Färg-tv och Carl-Oskar",
-   "link": "https://www.dn.se/kultur/namn-och-nytt-farg-tv-och-carl-oskar/",
-   "desc": "Här är dagens Namn och Nytt. En klassisk avdelning i DN – varje dag sedan 1909. Nuförtiden med kåserier, serier och läsarnas bidrag.",
-   "img": "https://static.bonniernews.se/ba/e26d0523-3bd3-4c3c-94b8-70c66af4051d.jpeg?io=1&width=1000",
-   "t": 1798585200000,
-   "theme": "Kultur"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Ambulanspersonal hotades av knivman: ”Kunde gått jätteilla”",
-   "link": "https://www.dn.se/sverige/ambulanspersonal-hotades-av-knivman-kunde-gatt-jatteilla/",
-   "desc": "Ett larm på juldagen slutade med att ambulanspersonal hotades av en knivman och fick fly in i bilen. Enligt huvudskyddsombudet Emil Skoglund nekade SOS Alarm polisassistans. – Det här hade kunnat gå jätteilla, säger han. Påståendet dementeras av SOS Alarm.",
-   "img": "https://static.bonniernews.se/ba/a609f655-fcc4-40d0-ba09-1364c554cc18.jpeg?io=1&width=1000",
-   "t": 1798580134000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Trumps ego kan vara orsak till attacken: ”Vill visa att han är en stark man”",
-   "link": "https://www.dn.se/varlden/trumps-ego-kan-ligga-bakom-attacken-vill-visa-att-han-ar-en-stark-man/",
-   "desc": "Värna om USA:s säkerhet eller spänna sina muskler? Donald Trumps ego kan ha varit den främsta orsaken till Kubaattacken, enligt USA-experter. – Han vill visa att han är en stark man, säger Dag Blanck på Uppsala universitet.",
-   "img": "https://static.bonniernews.se/ba/d4fde722-b9d3-49c5-87d7-61fd4bebf820.jpeg?io=1&width=1000",
-   "t": 1798579392000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Finland stärker gränsbevakningen – får mer makt",
-   "link": "https://www.dn.se/varlden/finland-starker-gransbevakningen-far-mer-makt/",
-   "desc": "Finland ger gränsbevakningen större möjligheter att skydda undervattenskablar och ingripa mot misstänkta fartyg och drönare. Den nya lagen börjar gälla vid årsskiftet. – Man vill säkerställa att man är på tårna, säger försvarsexperten Hans Liwång.",
-   "img": "https://static.bonniernews.se/ba/68466952-efc1-4f47-aeec-ec5672c40c0a.jpeg?io=1&width=1000",
-   "t": 1798576304000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Framtiden för bedömningssporter – AI utser vinnaren?",
-   "link": "https://www.dn.se/sport/framtiden-for-bedomningssporter-ai-utser-vinnaren/",
-   "desc": "Hur många snurrar var det i luften? Vilket trick var svårast? I framtiden kan det vara artificiell intelligens som fastställer vinnaren i tävlingar i snowboard och freeskiing. AI-bedömning har redan testats i X-games – och om samma verktyg fått bestämma i OS hade en guldmedaljör snuvats på titeln.",
-   "img": "https://static.bonniernews.se/ba/e31148c2-894c-45b4-9a4c-05f133d748b5.jpeg?io=1&width=1000",
-   "t": 1798573743000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "DN Debatt. ”Felaktiga översättningar hotar den svenska skogen”",
-   "link": "https://www.dn.se/debatt/felaktiga-oversattningar-hotar-den-svenska-skogen/",
-   "desc": "DN DEBATT. Den 30 december börjar EU:s förordning mot avskogning och skogsförstörelse att tillämpas. Men språkliga avvikelser och Skogsstyrelsens tolkningsförslag riskerar att urholka förordningens betydelse. Nu bör regeringen redovisa vilka som översatt och verka för att språkliga felaktigheter rättas, skriver forskaren Kjell Prytz.",
-   "img": "https://static.bonniernews.se/ba/1c4222b0-67fa-4170-bfa9-ccefb4468551.jpeg?io=1&width=1000",
-   "t": 1798570800000,
-   "theme": "Analys"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Man gripen – 56 år efter mordet på amerikansk 15-åring",
-   "link": "https://www.dn.se/varlden/man-gripen-55-ar-efter-mordet-pa-amerikansk-15-aring/",
-   "desc": "I över fem årtionden har mordet på en 15-årig flicka i amerikanska Denver förblivit olöst. Nu har polisen med hjälp av dna-analys gripit en misstänkt gärningsman, rapporterar CNN.",
-   "img": "https://static.bonniernews.se/ba/c039075e-0f16-4ed2-90e5-48783fe08bd4.jpeg?io=1&width=1000",
-   "t": 1798570701000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Michael Winiarski: Donald Trump agerar militärt utan tydlig plan",
-   "link": "https://www.dn.se/varlden/michael-winiarski-donald-trump-agerar-militart-utan-tydlig-plan/",
-   "desc": "Vad kommer sedan? Donald Trump har på mindre än ett år dragit in USA i krig mot Iran och bombat Kuba. Men det börjar bli en vana att han inleder militära operationer utan en tydlig fortsättning. Efter attacken i Havanna är det oklart om det finns någon plan för nästa steg.",
-   "img": "https://static.bonniernews.se/ba/4050d073-d316-4610-8f75-04d3881a49e3.jpeg?io=1&width=1000",
-   "t": 1798569976000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Svenska balettens vitala allkonstverk i välgjord exposé",
    "link": "https://www.dn.se/kultur/svenska-balettens-vitala-allkonstverk-i-valgjord-expose/",
    "desc": "Svenska balettens nyskapande verksamhet i Paris på det glada 20-talet aktualiseras nu av Norrköpings konstmuseum. Utställningen förmedlar den experimentlusta och livsglädje som präglade kompaniet, tycker Sara Kristoffersson.",
@@ -1991,14 +1951,34 @@
    "theme": "Ekonomi"
   },
   {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Månadens bästa jazz är ett vemodigt återseende av Mongoliet",
-   "link": "https://www.dn.se/kultur/manadens-basta-jazz-ar-ett-vemodigt-aterseende-av-mongoliet/",
-   "desc": "Shuteen Erdenebaatar förenar sitt porlande pianospel med en kvartett som hela tiden är redo att lägga i ännu en växel. På ”Bright folk” blir resan från Berlin till rötterna i Mongoliet skivans starkaste berättelse, skriver Po Tidholm om månadens bästa jazzskiva.",
-   "img": "https://static.bonniernews.se/ba/b67f3036-072f-4766-b052-46f6b3b82f37.jpeg?io=1&width=1000",
-   "t": 1798203952000,
-   "theme": "Kultur"
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Iowa vs. Notre Dame score, live updates: Cotton Bowl latest in College Football Playoff quarterfinals",
+   "link": "https://www.nytimes.com/athletic/live-blogs/iowa-vs-notre-dame-live-updates-score-college-football-playoff-cotton-bowl-result/GhBIyDwHmyUF/",
+   "desc": "Follow our live coverage of tonight's CFP quarterfinal game as Iowa takes on Notre Dame.",
+   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/GhBIyDwHmyUF_5eqwdgJdYvZY_1440x960.jpg",
+   "t": 1798821606000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Texas vs Wake Forest weather forecast and flash floods, live updates: Latest news from Rose Bowl and CFP quarterfinal",
+   "link": "https://www.nytimes.com/athletic/live-blogs/texas-vs-wake-forest-live-updates-score-college-football-playoff-rose-bowl-result/FSqZtNj6nlm9/",
+   "desc": "Follow our live coverage of tonight's CFP quarterfinal game as Texas takes on Wake Forest.",
+   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/FSqZtNj6nlm9_jZuXU60GkwpR_1440x960.jpg",
+   "t": 1798821453000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Liverpool head coach Andoni Iraola allays fears over Bradley Barcola injury",
+   "link": "https://www.nytimes.com/athletic/7900575/2027/01/01/liverpool-bradley-barcola-injury-news/",
+   "desc": "The France international was forced off against Aston Villa but is expected to be available for Saturday’s home clash with Coventry City.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31083445/GettyImages-2312317289-scaled-e1798724343263.jpg",
+   "t": 1798810235000,
+   "theme": "Fotboll"
   },
   {
    "feed": "athletic",
@@ -2178,16 +2158,6 @@
    "desc": "Follow our live coverage of tonight's game as the Giants take on the Lions on 'Monday Night Football.'",
    "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/mBi79rbQxMp9_HJXipbXZw40I_1440x959.jpg",
    "t": 1798524021000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "How the Jaguars survived Cowboys' upset bid on NFL 'Sunday Night Football'",
-   "link": "https://www.nytimes.com/athletic/live-blogs/jaguars-vs-cowboys-live-score-updates-nfl-snf-result/HlR5Py7c4dNN/",
-   "desc": "Jacksonville rallied past Dallas in the second half thanks to Trevor Lawrence's two touchdown passes.",
-   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/HlR5Py7c4dNN_tKyrWogco9c9_1440x960.jpg",
-   "t": 1798437022000,
    "theme": "Fotboll"
   },
   {
