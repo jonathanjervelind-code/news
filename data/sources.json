@@ -1,11 +1,11 @@
 {
- "fetched": "2027-01-01T11:13:29Z",
+ "fetched": "2027-01-01T12:43:30Z",
  "report": {
-  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 19,
+  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 20,
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 54,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 20,
-  "https://www.dn.se/rss/": 111,
-  "https://www.nytimes.com/athletic/rss/news/": 17,
+  "https://www.dn.se/rss/": 112,
+  "https://www.nytimes.com/athletic/rss/news/": 19,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
  },
@@ -29,6 +29,26 @@
    "img": "https://static01.nyt.com/images/2027/01/03/business/03entitlement-puzzle-illo/03entitlement-puzzle-illo-mediumSquareAt3X.jpg",
    "t": 1798797644000,
    "theme": "Ekonomi"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+   "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+   "desc": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
+   "img": "https://static01.nyt.com/images/2025/01/29/multimedia/31DC-HFO-CANADA-TARIFFS-1/31DC-HFO-CANADA-TARIFFS-1-mediumSquareAt3X.jpg",
+   "t": 1798771194000,
+   "theme": "Ekonomi"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+   "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+   "desc": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
+   "img": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
+   "t": 1798762894000,
+   "theme": "Världen"
   },
   {
    "feed": "nyt",
@@ -93,31 +113,21 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
-   "link": "https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html",
-   "desc": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.",
-   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-cuba-mood-01-pqkb/01int-cuba-mood-01-pqkb-mediumSquareAt3X.jpg",
-   "t": 1798797725000,
+   "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+   "desc": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01Iran-talks-lwgj/01Iran-talks-lwgj-mediumSquareAt3X.jpg",
+   "t": 1798803088000,
    "theme": "Världen"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
-   "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
-   "desc": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
-   "img": "https://static01.nyt.com/images/2025/01/29/multimedia/31DC-HFO-CANADA-TARIFFS-1/31DC-HFO-CANADA-TARIFFS-1-mediumSquareAt3X.jpg",
-   "t": 1798771194000,
-   "theme": "Ekonomi"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
-   "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-   "desc": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
-   "img": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
-   "t": 1798762894000,
+   "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+   "link": "https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html",
+   "desc": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-cuba-mood-01-pqkb/01int-cuba-mood-01-pqkb-mediumSquareAt3X.jpg",
+   "t": 1798797725000,
    "theme": "Världen"
   },
   {
@@ -157,7 +167,7 @@
    "link": "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html",
    "desc": "The band, best known for its chart-topping version of the Mexican folk song “La Bamba,” saw decades of success with music that spoke to the Mexican American experience.",
    "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-perez/31xp-perez-mediumSquareAt3X.jpg",
-   "t": 1798791976000,
+   "t": 1798791977000,
    "theme": "Kultur"
   },
   {
@@ -208,6 +218,16 @@
    "desc": "Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.",
    "img": "https://static01.nyt.com/images/2026/12/23/multimedia/00int-ukraine-manicurists-02-fgkb/00int-ukraine-manicurists-02-fgkb-mediumSquareAt3X.jpg",
    "t": 1798797638000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
+   "link": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
+   "desc": "The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01pope-peace-lbgq/01pope-peace-lbgq-mediumSquareAt3X.jpg",
+   "t": 1798805830000,
    "theme": "Världen"
   },
   {
@@ -283,26 +303,6 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
-   "link": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html",
-   "desc": "The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies.",
-   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/31int-cuba-regime-01-mtcw/29int-cuba-military-01-mtcw-mediumSquareAt3X.jpg",
-   "t": 1798693280000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Wildfire Was Rare in Highland Scotland. Now It’s Charred, and Scared.",
-   "link": "https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html",
-   "desc": "As climate change brings unfamiliar heat and drought to Britain, the carbon-rich peat that blankets parts of the Scottish Highlands is increasingly at risk.",
-   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-uk-scotland-wildfire-01-bckv/15int-uk-scotland-wildfire-01-bckv-mediumSquareAt3X.jpg",
-   "t": 1798693270000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
    "title": "Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal",
    "link": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html",
    "desc": "Ricardo Martinelli, who governed Panama from 2009 to 2014, was convicted in a case stemming from the Odebrecht corruption scandal.",
@@ -373,11 +373,31 @@
   {
    "feed": "nyt",
    "source": "New York Times",
+   "title": "Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
+   "link": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html",
+   "desc": "The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies.",
+   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/31int-cuba-regime-01-mtcw/29int-cuba-military-01-mtcw-mediumSquareAt3X.jpg",
+   "t": 1798693280000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
    "title": "‘The Quiet American’ Is Popular Again, Even if America Has Changed",
    "link": "https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html",
    "desc": "Readers in Vietnam and beyond are finding new lessons in Graham Greene’s novel about American intervention abroad. This time for a less innocent America.",
    "img": "https://static01.nyt.com/images/2026/12/10/multimedia/00int-quiet-american-01-pvwc/00int-quiet-american-01-pvwc-mediumSquareAt3X.jpg",
    "t": 1798748563000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Wildfire Was Rare in Highland Scotland. Now It’s Charred, and Scared.",
+   "link": "https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html",
+   "desc": "As climate change brings unfamiliar heat and drought to Britain, the carbon-rich peat that blankets parts of the Scottish Highlands is increasingly at risk.",
+   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-uk-scotland-wildfire-01-bckv/15int-uk-scotland-wildfire-01-bckv-mediumSquareAt3X.jpg",
+   "t": 1798693270000,
    "theme": "Världen"
   },
   {
@@ -671,26 +691,6 @@
    "theme": "Världen"
   },
   {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
-   "link": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
-   "desc": "Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.",
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/29insider-cuba-facts-image/28int-cuba-live-promo630-hlbw-mediumSquareAt3X.jpg",
-   "t": 1798574517000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Law Experts Condemn Strike on Cuba",
-   "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html",
-   "desc": "More than 120 people, most of them faculty members at U.S. universities and law schools, signed a letter saying that the attack violated international law.",
-   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-attack-law-kmwc/29int-cuba-live-attack-law-kmwc-mediumSquareAt3X.jpg",
-   "t": 1798553485000,
-   "theme": "Världen"
-  },
-  {
    "feed": "nyt-sci",
    "source": "New York Times",
    "title": "Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.",
@@ -879,6 +879,26 @@
    "img": "https://static01.nyt.com/images/2026/02/12/multimedia/23cli-epa-rollbacks-02/23cli-epa-rollbacks-02-mediumSquareAt3X.jpg",
    "t": 1798463955000,
    "theme": "Klimat"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Uppdraget i lagerlokalen: Sortera agnarna från vetet",
+   "link": "https://www.dn.se/ekonomi/uppdraget-i-lagerlokalen-sortera-agnarna-fran-vetet/",
+   "desc": "Sortera, värdera och välja rätt försäljningskanal. Att hitta guldkornen bland de tusentals ton av kläder och prylar som skänks till välgörenhet har blivit allt viktigare. – Vi brottas ständigt med hur det ska bli lönsamt att hantera både den vas som kan ge 15 000 och den repiga Ikea-mugg som vi inte ens kan sälja, säger Malin Svärdmalm på Myrornas sorteringscentral.",
+   "img": "https://static.bonniernews.se/ba/02347ff2-e9ce-4554-b62c-b986ea399a51.jpeg?io=1&width=1000",
+   "t": 1798806262000,
+   "theme": "Ekonomi"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Dahlqvist knäcker Svahn i väderkaoset: ”Förvånad”",
+   "link": "https://www.dn.se/sport/dahlqvist-knacker-svahn-i-vaderkaoset-forvanad/",
+   "desc": "Maja Dahlqvist vinner sprinten i ett blåsigt Les Rousses och får en drömstart på årets Tour de Ski. – Det var riktigt kul. Jag är väldigt förvånad att jag vann, säger Dahlqvist till Viaplay.",
+   "img": "https://static.bonniernews.se/ba/036ae5b1-8fa7-4665-90b4-a40e6b3c1e88.jpeg?io=1&width=1000",
+   "t": 1798805938000,
+   "theme": "Sport"
   },
   {
    "feed": "dn",
@@ -1893,16 +1913,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Marianne Björklund: Trumps uttalande är den bästa julklappen Kina kan få",
-   "link": "https://www.dn.se/varlden/marianne-bjorklund-trumps-uttalande-ar-den-basta-julklappen-kina-kan-fa/",
-   "desc": "Kinas ledare Xi Jinping måste vara nöjd med de fyra möten han har haft med Donald Trump i år. USA:s president har nu två gånger på kort tid upprepat det kinesiska kommunistpartiets mantra: Taiwan är en del av Kina. Därmed får Kina oväntat stöd i sitt mål att ta över den demokratiska ögruppen.",
-   "img": "https://static.bonniernews.se/ba/78434024-2c85-469b-a2b1-ba514756f648.jpeg?io=1&width=1000",
-   "t": 1798567954000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Svenska balettens vitala allkonstverk i välgjord exposé",
    "link": "https://www.dn.se/kultur/svenska-balettens-vitala-allkonstverk-i-valgjord-expose/",
    "desc": "Svenska balettens nyskapande verksamhet i Paris på det glada 20-talet aktualiseras nu av Norrköpings konstmuseum. Utställningen förmedlar den experimentlusta och livsglädje som präglade kompaniet, tycker Sara Kristoffersson.",
@@ -1993,21 +2003,41 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "A post-hype Arch Manning still has potential, at Texas or in the NFL",
-   "link": "https://www.nytimes.com/athletic/7901359/2027/01/01/arch-manning-texas-future-nfl/",
-   "desc": "Manning inherited perhaps the greatest football legacy in history. It has been a gift wrapped in burden.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31165435/GettyImages-2310754524-scaled-e1798758484604.jpg",
-   "t": 1798799407000,
+   "title": "Aaron Rodgers? Daniel Jones? Giants coach John Harbaugh will explore any avenue to win games",
+   "link": "https://www.nytimes.com/athletic/7901964/2027/01/01/new-york-giants-aaron-rodgers-daniel-jones-john-harbaugh/",
+   "desc": "Harbaugh is all about football, and he’s all about winning. He doesn’t worry about residual drama from any move that will aid that effort.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2027/01/01072936/2026-12-20T214122Z_16010330_MT1USATODAY30636226_RTRMADP_3_NEW-YORK-GIANTS-HEAD-COACH-JOHN-HARBAUGH-WATCHES-FROM-THE-scaled.jpg",
+   "t": 1798807147000,
    "theme": "Fotboll"
   },
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "USMNT and the January transfer window: What's in store for top American stars?",
-   "link": "https://www.nytimes.com/athletic/7899246/2027/01/01/usmnt-transfer-window-january-martinez-balogun-pepi-americans-abroad/",
-   "desc": "The January window may be a quiet time for USMNT stars, though there are still significant moves that should be expected",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31123317/Gozo-Balogun-Pepi-Transfers.jpeg",
-   "t": 1798797722000,
+   "title": "Nebraska 2027 predictions: Meeting Indiana in Arrowhead, another NCAA Tournament win and more",
+   "link": "https://www.nytimes.com/athletic/7901827/2027/01/01/nebraska-predictions-football-volleyball-ncaa-tournament/",
+   "desc": "Nebraska-Indiana in K.C.? More NCAA Tournament success? A Final Four return for Husker volleyball? Mitch Sherman makes his predictions.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31221642/AP26283720520196-scaled.jpg",
+   "t": 1798804840000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Your New Year's watch guide awaits, plus 2027 predictions",
+   "link": "https://www.nytimes.com/athletic/7900080/2027/01/01/new-years-day-cfp-the-pulse/",
+   "desc": "The Pulse Newsletter 📣 | This is The Athletic’s daily sports newsletter. Sign up here to receive The Pulse directly in your inbox. Good morning! Thank you for starting your year with us. It’s a big day, and we’re leaning in on predictions. 📺 It’s a lovely day for football 🔮 Predictions for 2027 ✅ Clinchy Cincy Our previous two holidays featured inter-sport squabbling over TV time. The NFL, forever encroaching on sacred days for both college football and the NBA. This first day of 2027 features no such quarrel. Today (primarily) belongs to college football. ...",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31011945/GettyImages-2297297486.jpg",
+   "t": 1798804613000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "A post-hype Arch Manning still has potential, at Texas or in the NFL",
+   "link": "https://www.nytimes.com/athletic/7901359/2027/01/01/arch-manning-texas-future-nfl/",
+   "desc": "Manning inherited perhaps the greatest football legacy in history. It has been a gift wrapped in burden.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31165435/GettyImages-2310754524-scaled-e1798758484604.jpg",
+   "t": 1798799407000,
    "theme": "Fotboll"
   },
   {
