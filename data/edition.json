@@ -1,453 +1,433 @@
 {
  "date": "2027-01-01",
- "slot": "morgon",
+ "slot": "lunch",
  "items": [
   {
    "theme": "Världen",
-   "title": "Nyårsvapenvilan i Ukraina håller i stort, barn dödat i Charkiv",
-   "what": "En rysk drönare dödade ett barn i Charkiv på nyårsafton, trots vapenvilan. Några fler civila uppges ha dödats, men i övrigt tycks vilan hålla.",
-   "means": "Det är årets andra korta vapenvila som USA har förhandlat fram, efter den över julen. Den gäller i 48 timmar och USA övervakar den. Ryssland anföll hårt timmarna innan den började. Vilorna ger ett andrum men ändrar inte kriget, och båda sidor anklagar varandra för brott mot dem.",
+   "title": "Ett år efter barbranden i Crans-Montana har ingen åtalats",
+   "what": "I natt var det exakt ett år sedan 41 unga dog i en brand i baren Le Constellation i Schweiz. Offren hyllas i dag, men ingen har ännu åtalats.",
+   "means": "Misstankarna gäller både barägarna och myndigheterna. Det kom fram att baren inte hade brandinspekterats på fem år. Utredningen är enorm, med över 10 000 sidor och hundratals målsägare. Åklagarna lovar att arbeta snabbt, men familjerna tycker att det går för långsamt.",
    "timeline": [
     {
-     "d": "24–26 dec",
-     "t": "Julens vapenvila, kort andrum"
+     "d": "1 jan 2026",
+     "t": "41 döda i brand i baren Le Constellation"
     },
     {
-     "d": "30 dec",
-     "t": "Ryska anfall släcker ström i Ukraina"
+     "d": "Jan 2026",
+     "t": "Baren var inte inspekterad på fem år"
     },
     {
-     "d": "31 dec",
-     "t": "Ny vapenvila i 48 timmar börjar"
+     "d": "Dec 2026",
+     "t": "Akten har vuxit till över 10 000 sidor"
     }
    ],
-   "img": "https://static.bonniernews.se/ba/d4fd4987-8bf9-4b47-b07f-a162e0a3a424.jpeg?io=1&width=1000",
+   "img": "https://static.bonniernews.se/cfcdn-screen9/img/e/F/eFVZ-EclbZdYlEWPb_BKbw_fg/image_3.jpg?io=1&width=1000",
    "sources": [
     {
      "name": "DN",
-     "url": "https://www.dn.se/varlden/barn-dodat-i-rysk-dronarattack-trots-vapenvila/"
+     "url": "https://www.dn.se/varlden/41-unga-dog-i-barbranden-annu-har-ingen-atalats/"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors"
-    },
-    {
-     "name": "Kyiv Post",
-     "url": "https://www.kyivpost.com/post/94297"
+     "name": "Euronews",
+     "url": "https://euronews.com/2026/12/22/prosecutors-vow-to-act-swiftly-in-swiss-fire-disaster-case"
     }
    ]
   },
   {
-   "theme": "Ekonomi",
-   "title": "Trump höjer tullen på kanadensiska bilar till 35 procent",
-   "what": "På nyårsafton meddelade Trump att tullen på bilar och bildelar från Kanada höjs till 35 procent. Något datum gavs inte, och Kanada svarade med trots.",
-   "means": "Bilindustrin i Kanada och USA är tätt sammanvävd: delar korsar gränsen flera gånger innan en bil är klar. Högre tullar gör bilarna dyrare på båda sidor och hotar jobb i Ontario. Kanadas premiärminister Mark Carney kritiserade beskedet, liksom flera amerikanska demokrater. Nu väntas ett nytt varv i handelskriget.",
+   "theme": "Teknik",
+   "title": "Kambodja griper nordkorean misstänkt för kryptobrott",
+   "what": "Kambodja har gripit en man från Nordkorea. Han misstänks för bedrägeri och penningtvätt med kryptovaluta för 1,2 miljarder dollar.",
+   "means": "Nordkorea har ett stort nät av it-brottslingar runt om i världen, och pengarna tros gå till regimen och dess vapenprogram. Det är ovanligt att ett annat land griper någon av dem. Kambodja har själv varit en bas för bedrägerifabriker och är under press att städa upp.",
    "timeline": [
+    {
+     "d": "Feb 2025",
+     "t": "Nordkorea stjäl 1,5 miljarder dollar från Bybit"
+    },
     {
      "d": "2025",
-     "t": "USA inför tullar på importerade bilar"
+     "t": "Kambodja inleder tillslag mot bedrägerifabriker"
     },
     {
-     "d": "Aug 2026",
-     "t": "Trump hotar Kanada med 50 procent"
-    },
-    {
-     "d": "31 dec",
-     "t": "35 procent aviseras, utan datum"
+     "d": "30 dec",
+     "t": "Nordkorean grips för kryptobrott"
     }
    ],
-   "img": "https://static01.nyt.com/images/2025/01/29/multimedia/31DC-HFO-CANADA-TARIFFS-1/31DC-HFO-CANADA-TARIFFS-1-mediumSquareAt3X.jpg",
-   "debate": {
-    "q": "Ska USA höja tullarna på bilar från Kanada?",
-    "for": {
-     "t": "Vita huset menar att tullarna ska få biltillverkarna att flytta produktion och jobb till USA, och att Kanada har gynnats av en obalans i handeln som nu ska rättas till.",
-     "src": {
-      "name": "CBC",
-      "url": "https://www.cbc.ca/news/world/white-house-plans-tariffs-hike-on-canadian-automobiles-parts-to-35-9.7478575"
-     }
-    },
-    "against": {
-     "t": "Carney och amerikanska demokrater säger att tullarna slår mot en gemensam industri och sätter välbetalda jobb på spel på båda sidor gränsen, samtidigt som bilarna blir dyrare för köparna.",
-     "src": {
-      "name": "Yahoo News Canada",
-      "url": "https://ca.news.yahoo.com/mark-carney-us-democrats-slam-trumps-new-years-eve-auto-tariff-hike-on-canada-amid-warnings-it-could-put-good-paying-jobs-at-risk-004037306.html"
-     }
-    }
-   },
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-cambodia-scammer-kfqb/01int-cambodia-scammer-kfqb-mediumSquareAt3X.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html"
+     "url": "https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html"
     },
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html"
+     "name": "NK News",
+     "url": "https://www.nknews.org/2026/12/cambodia-arrests-north-korean-man-for-allegedly-laundering-1-2b-in-bitcoin/"
     },
     {
-     "name": "CTV News",
-     "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/trump-to-hit-canada-with-35-per-cent-tariff-on-vehicles-auto-parts/"
-    }
-   ]
-  },
-  {
-   "theme": "Hälsa",
-   "title": "Britter födda 2009 eller senare får aldrig köpa tobak",
-   "what": "I dag börjar Storbritanniens generationsförbud mot tobak gälla. Den som är född 1 januari 2009 eller senare kommer aldrig att lagligt kunna köpa tobak.",
-   "means": "Åldersgränsen höjs i praktiken med ett år varje år, så att en hel generation växer upp utan laglig tobak. De som redan röker får fortsätta. Lagen, Tobacco and Vapes Act, skärper också reglerna för e-cigaretter. Nya Zeeland antog en liknande lag 2022 men rev upp den innan den hann börja gälla.",
-   "timeline": [
-    {
-     "d": "2022",
-     "t": "Nya Zeeland antar liknande förbud"
-    },
-    {
-     "d": "2024",
-     "t": "Nya Zeeland river upp sin lag"
-    },
-    {
-     "d": "I dag",
-     "t": "Brittiska förbudet börjar gälla"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-UK-SMOKING-BAN-WTK-kvmj/01int-UK-SMOKING-BAN-WTK-kvmj-mediumSquareAt3X.jpg",
-   "debate": {
-    "q": "Är det rätt att förbjuda en hel generation att köpa tobak?",
-    "for": {
-     "t": "Antirökorganisationen ASH menar att rökning är den största förebyggbara dödsorsaken och att förbudet skyddar unga innan de blir beroende, så att nästan ingen börjar röka.",
-     "src": {
-      "name": "ASH",
-      "url": "https://ash.org.uk/campaigns/the-tobacco-and-vapes-bill"
-     }
-    },
-    "against": {
-     "t": "Tankesmedjan IEA menar att vuxna ska få bestämma själva, att olika regler för olika åldrar blir orimliga och att förbudet gynnar svarta marknaden.",
-     "src": {
-      "name": "Institute of Economic Affairs",
-      "url": "https://iea.org.uk/smoke-gets-in-your-eyes/"
-     }
-    }
-   },
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://aljazeera.com/features/2026/4/22/uk-bans-a-generation-of-children-from-smoking-how-it-works"
+     "name": "U.S. News",
+     "url": "https://www.usnews.com/news/world/articles/2026-12-30/cambodia-detains-north-korean-on-1-2-billion-cryptocurrency-fraud-charges"
     }
    ]
   },
   {
    "theme": "Sverige",
-   "title": "Unga som flyttades när hvb-hem stängdes: ”Allt rasade”",
-   "what": "De senaste åren har Ivo stängt många hvb-hem för att rensa ut kriminella aktörer. DN har frågat några av de unga som fick flytta hur det blev.",
-   "means": "Tanken var att skydda barnen från dåliga hem. Men för den som bor på ett hvb-hem är personalen ofta de närmaste vuxna, och en snabb flytt kan bryta skolgång och relationer. Ivo har också fått kritik för stängningar som visat sig vara misstag, som Ramnås hvb som inte får öppna igen.",
+   "title": "Stökig men normal nyårsnatt, radhus brann och fyrverkerier anmäldes",
+   "what": "En kraftig radhusbrand och hundratals fall av misstänkt brottslig användning av fyrverkerier präglade nyårsnatten. Polisen i Stockholm beskriver ett firande med fylleri och misshandel.",
+   "means": "Polisen har fått flera anmälningar om vållande till kroppsskada, och framför allt om brott mot ordningslagen. Den reglerar bland annat var och när man får skjuta fyrverkerier. Polisen kallar ändå natten normal för en nyårsnatt, vilket säger något om hur mycket som brukar hända.",
    "timeline": [
     {
-     "d": "Senare år",
-     "t": "Ivo stänger många hvb-hem"
-    },
-    {
-     "d": "Dec 2026",
-     "t": "Ramnås hvb får inte öppna trots misstag"
-    },
-    {
-     "d": "I dag",
-     "t": "DN låter de unga berätta"
-    }
-   ],
-   "img": "https://static.bonniernews.se/ba/2052ab11-bab0-4f99-9b1e-3dc51784fb2c.jpeg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/de-kastades-ut-nar-ivo-stangde-hvb-hemmen-allt-rasade/"
-    },
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/sverige/ivo-angrade-stangning-av-hvb-far-anda-inte-oppna-eftersom-det-varit-stangt/"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "IS-krigare halshögg 34 kristna i norra Moçambique",
-   "what": "Beväpnade män förde bort ett femtiotal män från en gudstjänst före jul i provinsen Niassa. 34 hittades halshuggna, och flera saknas fortfarande.",
-   "means": "Islamistiska upproret började 2017 i grannprovinsen Cabo Delgado och har drivit hundratusentals på flykt. Att det nu når Niassa visar att det sprider sig. Kyrkoledare säger att flera kyrkor har anfallits de senaste veckorna. Upproret har också stoppat ett av Afrikas största gasprojekt.",
-   "timeline": [
-    {
-     "d": "2017",
-     "t": "Upproret börjar i Cabo Delgado"
-    },
-    {
-     "d": "2021",
-     "t": "Anfall på Palma stoppar gasprojekt"
-    },
-    {
-     "d": "Före jul",
-     "t": "34 halshuggna efter kyrkanfall"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-mozambique-1-gbtz/31int-mozambique-1-gbtz-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html"
-    },
-    {
-     "name": "The Defense Post",
-     "url": "https://thedefensepost.com/2026/12/29/mozambique-worshippers-beheaded-niassa/"
-    }
-   ]
-  },
-  {
-   "theme": "Samhälle",
-   "title": "Ryssar ”recenserar kaffe” och visar förfallet, Kreml låter det vara",
-   "what": "Klipp där ryssar recenserar kaffe men visar sin slitna stad har setts av miljoner. Kremls censur har inte ingripit.",
-   "means": "Klippen pekar på förfall i eftersatta regioner utan att angripa Putin eller kriget. FOI:s Carolina Vendil Pallin säger till DN att makten tolererar att lite av folkets ilska pyser ut, eftersom det lindrar trycket. Samtidigt är kritik av kriget straffbar, och flera plattformar är blockerade eller strypta.",
-   "timeline": [
-    {
-     "d": "2022",
-     "t": "Kritik mot kriget blir straffbar"
-    },
-    {
-     "d": "2024",
-     "t": "Youtube stryps i Ryssland"
-    },
-    {
-     "d": "Dec 2026",
-     "t": "Kaffeklippen sprids i miljoner"
-    }
-   ],
-   "img": "https://static.bonniernews.se/cfcdn-screen9/img/z/U/zUfsMqj507qg1n7ZIXHEGw_image/image.jpg?io=1&width=1000",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/kreml-tolererar-kafferevolten-lindrar-trycket/"
-    },
-    {
-     "name": "Kursiv",
-     "url": "https://kz.kursiv.media/en/2026-12-25/engk-yeri-coffee-reviews-become-protest-trend-in-russia-as-users-spotlight-urban-decay/"
-    }
-   ]
-  },
-  {
-   "theme": "Världen",
-   "title": "Netanyahu vägrar flytta, nya premiärministern bor på hotell",
-   "what": "Benjamin Netanyahu har inte flyttat ut ur premiärministerns bostad i Jerusalem. Hans efterträdare Gadi Eisenkot får bo på hotell så länge.",
-   "means": "Netanyahus sida säger att han stannar tills säkerhetsarbetet vid hans privata hem är klart. För kritikerna är det ännu ett tecken på att han inte accepterar förlusten. Det följer på protester som han själv kallat till mot den nya regeringen. Netanyahu var premiärminister i sammanlagt över 18 år.",
-   "timeline": [
-    {
-     "d": "1996",
-     "t": "Netanyahu premiärminister första gången"
-    },
-    {
-     "d": "10 dec",
-     "t": "Eisenkot tar över efter förtroendevotum"
-    },
-    {
-     "d": "Nu",
-     "t": "Netanyahu bor kvar, Eisenkot på hotell"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Israel-Residence-01-cwzt/31int-Israel-Residence-01-cwzt-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://scmp.com/news/world/middle-east/article/3379854/israels-eisenkot-staying-hotel-netanyahu-refuses-leave-pms-residence"
-    }
-   ]
-  },
-  {
-   "theme": "Ekonomi",
-   "title": "Australiens ekonomi tappar fart, rädslan för recession växer",
-   "what": "Envis inflation, höga räntor och fallande bostadspriser pressar företag och hushåll i Australien. Flera bedömare tror på en lätt recession 2027.",
-   "means": "Australien är känt för att ha klarat sig undan recession i nästan 30 år, fram till pandemin. Nu är centralbankens ränta den högsta sedan 2008, och många hushåll har lån med rörlig ränta som slår igenom direkt. När bostadspriserna faller känner sig folk fattigare och handlar mindre.",
-   "timeline": [
-    {
-     "d": "1991",
-     "t": "Senaste recessionen före pandemin"
-    },
-    {
-     "d": "2020",
-     "t": "Pandemin ger recession efter 29 år"
-    },
-    {
-     "d": "2026",
-     "t": "Räntan högst sedan 2008"
-    }
-   ],
-   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/Biz-Oz-Economy-01-jkpv/Biz-Oz-Economy-01-jkpv-mediumSquareAt3X.jpg",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html"
-    },
-    {
-     "name": "SBS News",
-     "url": "https://www.sbs.com.au/news/article/could-australias-housing-downturn-push-the-economy-into-recession/lxuxjoaaw"
-    }
-   ]
-  },
-  {
-   "theme": "Musik",
-   "title": "Louie Pérez är död, han var med och grundade Los Lobos",
-   "what": "Louie Pérez, trummis och låtskrivare i Los Lobos, har dött, 73 år gammal. Bandets version av ”La Bamba” gick till topps 1987.",
-   "means": "Los Lobos bildades av skolkamrater i östra Los Angeles och blandade rock med mexikansk folkmusik. Pérez skrev många av texterna, bland annat ”Will the Wolf Survive?”. ”La Bamba” spelades in till filmen om Ritchie Valens och gav bandet en världspublik. De vann fyra Grammy och blev en röst för mexikanska amerikaner.",
-   "timeline": [
-    {
-     "d": "1973",
-     "t": "Los Lobos bildas i östra Los Angeles"
-    },
-    {
-     "d": "1987",
-     "t": "”La Bamba” blir etta"
+     "d": "2019",
+     "t": "Raketer med styrpinne förbjuds för privatpersoner"
     },
     {
      "d": "I går",
-     "t": "Louie Pérez död, 73 år"
+     "t": "Sverige firar in 2027"
+    },
+    {
+     "d": "I natt",
+     "t": "Radhusbrand och hundratals anmälningar"
     }
    ],
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-perez/31xp-perez-mediumSquareAt3X.jpg",
+   "img": "https://static.bonniernews.se/ba/552eb7b8-789e-49fb-8f33-3dc70f648714.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sverige/stokig-och-normal-nyarsnatt-i-sverige/"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Panamas förre president Martinelli döms till tio år för mutor",
+   "what": "Ricardo Martinelli, Panamas president 2009 till 2014, har dömts till tio års fängelse i Odebrechtmålet. Han och tio andra, bland dem tre förre ministrar, fälldes.",
+   "means": "Det brasilianska byggbolaget Odebrecht erkände 2016 att det mutat politiker i stora delar av Latinamerika för att få offentliga kontrakt. Skandalen har fällt presidenter i flera länder. Martinelli var redan dömd för penningtvätt i ett annat mål, och hans två söner har suttit i fängelse i USA för mutor.",
+   "timeline": [
+    {
+     "d": "2016",
+     "t": "Odebrecht erkänner mutor i Latinamerika"
+    },
+    {
+     "d": "2023",
+     "t": "Martinelli döms för penningtvätt"
+    },
+    {
+     "d": "30 dec",
+     "t": "Tio års fängelse i Odebrechtmålet"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-panama-president-wtzf/31int-panama-president-wtzf-mediumSquareAt3X.jpg",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html"
+     "url": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html"
     },
     {
-     "name": "Billboard",
-     "url": "https://www.billboard.com/music/music-news/louie-perez-death-los-lobos-1236415855/"
+     "name": "La Estrella de Panamá",
+     "url": "https://www.laestrella.com.pa/panama/nacional/jueza-condena-a-ricardo-martinelli-a-120-meses-de-prision-en-el-caso-odebrecht-IO28266853"
+    }
+   ]
+  },
+  {
+   "theme": "Böcker",
+   "title": "Därför läser världen Japans kvinnliga författare",
+   "what": "Japansk litteratur har fått ett nytt internationellt genombrott, och det är kvinnliga författare som leder. DN:s Anna Westphalen reste till Tokyo för att förstå varför.",
+   "means": "Länge var Haruki Murakami nästan ensam om att stå för Japan i västerländska bokhandlar. Nu säljer romaner om ensamhet, olyckliga äktenskap och udda vardag, ibland med talande djur, i stora upplagor. Förlagen satsar mer på översättningar, och fler läsare söker sig till berättelser utanför den engelskspråkiga världen.",
+   "timeline": [
+    {
+     "d": "2016",
+     "t": "Murata vinner Akutagawapriset med Konbini ningen"
+    },
+    {
+     "d": "2024",
+     "t": "Yuzukis Butter blir storsäljare i Storbritannien"
+    },
+    {
+     "d": "I dag",
+     "t": "DN reser till Tokyo för att förstå vågen"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/b4cc4989-8bf1-48b7-8a10-13f26eb1d6ba.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/kultur/darfor-har-varlden-foralskat-sig-i-japans-kvinnliga-forfattare/"
+    },
+    {
+     "name": "Prospect",
+     "url": "https://prospectmagazine.co.uk/culture/books/70469/rising-sun-why-japanese-fiction-is-booming-in-the-west-sayaka-murata-yu-miri-mieko-kawakami-uketsu"
+    }
+   ]
+  },
+  {
+   "theme": "Världen",
+   "title": "Ukrainas drönarfabriker anställer manikyrister",
+   "what": "Ukrainas snabbt växande försvarsindustri vill anställa fler kvinnor. Skönhetsterapeuter med fingerfärdighet har visat sig passa bra för att bygga drönare.",
+   "means": "Drönare har blivit krigets viktigaste vapen, och Ukraina bygger dem i stor skala i egna fabriker. Samtidigt är många män vid fronten, så industrin saknar folk. Att montera små komponenter kräver samma precision som att göra naglar, och många kvinnor har bytt yrke mitt i kriget.",
+   "timeline": [
+    {
+     "d": "Feb 2022",
+     "t": "Ryssland invaderar hela Ukraina"
+    },
+    {
+     "d": "2024",
+     "t": "Ukraina får ett eget truppslag för drönare"
+    },
+    {
+     "d": "I dag",
+     "t": "Fabriker lockar skönhetsterapeuter"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/23/multimedia/00int-ukraine-manicurists-02-fgkb/00int-ukraine-manicurists-02-fgkb-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html"
+    }
+   ]
+  },
+  {
+   "theme": "Teknik",
+   "title": "Metas AI-chef ber om ursäkt för att ha kallat människor dumma",
+   "what": "Alexandr Wang, som leder Metas AI-satsning, ber om ursäkt efter en läckt inspelning. Där använde han ett skällsord om människor och sa att AI ska ersätta dem.",
+   "means": "Wang, 29 år, talade vid ett slutet möte för grundare i somras. Nu kallar han sitt språk dumt och fel. Han är en av de mäktigaste personerna i AI-branschen, och orden väcker frågan om hur teknikföretagen egentligen ser på de människor vars jobb de vill automatisera.",
+   "timeline": [
+    {
+     "d": "Juni 2025",
+     "t": "Meta köper in sig i Scale AI, Wang blir chef"
+    },
+    {
+     "d": "Sommaren",
+     "t": "Wang talar vid ett slutet möte"
+    },
+    {
+     "d": "30 dec",
+     "t": "Inspelningen läcker, Wang ber om ursäkt"
+    }
+   ],
+   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31SCI-WANG-MEMO-jlgf/31SCI-WANG-MEMO-jlgf-mediumSquareAt3X.jpg",
+   "debate": {
+    "q": "Kommer AI snart att slå ut många kontorsjobb?",
+    "for": {
+     "t": "Anthropics vd Dario Amodei varnar för att AI kan ta bort hälften av alla instegsjobb för tjänstemän inom fem år, och att arbetslösheten kan stiga kraftigt om samhället inte förbereder sig.",
+     "src": {
+      "name": "Axios",
+      "url": "https://www.axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic"
+     }
+    },
+    "against": {
+     "t": "Forskare vid Yale Budget Lab har inte hittat någon tydlig förändring på arbetsmarknaden sedan ChatGPT kom. Tidigare teknikskiften tog årtionden, och nya jobb uppstod när gamla försvann.",
+     "src": {
+      "name": "The Register",
+      "url": "https://www.theregister.com/2025/10/01/ai_isnt_taking_people_jobs/"
+     }
+    }
+   },
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html"
+    },
+    {
+     "name": "Fast Company",
+     "url": "https://fastcompany.com/91664614/meta-slur-apology-alexandr-wang"
     }
    ]
   },
   {
    "theme": "Sport",
-   "title": "Tour de Ski startar i dag, Svahn och Karlsson väntas slåss",
-   "what": "Tour de Ski tidigarelades till nyårsdagen på grund av hårda vindar i franska Les Rousses. Svenska damerna har dominerat världscupen.",
-   "means": "Touren är en serie lopp på några dagar där tiderna läggs ihop. Den avslutas som vanligt med en klättring uppför en alpinbacke i Italien. Förre landslagschefen Anders Byström tror på en kamp mellan Linn Svahn och Frida Karlsson om totalsegern. Den ger också en fingervisning inför skid-VM i Falun i vinter.",
+   "title": "Dahlqvist vann Tour de Skis första sprint, Svahn tvåa",
+   "what": "Maja Dahlqvist vann den klassiska sprinten i Les Rousses i Frankrike, före Linn Svahn. Premiären flyttades fram på grund av hårda vindar.",
+   "means": "Tour de Ski är en serie lopp under nyårshelgen där alla tider läggs ihop, och den räknas som en av säsongens största tävlingar. Svenska damer har dominerat världscupen i vinter. Dahlqvist sa själv att hon var förvånad över att vinna i det svåra vädret, och Tour de Ski fortsätter nu i flera dagar.",
    "timeline": [
     {
-     "d": "2007",
-     "t": "Första Tour de Ski avgörs"
+     "d": "2006",
+     "t": "Första Tour de Ski körs"
     },
     {
-     "d": "2008",
-     "t": "Charlotte Kalla först svensk att vinna"
+     "d": "Mars 2026",
+     "t": "Dahlqvist vinner sprintvärldscupen"
     },
     {
      "d": "I dag",
-     "t": "Start i Les Rousses, Frankrike"
+     "t": "Svensk dubbelseger i premiären"
     }
    ],
-   "img": "https://static.bonniernews.se/ba/c761e22b-7204-4392-91c1-3c9abe5383da.jpeg?io=1&width=1000",
+   "img": "https://static.bonniernews.se/ba/49ff2673-8948-4346-b4c6-ce6f9de50bb5.jpeg?io=1&width=1000",
    "sources": [
     {
-     "name": "DN",
-     "url": "https://www.dn.se/sport/tour-de-ski-blir-en-maktdemonstration-av-sverige/"
+     "name": "Corren",
+     "url": "https://www.corren.se/sport/skidor/artikel/dahlqvist-vinner-sprinten-i-vaderkaoset-forvanad/jn3y962r"
     },
     {
      "name": "DN",
-     "url": "https://www.dn.se/sport/nytt-land-men-samma-klattring-guide-till-tour-de-ski/"
+     "url": "https://www.dn.se/sport/efter-vaderkaoset-tour-de-ski-flyttas/"
+    }
+   ]
+  },
+  {
+   "theme": "Samhälle",
+   "title": "Sveriges äldste väktare är 81 och vill inte sluta",
+   "what": "Houshang Saghai är 81 år och jobbar fortfarande som väktare. Barnen har erbjudit sig att betala hans lön om han slutar, men han vägrar.",
+   "means": "– Jobbet gör att jag känner mig levande, säger han till DN. Sverige vill att folk ska jobba längre, och pensionsåldrarna höjs steg för steg. Men många äldre har svårt att få jobb. Saghai vill ge tillbaka till landet, och hans historia visar glappet mellan politikens mål och arbetsmarknaden.",
+   "timeline": [
+    {
+     "d": "2020",
+     "t": "Lägsta ålder för pension höjs till 62"
+    },
+    {
+     "d": "2026",
+     "t": "Riktåldern för pension blir 67"
+    },
+    {
+     "d": "I dag",
+     "t": "Saghai, 81, jobbar vidare"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/a2524f5e-1838-49e7-827a-5668bf4cabf4.jpeg?io=1&width=1000",
+   "debate": {
+    "q": "Ska pensionsåldern fortsätta höjas när vi lever längre?",
+    "for": {
+     "t": "Regeringen och pensionsgruppen har knutit riktåldern till medellivslängden. Tanken är att pensionerna annars sjunker när fler år ska delas på samma pengar, och att fler äldre i arbete stärker ekonomin.",
+     "src": {
+      "name": "Regeringen",
+      "url": "https://regeringen.se/pressmeddelanden/2026/05/riktaldern-for-pension-2032-faststalld-till-67-ar/"
+     }
+    },
+    "against": {
+     "t": "LO vill höja pensionerna, inte pensionsåldern. Facket menar att många med tunga jobb inte orkar arbeta längre och att höjda åldrar slår hårdast mot dem, medan de med lätta jobb klarar sig.",
+     "src": {
+      "name": "LO",
+      "url": "https://www.lo.se/media/x3ipdv3o/hoj_pensionen_inte_pensionsaldern_kortrapport.pdf"
+     }
+    }
+   },
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sverige/mannen-som-aldrig-slutar-arbeta/"
+    }
+   ]
+  },
+  {
+   "theme": "Sport",
+   "title": "Juniorkronorna föll mot USA, möter Tjeckien i kvartsfinalen",
+   "what": "Sverige förlorade sista gruppmatchen i junior-VM mot USA med 6–2. Nu väntar en tuff kvartsfinal mot Tjeckien.",
+   "means": "Sverige är regerande mästare men har förlorat både mot Finland och USA i gruppen. USA avgjorde i andra perioden. Forwarden Casper Juustovaara Karlsson säger att laget tappade tålamodet. Tjeckien blev tvåa i sin grupp efter att ha förlorat gruppfinalen mot Kanada.",
+   "timeline": [
+    {
+     "d": "Jan 2026",
+     "t": "Sverige vinner junior-VM"
+    },
+    {
+     "d": "26 dec",
+     "t": "Premiärförlust mot Finland med 5–2"
+    },
+    {
+     "d": "I natt",
+     "t": "Förlust mot USA med 6–2"
+    }
+   ],
+   "img": "https://static.bonniernews.se/ba/42faacb0-12d6-414b-93bb-051cfa595493.jpeg?io=1&width=1000",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sport/mardromsperiod-ger-sverige-tuff-kvartsfinal-i-jvm/"
+    },
+    {
+     "name": "DN",
+     "url": "https://www.dn.se/sport/tuff-kvartsfinal-mot-tjeckien-vantar-for-sverige/"
     }
    ]
   },
   {
    "theme": "Fotboll",
-   "title": "Leeds krossade Hull med 5–0 och är fyra i Premier League",
-   "what": "Leeds avslutade 2026 med 5–0 borta mot Hull och gick upp på fjärde plats. The Athletic förklarar varför laget är så svårt att försvara sig mot.",
-   "means": "Tränaren Daniel Farkes spelare på högerkanten byter hela tiden plats med varandra. Det drar med sig försvararna och öppnar ytor för andra. Leeds kom tillbaka till Premier League 2025 och ses nu som ett av ligans roligaste lag att titta på. Farke håller ändå lugnet när laget jagar en Europaplats.",
+   "title": "Panel: United skulle inte ha fått straffen mot Arsenal",
+   "what": "Premier Leagues panel för domsluten säger att Manchester United fick en felaktig straff mot Arsenal. Men VAR gjorde rätt som inte ingrep.",
+   "means": "Domaren menade att Gabriel drog ned Harry Maguire i straffområdet. Arsenal vann ändå matchen med 3–2 den 20 december. VAR ska bara ingripa vid uppenbara fel, och panelen ansåg att det här inte var ett sådant. Mikel Arteta sa direkt efter matchen att det aldrig var straff.",
    "timeline": [
     {
-     "d": "2023",
-     "t": "Leeds åker ur, Farke tar över"
+     "d": "20 dec",
+     "t": "Arsenal slår United med 3–2"
     },
     {
-     "d": "2025",
-     "t": "Tillbaka i Premier League"
+     "d": "Samma dag",
+     "t": "Arteta: ”Aldrig straff”"
     },
     {
-     "d": "29 dec",
-     "t": "5–0 mot Hull, fyra i tabellen"
+     "d": "31 dec",
+     "t": "Panelen ger Arteta rätt"
     }
    ],
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30083738/GettyImages-2312164029-scaled.jpg",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/22060631/GettyImages-2310188931-scaled.jpg",
    "sources": [
     {
      "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7898279/2027/01/01/leeds-rotations-tactics-justin-bogle/"
+     "url": "https://www.nytimes.com/athletic/7900476/2026/12/31/harry-maguire-penalty-arsenal-manchester-united/"
     },
     {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13626737/hull-city-0-5-leeds-daniel-farkes-side-score-five-in-dominant-derby-display-to-move-fourth-in-premier-league"
+     "name": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/50928275/man-united-harry-maguire-arsenal-penalty"
     }
    ]
   },
   {
-   "theme": "Kultur",
-   "title": "Nyårsklockan på Skansen är en sorgedikt om en död vän",
-   "what": "I natt läste Gustaf Hammarsten ”Nyårsklockan” på Skansen. Dikten är skriven av engelsmannen Alfred Tennyson och ingår i ett långt sorgepoem.",
-   "means": "Tennysons vän Arthur Hallam dog plötsligt 1833, bara 22 år gammal. Under sjutton år skrev Tennyson dikter om sorgen, som samlades i In Memoriam. ”Ring Out, Wild Bells” är en av dem: klockorna ska ringa ut det gamla och ringa in det nya. På svenska, översatt av Edvard Fredin, blev den en nyårstradition.",
+   "theme": "Vetenskap",
+   "title": "Året då AI förändrade matematiken för alltid",
+   "what": "Quanta sammanfattar matematikens år i en video. Den hade svårt att hinna med alla nya bevis som tagits fram med hjälp av AI.",
+   "means": "Matematik har länge setts som det sista området där maskiner skulle kunna mäta sig med människor. Under 2026 har AI bidragit till att lösa öppna problem och till och med delvis ett av millennieproblemen. Tidskriften Science kallar det årets genombrott. Frågan nu är vad en matematiker ska göra när maskinen hittar beviset.",
    "timeline": [
     {
-     "d": "1833",
-     "t": "Arthur Hallam dör, 22 år gammal"
+     "d": "April 2026",
+     "t": "Quanta: AI-revolutionen i matematiken är här"
     },
     {
-     "d": "1850",
-     "t": "In Memoriam ges ut"
+     "d": "Dec 2026",
+     "t": "AI löser delvis Yang–Mills-problemet"
     },
     {
-     "d": "I natt",
-     "t": "Hammarsten läser på Skansen"
+     "d": "Dec 2026",
+     "t": "Science utser AI i matematik till årets genombrott"
     }
    ],
-   "img": "https://static.bonniernews.se/cfcdn-screen9/img/Q/H/QHq1ei6dYGannTW08xQEIQ_image/image.jpg?io=1&width=1000",
+   "img": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Default.webp",
    "sources": [
     {
-     "name": "DN",
-     "url": "https://www.dn.se/varlden/nu-borjar-det-nya-aret-firanden-runt-om-i-varlden/"
+     "name": "Quanta Magazine",
+     "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/"
     },
     {
-     "name": "Skansen",
-     "url": "https://www.skansen.se/aktuellt/gustaf-hammarsten-ringer-in-det-nya-aret-pa-skansen/"
-    },
-    {
-     "name": "Svenskt översättarlexikon",
-     "url": "https://litteraturbanken.se/oversattarlexikon/artiklar/Edvard_Fredin"
+     "name": "Science",
+     "url": "https://www.science.org/content/article/breakthrough-2026"
     }
    ]
   }
  ],
  "quiz": [
   {
-   "q": "Vem får aldrig lagligt köpa tobak i Storbritannien?",
+   "q": "Vem vann sprinten när Tour de Ski startade på nyårsdagen?",
    "a": [
-    "Alla under 21 år",
-    "De födda 2009 eller senare",
-    "Alla som slutat röka"
+    "Linn Svahn",
+    "Maja Dahlqvist",
+    "Frida Karlsson"
    ],
    "r": 1
   },
   {
-   "q": "Varför gav Tennyson ut dikterna i In Memoriam?",
+   "q": "Vad misstänks nordkoreanen som greps i Kambodja för?",
    "a": [
-    "Han sörjde sin vän Arthur Hallam",
-    "Han firade drottningens kröning",
-    "Han skrev för en nyårsfest"
-   ],
-   "r": 0
-  },
-  {
-   "q": "Varför låter Kreml kaffeklippen vara, enligt FOI?",
-   "a": [
-    "De hyllar kriget",
-    "De syns bara utomlands",
-    "De lindrar trycket från ilskan"
+    "Spionage mot Sydkorea",
+    "Vapensmuggling till Ryssland",
+    "Kryptobrott för 1,2 miljarder dollar"
    ],
    "r": 2
+  },
+  {
+   "q": "Varför vill Ukrainas drönarfabriker anställa manikyrister?",
+   "a": [
+    "De har god fingerfärdighet",
+    "De kan kemi",
+    "De har egna verkstäder"
+   ],
+   "r": 0
   }
  ]
 }
