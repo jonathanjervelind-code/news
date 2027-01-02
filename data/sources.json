@@ -1,10 +1,10 @@
 {
- "fetched": "2027-01-01T22:13:52Z",
+ "fetched": "2027-01-02T05:13:25Z",
  "report": {
-  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 18,
-  "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 51,
+  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": 13,
+  "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": 62,
   "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml": 20,
-  "https://www.dn.se/rss/": 113,
+  "https://www.dn.se/rss/": 114,
   "https://www.nytimes.com/athletic/rss/news/": 24,
   "https://www.theguardian.com/news/series/the-long-read/rss": 20,
   "https://www.quantamagazine.org/feed/": 5
@@ -13,42 +13,62 @@
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
-   "link": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html",
-   "desc": "The tornado, part of the powerful storm system that is drenching Southern California, lifted the trailer and left it in a broken heap 60 feet away.",
-   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01nat-tornado-trailer-glkw/01nat-tornado-trailer-glkw-mediumSquareAt3X.jpg",
-   "t": 1798811302000,
-   "theme": "USA"
+   "title": "Facing a New Political Order, Trump Shows That He Can Still Set the Agenda",
+   "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html",
+   "desc": "Missiles began falling on Iran roughly 36 hours before a new Democratic Congress takes over on Capitol Hill, setting the stage for a clash over who is really in charge in Washington for the next two years.",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01dc-trump-wqft/01dc-trump-wqft-mediumSquareAt3X.jpg",
+   "t": 1798857549000,
+   "theme": "Politik"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "California Storm Photos: See How the Rain and Flooding Have Impacted Travel and Businesses",
-   "link": "https://www.nytimes.com/2026/12/30/weather/california-storm-flooding-photos.html",
-   "desc": "People up and down the state are facing days of heavy rain and snow.",
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-calstorm-visuals-05-bvtm/30wea-calstorm-visuals-05-bvtm-mediumSquareAt3X.jpg",
-   "t": 1798840226000,
+   "title": "Trump Declassifies Sensitive Intelligence on Iran",
+   "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
+   "desc": "The White House plans to detail some of the material on Saturday as the president seeks to justify renewing the war.",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01dc-intel-iran/01dc-intel-iran-mediumSquareAt3X.jpg",
+   "t": 1798857840000,
+   "theme": "Politik"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Congressional Democrats Vow to Curb Trump’s Use of Military Force",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
+   "desc": "“The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in,” Senator Chuck Schumer said in a statement.",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-live-congress-reax-fwgb/01iran-blog-live-congress-reax-fwgb-mediumSquareAt3X.jpg",
+   "t": 1798861039000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "The Los Angeles Flood Control System Confronts a Deluge",
+   "link": "https://www.nytimes.com/2027/01/01/weather/los-angeles-flood-control-dams.html",
+   "desc": "The system can hold vast amounts, and what it cannot is channeled to the aquifer.",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01calif-storms-live-dams-ghbv/01calif-storms-live-dams-ghbv-mediumSquareAt3X.jpg",
+   "t": 1798861505000,
    "theme": ""
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-   "desc": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
-   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01Iran-talks-lwgj/01Iran-talks-lwgj-mediumSquareAt3X.jpg",
-   "t": 1798834287000,
-   "theme": "Världen"
+   "title": "Storm Brings Fresh Devastation to Altadena, Hit Hard by Wildfires",
+   "link": "https://www.nytimes.com/2027/01/01/weather/california-floods-fire-altadena.html",
+   "desc": "After half of the area’s homes were razed by fire, torrential rains and a tornado tore through the area and turned construction sites into mud.",
+   "img": "https://static01.nyt.com/images/2027/01/02/multimedia/01calif-storms-live-altadena1/01calif-storms-live-altadena1-mediumSquareAt3X.jpg",
+   "t": 1798858603000,
+   "theme": ""
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
-   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
-   "desc": "Missile and drone attacks by the Houthi militia of Yemen have killed and wounded dozens of people in Riyadh, and left scars on towers. Life, by necessity, goes on.",
-   "img": "https://static01.nyt.com/images/2026/12/20/multimedia/00int-riyadh-dispatch01-photo-pwmg/00int-riyadh-dispatch01-photo-pwmg-mediumSquareAt3X.jpg",
-   "t": 1798798126000,
-   "theme": "Världen"
+   "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+   "link": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+   "desc": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01xp-jet-blue/01xp-jet-blue-mediumSquareAt3X.jpg",
+   "t": 1798859606000,
+   "theme": "USA"
   },
   {
    "feed": "nyt",
@@ -67,77 +87,17 @@
    "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
    "desc": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
    "img": "https://static01.nyt.com/images/2027/02/01/multimedia/01int-canada-carney-tariffs-lvtk/01int-canada-carney-tariffs-lvtk-mediumSquareAt3X.jpg",
-   "t": 1798838906000,
+   "t": 1798838907000,
    "theme": "Världen"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate",
-   "link": "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html",
-   "desc": "G.O.P. lawmakers are in a difficult spot, caught between energized Democrats and a president who proposes cutting deals while threatening vetoes.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31DC-Repubs-zbqv/31DC-Repubs-zbqv-mediumSquareAt3X.jpg",
-   "t": 1798797693000,
-   "theme": "USA"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "The Coming Collision Between Congress’s Wish List and Social Security",
-   "link": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
-   "desc": "Incoming Democrats have lots of ambitious ideas for expanding health care. Enacting them will be tough without squeezing the elderly.",
-   "img": "https://static01.nyt.com/images/2027/01/03/business/03entitlement-puzzle-illo/03entitlement-puzzle-illo-mediumSquareAt3X.jpg",
-   "t": 1798797645000,
-   "theme": "Ekonomi"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "How One Democrat Overcame Attacks on Transgender Issues",
-   "link": "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html",
-   "desc": "In 2024, Sherrod Brown of Ohio lost his Senate seat amid a barrage of ads assailing his support for trans rights. In 2026, he found a new approach.",
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30pol-trans-mcvw/30pol-trans-mcvw-mediumSquareAt3X.jpg",
-   "t": 1798821206000,
-   "theme": "Politik"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Applying for Disaster Aid Will Be Easier in 2027",
-   "link": "https://www.nytimes.com/2027/01/01/climate/disaster-aid-applications-fema.html",
-   "desc": "Congress stopped short of approving any major changes to the Federal Emergency Management Agency. But it did take steps to help disaster survivors access help.",
-   "img": "https://static01.nyt.com/images/2026/01/01/multimedia/01cli-disaster-aid-flbp/01cli-disaster-aid-flbp-mediumSquareAt3X.jpg",
-   "t": 1798797681000,
-   "theme": "Klimat"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Texas Attorney General Nathan Johnson Takes Aim at GOP Policies",
-   "link": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html",
-   "desc": "Nathan Johnson, the first Democrat to hold the office in a generation, said he won’t enforce a classroom Ten Commandments mandate and move against restrictions on travel for abortions.",
-   "img": "https://static01.nyt.com/images/2026/01/01/multimedia/01nat-tx-ag-interview-1-plcw/01nat-tx-ag-interview-1-plcw-mediumSquareAt3X.jpg",
-   "t": 1798827309000,
-   "theme": "USA"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Mamdani Ran on Big Promises. How Has He Done So Far?",
-   "link": "https://www.nytimes.com/2027/01/01/nyregion/mamdani-campaign-promises-report-card.html",
-   "desc": "Mayor Zohran Mamdani vowed to make “relentless improvement” in New Yorkers’ lives as mayor. He has made good on some campaign promises but has abandoned others.",
-   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/mamdani-promises-top-tbgv/mamdani-promises-top-tbgv-mediumSquareAt3X.jpg",
-   "t": 1798822485000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Diet Pills, Pets and Jet Skis: New U.S. Laws Taking Effect on Jan. 1",
-   "link": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html",
-   "desc": "On Friday, the New Year ushered in hundreds of new laws that took effect around the country. Here are some of the laws to know.",
-   "img": "https://static01.nyt.com/images/2026/01/01/multimedia/01nat-new-laws-wvtz/01nat-new-laws-wvtz-mediumSquareAt3X.jpg",
-   "t": 1798829187000,
+   "title": "Stewart Brand, Creator of the ‘Whole Earth Catalog,’ Has Died",
+   "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+   "desc": "A counterculture guru whose compendium for hippies won a National Book Award, he became an early champion of personal computers and the internet. He was 88.",
+   "img": "",
+   "t": 1798861128000,
    "theme": "USA"
   },
   {
@@ -147,37 +107,27 @@
    "link": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
    "desc": "The alarming consequences of offloading our cognitive tasks to machines.",
    "img": "https://static01.nyt.com/images/2027/01/10/magazine/10mag-Brain-01/10mag-Brain-01-mediumSquareAt3X.jpg",
-   "t": 1798797625000,
+   "t": 1798843676000,
    "theme": ""
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
-   "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
-   "desc": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
-   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-india-avalanche-4-kbfm/01int-india-avalanche-4-kbfm-mediumSquareAt3X.jpg",
-   "t": 1798835115000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "America Is Souring on Gambling. Democrats Stand to Gain.",
-   "link": "https://www.nytimes.com/2026/12/30/opinion/gambling-backlash-democrats-trump.html",
-   "desc": "This should be a Republican issue.",
-   "img": "https://static01.nyt.com/images/2026/12/30/opinion/30Schmitz-first/30Schmitz-first-mediumSquareAt3X.jpg",
-   "t": 1798661947000,
+   "title": "Trump’s War With Iran Has Weakened America",
+   "link": "https://www.nytimes.com/2026/04/12/opinion/trump-iran-war-incompetence-america.html",
+   "desc": "The president should at long last recognize the ineptitude of his impulsive, go-it-alone approach.",
+   "img": "https://static01.nyt.com/images/2026/04/12/multimedia/12iran-editorial-vpqw/12iran-editorial-vpqw-mediumSquareAt3X.jpg",
+   "t": 1798847875000,
    "theme": ""
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "How Democrats Can Form a Lasting Governing Majority",
-   "link": "https://www.nytimes.com/2027/01/01/opinion/democrats-roadmap-majority.html",
-   "desc": "The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.",
+   "title": "Chinese E.V.s Are Sleek, Cheap and Fuel-Efficient. Why Did Trump Just Ban Them?",
+   "link": "https://www.nytimes.com/2027/01/01/opinion/china-evs-cars-us-trump-auto.html",
+   "desc": "Banning Chinese E.V.s will put Detroit further behind the curve.",
    "img": "",
-   "t": 1798824548000,
+   "t": 1798836596000,
    "theme": ""
   },
   {
@@ -207,7 +157,17 @@
    "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
    "desc": "The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
    "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-Lebanon-protests-kbmc/01int-Lebanon-protests-kbmc-mediumSquareAt3X.jpg",
-   "t": 1798828855000,
+   "t": 1798828856000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+   "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+   "desc": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-india-avalanche-4-kbfm/01int-india-avalanche-4-kbfm-mediumSquareAt3X.jpg",
+   "t": 1798835115000,
    "theme": "Världen"
   },
   {
@@ -217,7 +177,17 @@
    "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
    "desc": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had killed a number of Palestinian militants.",
    "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01Gaza-strikes-01-lmjc/01Gaza-strikes-01-lmjc-mediumSquareAt3X.jpg",
-   "t": 1798833617000,
+   "t": 1798846685000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+   "desc": "Missile and drone attacks by the Houthi militia of Yemen have killed and wounded dozens of people in Riyadh, and left scars on towers. Life, by necessity, goes on.",
+   "img": "https://static01.nyt.com/images/2026/12/20/multimedia/00int-riyadh-dispatch01-photo-pwmg/00int-riyadh-dispatch01-photo-pwmg-mediumSquareAt3X.jpg",
+   "t": 1798798126000,
    "theme": "Världen"
   },
   {
@@ -227,7 +197,7 @@
    "link": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
    "desc": "The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”",
    "img": "https://static01.nyt.com/images/2027/01/01/world/europe/01vid-pope-peace-day-cover-image/01vid-pope-peace-day-cover-image-mediumSquareAt3X.jpg",
-   "t": 1798835752000,
+   "t": 1798843647000,
    "theme": "Världen"
   },
   {
@@ -248,6 +218,16 @@
    "desc": "For three straight weeks, large demonstrations in Israel against the new government have descended into riots, with attacks on Arabs and clashes with the police.",
    "img": "https://static01.nyt.com/images/2026/12/31/multimedia/00int-Israel-protests-01-bwfc/00int-Israel-protests-01-bwfc-mediumSquareAt3X.jpg",
    "t": 1798797543000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+   "desc": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01Iran-talks-lwgj/01Iran-talks-lwgj-mediumSquareAt3X.jpg",
+   "t": 1798834287000,
    "theme": "Världen"
   },
   {
@@ -287,377 +267,477 @@
    "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
    "desc": "Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.",
    "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-counteroffensive-01-cjzm/30int-ukraine-counteroffensive-01-cjzm-mediumSquareAt3X.jpg",
-   "t": 1798731847000,
+   "t": 1798854811000,
    "theme": "Världen"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal",
-   "link": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html",
-   "desc": "Ricardo Martinelli, who governed Panama from 2009 to 2014, was convicted in a case stemming from the Odebrecht corruption scandal.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-panama-president-wtzf/31int-panama-president-wtzf-mediumSquareAt3X.jpg",
-   "t": 1798760025000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Islamic State Militants Behead 34 Catholics in Mozambique",
-   "link": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
-   "desc": "An insurgent group in the country’s north has carried out several attacks on churches in recent weeks, according to church leaders.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-mozambique-1-gbtz/31int-mozambique-1-gbtz-mediumSquareAt3X.jpg",
-   "t": 1798751422000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
-   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
-   "desc": "Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Israel-Residence-01-cwzt/31int-Israel-Residence-01-cwzt-mediumSquareAt3X.jpg",
-   "t": 1798740889000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
-   "link": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html",
-   "desc": "A politically weakened Chancellor Friedrich Merz used his New Year’s speech to call for patience and national pride.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-germany-merz-vplg/31int-germany-merz-vplg-mediumSquareAt3X.jpg",
-   "t": 1798732663000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "New Year’s 2027: Celebrations Around the World",
-   "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-   "desc": "See how people across the globe ushered in the new year.",
-   "img": "https://static01.nyt.com/images/2027/01/31/multimedia/31xp-new-years-eve-photos-blwg/31xp-new-years-eve-photos-blwg-mediumSquareAt3X.jpg",
-   "t": 1798793718000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
-   "link": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
-   "desc": "Eltayib Hassan, a cameraman, was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-sudan-strike-tzbp/31int-sudan-strike-tzbp-mediumSquareAt3X.jpg",
-   "t": 1798744688000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
-   "link": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
-   "desc": "At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-india-avalanche-jtgb/31int-india-avalanche-jtgb-mediumSquareAt3X.jpg",
-   "t": 1798747349000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-   "desc": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg",
-   "t": 1798729712000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Street Names and Numbers Are Coming to Rural Canadian Communities",
-   "link": "https://www.nytimes.com/2026/12/31/world/canada/rural-canada-street-names-numbers.html",
-   "desc": "In the Northwest Territories, small communities are adopting street names for the first time as they face pressure to modernize.",
-   "img": "https://static01.nyt.com/images/2026/12/11/multimedia/00xp-nameless-streets/00xp-nameless-streets-mediumSquareAt3X.jpg",
-   "t": 1798711264000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Tour Bus Crash in Turkey Kills at Least 23",
-   "link": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
-   "desc": "In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank. The vehicle had been traveling to Georgia for New Year’s.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-turkey-bus-fzvt/31int-turkey-bus-fzvt-mediumSquareAt3X.jpg",
-   "t": 1798722022000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
-   "link": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
-   "desc": "Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares.",
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30xp-airlines/30xp-airlines-mediumSquareAt3X.jpg",
-   "t": 1798718450000,
-   "theme": "USA"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-   "desc": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-iran-militaryplanning-01-pmbl/31int-iran-militaryplanning-01-pmbl-mediumSquareAt3X.jpg",
-   "t": 1798750263000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
-   "link": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html",
-   "desc": "The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies.",
-   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/31int-cuba-regime-01-mtcw/29int-cuba-military-01-mtcw-mediumSquareAt3X.jpg",
-   "t": 1798693280000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "‘The Quiet American’ Is Popular Again, Even if America Has Changed",
-   "link": "https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html",
-   "desc": "Readers in Vietnam and beyond are finding new lessons in Graham Greene’s novel about American intervention abroad. This time for a less innocent America.",
-   "img": "https://static01.nyt.com/images/2026/12/10/multimedia/00int-quiet-american-01-pvwc/00int-quiet-american-01-pvwc-mediumSquareAt3X.jpg",
-   "t": 1798748563000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Wildfire Was Rare in Highland Scotland. Now It’s Charred, and Scared.",
-   "link": "https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html",
-   "desc": "As climate change brings unfamiliar heat and drought to Britain, the carbon-rich peat that blankets parts of the Scottish Highlands is increasingly at risk.",
-   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-uk-scotland-wildfire-01-bckv/15int-uk-scotland-wildfire-01-bckv-mediumSquareAt3X.jpg",
-   "t": 1798693270000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Who’s in Charge in Cuba",
-   "link": "https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html",
-   "desc": "Our correspondent Jack Nicas explains the potential complications of regime change in Cuba.",
+   "title": "What I Saw at the Cuban Site Bombed by the U.S.",
+   "link": "https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html",
+   "desc": "Our reporter Jack Nicas visited the Cuban military complex hit by U.S. bombs. Here’s what he saw on the tour arranged by the Cuban military.",
    "img": "",
-   "t": 1798734937000,
+   "t": 1798863489000,
    "theme": ""
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Trump Considers Blocking Somalis From Sending Money Home",
-   "link": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
-   "desc": "President Trump announced plans to ban U.S. cash transfers to Somalia, arguing without evidence that the money benefited terrorists.",
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-somalia-1-zckg/30int-somalia-1-zckg-mediumSquareAt3X.jpg",
-   "t": 1798673098000,
+   "title": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
+   "desc": "The president said he did not know yet whether the strikes had killed the supreme leader and that economic sanctions would take too long to sway Iran. “I’m more of a kinetic” person, he said.",
+   "img": "https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-trump-interview/01iran-blog-trump-interview-mediumSquareAt3X.jpg",
+   "t": 1798860892000,
    "theme": "Världen"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "The Lives They Lived",
-   "link": "https://www.nytimes.com/2026/12/30/world/notable-deaths-2026-cuba-north-korea.html",
-   "desc": "Remembering six people we lost in 2026 who changed how we see, hear and live.",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-theworld-notable-promo/31int-theworld-notable-promo-mediumSquareAt3X.png",
-   "t": 1798695747000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
-   "link": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
-   "desc": "Officials denied that any data was stolen in a cyberattack that halted Ecuador’s ID and passport services. But amid a surge in A.I.-driven hacks, lawmakers and security firms raised alarms.",
-   "img": "https://static01.nyt.com/images/2026/12/28/world/28int-ecuador-cyberattack/28int-ecuador-cyberattack-mediumSquareAt3X.jpg",
-   "t": 1798669883000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
-   "link": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
-   "desc": "The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.",
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-uae-flydubai-hlmf/30int-uae-flydubai-hlmf-mediumSquareAt3X.jpg",
-   "t": 1798661108000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
-   "link": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
-   "desc": "The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil.",
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-turkey-s400-1-mzkv/30int-turkey-s400-1-mzkv-mediumSquareAt3X.jpg",
-   "t": 1798660782000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Award-Winning Australian Writer Denies Using A.I.",
-   "link": "https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html",
-   "desc": "Kailum Graves, who has won several literary awards this year, is under scrutiny for possible A.I. use in his writing. “I wrote my stories myself,” he said.",
-   "img": "https://static01.nyt.com/images/2026/12/30/world/30int-oz-writer-ai/30int-oz-writer-ai-mediumSquareAt3X.jpg",
-   "t": 1798638123000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93",
-   "link": "https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html",
-   "desc": "Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children. Her story inspired a film.",
-   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/30xp-philomena-lbqt-print1/30xp-philomena-lbqt-mediumSquareAt3X.jpg",
-   "t": 1798650040000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes",
-   "link": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
-   "desc": "Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?",
-   "img": "https://static01.nyt.com/images/2026/12/17/multimedia/int-portugal-drugs-promo/int-portugal-drugs-hzlb-mediumSquareAt3X.jpg",
-   "t": 1798635352000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
-   "link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
-   "desc": "A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-france-europe-01-cvfm/30int-france-europe-01-cvfm-mediumSquareAt3X-v2.jpg",
-   "t": 1798829799000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-   "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-   "desc": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-strikes-01-khgb/30int-ukraine-strikes-01-khgb-mediumSquareAt3X.jpg",
-   "t": 1798664830000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "How Dealers Hooked Australians on Opioids With Vapes as a Trojan Horse",
-   "link": "https://www.nytimes.com/2026/12/30/world/australia/sydney-opioid-marijuana-drug.html",
-   "desc": "In Sydney, an outbreak of tainted vape “juice,” sold as THC liquid, showed how easily the modern drug supply can be manipulated.",
-   "img": "https://static01.nyt.com/images/2026/12/18/multimedia/00int-oz-vapes-cbql/00int-oz-vapes-cbql-mediumSquareAt3X.jpg",
-   "t": 1798624807000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
-   "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
-   "desc": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
-   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-military-03-mtcw/29int-cuba-military-03-mtcw-mediumSquareAt3X.jpg",
-   "t": 1798637632000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
-   "link": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
-   "desc": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”",
-   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-nkorea-cuba-pqfm/30int-nkorea-cuba-pqfm-mediumSquareAt3X.jpg",
-   "t": 1798665928000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Long Before Castro, Dictators Ruled Cuba",
-   "link": "https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html",
-   "desc": "The U.S. strike on Cuba was celebrated by some Cuban Americans who recalled a time before the rise of the Communist government. Historians say those days were not great for many Cubans.",
-   "img": "https://static01.nyt.com/images/2026/12/29/world/29int-Cuba-History1/29int-Cuba-History1-mediumSquareAt3X.jpg",
-   "t": 1798663394000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
-   "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html",
-   "desc": "The meeting served as a loyalty test after the U.S. attack divided world leaders. Most leaders lavished praise on Mr. Trump. A few spoke out.",
-   "img": "https://static01.nyt.com/images/2026/01/29/multimedia/29int-cuba-live-shield-meeting-khcq/29int-cuba-live-shield-meeting-khcq-mediumSquareAt3X.jpg",
-   "t": 1798602937000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "He Was Injured in the Cuba Strike. He’s Feeling Better Now",
-   "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html",
-   "desc": "The man, Armando Iznaga Pérez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and was hospitalized for a day.",
-   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-injured-man1-qgmk/29int-cuba-live-injured-man1-qgmk-mediumSquareAt3X.jpg",
-   "t": 1798615255000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
-   "link": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
-   "desc": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.",
-   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-cuba-russia-china-mfzk/29dc-cuba-russia-china-mfzk-mediumSquareAt3X.jpg",
-   "t": 1798593183000,
-   "theme": "Politik"
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "Behind Trump’s Western Hemisphere Power Play",
-   "link": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
-   "desc": "The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. military action in Cuba and elsewhere.",
-   "img": "",
-   "t": 1798663186000,
-   "theme": ""
-  },
-  {
-   "feed": "nyt",
-   "source": "New York Times",
-   "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
-   "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council",
+   "title": "Kuwait says it is intercepting missile attacks from Iran.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
    "desc": "",
-   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-security-council-mlwq/29int-cuba-live-security-council-mlwq-mediumSquareAt3X.jpg",
-   "t": 1798584309000,
+   "img": "",
+   "t": 1798854740000,
    "theme": "Världen"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
-   "link": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
-   "desc": "Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba.",
-   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-cong1-pjth/29int-cuba-live-cong1-pjth-mediumSquareAt3X.jpg",
-   "t": 1798594921000,
+   "title": "The top Democrat on the House Intelligence Committee raises concerns over escalation.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-democrat-on-house-intelligence-committee-raises-concerns-over-escalation",
+   "desc": "",
+   "img": "",
+   "t": 1798854452000,
    "theme": "Världen"
   },
   {
    "feed": "nyt",
    "source": "New York Times",
-   "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
-   "link": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
-   "desc": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack but offered Cuba little beyond words.",
-   "img": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-leadall-01-phgc/29int-cuba-leadall-01-phgc-mediumSquareAt3X.jpg",
-   "t": 1798635919000,
+   "title": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html",
+   "desc": "The new prime minister said the attack aimed at “inflicting significant, long-term damage.” He also suggested that the campaign could be a “prolonged effort.”",
+   "img": "",
+   "t": 1798855724000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Trump says he will hold a news conference Saturday morning.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-to-hold-a-news-conference-saturday-morning",
+   "desc": "",
+   "img": "",
+   "t": 1798859468000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "The State Department raises the U.A.E. travel advisory to Level 4, ‘do not travel.’",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/state-department-raises-uae-travel-advisory-to-level-4-do-not-travel",
+   "desc": "",
+   "img": "",
+   "t": 1798854537000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Democrats threaten to withhold funding over war.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/democrats-threaten-to-withhold-funding-over-war",
+   "desc": "",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-democrats-funding-hcgb/01iran-blog-democrats-funding-hcgb-mediumSquareAt3X.jpg",
+   "t": 1798854553000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Reports of deaths and injuries begin to surface in Iranian media.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/reports-of-deaths-and-injuries-begin-to-surface-in-iranian-media",
+   "desc": "",
+   "img": "",
+   "t": 1798853157000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Jordan says it is facing a missile attack.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack",
+   "desc": "",
+   "img": "",
+   "t": 1798854569000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "The incoming chair of the Senate Armed Services Committee criticizes the strikes.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes",
+   "desc": "",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-jack-reed-fvpw/01iran-blog-jack-reed-fvpw-mediumSquareAt3X.jpg",
+   "t": 1798859551000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
+   "desc": "",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-live-ru-ptgv/01iran-blog-live-ru-ptgv-mediumSquareAt3X.jpg",
+   "t": 1798866505000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Renewed strikes follow a rushed entry into war.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
+   "desc": "",
+   "img": "",
+   "t": 1798854607000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Saudi Arabia urges de-escalation.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation",
+   "desc": "",
+   "img": "",
+   "t": 1798854624000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Iran’s security council tries to reassure its citizens.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-security-council-tries-to-reassure-its-citizens",
+   "desc": "",
+   "img": "",
+   "t": 1798852358000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Lebanon’s prime minister calls for ‘reason to prevail.’",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/lebanons-prime-minister-calls-for-reason-to-prevail",
+   "desc": "",
+   "img": "",
+   "t": 1798854788000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Hegseth says intelligence shows Iran’s ‘insatiable appetite for terror.’",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hegseth-says-intelligence-shows-irans-insatiable-appetite-for-terror",
+   "desc": "",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-hegseth-vhgz/01iran-blog-hegseth-vhgz-mediumSquareAt3X.jpg",
+   "t": 1798854643000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "U.S. Central Command says strikes against Iran’s Islamic Revolutionary Guard Corps are ongoing.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-central-command-says-strikes-against-irans-islamic-revolutionary-guard-corps-are-ongoing",
+   "desc": "",
+   "img": "",
+   "t": 1798854669000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Coons calls the Iran strikes a ‘reckless escalation.’",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation",
+   "desc": "",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-coons-jfcg/01iran-blog-coons-jfcg-mediumSquareAt3X.jpg",
+   "t": 1798853729000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Police and bomb disposal teams scour sites in Israel.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/police-and-bomb-disposal-teams-scour-sites-in-israel",
+   "desc": "",
+   "img": "",
+   "t": 1798854822000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Iran has closed its airspace.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/flights-are-suspended-at-tehrans-main-international-airport",
+   "desc": "",
+   "img": "",
+   "t": 1798851691000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Hours ago, the de facto Saudi leader tried to stop Trump from resuming major strikes.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hours-ago-the-de-facto-saudi-leader-tried-to-stop-trump-from-resuming-major-strikes",
+   "desc": "",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-mbs-mpfl/01iran-blog-mbs-mpfl-mediumSquareAt3X.jpg",
+   "t": 1798854847000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Iran’s military says it has launched a ‘crushing’ response.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-military-says-it-has-launched-a-crushing-response",
+   "desc": "",
+   "img": "",
+   "t": 1798850195000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Khanna calls for impeachment articles against Trump.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
+   "desc": "",
+   "img": "",
+   "t": 1798854869000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Blasts reported in Dubai.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-in-dubai",
+   "desc": "",
+   "img": "",
+   "t": 1798850168000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html",
+   "desc": "Iran’s supreme leader, Mojtaba Khamenei, was believed to be sheltering with several other senior leaders in an area of Mashhad, Iran’s second-largest city, that was targeted by the strikes.",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-khameni-targeted1-fgbm/01iran-blog-khameni-targeted1-fgbm-mediumSquareAt3X.jpg",
+   "t": 1798852245000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Iran is under a nearly total internet blackout.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-is-under-a-nearly-total-internet-blackout",
+   "desc": "",
+   "img": "https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-internet-blackout-clpk/01iran-blog-internet-blackout-clpk-mediumSquareAt3X.jpg",
+   "t": 1798854031000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Schumer says he told Rubio the war needs to ‘end immediately.’",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/schumer-says-he-told-rubio-the-war-needs-to-end-immediately",
+   "desc": "",
+   "img": "",
+   "t": 1798849057000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Intelligence cited by Trump involved lethal plotting against U.S. officials.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/intelligence-cited-by-trump-involved-lethal-plotting-against-us-officials",
+   "desc": "",
+   "img": "",
+   "t": 1798854904000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Blasts are reported across Iran.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-across-iran-according-to-state-media",
+   "desc": "",
+   "img": "",
+   "t": 1798860148000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
+   "desc": "",
+   "img": "https://static01.nyt.com/images/2027/01/02/world/middleeast/thumb02/thumb02-mediumSquareAt3X.jpg",
+   "t": 1798850077000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "U.S. targets include Iran’s nuclear sites and military facilities.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-targets-include-irans-nuclear-sites-and-military-facilities",
+   "desc": "",
+   "img": "",
+   "t": 1798847789000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Video shows the aftermath of blasts in Mashhad.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/video-shows-the-aftermath-of-blasts-in-mashhad",
+   "desc": "",
+   "img": "",
+   "t": 1798847550000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Congressional leaders were briefed before the attacks.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/two-top-senate-democrats-say-they-were-briefed-by-the-trump-administration",
+   "desc": "",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-schumer-iran-strikes1-zplt/01iran-blog-schumer-iran-strikes1-zplt-mediumSquareAt3X.jpg",
+   "t": 1798858180000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html",
+   "desc": "The president noted “increasingly brazen conduct” by Tehran in explaining the U.S. initiative.",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-trump1-whbg/01iran-blog-trump1-whbg-mediumSquareAt3X.jpg",
+   "t": 1798847957000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Iran has closed its airspace.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-closes-airspace-after-attacks",
+   "desc": "",
+   "img": "",
+   "t": 1798850459000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Jeffries promises ‘binding legislation’ to end U.S. attacks on Iran.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jeffries-promises-binding-legislation-to-end-us-attacks-on-iran",
+   "desc": "",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-jeffries-gtmc/01iran-blog-jeffries-gtmc-mediumSquareAt3X.jpg",
+   "t": 1798847757000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Early strikes appear to have targeted Iran’s supreme leader.",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/khameni-strikes-mashad.html",
+   "desc": "",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-khameni-targeted1-fgbm/01iran-blog-khameni-targeted1-fgbm-mediumSquareAt3X.jpg",
+   "t": 1798848257000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Explosions are heard in Tehran.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/explosions-heard-in-tehran",
+   "desc": "",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-Iran-explosions-wqpj/01iran-blog-Iran-explosions-wqpj-mediumSquareAt3X.jpg",
+   "t": 1798850516000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "In Israel, the sound of jets, sirens and cellphone warnings split the night.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/in-israel-the-sound-of-jets-sirens-and-cellphone-warnings-split-the-night",
+   "desc": "",
+   "img": "https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-israel-reports-jzqg/01iran-blog-israel-reports-jzqg-mediumSquareAt3X.jpg",
+   "t": 1798854126000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "The Israeli military announce a joint U.S. operation against Iran.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-israeli-military-announced-a-joint-us-operation-against-iran",
+   "desc": "",
+   "img": "",
+   "t": 1798850475000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Israel closes its airspace to civilian flights.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/israel-closes-its-airspace-to-civilian-flights",
+   "desc": "",
+   "img": "",
+   "t": 1798846643000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Trump officials wrote to Iran in December seeking direct talks.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-officials-iran-letter-direct-talks",
+   "desc": "",
+   "img": "",
+   "t": 1798847427000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Blasts are heard in cities around Iran.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-heard-around-iran",
+   "desc": "",
+   "img": "",
+   "t": 1798850492000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Top Trump officials have been divided over resuming strikes.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-trump-officials-iran-strikes",
+   "desc": "",
+   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/00iran-blog-runup-mckp/00iran-blog-runup-mckp-mediumSquareAt3X.jpg",
+   "t": 1798844776000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "Here’s the latest.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest",
+   "desc": "",
+   "img": "",
+   "t": 1798864436000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "nyt",
+   "source": "New York Times",
+   "title": "At Least 31 Killed in Colombia Airstrike Targeting Paramilitaries",
+   "link": "https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html",
+   "desc": "The deadliest strike under Colombia’s new president came hours before an attack blamed on the armed group ELN killed two civilians near an army base.",
+   "img": "https://static01.nyt.com/images/2027/02/01/multimedia/01int-colombia-strike-tfcw/01int-colombia-strike-tfcw-mediumSquareAt3X.jpg",
+   "t": 1798845472000,
    "theme": "Världen"
   },
   {
@@ -763,6 +843,16 @@
   {
    "feed": "nyt-sci",
    "source": "New York Times",
+   "title": "Applying for Disaster Aid Will Be Easier in 2027",
+   "link": "https://www.nytimes.com/2027/01/01/climate/disaster-aid-applications-fema.html",
+   "desc": "Congress stopped short of approving any major changes to the Federal Emergency Management Agency. But it did take steps to help disaster survivors access help.",
+   "img": "https://static01.nyt.com/images/2026/01/01/multimedia/01cli-disaster-aid-flbp/01cli-disaster-aid-flbp-mediumSquareAt3X.jpg",
+   "t": 1798797681000,
+   "theme": "Klimat"
+  },
+  {
+   "feed": "nyt-sci",
+   "source": "New York Times",
    "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
    "link": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
    "desc": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
@@ -839,6 +929,66 @@
    "img": "https://static01.nyt.com/images/2026/02/12/multimedia/23cli-epa-rollbacks-02/23cli-epa-rollbacks-02-mediumSquareAt3X.jpg",
    "t": 1798463955000,
    "theme": "Klimat"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Expert: Attacker ser ut att vara start på nytt krig",
+   "link": "https://www.dn.se/varlden/expert-attacker-ser-ut-att-vara-start-pa-nytt-krig/",
+   "desc": "USA:s och Israels attacker ser ut att bli starten på ett nytt Irankrig, enligt Mellanösternexperten Anders Persson. – Den allra största frågan är vad en tredje runda krig kan åstadkomma som de två tidigare inte gjort, säger han till TT.",
+   "img": "https://static.bonniernews.se/ba/601ca370-b848-4613-bdc1-d472093446e5.jpeg?io=1&width=1000",
+   "t": 1798866696000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Vem kissade på det svenska kulturarvet?",
+   "link": "https://www.dn.se/kultur/vem-kissade-pa-det-svenska-kulturarvet/",
+   "desc": "I våras urinerade någon på 108 hyllmeter i universitetsbiblioteket i Uppsala. Polisen har lagt ner utredningen och bibliotekarierna tiger. Med hjälp av en pensionerad mordutredare tar DN:s Viktor Andersson upp jakten på den gäckande kissmannen – en kriminalgåta som växer till en berättelse om de svenska bibliotekens dilemma.",
+   "img": "https://static.bonniernews.se/ba/a820690b-8907-4a77-a5ad-c6dca7630ed9.jpeg?io=1&width=1000",
+   "t": 1798866418000,
+   "theme": "Kultur"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Ledare: Gör politikerna verkligen allt för att hålla nere elpriset?",
+   "link": "https://www.dn.se/ledare/gor-politikerna-verkligen-allt-for-att-halla-nere-elpriset/",
+   "desc": "Staten har det övergripande ansvaret för Sveriges energiförsörjning. Men glöm inte kommunernas ansvar.",
+   "img": "https://static.bonniernews.se/ba/ca07787a-b467-48e0-b398-fe8fd0f20e30.jpeg?io=1&width=1000",
+   "t": 1798866277000,
+   "theme": "Analys"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Demokrater vill ställa Donald Trump inför riksrätt",
+   "link": "https://www.dn.se/varlden/demokrater-vill-stalla-donald-trump-infor-riksratt/",
+   "desc": "WASHINGTON. Donald Trumps nya attacker mot Iran kan bli den första stora stridsfrågan i den demokratiskt ledda kongressen. Kongressledamoten Ro Khanna vill ställa presidenten inför riksrätt redan på söndag, när de nya ledamöterna svärs in. ”Vi har inget val”, skriver han på X.",
+   "img": "https://static.bonniernews.se/ba/dfd8ff7d-a01b-42d6-8d39-33fa9d4f2aa0.jpeg?io=1&width=1000",
+   "t": 1798860103000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "USA och Israel har attackerat mål i Iran",
+   "link": "https://www.dn.se/varlden/usa-och-israel-attackerar-mal-i-iran/",
+   "desc": "USA och Israel har på nytt gått till omfattande anfall mot Iran sent på fredagskvällen. Ett av målen var landets högsta ledare, ayatolla Mojtaba Khamenei. Från iranskt håll har flera toppar aviserat att vedergällningar är att vänta.",
+   "img": "https://static.bonniernews.se/ba/566646c8-1b4b-4386-9a3a-202f3b4504a2.jpeg?io=1&width=1000",
+   "t": 1798846775000,
+   "theme": "Världen"
+  },
+  {
+   "feed": "dn",
+   "source": "DN",
+   "title": "Namn och Nytt: Bastuboom och skrattskrivning",
+   "link": "https://www.dn.se/kultur/namn-och-nytt-bastuboom-och-skrattskrivning/",
+   "desc": "Här är dagens Namn och Nytt. En klassisk avdelning i DN – varje dag sedan 1909. Nuförtiden med kåserier, serier och läsarnas bidrag.",
+   "img": "https://static.bonniernews.se/ba/e4fe5cb4-94f0-4df9-81e9-8117877146af.jpeg?io=1&width=1000",
+   "t": 1798844400000,
+   "theme": "Kultur"
   },
   {
    "feed": "dn",
@@ -1813,56 +1963,6 @@
   {
    "feed": "dn",
    "source": "DN",
-   "title": "Sydneys löfte: Största fyrverkerierna någonsin",
-   "link": "https://www.dn.se/varlden/sydneys-lofte-storsta-fyrverkerierna-nagonsin/",
-   "desc": "Sydney brukar stå för nyårsfyrverkerier i världsklass. Nu förbereder den australiska staden för sin största show någonsin.",
-   "img": "https://static.bonniernews.se/ba/23619b64-2308-4b70-a6e8-b2dfc9218ec5.jpeg?io=1&width=1000",
-   "t": 1798623209000,
-   "theme": "Världen"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Tonårsflicka misstänks för dödsskjutning – häktad för ytterligare mord",
-   "link": "https://www.dn.se/sverige/tonarsflicka-misstanks-for-dodsskjutning-haktad-for-ytterligare-mord/",
-   "desc": "Hon misstänks vara den yngsta flickan som agerat torped åt gängen. Nu åtalas 16-åringen för mordet på en tonårspojke i södra Stockholm. Två dagar efter dådet misstänks flickan ha utfört ytterligare ett mord.",
-   "img": "https://static.bonniernews.se/ba/5224da8a-88d9-4e10-a951-44e61ababa54.jpeg?io=1&width=1000",
-   "t": 1798622362000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Johan Esks årselva: Frida Karlsson och Andreas Almgren ger ansikten åt den nya trenden",
-   "link": "https://www.dn.se/sport/johan-esks-arselva-frida-karlsson-och-andreas-almgren-ger-ansikten-at-den-nya-trenden/",
-   "desc": "Harmoniska idrottsstjärnor, tveksamma resor till Ryssland och en norsk skidskytt som stal uppmärksamheten i en klassisk intervju. Det är några av punkterna när DN:s sportkrönikör Johan Esk minns sportåret i: Esks årselva 2026.",
-   "img": "https://static.bonniernews.se/ba/ce8aa05c-e23d-4478-955f-26966f9665a7.jpeg?io=1&width=1000",
-   "t": 1798620378000,
-   "theme": "Sport"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "Ny spionmyndighet på plats – blir Sveriges MI6",
-   "link": "https://www.dn.se/sverige/ny-spionmyndighet-pa-plats-blir-sveriges-mi6/",
-   "desc": "Vid årsskiftet startar ”Sveriges MI6” – en helt ny underrättelsetjänst som ska fokusera på att upptäcka yttre hot mot Sverige. – Det är för att möta en ny hotbild med hybridhot och den här gråzonen mellan krig och fred, säger säkerhetsforskaren Magnus Ranstorp.",
-   "img": "https://static.bonniernews.se/ba/b7164a5c-dd20-4f2e-85fd-40241dc496f5.jpeg?io=1&width=1000",
-   "t": 1798618564000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
-   "title": "HD: Rätt att häkta 14-åring misstänkt i mordfall",
-   "link": "https://www.dn.se/sverige/hd-ratt-att-hakta-14-aring-misstankt-i-mordfall/",
-   "desc": "Det fanns tillräckliga skäl för att häkta en 14-årig flicka som är misstänkt för medhjälp till dödsskjutningen av en kvinna i Älvsjö i södra Stockholm. Det slår Högsta domstolen fast i ett vägledande avgörande efter den sänkta straffbarhetsåldern.",
-   "img": "https://static.bonniernews.se/ba/2970e866-052b-4543-882e-ba36f608d610.jpeg?io=1&width=1000",
-   "t": 1798617663000,
-   "theme": "Sverige"
-  },
-  {
-   "feed": "dn",
-   "source": "DN",
    "title": "Är den här Pulitzervinnande romanen ett skämt?",
    "link": "https://www.dn.se/kultur/ar-den-har-pulitzervinnande-romanen-ett-skamt/",
    "desc": "Kan det vara så att Percival Everett driver med sina läsare? Rebecka Kärde blir djupt besviken på uppföljaren till den skatt som var hans genombrott.",
@@ -1973,11 +2073,51 @@
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "BYU vs. Georgia score, live updates: Bulldogs extend lead after Gunner Stockton TD pass in College Football Playoff Peach Bowl",
+   "title": "Texas vs Wake Forest live updates as Rose Bowl is postponed: Saturday start time and updated weather forecast",
+   "link": "https://www.nytimes.com/athletic/live-blogs/texas-vs-wake-forest-live-updates-score-college-football-playoff-rose-bowl-result/FSqZtNj6nlm9/",
+   "desc": "Follow our live coverage of the CFP quarterfinal game between Texas and Wake Forest at the Rose Bowl.",
+   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/FSqZtNj6nlm9_wgIg16OHTEYK_1440x930.jpg",
+   "t": 1798861531000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "How Georgia overwhelmed BYU behind dominant defense in College Football Playoff's Peach Bowl",
    "link": "https://www.nytimes.com/athletic/live-blogs/byu-vs-georgia-live-updates-score-college-football-playoff-peach-bowl-result/HHUzGDJ5Orgz/",
-   "desc": "Follow our live coverage of tonight's CFP quarterfinal game as BYU takes on Georgia.",
-   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/HHUzGDJ5Orgz_8GQunZNrPqBy_1440x960.jpg",
-   "t": 1798841499000,
+   "desc": "The Bulldogs now await the winner of the Rose Bowl matchup between Texas and Wake Forest.",
+   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/HHUzGDJ5Orgz_GTcYXSDASkA0_1440x960.jpg",
+   "t": 1798854641000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "CFP quarterfinal winners and losers: Mother Nature created a mess for Rose Bowl fans",
+   "link": "https://www.nytimes.com/athletic/7902845/2027/01/01/college-football-playoff-winners-losers-quarterfinals/",
+   "desc": "Plus: The Big Ten's very bad year ended with one fake punt too many.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2027/01/01193538/AP27001788285434-scaled.jpg",
+   "t": 1798850824000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Leeds' Dominic Calvert-Lewin says win over Everton was personal - 'My family received death threats'",
+   "link": "https://www.nytimes.com/athletic/7902772/2027/01/01/dominic-calvert-lewin-leeds-everton-death-threats-wife/",
+   "desc": "\"My family received death threats and things like that. For me today, it was more than football,\" Calvert-Lewin said after a 3-1 Leeds win.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2027/01/01173735/GettyImages-2311908997-scaled.jpg",
+   "t": 1798843448000,
+   "theme": "Fotboll"
+  },
+  {
+   "feed": "athletic",
+   "source": "The Athletic",
+   "title": "Bukayo Saka in contention to make Arsenal return vs Ipswich - Arteta",
+   "link": "https://www.nytimes.com/athletic/7902648/2027/01/01/bukayo-saka-arsenal-return-injury-ipswich-arteta/",
+   "desc": "Saka has not featured for Arsenal since being forced off against Bayern Munich with a quadricep injury on October 21.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/11093033/bukayo-saka-oct-26-scaled-e1796999477732.jpg",
+   "t": 1798842607000,
    "theme": "Fotboll"
   },
   {
@@ -1987,27 +2127,17 @@
    "link": "https://www.nytimes.com/athletic/live-blogs/iowa-vs-notre-dame-live-updates-score-college-football-playoff-cotton-bowl-result/GhBIyDwHmyUF/",
    "desc": "CJ Carr threw 3 touchdown passes as Fighting Irish season continues to face Utah next in the Sugar Bowl.",
    "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/GhBIyDwHmyUF_xPH8P0Qhi08a_1440x960.jpg",
-   "t": 1798841407000,
+   "t": 1798842324000,
    "theme": "Fotboll"
   },
   {
    "feed": "athletic",
    "source": "The Athletic",
-   "title": "Leeds United 3 Everton 1 - Can Farke's side repeat their amazing first half of the season?",
+   "title": "Leeds United 3 Everton 1: Can Farke's side repeat their amazing first half of the season?",
    "link": "https://www.nytimes.com/athletic/7899083/2027/01/01/leeds-3-everton-1-farke-calvert-lewin/",
-   "desc": "Leeds moved up to fourth in the Premier League after a storming first-half performance gave them a New Year's Day win.",
+   "desc": "Leeds moved up to fourth in the Premier League after a storming first-half performance gave them a New Year's Day win",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01164431/GettyImages-2312525260-scaled-e1798839900618.jpg",
    "t": 1798840784000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Texas vs Wake Forest live updates as Rose Bowl is postponed: Saturday start time and updated weather forecast",
-   "link": "https://www.nytimes.com/athletic/live-blogs/texas-vs-wake-forest-live-updates-score-college-football-playoff-rose-bowl-result/FSqZtNj6nlm9/",
-   "desc": "Follow our live coverage of the CFP quarterfinal game between Texas and Wake Forest at the Rose Bowl.",
-   "img": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/FSqZtNj6nlm9_wgIg16OHTEYK_1440x930.jpg",
-   "t": 1798839281000,
    "theme": "Fotboll"
   },
   {
@@ -2138,36 +2268,6 @@
    "desc": "Ultimately, the College Football Playoff quarterfinal in Pasadena, Calif., could come down to which team protects the ball best.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31153218/2026-12-28T214451Z_827766387_MT1USATODAY30687645_RTRMADP_3_NCAA-FOOTBALL-ROSE-BOWL-TEXAS-AT-WAKE-FOREST-3-scaled.jpg",
    "t": 1798753667000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Everton given permission to hold talks with Espanyol's Roberto Fernandez",
-   "link": "https://www.nytimes.com/athletic/7897024/2026/12/31/everton-roberto-fernandez-transfer-talks-release-clause/",
-   "desc": "Everton have matched the forward's release clause but Fernandez has interest from other clubs and must make a decision on his future.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29174407/GettyImages-2298647780-scaled-e1798584296469.jpg",
-   "t": 1798742656000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Real Madrid's Endrick facing up to five months out with foot injury",
-   "link": "https://www.nytimes.com/athletic/7901013/2026/12/31/endrick-injury-real-madrid-five-months/",
-   "desc": "The Brazilian is set to be sidelined for between three and five months with a fractured metatarsal, sources said.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03085632/GettyImages-2303333659-scaled-e1796306218219.jpg",
-   "t": 1798739278000,
-   "theme": "Fotboll"
-  },
-  {
-   "feed": "athletic",
-   "source": "The Athletic",
-   "title": "Real Madrid sign JJ Gabriel from Manchester United",
-   "link": "https://www.nytimes.com/athletic/7814069/2026/12/31/jj-gabriel-real-madrid-manchester-united-done-deal/",
-   "desc": "The deal to take the teenager to the Spanish capital includes a sell-on clause for United.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/09/17045223/GettyImages-2292851933-1-scaled-e1795693358844.jpg",
-   "t": 1798736309000,
    "theme": "Fotboll"
   },
   {
